@@ -764,6 +764,7 @@ export default function BestFreelanceWritingPlatforms() {
                   </h3>
                   <p className="text-gray-700 leading-relaxed mb-4">
                     Don't wing it. Use our <Link href="/freelance-rate-calculator" className="text-blue-600 hover:underline">Freelance Rate Calculator</Link> to know your minimum rate before you apply anywhere.
+                    Also see our <Link href="/blog/upwork-fiverr-freelancer-comparison" className="text-blue-600 hover:underline">detailed comparison of Upwork vs Fiverr vs Freelancer</Link> to choose the right platform for your rate.
                   </p>
                   <div className="bg-gray-50 p-4 rounded-lg">
                     <p className="text-gray-700 mb-2"><strong>Example:</strong></p>

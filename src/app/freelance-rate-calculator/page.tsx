@@ -151,201 +151,197 @@ export default function FreelanceRateCalculator() {
             </div>
           </section>
 
-          <div className="grid lg:grid-cols-3 gap-8">
-            {/* Main Calculator Section */}
-            <div className="lg:col-span-2">
-              <Card className="mb-8">
-                <CardHeader>
-                  <CardTitle className="flex items-center space-x-2">
-                    <Calculator className="w-5 h-5" />
-                    The Truth About Freelance Pricing
-                  </CardTitle>
-                </CardHeader>
-                <CardContent className="space-y-6">
-                  <div className="space-y-4">
-                    <h3 className="text-xl font-bold text-gray-900 mb-4">💰 The Problem: Why Most Freelancers Underprice</h3>
-                    <p className="text-gray-700 mb-4">
-                      I used to charge $25/hour. I thought I was being fair. I was wrong.
-                    </p>
-                    <p className="text-gray-700 mb-4">
-                      After tracking my actual billable hours, expenses, and taxes, I discovered I was making <strong>$12/hour</strong>. Less than minimum wage in many states.
-                    </p>
-                    <div className="bg-red-50 p-4 rounded-lg border-l-4 border-red-500">
-                      <p className="text-red-800 font-semibold">
-                        <strong>Shocking Reality:</strong> Most freelancers are underpricing by 40-60% without realizing it.
-                      </p>
-                    </div>
-                  </div>
-                  
-                  <div className="space-y-4">
-                    <h3 className="text-xl font-bold text-gray-900 mb-4">🎯 The Solution: Math-Based Pricing</h3>
-                    <p className="text-gray-700 mb-4">
-                      Stop charging based on feelings or what competitors charge. Use our calculator to determine your <strong>actual optimal rate</strong> based on:
-                    </p>
-                    <ul className="list-disc list-inside text-gray-700 space-y-2">
-                      <li><strong>Your desired annual income</strong> (what you actually want to earn)</li>
-                      <li><strong>Your actual billable hours</strong> (not what you wish you could work)</li>
-                      <li><strong>Monthly business expenses</strong> (software, equipment, etc.)</li>
-                      <li><strong>Platform fees</strong> (Upwork, Fiverr percentages)</li>
-                      <li><strong>Tax buffer</strong> (30% for safety)</li>
-                    </ul>
-                  </div>
-                </CardContent>
-              </Card>
-
-              {/* Calculator Tool */}
-              <Card id="calculator">
-                <CardHeader>
-                  <CardTitle className="flex items-center space-x-2">
-                    <Target className="w-5 h-5" />
-                    Calculate Your Optimal Hourly Rate
-                  </CardTitle>
-                </CardHeader>
-                <CardContent className="space-y-6">
-                  <div className="grid md:grid-cols-2 gap-4">
-                    <div className="space-y-2">
-                      <Label htmlFor="desiredIncome">Desired Annual Income ($)</Label>
-                      <Input
-                        id="desiredIncome"
-                        type="number"
-                        value={calculatorInputs.desiredIncome}
-                        onChange={(e) => handleInputChange('desiredIncome', e.target.value)}
-                        placeholder="60000"
-                      />
-                      <p className="text-sm text-gray-500">What you want to earn per year</p>
-                    </div>
-                    
-                    <div className="space-y-2">
-                      <Label htmlFor="billableHours">Billable Hours Per Week</Label>
-                      <Input
-                        id="billableHours"
-                        type="number"
-                        value={calculatorInputs.billableHours}
-                        onChange={(e) => handleInputChange('billableHours', e.target.value)}
-                        placeholder="25"
-                      />
-                      <p className="text-sm text-gray-500">Realistic hours you can bill</p>
-                    </div>
-                    
-                    <div className="space-y-2">
-                      <Label htmlFor="monthlyExpenses">Monthly Business Expenses ($)</Label>
-                      <Input
-                        id="monthlyExpenses"
-                        type="number"
-                        value={calculatorInputs.monthlyExpenses}
-                        onChange={(e) => handleInputChange('monthlyExpenses', e.target.value)}
-                        placeholder="1000"
-                      />
-                      <p className="text-sm text-gray-500">Software, equipment, subscriptions</p>
-                    </div>
-                    
-                    <div className="space-y-2">
-                      <Label htmlFor="platformFees">Platform Fees (%)</Label>
-                      <Input
-                        id="platformFees"
-                        type="number"
-                        value={calculatorInputs.platformFees}
-                        onChange={(e) => handleInputChange('platformFees', e.target.value)}
-                        placeholder="15"
-                      />
-                      <p className="text-sm text-gray-500">Upwork, Fiverr fees (default 15%)</p>
-                    </div>
+          <div className="space-y-8">
+            {/* Calculator Tool - Moved to top for immediate access */}
+            <Card id="calculator">
+              <CardHeader>
+                <CardTitle className="flex items-center space-x-2">
+                  <Target className="w-5 h-5" />
+                  Calculate Your Optimal Hourly Rate
+                </CardTitle>
+              </CardHeader>
+              <CardContent className="space-y-6">
+                <div className="grid md:grid-cols-2 gap-4">
+                  <div className="space-y-2">
+                    <Label htmlFor="desiredIncome">Desired Annual Income ($)</Label>
+                    <Input
+                      id="desiredIncome"
+                      type="number"
+                      value={calculatorInputs.desiredIncome}
+                      onChange={(e) => handleInputChange('desiredIncome', e.target.value)}
+                      placeholder="60000"
+                    />
+                    <p className="text-sm text-gray-500">What you want to earn per year</p>
                   </div>
                   
                   <div className="space-y-2">
-                    <Label htmlFor="taxBuffer">Tax Buffer (%)</Label>
+                    <Label htmlFor="billableHours">Billable Hours Per Week</Label>
                     <Input
-                      id="taxBuffer"
+                      id="billableHours"
                       type="number"
-                      value={calculatorInputs.taxBuffer}
-                      onChange={(e) => handleInputChange('taxBuffer', e.target.value)}
-                      placeholder="30"
+                      value={calculatorInputs.billableHours}
+                      onChange={(e) => handleInputChange('billableHours', e.target.value)}
+                      placeholder="25"
                     />
-                    <p className="text-sm text-gray-500">Set aside for taxes (default 30%)</p>
+                    <p className="text-sm text-gray-500">Realistic hours you can bill</p>
                   </div>
                   
-                  {calculatedRate !== null && totalAnnualCosts !== null && (
-                    <div className="bg-gradient-to-r from-emerald-50 to-teal-50 p-6 rounded-lg border border-emerald-200">
-                      <h3 className="text-lg font-bold text-emerald-800 mb-2">Your Results</h3>
-                      <div className="grid md:grid-cols-2 gap-4">
-                        <div className="text-center p-4 bg-white rounded-lg">
-                          <p className="text-sm text-gray-600">Hourly Rate</p>
-                          <p className="text-3xl font-bold text-emerald-600">${calculatedRate}</p>
-                          <p className="text-sm text-gray-500">per hour</p>
-                        </div>
-                        <div className="text-center p-4 bg-white rounded-lg">
-                          <p className="text-sm text-gray-600">Total Annual Costs</p>
-                          <p className="text-2xl font-bold text-blue-600">${totalAnnualCosts.toLocaleString()}</p>
-                          <p className="text-sm text-gray-500">to cover everything</p>
-                        </div>
+                  <div className="space-y-2">
+                    <Label htmlFor="monthlyExpenses">Monthly Business Expenses ($)</Label>
+                    <Input
+                      id="monthlyExpenses"
+                      type="number"
+                      value={calculatorInputs.monthlyExpenses}
+                      onChange={(e) => handleInputChange('monthlyExpenses', e.target.value)}
+                      placeholder="1000"
+                    />
+                    <p className="text-sm text-gray-500">Software, equipment, subscriptions</p>
+                  </div>
+                  
+                  <div className="space-y-2">
+                    <Label htmlFor="platformFees">Platform Fees (%)</Label>
+                    <Input
+                      id="platformFees"
+                      type="number"
+                      value={calculatorInputs.platformFees}
+                      onChange={(e) => handleInputChange('platformFees', e.target.value)}
+                      placeholder="15"
+                    />
+                    <p className="text-sm text-gray-500">Upwork, Fiverr fees (default 15%)</p>
+                  </div>
+                </div>
+                
+                <div className="space-y-2">
+                  <Label htmlFor="taxBuffer">Tax Buffer (%)</Label>
+                  <Input
+                    id="taxBuffer"
+                    type="number"
+                    value={calculatorInputs.taxBuffer}
+                    onChange={(e) => handleInputChange('taxBuffer', e.target.value)}
+                    placeholder="30"
+                  />
+                  <p className="text-sm text-gray-500">Set aside for taxes (default 30%)</p>
+                </div>
+                
+                {calculatedRate !== null && totalAnnualCosts !== null && (
+                  <div className="bg-gradient-to-r from-emerald-50 to-teal-50 p-6 rounded-lg border border-emerald-200">
+                    <h3 className="text-lg font-bold text-emerald-800 mb-2">Your Results</h3>
+                    <div className="grid md:grid-cols-2 gap-4">
+                      <div className="text-center p-4 bg-white rounded-lg">
+                        <p className="text-sm text-gray-600">Hourly Rate</p>
+                        <p className="text-3xl font-bold text-emerald-600">${calculatedRate}</p>
+                        <p className="text-sm text-gray-500">per hour</p>
                       </div>
-                      <div className="mt-4 p-3 bg-emerald-100 rounded-lg">
-                        <p className="text-sm text-emerald-800">
-                          <strong>💡 Pro Tip:</strong> This is your minimum rate. Consider adding 10-20% for value-based pricing if you have specialized skills.
-                        </p>
+                      <div className="text-center p-4 bg-white rounded-lg">
+                        <p className="text-sm text-gray-600">Total Annual Costs</p>
+                        <p className="text-2xl font-bold text-blue-600">${totalAnnualCosts.toLocaleString()}</p>
+                        <p className="text-sm text-gray-500">to cover everything</p>
                       </div>
                     </div>
-                  )}
-                  
-                  <div className="bg-blue-50 p-4 rounded-lg">
-                    <h4 className="font-semibold text-blue-800 mb-2">How It Works:</h4>
-                    <p className="text-blue-700 text-sm">
-                      We calculate your total annual costs (income + expenses + fees + taxes) and divide by your total billable hours per year.
+                    <div className="mt-4 p-3 bg-emerald-100 rounded-lg">
+                      <p className="text-sm text-emerald-800">
+                        <strong>💡 Pro Tip:</strong> This is your minimum rate. Consider adding 10-20% for value-based pricing if you have specialized skills.
+                      </p>
+                    </div>
+                  </div>
+                )}
+                
+                <div className="bg-blue-50 p-4 rounded-lg">
+                  <h4 className="font-semibold text-blue-800 mb-2">How It Works:</h4>
+                  <p className="text-blue-700 text-sm">
+                    We calculate your total annual costs (income + expenses + fees + taxes) and divide by your total billable hours per year.
+                  </p>
+                </div>
+              </CardContent>
+            </Card>
+
+            {/* Problem Section */}
+            <Card>
+              <CardHeader>
+                <CardTitle className="flex items-center space-x-2">
+                  <AlertCircle className="w-5 h-5 text-red-600" />
+                  The Truth About Freelance Pricing
+                </CardTitle>
+              </CardHeader>
+              <CardContent className="space-y-6">
+                <div className="space-y-4">
+                  <h3 className="text-xl font-bold text-gray-900 mb-4">💰 The Problem: Why Most Freelancers Underprice</h3>
+                  <p className="text-gray-700 mb-4">
+                    I used to charge $25/hour. I thought I was being fair. I was wrong.
+                  </p>
+                  <p className="text-gray-700 mb-4">
+                    After tracking my actual billable hours, expenses, and taxes, I discovered I was making <strong>$12/hour</strong>. Less than minimum wage in many states.
+                  </p>
+                  <div className="bg-red-50 p-4 rounded-lg border-l-4 border-red-500">
+                    <p className="text-red-800 font-semibold">
+                      <strong>Shocking Reality:</strong> Most freelancers are underpricing by 40-60% without realizing it.
                     </p>
                   </div>
-                </CardContent>
-              </Card>
-            </div>
+                </div>
+                
+                <div className="space-y-4">
+                  <h3 className="text-xl font-bold text-gray-900 mb-4">🎯 The Solution: Math-Based Pricing</h3>
+                  <p className="text-gray-700 mb-4">
+                    Stop charging based on feelings or what competitors charge. Use our calculator to determine your <strong>actual optimal rate</strong> based on:
+                  </p>
+                  <ul className="list-disc list-inside text-gray-700 space-y-2">
+                    <li><strong>Your desired annual income</strong> (what you actually want to earn)</li>
+                    <li><strong>Your actual billable hours</strong> (not what you wish you could work)</li>
+                    <li><strong>Monthly business expenses</strong> (software, equipment, etc.)</li>
+                    <li><strong>Platform fees</strong> (Upwork, Fiverr percentages)</li>
+                    <li><strong>Tax buffer</strong> (30% for safety)</li>
+                  </ul>
+                </div>
+              </CardContent>
+            </Card>
 
             {/* Psychology Section */}
-            <div className="lg:col-span-1">
-              <Card>
-                <CardHeader>
-                  <CardTitle>The Psychology Behind Pricing</CardTitle>
-                </CardHeader>
-                <CardContent className="space-y-4">
-                  <div className="space-y-4">
-                    <h3 className="text-lg font-semibold text-gray-900 mb-2">💭 Price Anchoring</h3>
-                    <p className="text-gray-700">
-                      When freelancers see "$75/hour" as the "going rate," they anchor to it. They think $50 is reasonable because it's higher than their current rate.
-                    </p>
-                    <p className="text-gray-700">
-                      <strong>Reality:</strong> There's no "going rate." Rates vary wildly by skill, experience, industry, and client type. $75/hour might be premium for one freelancer but entry-level for another.
-                    </p>
-                  </div>
-                  
-                  <div className="space-y-4">
-                    <h3 className="text-lg font-semibold text-gray-900 mb-2">😰 Imposter Syndrome</h3>
-                    <p className="text-gray-700">
-                      New freelancers often feel like frauds charging high rates, so they underprice themselves to seem "reasonable."
-                    </p>
-                    <p className="text-gray-700">
-                      <strong>Result:</strong> Charging $25/hour when you're worth $75/hour.
-                    </p>
-                  </div>
-                  
-                  <div className="space-y-4">
-                    <h3 className="text-lg font-semibold text-gray-900 mb-2">🎭 Fear-Based Pricing</h3>
-                    <p className="text-gray-700">
-                      "If I charge that much, I won't get any work!"
-                    </p>
-                    <p className="text-gray-700">
-                      <strong>Result:</strong> Leaving $50,000+ on the table annually by underpricing.
-                    </p>
-                  </div>
-                  
-                  <div className="space-y-4">
-                    <h3 className="text-lg font-semibold text-gray-900 mb-2">⚖️ The Comparison Trap</h3>
-                    <p className="text-gray-700">
-                      Looking at what competitors charge instead of your actual costs and goals.
-                    </p>
-                    <p className="text-gray-700">
-                      <strong>Result:</strong> Charging based on market rates, not your business reality.
-                    </p>
-                  </div>
-                </CardContent>
-              </Card>
-            </div>
+            <Card>
+              <CardHeader>
+                <CardTitle>The Psychology Behind Pricing</CardTitle>
+              </CardHeader>
+              <CardContent className="space-y-4">
+                <div className="space-y-4">
+                  <h3 className="text-lg font-semibold text-gray-900 mb-2">💭 Price Anchoring</h3>
+                  <p className="text-gray-700">
+                    When freelancers see "$75/hour" as the "going rate," they anchor to it. They think $50 is reasonable because it's higher than their current rate.
+                  </p>
+                  <p className="text-gray-700">
+                    <strong>Reality:</strong> There's no "going rate." Rates vary wildly by skill, experience, industry, and client type. $75/hour might be premium for one freelancer but entry-level for another.
+                  </p>
+                </div>
+                
+                <div className="space-y-4">
+                  <h3 className="text-lg font-semibold text-gray-900 mb-2">😰 Imposter Syndrome</h3>
+                  <p className="text-gray-700">
+                    New freelancers often feel like frauds charging high rates, so they underprice themselves to seem "reasonable."
+                  </p>
+                  <p className="text-gray-700">
+                    <strong>Result:</strong> Charging $25/hour when you're worth $75/hour.
+                  </p>
+                </div>
+                
+                <div className="space-y-4">
+                  <h3 className="text-lg font-semibold text-gray-900 mb-2">🎭 Fear-Based Pricing</h3>
+                  <p className="text-gray-700">
+                    "If I charge that much, I won't get any work!"
+                  </p>
+                  <p className="text-gray-700">
+                    <strong>Result:</strong> Leaving $50,000+ on the table annually by underpricing.
+                  </p>
+                </div>
+                
+                <div className="space-y-4">
+                  <h3 className="text-lg font-semibold text-gray-900 mb-2">⚖️ The Comparison Trap</h3>
+                  <p className="text-gray-700">
+                    Looking at what competitors charge instead of your actual costs and goals.
+                  </p>
+                  <p className="text-gray-700">
+                    <strong>Result:</strong> Charging based on market rates, not your business reality.
+                  </p>
+                </div>
+              </CardContent>
+            </Card>
 
             {/* Case Studies Section */}
             <Card>
@@ -364,22 +360,22 @@ export default function FreelanceRateCalculator() {
                   <p className="text-green-700">
                       <strong>Result:</strong> Raised rates to $75/hour, clients accepted without hesitation, monthly income increased to $9,000
                     </p>
-                  </div>
-                  
-                  <div className="space-y-4">
-                    <h3 className="text-lg font-semibold text-gray-900 mb-2">Case Study 2: The Writer Who Stopped Guessing</h3>
-                  <p className="text-gray-700">
+                </div>
+                
+                <div className="space-y-4">
+                  <h3 className="text-lg font-semibold text-gray-900 mb-2">Case Study 2: The Writer Who Stopped Guessing</h3>
+                <p className="text-gray-700">
                       <strong>Before:</strong> $40/hour, "whatever clients think is fair"
                     </p>
-                  <p className="text-gray-700">
+                <p className="text-gray-700">
                       <strong>After Calculator:</strong> $65/hour based on her actual expenses and goals
                     </p>
-                  <p className="text-green-700">
+                <p className="text-green-700">
                       <strong>Result:</strong> More confident proposals, 20% higher acceptance rate, $8,500 monthly income
                     </p>
-                  </div>
-                </CardContent>
-              </Card>
+                </div>
+              </CardContent>
+            </Card>
           </div>
 
           {/* CTA Section */}
@@ -403,53 +399,6 @@ export default function FreelanceRateCalculator() {
                     Scroll to Calculator
                     <Calculator className="w-5 h-5 ml-2" />
                   </Button>
-                </div>
-              </CardContent>
-            </Card>
-          </section>
-
-          {/* FAQ Section */}
-          <section className="mb-12">
-            <Card>
-              <CardHeader>
-                <CardTitle className="text-2xl">Frequently Asked Questions</CardTitle>
-              </CardHeader>
-              <CardContent className="space-y-6">
-                <div>
-                  <h3 className="text-lg font-semibold text-gray-900 mb-2">Why do most Freelance Rate Calculators Suck?</h3>
-                  <p className="text-gray-700">
-                    They only calculate hourly rates. They ignore expenses, taxes, platform fees, and your actual business reality. They give you a false sense of confidence.
-                  </p>
-                  <p className="text-gray-700">
-                    <strong>Our calculator:</strong> Factors in ALL business costs and gives you the TRUTH about what you should charge.
-                  </p>
-                </div>
-                
-                <div>
-                  <h3 className="text-lg font-semibold text-gray-900 mb-2">What's a realistic freelance rate for 2025?</h3>
-                  <p className="text-gray-700">
-                    Entry-level: $25-50/hour (depending on skills)<br/>
-                    Mid-level: $50-100/hour (3-5 years experience)<br/>
-                    Senior: $75-200/hour (specialized skills, portfolio)<br/>
-                    Expert: $100-300/hour (in-demand niche, strong portfolio)
-                  </p>
-                  <p className="text-gray-700">
-                    Use our calculator to determine where you fit and what rates to target.
-                  </p>
-                </div>
-                
-                <div>
-                  <h3 className="text-lg font-semibold text-gray-900 mb-2">Should I charge different rates for different clients?</h3>
-                  <p className="text-gray-700">
-                    <strong>Absolutely.</strong> Enterprise clients should pay more than small businesses. They have bigger budgets and higher expectations. Premium clients often pay 2-3x your standard rate.
-                  </p>
-                </div>
-                
-                <div>
-                  <h3 className="text-lg font-semibold text-gray-900 mb-2">How often should I raise my rates?</h3>
-                  <p className="text-gray-700">
-                    Every 6-12 months as you gain experience and deliver consistent value. Track your actual billable hours and raise rates 10-20% each time. Most successful freelancers double their rates every 2 years.
-                  </p>
                 </div>
               </CardContent>
             </Card>

@@ -63,7 +63,10 @@ export default function ToolsPage() {
             Financial Tools
           </h1>
           <p className="text-xl text-gray-600 max-w-2xl mx-auto">
-            Free calculators and tools to help you manage your finances, optimize your rates, and track your income streams
+            Free calculators and tools to help you manage your finances, optimize your rates, and track your income streams.
+            <Link href="/blog" className="text-blue-600 hover:underline ml-2">
+              Learn strategies in our blog →
+            </Link>
           </p>
         </div>
 
@@ -98,6 +101,13 @@ export default function ToolsPage() {
                     Use Tool
                   </Button>
                 </Link>
+                {tool.title === "Freelance Rate Calculator" && (
+                  <div className="mt-3 text-sm">
+                    <Link href="/blog/freelance-rate-calculator-post" className="text-blue-600 hover:underline">
+                      Learn how to use this calculator effectively →
+                    </Link>
+                  </div>
+                )}
               </CardContent>
             </Card>
           ))}

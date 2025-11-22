@@ -136,8 +136,11 @@ export default function SideStackers() {
             </h1>
             
             <p className="text-xl text-gray-600 mb-8 max-w-3xl mx-auto">
-              Free calculators, guides, and strategies to help you earn $500-$5,000/month 
-              from freelancing, side hustles, and passive income in 2025
+              Free calculators, guides, and strategies to help you earn $500-$5,000/month
+              from freelancing, side hustles, and passive income in 2025.
+              <Link href="/tools" className="text-emerald-600 hover:underline ml-2">
+                Use our tools →
+              </Link>
             </p>
             
             <div className="flex flex-col sm:flex-row gap-4 justify-center mb-8">

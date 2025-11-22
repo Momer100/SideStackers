@@ -172,17 +172,17 @@ export default function IncomeTrackerCalculator() {
             </div>
           </section>
 
-          <div className="grid lg:grid-cols-3 gap-8">
-            {/* Calculator Section */}
-            <div className="lg:col-span-2">
-              <Card className="mb-8">
-                <CardHeader>
-                  <CardTitle className="flex items-center space-x-2">
-                    <Calculator className="w-5 h-5" />
-                    Income Streams
-                  </CardTitle>
-                </CardHeader>
-                <CardContent className="space-y-4">
+          <div className="space-y-8">
+            {/* Calculator Tool - Moved to top for immediate access */}
+            <Card id="calculator">
+              <CardHeader>
+                <CardTitle className="flex items-center space-x-2">
+                  <Calculator className="w-5 h-5" />
+                  Income Streams Tracker
+                </CardTitle>
+              </CardHeader>
+              <CardContent className="space-y-6">
+                <div className="space-y-4">
                   {incomeStreams.map((stream, index) => (
                     <div key={stream.id} className="p-4 border rounded-lg bg-gray-50">
                       <div className="flex items-center justify-between mb-3">
@@ -241,114 +241,95 @@ export default function IncomeTrackerCalculator() {
                       </div>
                     </div>
                   ))}
-                  
-                  <div className="flex justify-center pt-4">
-                    <Button onClick={addIncomeStream} variant="outline" className="w-full">
-                      <Plus className="w-4 h-4 mr-2" />
-                      Add Income Stream
-                    </Button>
-                  </div>
-                  
-                  <div className="flex justify-center pt-4">
-                    <Button onClick={calculateResults} className="w-full bg-emerald-600 hover:bg-emerald-700">
-                      <Calculator className="w-4 h-4 mr-2" />
-                      Calculate Total Income
-                    </Button>
-                  </div>
-                </CardContent>
-              </Card>
+                </div>
+                
+                <div className="flex flex-col sm:flex-row gap-3">
+                  <Button onClick={addIncomeStream} variant="outline" className="flex-1">
+                    <Plus className="w-4 h-4 mr-2" />
+                    Add Income Stream
+                  </Button>
+                  <Button onClick={calculateResults} className="flex-1 bg-emerald-600 hover:bg-emerald-700">
+                    <Calculator className="w-4 h-4 mr-2" />
+                    Calculate Total Income
+                  </Button>
+                </div>
 
-              {/* Results Section */}
-              {results && (
-                <Card>
-                  <CardHeader>
-                    <CardTitle className="flex items-center space-x-2">
-                      <TrendingUp className="w-5 h-5" />
-                      Your Income Summary
-                    </CardTitle>
-                  </CardHeader>
-                  <CardContent>
-                    <div className="grid md:grid-cols-2 gap-6">
-                      <div className="text-center p-6 bg-emerald-50 rounded-lg">
-                        <h3 className="text-lg font-semibold text-emerald-800 mb-2">Monthly Income</h3>
-                        <p className="text-3xl font-bold text-emerald-600">
-                          {formatCurrency(results.totalMonthly)}
-                        </p>
+                {/* Results Section */}
+                {results && (
+                  <div className="bg-gradient-to-r from-emerald-50 to-teal-50 p-6 rounded-lg border border-emerald-200">
+                    <h3 className="text-lg font-bold text-emerald-800 mb-4">Your Income Summary</h3>
+                    <div className="grid md:grid-cols-2 gap-4">
+                      <div className="text-center p-4 bg-white rounded-lg">
+                        <p className="text-sm text-gray-600">Monthly Income</p>
+                        <p className="text-3xl font-bold text-emerald-600">{formatCurrency(results.totalMonthly)}</p>
                       </div>
-                      <div className="text-center p-6 bg-blue-50 rounded-lg">
-                        <h3 className="text-lg font-semibold text-blue-800 mb-2">Annual Income</h3>
-                        <p className="text-3xl font-bold text-blue-600">
-                          {formatCurrency(results.totalYearly)}
-                        </p>
+                      <div className="text-center p-4 bg-white rounded-lg">
+                        <p className="text-sm text-gray-600">Annual Income</p>
+                        <p className="text-3xl font-bold text-blue-600">{formatCurrency(results.totalYearly)}</p>
                       </div>
                     </div>
                     
-                    <div className="mt-6 p-4 bg-purple-50 rounded-lg">
-                      <h4 className="font-semibold text-purple-800 mb-2">Top Income Source</h4>
-                      <p className="text-xl text-purple-600 mb-2">{results.topSource}</p>
-                      <p className="text-sm text-purple-700">
-                        {results.topPercentage.toFixed(1)}% of your total income
+                    <div className="mt-4 p-3 bg-purple-100 rounded-lg">
+                      <p className="text-sm text-purple-800">
+                        <strong>Top Income Source:</strong> {results.topSource} ({results.topPercentage.toFixed(1)}% of total)
                       </p>
                     </div>
-                  </CardContent>
-                </Card>
-              )}
-            </div>
-
-            {/* SEO Content Sidebar */}
-            <div className="space-y-8">
-              {/* How to Use Section */}
-              <Card>
-                <CardHeader>
-                  <CardTitle className="flex items-center space-x-2">
-                    <HelpCircle className="w-5 h-5" />
-                    How to Use
-                  </CardTitle>
-                </CardHeader>
-                <CardContent className="space-y-4">
-                  <h3 className="font-semibold text-gray-900">Step-by-Step Guide</h3>
-                  <ol className="list-decimal list-inside space-y-2 text-gray-700">
-                    <li>Enter your income source names (e.g., "Freelance Work", "Side Hustle")</li>
-                    <li>Input the amount you earn from each source</li>
-                    <li>Select frequency (monthly or yearly)</li>
-                    <li>Add as many income streams as needed</li>
-                    <li>Click "Calculate Total Income" to see your summary</li>
-                  </ol>
-                  <div className="mt-4 p-3 bg-blue-50 rounded-lg">
-                    <p className="text-sm text-blue-800">
-                      <strong>Pro Tip:</strong> Track all income sources, even small ones, to get a complete picture of your earnings.
-                    </p>
                   </div>
-                </CardContent>
-              </Card>
+                )}
+              </CardContent>
+            </Card>
 
-              {/* Benefits Section */}
-              <Card>
-                <CardHeader>
-                  <CardTitle>Why Track Multiple Income Streams?</CardTitle>
-                </CardHeader>
-                <CardContent className="space-y-4">
-                  <div className="space-y-3">
-                    <div>
-                      <h4 className="font-semibold text-gray-900">📊 Complete Financial Picture</h4>
-                      <p className="text-gray-700">See all your income sources in one place instead of guessing your total earnings.</p>
-                    </div>
-                    <div>
-                      <h4 className="font-semibold text-gray-900">🎯 Income Optimization</h4>
-                      <p className="text-gray-700">Identify which income streams perform best so you can focus your energy strategically.</p>
-                    </div>
-                    <div>
-                      <h4 className="font-semibold text-gray-900">📈 Growth Tracking</h4>
-                      <p className="text-gray-700">Monitor how your total income grows over time across all revenue sources.</p>
-                    </div>
-                    <div>
-                      <h4 className="font-semibold text-gray-900">💰 Tax Planning</h4>
-                      <p className="text-gray-700">Know your annual income for accurate tax estimates and quarterly payments.</p>
-                    </div>
+            {/* How to Use Section */}
+            <Card>
+              <CardHeader>
+                <CardTitle className="flex items-center space-x-2">
+                  <HelpCircle className="w-5 h-5" />
+                  How to Use This Calculator
+                </CardTitle>
+              </CardHeader>
+              <CardContent className="space-y-4">
+                <h3 className="font-semibold text-gray-900">Step-by-Step Guide</h3>
+                <ol className="list-decimal list-inside space-y-2 text-gray-700">
+                  <li>Enter your income source names (e.g., "Freelance Work", "Side Hustle")</li>
+                  <li>Input the amount you earn from each source</li>
+                  <li>Select frequency (monthly or yearly)</li>
+                  <li>Add as many income streams as needed</li>
+                  <li>Click "Calculate Total Income" to see your summary</li>
+                </ol>
+                <div className="mt-4 p-3 bg-blue-50 rounded-lg">
+                  <p className="text-sm text-blue-800">
+                    <strong>Pro Tip:</strong> Track all income sources, even small ones, to get a complete picture of your earnings.
+                  </p>
+                </div>
+              </CardContent>
+            </Card>
+
+            {/* Benefits Section */}
+            <Card>
+              <CardHeader>
+                <CardTitle>Why Track Multiple Income Streams?</CardTitle>
+              </CardHeader>
+              <CardContent className="space-y-4">
+                <div className="space-y-3">
+                  <div>
+                    <h4 className="font-semibold text-gray-900">📊 Complete Financial Picture</h4>
+                    <p className="text-gray-700">See all your income sources in one place instead of guessing your total earnings.</p>
                   </div>
-                </CardContent>
-              </Card>
-            </div>
+                  <div>
+                    <h4 className="font-semibold text-gray-900">🎯 Income Optimization</h4>
+                    <p className="text-gray-700">Identify which income streams perform best so you can focus your energy strategically.</p>
+                  </div>
+                  <div>
+                    <h4 className="font-semibold text-gray-900">📈 Growth Tracking</h4>
+                    <p className="text-gray-700">Monitor how your total income grows over time across all revenue sources.</p>
+                  </div>
+                  <div>
+                    <h4 className="font-semibold text-gray-900">💰 Tax Planning</h4>
+                    <p className="text-gray-700">Know your annual income for accurate tax estimates and quarterly payments.</p>
+                  </div>
+                </div>
+              </CardContent>
+            </Card>
           </div>
 
           {/* FAQ Section */}

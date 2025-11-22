@@ -610,6 +610,11 @@ export default function FreelanceRateCalculatorPost() {
                     <li>Freelancer.com: Same</li>
                     <li>Your website: Showcase your pricing confidently</li>
                   </ul>
+                  <div className="mt-3 text-sm">
+                    <Link href="/blog/best-freelance-writing-platforms" className="text-blue-600 hover:underline">
+                      See our guide to the best freelance writing platforms for 2025 →
+                    </Link>
+                  </div>
                 </Card>
 
                 <Card className="p-4">

@@ -1,11 +1,27 @@
-'use client';
-
+import type { Metadata } from 'next';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Calendar, Clock, User, ArrowLeft, ArrowRight } from 'lucide-react';
 import Link from 'next/link';
-import { useEffect, useState } from 'react';
+
+export const metadata: Metadata = {
+  title: 'SideStackers Blog: Freelance Pricing & Platform Guides',
+  description: 'Discover how to calculate freelance rates, compare platforms, and build multiple income streams. Real strategies for freelancers and side hustlers.',
+  keywords: ['freelance work', 'side hustles', 'multiple income streams', 'freelance rate', 'platform comparison', 'earn money online'],
+  openGraph: {
+    title: 'SideStackers Blog: Freelance Pricing & Platform Guides',
+    description: 'Discover how to calculate freelance rates, compare platforms, and build multiple income streams.',
+    url: 'https://sidestackers.com/blog',
+    siteName: 'SideStackers',
+    type: 'website',
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'SideStackers Blog: Freelance Pricing & Platform Guides',
+    description: 'Discover how to calculate freelance rates, compare platforms, and build multiple income streams.',
+  },
+};
 
 // Blog post metadata structure
 interface BlogPostMetadata {
@@ -18,44 +34,56 @@ interface BlogPostMetadata {
   slug: string;
 }
 
-export default function BlogPage() {
-  const [blogPosts, setBlogPosts] = useState<BlogPostMetadata[]>([]);
+// Server-side data fetching
+async function getBlogPosts() {
+  // In a real implementation, this would fetch from a database or CMS
+  // For now, we'll return hardcoded posts
+  const posts: BlogPostMetadata[] = [
+    {
+      title: "Best Freelance Writing Platforms 2025: Where Writers Actually Earn Money",
+      excerpt: "Find the best freelance writing platforms in 2025. Compare Upwork, Fiverr, Medium, Contently, and 10+ others. Real rates, earnings potential, and how to get started.",
+      category: "Finance",
+      readTime: "16 min read",
+      date: "Nov 17, 2025",
+      author: "Momer",
+      slug: "best-freelance-writing-platforms"
+    },
+    {
+      title: "Upwork vs Fiverr vs Freelancer: Which Platform Pays the Most in 2025?",
+      excerpt: "Compare Upwork, Fiverr, and Freelancer for freelancers: platform fees, payment speed, pros & cons, real earning potential. Read before you choose where to work.",
+      category: "Finance",
+      readTime: "14 min read",
+      date: "Nov 17, 2025",
+      author: "Momer",
+      slug: "upwork-fiverr-freelancer-comparison"
+    },
+    {
+      title: "Freelance Rate Calculator: What Should You REALLY Charge Clients in 2025?",
+      excerpt: "Stop underpricing yourself. Use our free freelance rate calculator to determine what you should charge based on your income goals, expenses, and time. Includes real examples and pricing psychology.",
+      category: "Finance",
+      readTime: "12 min read",
+      date: "Nov 17, 2025",
+      author: "Momer",
+      slug: "freelance-rate-calculator-post"
+    }
+  ];
+  
+  return posts;
+}
 
-  useEffect(() => {
-    // In a real implementation, this would fetch from an API or read from filesystem
-    // For now, we'll hardcode the known posts and structure it to be easily extensible
-    const posts: BlogPostMetadata[] = [
-      {
-        title: "Best Freelance Writing Platforms 2025: Where Writers Actually Earn Money",
-        excerpt: "Find the best freelance writing platforms in 2025. Compare Upwork, Fiverr, Medium, Contently, and 10+ others. Real rates, earnings potential, and how to get started.",
-        category: "Finance",
-        readTime: "16 min read",
-        date: "Nov 17, 2025",
-        author: "Momer",
-        slug: "best-freelance-writing-platforms"
-      },
-      {
-        title: "Upwork vs Fiverr vs Freelancer: Which Platform Pays the Most in 2025?",
-        excerpt: "Compare Upwork, Fiverr, and Freelancer for freelancers: platform fees, payment speed, pros & cons, real earning potential. Read before you choose where to work.",
-        category: "Finance",
-        readTime: "14 min read",
-        date: "Nov 17, 2025",
-        author: "Momer",
-        slug: "upwork-fiverr-freelancer-comparison"
-      },
-      {
-        title: "Freelance Rate Calculator: What Should You REALLY Charge Clients in 2025?",
-        excerpt: "Stop underpricing yourself. Use our free freelance rate calculator to determine what you should charge based on your income goals, expenses, and time. Includes real examples and pricing psychology.",
-        category: "Finance",
-        readTime: "12 min read",
-        date: "Nov 17, 2025",
-        author: "Momer",
-        slug: "freelance-rate-calculator-post"
-      }
-    ];
-    
-    setBlogPosts(posts);
-  }, []);
+// Blog post metadata structure
+interface BlogPostMetadata {
+  title: string;
+  excerpt: string;
+  category: string;
+  readTime: string;
+  date: string;
+  author: string;
+  slug: string;
+}
+
+export default async function BlogPage() {
+  const blogPosts = await getBlogPosts();
 
   return (
     <div className="min-h-screen bg-gradient-to-br from-slate-50 to-slate-100">
@@ -120,6 +148,27 @@ export default function BlogPage() {
                 <p className="text-gray-600 mb-4 text-sm leading-relaxed">
                   {post.excerpt}
                 </p>
+                {post.slug === "best-freelance-writing-platforms" && (
+                  <div className="text-sm mb-3">
+                    <Link href="/blog/freelance-rate-calculator-post" className="text-blue-600 hover:underline">
+                      Related: How to calculate your freelance rate →
+                    </Link>
+                  </div>
+                )}
+                {post.slug === "upwork-fiverr-freelancer-comparison" && (
+                  <div className="text-sm mb-3">
+                    <Link href="/blog/best-freelance-writing-platforms" className="text-blue-600 hover:underline">
+                      Related: Best freelance writing platforms →
+                    </Link>
+                  </div>
+                )}
+                {post.slug === "freelance-rate-calculator-post" && (
+                  <div className="text-sm mb-3">
+                    <Link href="/freelance-rate-calculator" className="text-blue-600 hover:underline">
+                      Use our calculator tool →
+                    </Link>
+                  </div>
+                )}
                 <Link href={`/blog/${post.slug}`}>
                   <Button variant="outline" size="sm" className="w-full">
                     Read Post
