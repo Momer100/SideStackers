@@ -5,13 +5,15 @@ import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Calendar, Clock, User, ArrowLeft, Share2, Heart, MessageCircle, TrendingUp, DollarSign, Target, Zap, Shield, Star, CheckCircle, ExternalLink, Calculator } from 'lucide-react';
 import Link from 'next/link';
+import Head from 'next/head';
 
 export default function FreelanceRateCalculatorPost() {
   const post = {
     title: "Freelance Rate Calculator: What Should You REALLY Charge Clients in 2025?",
+    description: "Stop underpricing yourself. Use our free freelance rate calculator to determine what you should charge based on your income goals, expenses, and time. Includes real examples and pricing psychology.",
     category: "Finance",
     readTime: "12 min read",
-    date: "Nov 17, 2025",
+    date: "2025-11-17",
     author: "Momer"
   };
 

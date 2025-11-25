@@ -5,13 +5,15 @@ import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Calendar, Clock, User, ArrowLeft, Share2, Heart, MessageCircle, TrendingUp, DollarSign, Target, Zap, Shield, Star, CheckCircle, ExternalLink, BarChart3, Users, Award } from 'lucide-react';
 import Link from 'next/link';
+import Head from 'next/head';
 
 export default function PlatformComparisonPost() {
   const post = {
     title: "Upwork vs Fiverr vs Freelancer: Which Platform Pays the Most in 2025?",
+    description: "Compare Upwork, Fiverr, and Freelancer for freelancers: platform fees, payment speed, pros & cons, real earning potential. Read before you choose where to work.",
     category: "Finance",
     readTime: "14 min read",
-    date: "Nov 17, 2025",
+    date: "2025-11-17",
     author: "Momer"
   };
 

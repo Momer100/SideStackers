@@ -5,13 +5,15 @@ import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Calendar, Clock, User, ArrowLeft, Share2, Heart, MessageCircle, TrendingUp, DollarSign, Target, Zap, Shield, Star, CheckCircle, ExternalLink, PenTool, BookOpen, Award } from 'lucide-react';
 import Link from 'next/link';
+import Head from 'next/head';
 
 export default function BestFreelanceWritingPlatforms() {
   const post = {
     title: "Best Freelance Writing Platforms 2025: Where Writers Actually Earn Money",
+    description: "Find the best freelance writing platforms in 2025. Compare Upwork, Fiverr, Medium, Contently, and 10+ others. Real rates, earnings potential, and how to get started.",
     category: "Finance",
     readTime: "16 min read",
-    date: "Nov 17, 2025",
+    date: "2025-11-17",
     author: "Momer"
   };
 

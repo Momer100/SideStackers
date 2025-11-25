@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import { Toaster } from "@/components/ui/toaster";
+import { Navigation } from "@/components/navigation";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -45,7 +46,20 @@ export default function RootLayout({
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased bg-background text-foreground`}
       >
-        {children}
+        <header className="border-b bg-white/80 backdrop-blur-sm sticky top-0 z-50">
+          <div className="container mx-auto px-4 py-4">
+            <div className="flex items-center justify-between">
+              <div className="flex items-center space-x-2">
+                <img src="/sidestackers.png" alt="SideStackers" className="w-8 h-8 rounded-lg" />
+                <span className="text-2xl font-bold text-gray-900">SideStackers</span>
+              </div>
+              <Navigation />
+            </div>
+          </div>
+        </header>
+        <main>
+          {children}
+        </main>
         <Toaster />
       </body>
     </html>
