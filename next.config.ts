@@ -2,6 +2,7 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   output: "standalone",
+  outputFileTracingRoot: __dirname,
   /* config options here */
   typescript: {
     ignoreBuildErrors: true,
@@ -16,10 +17,6 @@ const nextConfig: NextConfig = {
       };
     }
     return config;
-  },
-  eslint: {
-    // 构建时忽略ESLint错误
-    ignoreDuringBuilds: true,
   },
 };
 
