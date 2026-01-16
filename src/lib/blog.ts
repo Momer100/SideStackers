@@ -6,8 +6,13 @@ export interface BlogPost {
   excerpt: string;
   category: string;
   readTime: string;
+  publishedAt: string;
+  updatedAt: string;
   author: string;
 }
+
+const defaultPublishDate = '2026-01-16';
+const getTodayIsoDate = (): string => new Date().toISOString().split('T')[0];
 
 export const blogPosts: BlogPost[] = [
   {
@@ -16,6 +21,8 @@ export const blogPosts: BlogPost[] = [
     excerpt: "Find the best freelance writing platforms. Compare Upwork, Fiverr, Medium, Contently, and 10+ others.",
     category: "Finance",
     readTime: "16 min read",
+    publishedAt: defaultPublishDate,
+    updatedAt: defaultPublishDate,
     author: "Momer"
   },
   {
@@ -24,6 +31,8 @@ export const blogPosts: BlogPost[] = [
     excerpt: "Compare Upwork, Fiverr, and Freelancer for freelancers: platform fees, payment speed, pros & cons.",
     category: "Finance",
     readTime: "14 min read",
+    publishedAt: defaultPublishDate,
+    updatedAt: defaultPublishDate,
     author: "Momer"
   },
   {
@@ -32,6 +41,8 @@ export const blogPosts: BlogPost[] = [
     excerpt: "Stop underpricing yourself. Use our free freelance rate calculator to determine what you should charge.",
     category: "Finance",
     readTime: "12 min read",
+    publishedAt: defaultPublishDate,
+    updatedAt: defaultPublishDate,
     author: "Momer"
   }
 ];
@@ -49,6 +60,8 @@ export const createBlogPost = (
     excerpt,
     category,
     readTime,
+    publishedAt: getTodayIsoDate(),
+    updatedAt: getTodayIsoDate(),
     author: "Momer"
   };
 };
@@ -66,6 +79,8 @@ export const createFutureBlogPost = (
     excerpt,
     category,
     readTime,
+    publishedAt: customDate || getTodayIsoDate(),
+    updatedAt: customDate || getTodayIsoDate(),
     author: "Momer"
   };
 };

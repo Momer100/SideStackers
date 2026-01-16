@@ -12,6 +12,8 @@ const post = {
   description: "Compare 15 best freelance writing sites: Upwork, Fiverr, Contently, Medium & more. See real rates ($20-200/hr), commission fees, and how to get your first client this week.",
   category: "Finance",
   readTime: "16 min read",
+  publishedAt: "2026-01-16",
+  updatedAt: "2026-01-16",
   author: "Momer",
   slug: "best-freelance-writing-platforms",
   keywords: [
@@ -341,6 +343,8 @@ export default function BestFreelanceWritingPlatforms() {
     "@type": "BlogPosting",
     "headline": post.title,
     "description": post.description,
+    "datePublished": post.publishedAt,
+    "dateModified": post.updatedAt,
     "author": {
       "@type": "Person",
       "name": post.author

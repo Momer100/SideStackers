@@ -4,6 +4,7 @@ import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Clock, ArrowRight } from 'lucide-react';
 import Link from 'next/link';
+import { blogPosts } from '@/lib/blog';
 
 const ogImage = 'https://sidestackers.com/sidestackers.png';
 
@@ -37,53 +38,7 @@ export const metadata: Metadata = {
   },
 };
 
-// Blog post metadata structure
-interface BlogPostMetadata {
-  title: string;
-  excerpt: string;
-  category: string;
-  readTime: string;
-  author: string;
-  slug: string;
-}
-
-// Server-side data fetching
-async function getBlogPosts() {
-  // In a real implementation, this would fetch from a database or CMS
-  // For now, we'll return hardcoded posts
-  const posts: BlogPostMetadata[] = [
-    {
-      title: "Best Freelance Writing Platforms: Where Writers Actually Earn Money",
-      excerpt: "Find the best freelance writing platforms. Compare Upwork, Fiverr, Medium, Contently, and 10+ others. Real rates, earnings potential, and how to get started.",
-      category: "Finance",
-      readTime: "16 min read",
-      author: "Momer",
-      slug: "best-freelance-writing-platforms"
-    },
-    {
-      title: "Upwork vs Fiverr vs Freelancer: Which Platform Pays the Most?",
-      excerpt: "Compare Upwork, Fiverr, and Freelancer for freelancers: platform fees, payment speed, pros & cons, real earning potential. Read before you choose where to work.",
-      category: "Finance",
-      readTime: "14 min read",
-      author: "Momer",
-      slug: "upwork-fiverr-freelancer-comparison"
-    },
-    {
-      title: "Freelance Rate Calculator: What Should You REALLY Charge Clients?",
-      excerpt: "Stop underpricing yourself. Use our free freelance rate calculator to determine what you should charge based on your income goals, expenses, and time. Includes real examples and pricing psychology.",
-      category: "Finance",
-      readTime: "12 min read",
-      author: "Momer",
-      slug: "freelance-rate-calculator-post"
-    }
-  ];
-  
-  return posts;
-}
-
-export default async function BlogPage() {
-  const blogPosts = await getBlogPosts();
-
+export default function BlogPage() {
   return (
     <div className="min-h-screen bg-gradient-to-br from-slate-50 to-slate-100">
 

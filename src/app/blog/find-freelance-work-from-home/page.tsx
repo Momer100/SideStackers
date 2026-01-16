@@ -1,5 +1,5 @@
-import { redirect } from 'next/navigation';
+import { permanentRedirect } from 'next/navigation';
 
 export default function Page() {
-  redirect('/blog/upwork-fiverr-freelancer-comparison');
+  permanentRedirect('/blog/upwork-fiverr-freelancer-comparison');
 }

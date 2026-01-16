@@ -12,6 +12,8 @@ const post = {
   description: "Stop underpricing yourself. Use our free freelance rate calculator to determine what you should charge based on your income goals, expenses, and time. Includes real examples and pricing psychology.",
   category: "Finance",
   readTime: "12 min read",
+  publishedAt: "2026-01-16",
+  updatedAt: "2026-01-16",
   author: "Momer",
   slug: "freelance-rate-calculator-post",
   keywords: [
@@ -62,6 +64,8 @@ export default function FreelanceRateCalculatorPost() {
     "@type": "BlogPosting",
     "headline": post.title,
     "description": post.description,
+    "datePublished": post.publishedAt,
+    "dateModified": post.updatedAt,
     "author": {
       "@type": "Person",
       "name": post.author

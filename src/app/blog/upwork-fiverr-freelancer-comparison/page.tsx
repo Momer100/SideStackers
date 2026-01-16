@@ -12,6 +12,8 @@ const post = {
   description: "Compare Upwork, Fiverr, and Freelancer for freelancers: platform fees, payment speed, pros & cons, real earning potential. Read before you choose where to work.",
   category: "Finance",
   readTime: "14 min read",
+  publishedAt: "2026-01-16",
+  updatedAt: "2026-01-16",
   author: "Momer",
   slug: "upwork-fiverr-freelancer-comparison",
   keywords: [
@@ -132,6 +134,8 @@ export default function PlatformComparisonPost() {
     "@type": "BlogPosting",
     "headline": post.title,
     "description": post.description,
+    "datePublished": post.publishedAt,
+    "dateModified": post.updatedAt,
     "author": {
       "@type": "Person",
       "name": post.author
