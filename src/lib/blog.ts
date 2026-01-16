@@ -16,6 +16,16 @@ const getTodayIsoDate = (): string => new Date().toISOString().split('T')[0];
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "beehiiv-vs-substack",
+    title: "Beehiiv vs Substack (2026): Best for Freelancers?",
+    excerpt: "Compare Beehiiv vs Substack for freelancers: pricing, growth tools, monetization, and the best pick for writers, devs, and consultants.",
+    category: "Finance",
+    readTime: "10 min read",
+    publishedAt: defaultPublishDate,
+    updatedAt: defaultPublishDate,
+    author: "Momer"
+  },
+  {
     slug: "best-freelance-writing-platforms",
     title: "Best Freelance Writing Platforms: Where Writers Actually Earn Money",
     excerpt: "Find the best freelance writing platforms. Compare Upwork, Fiverr, Medium, Contently, and 10+ others.",

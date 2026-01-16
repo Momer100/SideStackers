@@ -54,12 +54,12 @@ export default function BlogPage() {
         </div>
 
         {/* Blog Posts Grid */}
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-          {blogPosts.map((post, index) => (
-            <Card key={index} className="hover:shadow-lg transition-shadow duration-300">
-              <CardHeader>
-                <div className="flex items-center justify-between mb-2">
-                  <Badge 
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+            {blogPosts.map((post, index) => (
+              <Card key={index} className="hover:shadow-lg transition-shadow duration-300">
+                <CardHeader>
+                  <div className="flex items-center justify-between mb-2">
+                    <Badge 
                     variant={post.category === 'Finance' ? 'default' : 'secondary'}
                     className={post.category === 'Finance' ? 'bg-green-100 text-green-800' : 'bg-blue-100 text-blue-800'}
                   >
@@ -96,6 +96,13 @@ export default function BlogPage() {
                   <div className="text-sm mb-3">
                     <Link href="/freelance-rate-calculator" className="text-blue-600 hover:underline">
                       Use our calculator tool →
+                    </Link>
+                  </div>
+                )}
+                {post.slug === "beehiiv-vs-substack" && (
+                  <div className="text-sm mb-3">
+                    <Link href="/blog/freelance-rate-calculator-post" className="text-blue-600 hover:underline">
+                      Related: How to price your freelance work →
                     </Link>
                   </div>
                 )}
