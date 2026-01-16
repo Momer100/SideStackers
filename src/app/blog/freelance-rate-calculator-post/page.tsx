@@ -8,7 +8,7 @@ import Link from 'next/link';
 const ogImage = 'https://sidestackers.com/sidestackers.png';
 
 const post = {
-  title: "Freelance Rate Calculator: What Should You REALLY Charge Clients in 2025?",
+  title: "Freelance Rate Calculator: What Should You REALLY Charge Clients?",
   description: "Stop underpricing yourself. Use our free freelance rate calculator to determine what you should charge based on your income goals, expenses, and time. Includes real examples and pricing psychology.",
   category: "Finance",
   readTime: "12 min read",
@@ -681,7 +681,7 @@ export default function FreelanceRateCalculatorPost() {
                   </ul>
                   <div className="mt-3 text-sm">
                     <Link href="/blog/best-freelance-writing-platforms" className="text-blue-600 hover:underline">
-                      See our guide to the best freelance writing platforms for 2025 →
+                      See our guide to the best freelance writing platforms →
                     </Link>
                   </div>
                 </Card>
@@ -905,7 +905,7 @@ export default function FreelanceRateCalculatorPost() {
                 Finance
               </Badge>
               <h4 className="text-lg font-semibold text-gray-900 mb-2">
-                Upwork vs Fiverr vs Freelancer: Which Platform Pays the Most in 2025?
+                Upwork vs Fiverr vs Freelancer: Which Platform Pays the Most?
               </h4>
               <p className="text-gray-600 text-sm mb-4">
                 Compare fees, payout speed, and earning potential to pick your best platform.
@@ -923,7 +923,7 @@ export default function FreelanceRateCalculatorPost() {
                 Finance
               </Badge>
               <h4 className="text-lg font-semibold text-gray-900 mb-2">
-                Best Freelance Writing Platforms 2025: Where Writers Actually Earn Money
+                Best Freelance Writing Platforms: Where Writers Actually Earn Money
               </h4>
               <p className="text-gray-600 text-sm mb-4">
                 Compare 15 writing platforms with real rates, fees, and how to get started.

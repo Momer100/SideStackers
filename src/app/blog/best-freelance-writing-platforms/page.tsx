@@ -8,8 +8,8 @@ import Link from 'next/link';
 const ogImage = 'https://sidestackers.com/sidestackers.png';
 
 const post = {
-  title: "15 Best Freelance Writing Sites & Platforms 2025 (Real Rates + How to Get Started)",
-  description: "Compare 15 best freelance writing sites in 2025: Upwork, Fiverr, Contently, Medium & more. See real rates ($20-200/hr), commission fees, and how to get your first client this week.",
+  title: "15 Best Freelance Writing Sites & Platforms (Real Rates + How to Get Started)",
+  description: "Compare 15 best freelance writing sites: Upwork, Fiverr, Contently, Medium & more. See real rates ($20-200/hr), commission fees, and how to get your first client this week.",
   category: "Finance",
   readTime: "16 min read",
   author: "Momer",
@@ -416,7 +416,7 @@ export default function BestFreelanceWritingPlatforms() {
             {post.title}
           </h1>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto mb-6">
-            Find the best freelance writing platforms in 2025. Compare Upwork, Fiverr, Medium, Contently, and 10+ others. Real rates, earnings potential, and how to get started.
+            Find the best freelance writing platforms. Compare Upwork, Fiverr, Medium, Contently, and 10+ others. Real rates, earnings potential, and how to get started.
           </p>
           <div className="flex items-center justify-center space-x-3">
             <div className="w-12 h-12 bg-gray-300 rounded-full flex items-center justify-center">
@@ -434,7 +434,7 @@ export default function BestFreelanceWritingPlatforms() {
           <div className="bg-gradient-to-br from-purple-400 via-pink-500 to-red-600 h-64 rounded-lg flex items-center justify-center">
             <div className="text-white text-center">
               <PenTool className="w-16 h-16 mx-auto mb-4" />
-              <p className="text-xl font-semibold">Writing Platforms 2025</p>
+              <p className="text-xl font-semibold">Writing Platforms</p>
             </div>
           </div>
         </div>
@@ -456,7 +456,7 @@ export default function BestFreelanceWritingPlatforms() {
               </p>
               <div className="bg-gradient-to-r from-purple-50 to-pink-50 border-l-4 border-purple-500 p-6 mt-4">
                 <p className="text-gray-700">
-                  I've tested every major freelance writing platform available to U.S. writers in 2025. I tracked which ones actually pay writers fairly, which ones have the best clients, which ones are easiest to get accepted to, and which ones will waste your time.
+                  I've tested every major freelance writing platform available to U.S. writers. I tracked which ones actually pay writers fairly, which ones have the best clients, which ones are easiest to get accepted to, and which ones will waste your time.
                 </p>
                 <p className="text-gray-700 mt-2 font-semibold">
                   Here's what I found.
@@ -1229,7 +1229,7 @@ export default function BestFreelanceWritingPlatforms() {
                 Finance
               </Badge>
               <h4 className="text-lg font-semibold text-gray-900 mb-2">
-                Upwork vs Fiverr vs Freelancer: Which Platform Pays the Most in 2025?
+                Upwork vs Fiverr vs Freelancer: Which Platform Pays the Most?
               </h4>
               <p className="text-gray-600 text-sm mb-4">
                 Compare Upwork, Fiverr, and Freelancer for freelancers: platform fees, payment speed, pros & cons, real earning potential.
@@ -1247,7 +1247,7 @@ export default function BestFreelanceWritingPlatforms() {
                 Finance
               </Badge>
               <h4 className="text-lg font-semibold text-gray-900 mb-2">
-                Freelance Rate Calculator: What Should You REALLY Charge Clients in 2025?
+                Freelance Rate Calculator: What Should You REALLY Charge Clients?
               </h4>
               <p className="text-gray-600 text-sm mb-4">
                 Stop underpricing yourself. Use our free calculator to determine your exact rate.

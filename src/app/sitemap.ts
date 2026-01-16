@@ -14,14 +14,12 @@ const staticRoutes = [
 export default function sitemap(): MetadataRoute.Sitemap {
   const staticEntries = staticRoutes.map((route) => ({
     url: `${baseUrl}${route.path}`,
-    lastModified: new Date(),
     changeFrequency: route.changeFrequency as MetadataRoute.Sitemap[number]['changeFrequency'],
     priority: route.priority,
   }));
 
   const blogEntries = blogPosts.map((post) => ({
     url: `${baseUrl}/blog/${post.slug}`,
-    lastModified: new Date(),
     changeFrequency: 'monthly' as const,
     priority: 0.7,
   }));

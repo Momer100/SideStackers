@@ -12,15 +12,15 @@ export interface BlogPost {
 export const blogPosts: BlogPost[] = [
   {
     slug: "best-freelance-writing-platforms",
-    title: "Best Freelance Writing Platforms 2025: Where Writers Actually Earn Money",
-    excerpt: "Find the best freelance writing platforms in 2025. Compare Upwork, Fiverr, Medium, Contently, and 10+ others.",
+    title: "Best Freelance Writing Platforms: Where Writers Actually Earn Money",
+    excerpt: "Find the best freelance writing platforms. Compare Upwork, Fiverr, Medium, Contently, and 10+ others.",
     category: "Finance",
     readTime: "16 min read",
     author: "Momer"
   },
   {
     slug: "upwork-fiverr-freelancer-comparison",
-    title: "Upwork vs Fiverr vs Freelancer: Which Platform Pays the Most in 2025?",
+    title: "Upwork vs Fiverr vs Freelancer: Which Platform Pays the Most?",
     excerpt: "Compare Upwork, Fiverr, and Freelancer for freelancers: platform fees, payment speed, pros & cons.",
     category: "Finance",
     readTime: "14 min read",
@@ -28,7 +28,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "freelance-rate-calculator-post",
-    title: "Freelance Rate Calculator: What Should You REALLY Charge Clients in 2025?",
+    title: "Freelance Rate Calculator: What Should You REALLY Charge Clients?",
     excerpt: "Stop underpricing yourself. Use our free freelance rate calculator to determine what you should charge.",
     category: "Finance",
     readTime: "12 min read",

@@ -12,7 +12,7 @@ import { createBlogPost } from '@/lib/blog';
 
 export default function FreelanceRateCalculator() {
   const post = createBlogPost(
-    "Freelance Rate Calculator: What Should You REALLY Charge Clients in 2025?",
+    "Freelance Rate Calculator: What Should You REALLY Charge Clients?",
     "Most freelancers underprice their services. Learn the psychology behind freelance pricing, discover what you should ACTUALLY charge, and use our calculator to determine your optimal hourly rate.",
     "Finance",
     "8 min read"
@@ -21,7 +21,7 @@ export default function FreelanceRateCalculator() {
   const structuredData = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "Freelance Rate Calculator: What Should You REALLY Charge Clients in 2025?",
+    "headline": "Freelance Rate Calculator: What Should You REALLY Charge Clients?",
     "description": "Most freelancers underprice their services. Learn the psychology behind freelance pricing, discover what you should ACTUALLY charge, and use our calculator to determine your optimal hourly rate.",
     "url": "https://sidestackers.com/freelance-rate-calculator",
     "author": {

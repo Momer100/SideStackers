@@ -8,7 +8,7 @@ import Link from 'next/link';
 const ogImage = 'https://sidestackers.com/sidestackers.png';
 
 const post = {
-  title: "Upwork vs Fiverr vs Freelancer: Which Platform Pays the Most in 2025?",
+  title: "Upwork vs Fiverr vs Freelancer: Which Platform Pays the Most?",
   description: "Compare Upwork, Fiverr, and Freelancer for freelancers: platform fees, payment speed, pros & cons, real earning potential. Read before you choose where to work.",
   category: "Finance",
   readTime: "14 min read",
@@ -225,7 +225,7 @@ export default function PlatformComparisonPost() {
           <div className="bg-gradient-to-br from-blue-400 via-indigo-500 to-purple-600 h-64 rounded-lg flex items-center justify-center">
             <div className="text-white text-center">
               <BarChart3 className="w-16 h-16 mx-auto mb-4" />
-              <p className="text-xl font-semibold">Platform Comparison 2025</p>
+              <p className="text-xl font-semibold">Platform Comparison</p>
             </div>
           </div>
         </div>
@@ -235,13 +235,13 @@ export default function PlatformComparisonPost() {
           <div className="bg-white rounded-lg p-8 shadow-sm space-y-8">
             {/* Introduction */}
             <section>
-              <h2 className="text-3xl font-bold text-gray-900 mb-4">The Ultimate Showdown for 2025</h2>
+              <h2 className="text-3xl font-bold text-gray-900 mb-4">The Ultimate Showdown</h2>
               <p className="text-gray-700 leading-relaxed mb-4">
                 Choosing the right freelance platform is a make-or-break decision for your income this year. Whether you're a new freelancer or scaling up, understanding which site offers the best rates, easiest clients, and the lowest platform fees is critical.
               </p>
               <div className="bg-gradient-to-r from-blue-50 to-indigo-50 border-l-4 border-blue-500 p-6">
                 <p className="text-gray-700 font-semibold text-center">
-                  Here's the no-BS comparison for 2025.
+                  Here's the no-BS comparison.
                 </p>
               </div>
             </section>
@@ -594,7 +594,7 @@ export default function PlatformComparisonPost() {
 
             {/* Platform Feature Table */}
             <section>
-              <h2 className="text-3xl font-bold text-gray-900 mb-4">Platform Feature Table (2025)</h2>
+              <h2 className="text-3xl font-bold text-gray-900 mb-4">Platform Feature Table</h2>
               
               <div className="overflow-x-auto">
                 <table className="w-full border-collapse">
@@ -651,7 +651,7 @@ export default function PlatformComparisonPost() {
                     <Link href="/freelance-rate-calculator" className="text-blue-600 hover:underline">
                       Link to Freelance Rate Calculator
                     </Link> in "Commission breakdown" and "How much should you charge" sections.
-                    Also see our detailed guide: <Link href="/blog/freelance-rate-calculator-post" className="text-blue-600 hover:underline">What Should You REALLY Charge Clients in 2025?</Link>
+                    Also see our detailed guide: <Link href="/blog/freelance-rate-calculator-post" className="text-blue-600 hover:underline">What Should You REALLY Charge Clients?</Link>
                   </p>
                 </Card>
                 <Card className="p-4">
@@ -673,7 +673,7 @@ export default function PlatformComparisonPost() {
 
             {/* Conclusion */}
             <section>
-              <h2 className="text-3xl font-bold text-gray-900 mb-4">Conclusion: Which Platform Pays the Most in 2025?</h2>
+              <h2 className="text-3xl font-bold text-gray-900 mb-4">Conclusion: Which Platform Pays the Most?</h2>
               
               <div className="space-y-4">
                 <Card className="p-4 border-green-200">
@@ -756,7 +756,7 @@ export default function PlatformComparisonPost() {
                 Finance
               </Badge>
               <h4 className="text-lg font-semibold text-gray-900 mb-2">
-                Freelance Rate Calculator: What Should You REALLY Charge Clients in 2025?
+                Freelance Rate Calculator: What Should You REALLY Charge Clients?
               </h4>
               <p className="text-gray-600 text-sm mb-4">
                 Stop underpricing yourself. Use our free calculator to determine your exact rate.
@@ -774,7 +774,7 @@ export default function PlatformComparisonPost() {
                 Finance
               </Badge>
               <h4 className="text-lg font-semibold text-gray-900 mb-2">
-                Best Freelance Writing Platforms 2025: Where Writers Actually Earn Money
+                Best Freelance Writing Platforms: Where Writers Actually Earn Money
               </h4>
               <p className="text-gray-600 text-sm mb-4">
                 Compare 15 writing platforms with real rates, fees, and which ones pay best.

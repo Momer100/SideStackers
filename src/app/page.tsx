@@ -41,39 +41,42 @@ export default function SideStackers() {
       title: "Freelance Rate Calculator",
       description: "Discover what you should REALLY charge clients based on your goals, expenses, and time",
       href: "/freelance-rate-calculator",
+      cta: "Calculate My Rate →",
       icon: <Calculator className="w-5 h-5" />
     },
     {
       title: "Income Tracker",
       description: "Track multiple income streams in one place (free spreadsheet template)",
       href: "/income-tracker-calculator",
+      cta: "Track My Income →",
       icon: <TrendingUp className="w-5 h-5" />
     },
     {
       title: "Platform Comparison",
       description: "Find the best freelance platforms for your skills (Upwork, Fiverr, Toptal compared)",
       href: "/blog/upwork-fiverr-freelancer-comparison",
+      cta: "Compare Platforms →",
       icon: <Briefcase className="w-5 h-5" />
     }
   ];
 
   const latestPosts = [
     {
-      title: "Best Freelance Writing Platforms 2025: Where Writers Actually Earn Money",
-      excerpt: "Find the best freelance writing platforms in 2025. Compare Upwork, Fiverr, Medium, Contently, and 10+ others. Real rates, earnings potential, and how to get started.",
+      title: "Best Freelance Writing Platforms: Where Writers Actually Earn Money",
+      excerpt: "Find the best freelance writing platforms. Compare Upwork, Fiverr, Medium, Contently, and 10+ others. Real rates, earnings potential, and how to get started.",
       category: "Finance",
       readTime: "16 min read",
       href: "/blog/best-freelance-writing-platforms"
     },
     {
-      title: "Upwork vs Fiverr vs Freelancer: Which Platform Pays the Most in 2025?",
+      title: "Upwork vs Fiverr vs Freelancer: Which Platform Pays the Most?",
       excerpt: "Compare Upwork, Fiverr, and Freelancer for freelancers: platform fees, payment speed, pros & cons, real earning potential. Read before you choose where to work.",
       category: "Finance",
       readTime: "14 min read",
       href: "/blog/upwork-fiverr-freelancer-comparison"
     },
     {
-      title: "Freelance Rate Calculator: What Should You REALLY Charge Clients in 2025?",
+      title: "Freelance Rate Calculator: What Should You REALLY Charge Clients?",
       excerpt: "Stop underpricing yourself. Use our free freelance rate calculator to determine what you should charge based on your income goals, expenses, and time. Includes real examples and pricing psychology.",
       category: "Finance",
       readTime: "12 min read",
@@ -104,6 +107,7 @@ export default function SideStackers() {
     { number: "3", label: "Free Tools" },
     { number: "$67", label: "Avg. Calculated Rate" }
   ];
+  const currentYear = new Date().getFullYear();
 
   return (
     <div className="min-h-screen bg-gradient-to-br from-slate-50 to-slate-100">
@@ -117,7 +121,7 @@ export default function SideStackers() {
             
             <p className="text-xl text-gray-600 mb-8 max-w-3xl mx-auto">
               Free calculators, guides, and strategies to help you earn $500-$5,000/month
-              from freelancing, side hustles, and passive income in 2025.
+              from freelancing, side hustles, and passive income.
               <Link href="/tools" className="text-emerald-600 hover:underline ml-2">
                 Use our tools →
               </Link>
@@ -173,7 +177,7 @@ export default function SideStackers() {
                   <CardContent>
                     <Link href={tool.href}>
                       <Button variant="outline" className="w-full">
-                        Calculate My Rate →
+                        {tool.cta}
                       </Button>
                     </Link>
                   </CardContent>
@@ -342,7 +346,7 @@ export default function SideStackers() {
               <div>
                 <h4 className="text-lg font-bold mb-4">Popular Guides</h4>
                 <ul className="space-y-2">
-                  <li><Link href="/blog/best-freelance-writing-platforms" className="text-gray-300 hover:text-white">Best Freelance Platforms 2025</Link></li>
+                  <li><Link href="/blog/best-freelance-writing-platforms" className="text-gray-300 hover:text-white">Best Freelance Platforms</Link></li>
                   <li><Link href="/blog/upwork-fiverr-freelancer-comparison" className="text-gray-300 hover:text-white">How to Find Freelance Work</Link></li>
                   <li><Link href="/freelance-rate-calculator" className="text-gray-300 hover:text-white">Freelance Pricing Guide</Link></li>
                 </ul>
@@ -359,10 +363,10 @@ export default function SideStackers() {
             </div>
             
             <div className="border-t border-gray-800 pt-8 text-center text-gray-400">
-              <p>© 2025 SideStackers. All rights reserved.</p>
+              <p>© {currentYear} SideStackers. All rights reserved.</p>
             </div>
           </div>
         </footer>
-    </div>
+      </div>
   );
 }

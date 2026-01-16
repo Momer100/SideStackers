@@ -53,15 +53,15 @@ async function getBlogPosts() {
   // For now, we'll return hardcoded posts
   const posts: BlogPostMetadata[] = [
     {
-      title: "Best Freelance Writing Platforms 2025: Where Writers Actually Earn Money",
-      excerpt: "Find the best freelance writing platforms in 2025. Compare Upwork, Fiverr, Medium, Contently, and 10+ others. Real rates, earnings potential, and how to get started.",
+      title: "Best Freelance Writing Platforms: Where Writers Actually Earn Money",
+      excerpt: "Find the best freelance writing platforms. Compare Upwork, Fiverr, Medium, Contently, and 10+ others. Real rates, earnings potential, and how to get started.",
       category: "Finance",
       readTime: "16 min read",
       author: "Momer",
       slug: "best-freelance-writing-platforms"
     },
     {
-      title: "Upwork vs Fiverr vs Freelancer: Which Platform Pays the Most in 2025?",
+      title: "Upwork vs Fiverr vs Freelancer: Which Platform Pays the Most?",
       excerpt: "Compare Upwork, Fiverr, and Freelancer for freelancers: platform fees, payment speed, pros & cons, real earning potential. Read before you choose where to work.",
       category: "Finance",
       readTime: "14 min read",
@@ -69,7 +69,7 @@ async function getBlogPosts() {
       slug: "upwork-fiverr-freelancer-comparison"
     },
     {
-      title: "Freelance Rate Calculator: What Should You REALLY Charge Clients in 2025?",
+      title: "Freelance Rate Calculator: What Should You REALLY Charge Clients?",
       excerpt: "Stop underpricing yourself. Use our free freelance rate calculator to determine what you should charge based on your income goals, expenses, and time. Includes real examples and pricing psychology.",
       category: "Finance",
       readTime: "12 min read",
