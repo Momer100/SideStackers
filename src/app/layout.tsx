@@ -15,7 +15,11 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "SideStackers - Build Multiple Income Streams",
+  metadataBase: new URL("https://sidestackers.com"),
+  title: {
+    default: "SideStackers",
+    template: "%s | SideStackers",
+  },
   description: "Free calculators and guides to help you earn $500-$5K/month from freelancing and side hustles. Calculate your rate, find platforms, start earning.",
   keywords: ["SideStackers", "freelance work", "side hustles", "multiple income streams", "freelance rate", "passive income", "earn money online"],
   authors: [{ name: "SideStackers Team" }],
