@@ -5,7 +5,7 @@ import { Button } from '@/components/ui/button';
 import { ArrowLeft, Calculator, TrendingUp, DollarSign } from 'lucide-react';
 import Link from 'next/link';
 
-const ogImage = 'https://sidestackers.com/sidestackers.png';
+const ogImage = 'https://sidestackers.com/tools/opengraph-image';
 
 export const metadata: Metadata = {
   title: 'SideStackers Tools: Free Freelance Calculators',
@@ -22,8 +22,8 @@ export const metadata: Metadata = {
     images: [
       {
         url: ogImage,
-        width: 512,
-        height: 512,
+        width: 1200,
+        height: 630,
         alt: 'SideStackers Tools',
       },
     ],

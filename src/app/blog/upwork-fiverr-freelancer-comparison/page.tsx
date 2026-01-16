@@ -5,7 +5,7 @@ import { Button } from '@/components/ui/button';
 import { Clock, User, ArrowLeft, Share2, Heart, MessageCircle, TrendingUp, DollarSign, Target, Zap, Shield, Star, CheckCircle, ExternalLink, BarChart3, Users, Award } from 'lucide-react';
 import Link from 'next/link';
 
-const ogImage = 'https://sidestackers.com/sidestackers.png';
+const ogImage = `https://sidestackers.com/blog/upwork-fiverr-freelancer-comparison/opengraph-image`;
 
 const post = {
   title: "Upwork vs Fiverr vs Freelancer: Which Platform Pays the Most?",
@@ -45,9 +45,9 @@ export const metadata: Metadata = {
     images: [
       {
         url: ogImage,
-        width: 512,
-        height: 512,
-        alt: 'SideStackers',
+        width: 1200,
+        height: 630,
+        alt: post.title,
       },
     ],
   },

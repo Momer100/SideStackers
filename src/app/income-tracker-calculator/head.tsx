@@ -17,14 +17,14 @@ export default function Head() {
       />
       <meta property="og:type" content="website" />
       <meta property="og:url" content="https://sidestackers.com/income-tracker-calculator" />
-      <meta property="og:image" content="https://sidestackers.com/sidestackers.png" />
+      <meta property="og:image" content="https://sidestackers.com/income-tracker-calculator/opengraph-image" />
       <meta name="twitter:card" content="summary_large_image" />
       <meta name="twitter:title" content="Income Tracker Calculator | Track Multiple Income Streams" />
       <meta
         name="twitter:description"
         content="Free income tracker calculator for freelancers and side hustlers. Track multiple income streams and calculate totals instantly."
       />
-      <meta name="twitter:image" content="https://sidestackers.com/sidestackers.png" />
+      <meta name="twitter:image" content="https://sidestackers.com/income-tracker-calculator/opengraph-image" />
       <link rel="canonical" href="https://sidestackers.com/income-tracker-calculator" />
     </>
   );

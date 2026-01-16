@@ -6,7 +6,7 @@ import { Clock, ArrowRight } from 'lucide-react';
 import Link from 'next/link';
 import { blogPosts } from '@/lib/blog';
 
-const ogImage = 'https://sidestackers.com/sidestackers.png';
+const ogImage = 'https://sidestackers.com/blog/opengraph-image';
 
 export const metadata: Metadata = {
   title: 'SideStackers Blog: Freelance Pricing & Platform Guides',
@@ -24,8 +24,8 @@ export const metadata: Metadata = {
     images: [
       {
         url: ogImage,
-        width: 512,
-        height: 512,
+        width: 1200,
+        height: 630,
         alt: 'SideStackers Blog',
       },
     ],
