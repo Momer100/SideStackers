@@ -46,6 +46,17 @@ export default function RootLayout({
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased bg-background text-foreground`}
       >
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "Organization",
+            "name": "SideStackers",
+            "url": "https://sidestackers.com",
+            "logo": "https://sidestackers.com/sidestackers.png",
+            "description": "Free calculators and guides to help you earn $500-$5K/month from freelancing and side hustles."
+          })}}
+        />
         <header className="border-b bg-white/80 backdrop-blur-sm sticky top-0 z-50">
           <div className="container mx-auto px-4 py-4">
             <div className="flex items-center justify-between">

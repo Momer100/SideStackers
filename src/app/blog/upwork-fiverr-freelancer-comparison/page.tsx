@@ -1,22 +1,63 @@
-'use client';
-
+import type { Metadata } from 'next';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
-import { Calendar, Clock, User, ArrowLeft, Share2, Heart, MessageCircle, TrendingUp, DollarSign, Target, Zap, Shield, Star, CheckCircle, ExternalLink, BarChart3, Users, Award } from 'lucide-react';
+import { Clock, User, ArrowLeft, Share2, Heart, MessageCircle, TrendingUp, DollarSign, Target, Zap, Shield, Star, CheckCircle, ExternalLink, BarChart3, Users, Award } from 'lucide-react';
 import Link from 'next/link';
-import Head from 'next/head';
+
+const ogImage = 'https://sidestackers.com/sidestackers.png';
+
+const post = {
+  title: "Upwork vs Fiverr vs Freelancer: Which Platform Pays the Most in 2025?",
+  description: "Compare Upwork, Fiverr, and Freelancer for freelancers: platform fees, payment speed, pros & cons, real earning potential. Read before you choose where to work.",
+  category: "Finance",
+  readTime: "14 min read",
+  author: "Momer",
+  slug: "upwork-fiverr-freelancer-comparison",
+  keywords: [
+    "upwork vs fiverr",
+    "freelancer.com review",
+    "best freelance platforms",
+    "freelance platform comparison",
+    "upwork fees",
+    "fiverr fees",
+    "freelancer fees",
+    "where to find freelance work",
+    "highest paying freelance sites"
+  ]
+};
+
+export const metadata: Metadata = {
+  title: post.title,
+  description: post.description,
+  keywords: post.keywords,
+  alternates: {
+    canonical: `https://sidestackers.com/blog/${post.slug}`,
+  },
+  openGraph: {
+    title: post.title,
+    description: post.description,
+    url: `https://sidestackers.com/blog/${post.slug}`,
+    siteName: 'SideStackers',
+    type: 'article',
+    images: [
+      {
+        url: ogImage,
+        width: 512,
+        height: 512,
+        alt: 'SideStackers',
+      },
+    ],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: post.title,
+    description: post.description,
+    images: [ogImage],
+  },
+};
 
 export default function PlatformComparisonPost() {
-  const post = {
-    title: "Upwork vs Fiverr vs Freelancer: Which Platform Pays the Most in 2025?",
-    description: "Compare Upwork, Fiverr, and Freelancer for freelancers: platform fees, payment speed, pros & cons, real earning potential. Read before you choose where to work.",
-    category: "Finance",
-    readTime: "14 min read",
-    date: "2025-11-17",
-    author: "Momer"
-  };
-
   const platforms = [
     {
       name: "Fiverr",
@@ -86,8 +127,39 @@ export default function PlatformComparisonPost() {
     { feature: "Affiliate potential", fiverr: "High", upwork: "High", freelancer: "Medium" }
   ];
 
+  const blogSchema = {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": post.title,
+    "description": post.description,
+    "author": {
+      "@type": "Person",
+      "name": post.author
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "SideStackers",
+      "url": "https://sidestackers.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": ogImage
+      }
+    },
+    "image": ogImage,
+    "keywords": post.keywords?.join(', ') || "",
+    "url": `https://sidestackers.com/blog/${post.slug}`,
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": `https://sidestackers.com/blog/${post.slug}`
+    }
+  };
+
   return (
     <div className="min-h-screen bg-gradient-to-br from-slate-50 to-slate-100">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(blogSchema) }}
+      />
       {/* Header */}
       <header className="border-b bg-white/80 backdrop-blur-sm sticky top-0 z-50">
         <div className="container mx-auto px-4 py-4">
@@ -126,10 +198,6 @@ export default function PlatformComparisonPost() {
             <Badge variant="outline" className="text-blue-700 border-blue-300">
               {post.category}
             </Badge>
-            <div className="flex items-center text-sm text-gray-500">
-              <Calendar className="w-4 h-4 mr-1" />
-              {post.date}
-            </div>
             <div className="flex items-center text-sm text-gray-500">
               <Clock className="w-4 h-4 mr-1" />
               {post.readTime}
@@ -588,16 +656,16 @@ export default function PlatformComparisonPost() {
                 </Card>
                 <Card className="p-4">
                   <p className="text-gray-700">
-                    <Link href="/blog/freelance-rate-calculator-post" className="text-blue-600 hover:underline">
+                    <Link href="/blog/best-freelance-writing-platforms" className="text-blue-600 hover:underline">
                       Link to Freelance Writing Platforms
                     </Link> in platform-specific earning examples.
                   </p>
                 </Card>
                 <Card className="p-4">
                   <p className="text-gray-700">
-                    <Link href="/blog/find-freelance-work-from-home" className="text-blue-600 hover:underline">
-                      Link to Income pages
-                    </Link> for role-specific earning breakdowns (if available).
+                    <Link href="/income-tracker-calculator" className="text-blue-600 hover:underline">
+                      Link to Income Tracker Calculator
+                    </Link> for tracking multiple income sources.
                   </p>
                 </Card>
               </div>
@@ -706,12 +774,12 @@ export default function PlatformComparisonPost() {
                 Finance
               </Badge>
               <h4 className="text-lg font-semibold text-gray-900 mb-2">
-                How to Find Freelance Work From Home: 15 Best Sites (With Real Earning Potential)
+                Best Freelance Writing Platforms 2025: Where Writers Actually Earn Money
               </h4>
               <p className="text-gray-600 text-sm mb-4">
-                Find freelance work from home fast. Compare 15 job boards and platforms for 2025.
+                Compare 15 writing platforms with real rates, fees, and which ones pay best.
               </p>
-              <Link href="/blog/find-freelance-work-from-home">
+              <Link href="/blog/best-freelance-writing-platforms">
                 <Button variant="outline" size="sm">
                   Read More
                 </Button>

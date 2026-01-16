@@ -1,22 +1,64 @@
-'use client';
-
+import type { Metadata } from 'next';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
-import { Calendar, Clock, User, ArrowLeft, Share2, Heart, MessageCircle, TrendingUp, DollarSign, Target, Zap, Shield, Star, CheckCircle, ExternalLink, PenTool, BookOpen, Award } from 'lucide-react';
+import { Clock, User, ArrowLeft, Share2, Heart, MessageCircle, TrendingUp, DollarSign, Target, Zap, Shield, Star, CheckCircle, ExternalLink, PenTool, BookOpen, Award } from 'lucide-react';
 import Link from 'next/link';
-import Head from 'next/head';
+
+const ogImage = 'https://sidestackers.com/sidestackers.png';
+
+const post = {
+  title: "15 Best Freelance Writing Sites & Platforms 2025 (Real Rates + How to Get Started)",
+  description: "Compare 15 best freelance writing sites in 2025: Upwork, Fiverr, Contently, Medium & more. See real rates ($20-200/hr), commission fees, and how to get your first client this week.",
+  category: "Finance",
+  readTime: "16 min read",
+  author: "Momer",
+  slug: "best-freelance-writing-platforms",
+  keywords: [
+    "freelance writing platforms",
+    "best freelance writing sites",
+    "freelance writing jobs online",
+    "upwork vs fiverr",
+    "contently",
+    "medium partner program",
+    "online writing jobs",
+    "where to find freelance writing jobs",
+    "freelance content writing",
+    "how to become a freelance writer"
+  ]
+};
+
+export const metadata: Metadata = {
+  title: post.title,
+  description: post.description,
+  keywords: post.keywords,
+  alternates: {
+    canonical: `https://sidestackers.com/blog/${post.slug}`,
+  },
+  openGraph: {
+    title: post.title,
+    description: post.description,
+    url: `https://sidestackers.com/blog/${post.slug}`,
+    siteName: 'SideStackers',
+    type: 'article',
+    images: [
+      {
+        url: ogImage,
+        width: 512,
+        height: 512,
+        alt: 'SideStackers',
+      },
+    ],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: post.title,
+    description: post.description,
+    images: [ogImage],
+  },
+};
 
 export default function BestFreelanceWritingPlatforms() {
-  const post = {
-    title: "Best Freelance Writing Platforms 2025: Where Writers Actually Earn Money",
-    description: "Find the best freelance writing platforms in 2025. Compare Upwork, Fiverr, Medium, Contently, and 10+ others. Real rates, earnings potential, and how to get started.",
-    category: "Finance",
-    readTime: "16 min read",
-    date: "2025-11-17",
-    author: "Momer"
-  };
-
   const tier1Platforms = [
     {
       name: "Contently",
@@ -294,8 +336,39 @@ export default function BestFreelanceWritingPlatforms() {
     { type: "Content Mills (avoid)", rate: "$0.01-0.10/word ($5-15/hour)" }
   ];
 
+  const blogSchema = {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": post.title,
+    "description": post.description,
+    "author": {
+      "@type": "Person",
+      "name": post.author
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "SideStackers",
+      "url": "https://sidestackers.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": ogImage
+      }
+    },
+    "image": ogImage,
+    "keywords": post.keywords?.join(', ') || "",
+    "url": `https://sidestackers.com/blog/${post.slug}`,
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": `https://sidestackers.com/blog/${post.slug}`
+    }
+  };
+
   return (
     <div className="min-h-screen bg-gradient-to-br from-slate-50 to-slate-100">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(blogSchema) }}
+      />
       {/* Header */}
       <header className="border-b bg-white/80 backdrop-blur-sm sticky top-0 z-50">
         <div className="container mx-auto px-4 py-4">
@@ -334,10 +407,6 @@ export default function BestFreelanceWritingPlatforms() {
             <Badge variant="outline" className="text-blue-700 border-blue-300">
               {post.category}
             </Badge>
-            <div className="flex items-center text-sm text-gray-500">
-              <Calendar className="w-4 h-4 mr-1" />
-              {post.date}
-            </div>
             <div className="flex items-center text-sm text-gray-500">
               <Clock className="w-4 h-4 mr-1" />
               {post.readTime}

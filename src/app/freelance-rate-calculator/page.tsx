@@ -31,8 +31,7 @@ export default function FreelanceRateCalculator() {
     "publisher": {
       "@type": "Organization",
       "name": "SideStackers"
-    },
-    "datePublished": "2025-11-17"
+    }
   };
 
   // Calculator state

@@ -1,10 +1,39 @@
-'use client';
-
+import type { Metadata } from 'next';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { ArrowRight, TrendingUp, DollarSign, Users, Check, Calculator, BarChart3, Briefcase } from 'lucide-react';
 import Link from 'next/link';
-import Head from 'next/head';
+
+const ogImage = 'https://sidestackers.com/sidestackers.png';
+
+export const metadata: Metadata = {
+  title: 'SideStackers: Free Tools & Guides for Freelancers & Side Hustles',
+  description: 'Free calculators and guides to help you earn $500-$5K/month from freelancing and side hustles. Calculate your rate, find platforms, start earning.',
+  alternates: {
+    canonical: 'https://sidestackers.com',
+  },
+  openGraph: {
+    title: 'SideStackers: Free Freelance Tools & Guides',
+    description: 'Calculate your freelance rate, compare platforms, and start building multiple income streams.',
+    url: 'https://sidestackers.com',
+    siteName: 'SideStackers',
+    type: 'website',
+    images: [
+      {
+        url: ogImage,
+        width: 512,
+        height: 512,
+        alt: 'SideStackers',
+      },
+    ],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'SideStackers: Free Freelance Tools & Guides',
+    description: 'Calculate your freelance rate, compare platforms, and start building multiple income streams.',
+    images: [ogImage],
+  },
+};
 
 export default function SideStackers() {
   const tools = [
@@ -23,7 +52,7 @@ export default function SideStackers() {
     {
       title: "Platform Comparison",
       description: "Find the best freelance platforms for your skills (Upwork, Fiverr, Toptal compared)",
-      href: "/blog/find-freelance-work-from-home",
+      href: "/blog/upwork-fiverr-freelancer-comparison",
       icon: <Briefcase className="w-5 h-5" />
     }
   ];
@@ -34,7 +63,6 @@ export default function SideStackers() {
       excerpt: "Find the best freelance writing platforms in 2025. Compare Upwork, Fiverr, Medium, Contently, and 10+ others. Real rates, earnings potential, and how to get started.",
       category: "Finance",
       readTime: "16 min read",
-      date: "Nov 17, 2025",
       href: "/blog/best-freelance-writing-platforms"
     },
     {
@@ -42,7 +70,6 @@ export default function SideStackers() {
       excerpt: "Compare Upwork, Fiverr, and Freelancer for freelancers: platform fees, payment speed, pros & cons, real earning potential. Read before you choose where to work.",
       category: "Finance",
       readTime: "14 min read",
-      date: "Nov 17, 2025",
       href: "/blog/upwork-fiverr-freelancer-comparison"
     },
     {
@@ -50,7 +77,6 @@ export default function SideStackers() {
       excerpt: "Stop underpricing yourself. Use our free freelance rate calculator to determine what you should charge based on your income goals, expenses, and time. Includes real examples and pricing psychology.",
       category: "Finance",
       readTime: "12 min read",
-      date: "Nov 17, 2025",
       href: "/blog/freelance-rate-calculator-post"
     }
   ];
@@ -80,30 +106,7 @@ export default function SideStackers() {
   ];
 
   return (
-    <>
-      <Head>
-        <title>SideStackers: Free Tools & Guides for Freelancers & Side Hustles</title>
-        <meta name="description" content="Free calculators and guides to help you earn $500-$5K/month from freelancing and side hustles. Calculate your rate, find platforms, start earning." />
-        <meta property="og:title" content="SideStackers: Free Freelance Tools & Guides" />
-        <meta property="og:description" content="Calculate your freelance rate, compare platforms, and start building multiple income streams." />
-        <meta property="og:url" content="https://sidestackers.com" />
-        <script type="application/ld+json">
-          {JSON.stringify({
-            "@context": "https://schema.org",
-            "@type": "WebSite",
-            "name": "SideStackers",
-            "url": "https://sidestackers.com",
-            "description": "Free tools and guides for freelancers and side hustlers",
-            "potentialAction": {
-              "@type": "SearchAction",
-              "target": "https://sidestackers.com/search?q={search_term_string}",
-              "query-input": "required name=search_term_string"
-            }
-          })}
-        </script>
-      </Head>
-
-      <div className="min-h-screen bg-gradient-to-br from-slate-50 to-slate-100">
+    <div className="min-h-screen bg-gradient-to-br from-slate-50 to-slate-100">
 
         {/* HERO SECTION (Above the Fold) */}
         <section className="py-16 px-4">
@@ -126,7 +129,7 @@ export default function SideStackers() {
                   Calculate Your Freelance Rate (Free)
                 </Button>
               </Link>
-              <Link href="/blog/find-freelance-work-from-home">
+              <Link href="/blog/upwork-fiverr-freelancer-comparison">
                 <Button variant="outline" className="text-lg px-8 py-3">
                   Start Your Side Hustle
                 </Button>
@@ -209,9 +212,6 @@ export default function SideStackers() {
                         {post.title}
                       </Link>
                     </CardTitle>
-                    <CardDescription className="text-sm text-gray-500">
-                      {post.date}
-                    </CardDescription>
                   </CardHeader>
                   <CardContent>
                     <p className="text-gray-600 mb-4 text-sm leading-relaxed">
@@ -335,15 +335,15 @@ export default function SideStackers() {
                 <ul className="space-y-2">
                   <li><Link href="/freelance-rate-calculator" className="text-gray-300 hover:text-white">Freelance Rate Calculator</Link></li>
                   <li><Link href="/income-tracker-calculator" className="text-gray-300 hover:text-white">Income Tracker Template</Link></li>
-                  <li><Link href="/blog/find-freelance-work-from-home" className="text-gray-300 hover:text-white">Platform Comparison</Link></li>
+                  <li><Link href="/blog/upwork-fiverr-freelancer-comparison" className="text-gray-300 hover:text-white">Platform Comparison</Link></li>
                 </ul>
               </div>
               
               <div>
                 <h4 className="text-lg font-bold mb-4">Popular Guides</h4>
                 <ul className="space-y-2">
-                  <li><Link href="/blog/beehiiv-creator-earnings" className="text-gray-300 hover:text-white">Best Freelance Platforms 2025</Link></li>
-                  <li><Link href="/blog/find-freelance-work-from-home" className="text-gray-300 hover:text-white">How to Find Freelance Work</Link></li>
+                  <li><Link href="/blog/best-freelance-writing-platforms" className="text-gray-300 hover:text-white">Best Freelance Platforms 2025</Link></li>
+                  <li><Link href="/blog/upwork-fiverr-freelancer-comparison" className="text-gray-300 hover:text-white">How to Find Freelance Work</Link></li>
                   <li><Link href="/freelance-rate-calculator" className="text-gray-300 hover:text-white">Freelance Pricing Guide</Link></li>
                 </ul>
               </div>
@@ -363,7 +363,6 @@ export default function SideStackers() {
             </div>
           </div>
         </footer>
-      </div>
-    </>
+    </div>
   );
 }

@@ -1,24 +1,95 @@
-'use client';
-
+import type { Metadata } from 'next';
 import { Card, CardContent } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
-import { Calendar, Clock, User, ArrowLeft, Share2, Heart, MessageCircle, TrendingUp, DollarSign, Target, Zap, Shield, Star, CheckCircle, ExternalLink, Calculator } from 'lucide-react';
+import { Clock, User, ArrowLeft, Share2, Heart, MessageCircle, TrendingUp, DollarSign, Target, Zap, Shield, Star, CheckCircle, ExternalLink, Calculator } from 'lucide-react';
 import Link from 'next/link';
-import Head from 'next/head';
+
+const ogImage = 'https://sidestackers.com/sidestackers.png';
+
+const post = {
+  title: "Freelance Rate Calculator: What Should You REALLY Charge Clients in 2025?",
+  description: "Stop underpricing yourself. Use our free freelance rate calculator to determine what you should charge based on your income goals, expenses, and time. Includes real examples and pricing psychology.",
+  category: "Finance",
+  readTime: "12 min read",
+  author: "Momer",
+  slug: "freelance-rate-calculator-post",
+  keywords: [
+    "freelance rate calculator",
+    "how to set freelance rates",
+    "freelance pricing guide",
+    "hourly rate calculator",
+    "freelance pricing psychology",
+    "what to charge clients",
+    "freelance business pricing",
+    "setting freelance rates"
+  ]
+};
+
+export const metadata: Metadata = {
+  title: post.title,
+  description: post.description,
+  keywords: post.keywords,
+  alternates: {
+    canonical: `https://sidestackers.com/blog/${post.slug}`,
+  },
+  openGraph: {
+    title: post.title,
+    description: post.description,
+    url: `https://sidestackers.com/blog/${post.slug}`,
+    siteName: 'SideStackers',
+    type: 'article',
+    images: [
+      {
+        url: ogImage,
+        width: 512,
+        height: 512,
+        alt: 'SideStackers',
+      },
+    ],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: post.title,
+    description: post.description,
+    images: [ogImage],
+  },
+};
 
 export default function FreelanceRateCalculatorPost() {
-  const post = {
-    title: "Freelance Rate Calculator: What Should You REALLY Charge Clients in 2025?",
-    description: "Stop underpricing yourself. Use our free freelance rate calculator to determine what you should charge based on your income goals, expenses, and time. Includes real examples and pricing psychology.",
-    category: "Finance",
-    readTime: "12 min read",
-    date: "2025-11-17",
-    author: "Momer"
+  const blogSchema = {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": post.title,
+    "description": post.description,
+    "author": {
+      "@type": "Person",
+      "name": post.author
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "SideStackers",
+      "url": "https://sidestackers.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": ogImage
+      }
+    },
+    "image": ogImage,
+    "keywords": post.keywords?.join(', ') || "",
+    "url": `https://sidestackers.com/blog/${post.slug}`,
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": `https://sidestackers.com/blog/${post.slug}`
+    }
   };
 
   return (
     <div className="min-h-screen bg-gradient-to-br from-slate-50 to-slate-100">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(blogSchema) }}
+      />
       {/* Header */}
       <header className="border-b bg-white/80 backdrop-blur-sm sticky top-0 z-50">
         <div className="container mx-auto px-4 py-4">
@@ -57,10 +128,6 @@ export default function FreelanceRateCalculatorPost() {
             <Badge variant="outline" className="text-emerald-700 border-emerald-300">
               {post.category}
             </Badge>
-            <div className="flex items-center text-sm text-gray-500">
-              <Calendar className="w-4 h-4 mr-1" />
-              {post.date}
-            </div>
             <div className="flex items-center text-sm text-gray-500">
               <Clock className="w-4 h-4 mr-1" />
               {post.readTime}
@@ -838,12 +905,12 @@ export default function FreelanceRateCalculatorPost() {
                 Finance
               </Badge>
               <h4 className="text-lg font-semibold text-gray-900 mb-2">
-                How to Find Freelance Work From Home: 15 Best Sites (With Real Earning Potential)
+                Upwork vs Fiverr vs Freelancer: Which Platform Pays the Most in 2025?
               </h4>
               <p className="text-gray-600 text-sm mb-4">
-                Find freelance work from home fast. Compare 15 job boards and platforms for 2025.
+                Compare fees, payout speed, and earning potential to pick your best platform.
               </p>
-              <Link href="/blog/find-freelance-work-from-home">
+              <Link href="/blog/upwork-fiverr-freelancer-comparison">
                 <Button variant="outline" size="sm">
                   Read More
                 </Button>
@@ -856,12 +923,12 @@ export default function FreelanceRateCalculatorPost() {
                 Finance
               </Badge>
               <h4 className="text-lg font-semibold text-gray-900 mb-2">
-                Best Budget Apps for Freelancers in 2025: Complete Comparison & Setup Guide
+                Best Freelance Writing Platforms 2025: Where Writers Actually Earn Money
               </h4>
               <p className="text-gray-600 text-sm mb-4">
-                Managing finances as a freelancer is harder than most people think.
+                Compare 15 writing platforms with real rates, fees, and how to get started.
               </p>
-              <Link href="/blog/budget-apps-freelancers">
+              <Link href="/blog/best-freelance-writing-platforms">
                 <Button variant="outline" size="sm">
                   Read More
                 </Button>

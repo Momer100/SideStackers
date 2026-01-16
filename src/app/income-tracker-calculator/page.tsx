@@ -8,7 +8,6 @@ import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
 import { ArrowLeft, Calculator, Plus, Trash2, TrendingUp, DollarSign, Target, Users, HelpCircle } from 'lucide-react';
 import Link from 'next/link';
-import Head from 'next/head';
 
 interface IncomeStream {
   id: string;
@@ -93,7 +92,7 @@ export default function IncomeTrackerCalculator() {
     "@type": "WebApplication",
     "name": "Income Tracker Calculator",
     "description": "Track multiple income streams from freelancing, side hustles, and passive income sources",
-    "url": "https://momersblog.com/income-tracker-calculator",
+    "url": "https://sidestackers.com/income-tracker-calculator",
     "applicationCategory": "FinanceApplication",
     "operatingSystem": "Any",
     "offers": {
@@ -105,19 +104,10 @@ export default function IncomeTrackerCalculator() {
 
   return (
     <>
-      <Head>
-        <title>Income Tracker Calculator | Track Multiple Income Streams - SideStackers</title>
-        <meta name="description" content="Free income tracker calculator for freelancers and side hustlers. Track multiple income streams, calculate totals, and project annual earnings instantly." />
-        <meta name="keywords" content="income tracker calculator, multiple income streams, freelancer income, side hustle calculator, passive income tracker" />
-        <meta property="og:title" content="Income Tracker Calculator | Track Multiple Income Streams" />
-        <meta property="og:description" content="Free income tracker calculator for freelancers and side hustlers. Track multiple income streams and calculate totals instantly." />
-        <meta property="og:type" content="website" />
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
-        />
-      </Head>
-
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
+      />
       <div className="min-h-screen bg-gradient-to-br from-slate-50 to-slate-100">
         {/* Header */}
         <header className="border-b bg-white/80 backdrop-blur-sm sticky top-0 z-50">

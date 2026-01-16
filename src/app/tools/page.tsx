@@ -1,10 +1,40 @@
-'use client';
-
+import type { Metadata } from 'next';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { ArrowLeft, Calculator, TrendingUp, DollarSign } from 'lucide-react';
 import Link from 'next/link';
+
+const ogImage = 'https://sidestackers.com/sidestackers.png';
+
+export const metadata: Metadata = {
+  title: 'SideStackers Tools: Free Freelance Calculators',
+  description: 'Explore free calculators to set your freelance rate and track multiple income streams. Built for freelancers and side hustlers.',
+  alternates: {
+    canonical: 'https://sidestackers.com/tools',
+  },
+  openGraph: {
+    title: 'SideStackers Tools: Free Freelance Calculators',
+    description: 'Explore free calculators to set your freelance rate and track multiple income streams.',
+    url: 'https://sidestackers.com/tools',
+    siteName: 'SideStackers',
+    type: 'website',
+    images: [
+      {
+        url: ogImage,
+        width: 512,
+        height: 512,
+        alt: 'SideStackers Tools',
+      },
+    ],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'SideStackers Tools: Free Freelance Calculators',
+    description: 'Explore free calculators to set your freelance rate and track multiple income streams.',
+    images: [ogImage],
+  },
+};
 
 interface Tool {
   title: string;

@@ -1,7 +1,7 @@
 // Date utilities for consistent blog post dating
 
 export const getCurrentPostDate = (): string => {
-  return "Nov 17, 2025";
+  return getTodaysDate();
 };
 
 export const formatDateForDisplay = (date: string): string => {

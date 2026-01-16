@@ -1,25 +1,39 @@
 import type { Metadata } from 'next';
-import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
+import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
-import { Calendar, Clock, User, ArrowLeft, ArrowRight } from 'lucide-react';
+import { Clock, ArrowRight } from 'lucide-react';
 import Link from 'next/link';
+
+const ogImage = 'https://sidestackers.com/sidestackers.png';
 
 export const metadata: Metadata = {
   title: 'SideStackers Blog: Freelance Pricing & Platform Guides',
   description: 'Discover how to calculate freelance rates, compare platforms, and build multiple income streams. Real strategies for freelancers and side hustlers.',
   keywords: ['freelance work', 'side hustles', 'multiple income streams', 'freelance rate', 'platform comparison', 'earn money online'],
+  alternates: {
+    canonical: 'https://sidestackers.com/blog',
+  },
   openGraph: {
     title: 'SideStackers Blog: Freelance Pricing & Platform Guides',
     description: 'Discover how to calculate freelance rates, compare platforms, and build multiple income streams.',
     url: 'https://sidestackers.com/blog',
     siteName: 'SideStackers',
     type: 'website',
+    images: [
+      {
+        url: ogImage,
+        width: 512,
+        height: 512,
+        alt: 'SideStackers Blog',
+      },
+    ],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'SideStackers Blog: Freelance Pricing & Platform Guides',
     description: 'Discover how to calculate freelance rates, compare platforms, and build multiple income streams.',
+    images: [ogImage],
   },
 };
 
@@ -29,7 +43,6 @@ interface BlogPostMetadata {
   excerpt: string;
   category: string;
   readTime: string;
-  date: string;
   author: string;
   slug: string;
 }
@@ -44,7 +57,6 @@ async function getBlogPosts() {
       excerpt: "Find the best freelance writing platforms in 2025. Compare Upwork, Fiverr, Medium, Contently, and 10+ others. Real rates, earnings potential, and how to get started.",
       category: "Finance",
       readTime: "16 min read",
-      date: "Nov 17, 2025",
       author: "Momer",
       slug: "best-freelance-writing-platforms"
     },
@@ -53,7 +65,6 @@ async function getBlogPosts() {
       excerpt: "Compare Upwork, Fiverr, and Freelancer for freelancers: platform fees, payment speed, pros & cons, real earning potential. Read before you choose where to work.",
       category: "Finance",
       readTime: "14 min read",
-      date: "Nov 17, 2025",
       author: "Momer",
       slug: "upwork-fiverr-freelancer-comparison"
     },
@@ -62,24 +73,12 @@ async function getBlogPosts() {
       excerpt: "Stop underpricing yourself. Use our free freelance rate calculator to determine what you should charge based on your income goals, expenses, and time. Includes real examples and pricing psychology.",
       category: "Finance",
       readTime: "12 min read",
-      date: "Nov 17, 2025",
       author: "Momer",
       slug: "freelance-rate-calculator-post"
     }
   ];
   
   return posts;
-}
-
-// Blog post metadata structure
-interface BlogPostMetadata {
-  title: string;
-  excerpt: string;
-  category: string;
-  readTime: string;
-  date: string;
-  author: string;
-  slug: string;
 }
 
 export default async function BlogPage() {
@@ -119,9 +118,6 @@ export default async function BlogPage() {
                 <CardTitle className="text-lg leading-tight">
                   {post.title}
                 </CardTitle>
-                <CardDescription className="text-sm text-gray-500">
-                  {post.date}
-                </CardDescription>
               </CardHeader>
               <CardContent>
                 <p className="text-gray-600 mb-4 text-sm leading-relaxed">
