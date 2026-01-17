@@ -211,11 +211,11 @@ export default function BeehiivVsSubstackPost() {
             </section>
 
             {/* Beehiiv logo */}
-            <section>
+            <section className="flex justify-center">
               <img
                 src="/beehiiv.png"
                 alt="Beehiiv logo"
-                className="w-40 h-auto"
+                className="w-full max-w-md sm:max-w-lg md:max-w-xl h-auto"
                 loading="lazy"
               />
             </section>
