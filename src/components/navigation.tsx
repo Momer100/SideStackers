@@ -17,21 +17,21 @@ export function Navigation() {
       <NavigationMenuList>
         <NavigationMenuItem>
           <Link href="/" legacyBehavior passHref>
-            <NavigationMenuLink className={navigationMenuTriggerStyle()}>
+            <NavigationMenuLink className={cn(navigationMenuTriggerStyle(), "text-sm font-semibold rounded-full px-4 py-2 hover:bg-emerald-50 hover:text-emerald-700")}>
               Home
             </NavigationMenuLink>
           </Link>
         </NavigationMenuItem>
         <NavigationMenuItem>
           <Link href="/blog" legacyBehavior passHref>
-            <NavigationMenuLink className={navigationMenuTriggerStyle()}>
+            <NavigationMenuLink className={cn(navigationMenuTriggerStyle(), "text-sm font-semibold rounded-full px-4 py-2 hover:bg-emerald-50 hover:text-emerald-700")}>
               Blog
             </NavigationMenuLink>
           </Link>
         </NavigationMenuItem>
         <NavigationMenuItem>
           <Link href="/tools" legacyBehavior passHref>
-            <NavigationMenuLink className={navigationMenuTriggerStyle()}>
+            <NavigationMenuLink className={cn(navigationMenuTriggerStyle(), "text-sm font-semibold rounded-full px-4 py-2 hover:bg-emerald-50 hover:text-emerald-700")}>
               Tools
             </NavigationMenuLink>
           </Link>

@@ -4,6 +4,7 @@ import { Analytics } from "@vercel/analytics/next";
 import "./globals.css";
 import { Toaster } from "@/components/ui/toaster";
 import { Navigation } from "@/components/navigation";
+import Link from "next/link";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -67,13 +68,18 @@ export default function RootLayout({
             "description": "Free calculators and guides to help you earn $500-$5K/month from freelancing and side hustles."
           })}}
         />
-        <header className="border-b bg-white/80 backdrop-blur-sm sticky top-0 z-50">
-          <div className="container mx-auto px-4 py-4">
+        <header className="sticky top-0 z-50 border-b border-slate-200/70 bg-white/70 backdrop-blur-xl shadow-sm">
+          <div className="container mx-auto px-4 py-3">
             <div className="flex items-center justify-between">
-              <div className="flex items-center space-x-2">
-                <img src="/sidestackers.png" alt="SideStackers" className="w-8 h-8 rounded-lg" />
-                <span className="text-2xl font-bold text-gray-900">SideStackers</span>
-              </div>
+              <Link href="/" className="flex items-center space-x-2 group">
+                <div className="relative">
+                  <img src="/sidestackers.png" alt="SideStackers" className="w-8 h-8 rounded-lg" />
+                  <span className="pointer-events-none absolute -right-1 -top-1 h-3 w-3 rounded-full bg-emerald-400/80 blur-sm" />
+                </div>
+                <span className="text-2xl font-bold text-gray-900 transition-colors group-hover:text-emerald-700">
+                  SideStackers
+                </span>
+              </Link>
               <Navigation />
             </div>
           </div>

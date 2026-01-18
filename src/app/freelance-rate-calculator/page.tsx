@@ -6,7 +6,7 @@ import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
-import { ArrowLeft, Calculator, Target, DollarSign, TrendingUp, CheckCircle, Copy } from 'lucide-react';
+import { Calculator, Target, DollarSign, TrendingUp, CheckCircle, Copy } from 'lucide-react';
 import Link from 'next/link';
 
 const toolTitle = 'Freelance Rate Calculator (2026): Calculate Your Hourly Rate';
@@ -198,27 +198,6 @@ export default function FreelanceRateCalculator() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
       />
       <div className="min-h-screen bg-gradient-to-br from-slate-50 via-white to-slate-100">
-        <header className="border-b bg-white/80 backdrop-blur-sm sticky top-0 z-50">
-          <div className="container mx-auto px-4 py-4">
-            <div className="flex items-center justify-between">
-              <div className="flex items-center space-x-4">
-                <Link href="/tools">
-                  <Button variant="ghost" size="sm" className="text-gray-600">
-                    <ArrowLeft className="w-4 h-4 mr-2" />
-                    Back to Tools
-                  </Button>
-                </Link>
-                <div className="flex items-center space-x-2">
-                  <div className="w-6 h-6 bg-gradient-to-r from-emerald-500 to-teal-600 rounded-lg flex items-center justify-center">
-                    <Calculator className="w-4 h-4 text-white" />
-                  </div>
-                  <span className="font-bold text-gray-900">SideStackers</span>
-                </div>
-              </div>
-            </div>
-          </div>
-        </header>
-
         <main className="container mx-auto px-4 py-10 max-w-6xl space-y-12">
           <section className="relative overflow-hidden rounded-3xl border border-slate-200/70 bg-white/80 p-8 md:p-12 shadow-sm">
             <div className="absolute -top-20 right-0 h-40 w-40 rounded-full bg-emerald-200/40 blur-3xl" />
