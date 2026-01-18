@@ -6,19 +6,19 @@ import { Clock, ArrowRight } from 'lucide-react';
 import Link from 'next/link';
 import { blogPosts } from '@/lib/blog';
 
-const ogImage = 'https://sidestackers.com/blog/opengraph-image';
+const ogImage = 'https://www.sidestackers.com/blog/opengraph-image';
 
 export const metadata: Metadata = {
   title: 'SideStackers Blog: Freelance Pricing & Platform Guides',
   description: 'Discover how to calculate freelance rates, compare platforms, and build multiple income streams. Real strategies for freelancers and side hustlers.',
   keywords: ['freelance work', 'side hustles', 'multiple income streams', 'freelance rate', 'platform comparison', 'earn money online'],
   alternates: {
-    canonical: 'https://sidestackers.com/blog',
+    canonical: 'https://www.sidestackers.com/blog',
   },
   openGraph: {
     title: 'SideStackers Blog: Freelance Pricing & Platform Guides',
     description: 'Discover how to calculate freelance rates, compare platforms, and build multiple income streams.',
-    url: 'https://sidestackers.com/blog',
+    url: 'https://www.sidestackers.com/blog',
     siteName: 'SideStackers',
     type: 'website',
     images: [

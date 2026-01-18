@@ -5,18 +5,18 @@ import { Button } from '@/components/ui/button';
 import { ArrowRight, TrendingUp, DollarSign, Users, Check, Calculator, BarChart3, Briefcase } from 'lucide-react';
 import Link from 'next/link';
 
-const ogImage = 'https://sidestackers.com/opengraph-image';
+const ogImage = 'https://www.sidestackers.com/opengraph-image';
 
 export const metadata: Metadata = {
   title: 'SideStackers: Free Tools & Guides for Freelancers & Side Hustles',
   description: 'Free calculators and guides to help you earn $500-$5K/month from freelancing and side hustles. Calculate your rate, find platforms, start earning.',
   alternates: {
-    canonical: 'https://sidestackers.com',
+    canonical: 'https://www.sidestackers.com',
   },
   openGraph: {
     title: 'SideStackers: Free Freelance Tools & Guides',
     description: 'Calculate your freelance rate, compare platforms, and start building multiple income streams.',
-    url: 'https://sidestackers.com',
+    url: 'https://www.sidestackers.com',
     siteName: 'SideStackers',
     type: 'website',
     images: [

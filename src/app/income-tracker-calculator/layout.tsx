@@ -8,7 +8,7 @@ export const metadata: Metadata = {
     title: "Income Tracker Calculator",
     description:
       "Track multiple freelance income streams and see monthly and yearly totals in one place.",
-    url: "https://sidestackers.com/income-tracker-calculator",
+    url: "https://www.sidestackers.com/income-tracker-calculator",
     siteName: "SideStackers",
     type: "website",
   },

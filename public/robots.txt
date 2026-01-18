@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow:
 
-Sitemap: https://sidestackers.com/sitemap.xml
+Sitemap: https://www.sidestackers.com/sitemap.xml

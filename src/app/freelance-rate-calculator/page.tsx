@@ -23,7 +23,7 @@ export default function FreelanceRateCalculator() {
     "@type": "Article",
     "headline": "Freelance Rate Calculator: What Should You REALLY Charge Clients?",
     "description": "Most freelancers underprice their services. Learn the psychology behind freelance pricing, discover what you should ACTUALLY charge, and use our calculator to determine your optimal hourly rate.",
-    "url": "https://sidestackers.com/freelance-rate-calculator",
+    "url": "https://www.sidestackers.com/freelance-rate-calculator",
     "author": {
       "@type": "Person",
       "name": "Momer"

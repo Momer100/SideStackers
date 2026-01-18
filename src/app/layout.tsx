@@ -21,7 +21,7 @@ const displayFont = Space_Grotesk({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://sidestackers.com"),
+  metadataBase: new URL("https://www.sidestackers.com"),
   title: {
     default: "SideStackers",
     template: "%s | SideStackers",
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "SideStackers - Build Multiple Income Streams",
     description: "Free calculators and guides to help you earn $500-$5K/month from freelancing and side hustles.",
-    url: "https://sidestackers.com",
+    url: "https://www.sidestackers.com",
     siteName: "SideStackers",
     type: "website",
   },
@@ -62,8 +62,8 @@ export default function RootLayout({
             "@context": "https://schema.org",
             "@type": "Organization",
             "name": "SideStackers",
-            "url": "https://sidestackers.com",
-            "logo": "https://sidestackers.com/sidestackers.png",
+            "url": "https://www.sidestackers.com",
+            "logo": "https://www.sidestackers.com/sidestackers.png",
             "description": "Free calculators and guides to help you earn $500-$5K/month from freelancing and side hustles."
           })}}
         />

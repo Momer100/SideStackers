@@ -5,7 +5,7 @@ import { Button } from '@/components/ui/button';
 import { Clock, User, ArrowLeft, Share2, Heart, MessageCircle, TrendingUp, DollarSign, Target, Zap, Shield, Star, CheckCircle, ExternalLink, PenTool, BookOpen, Award } from 'lucide-react';
 import Link from 'next/link';
 
-const ogImage = `https://sidestackers.com/blog/best-freelance-writing-platforms/opengraph-image`;
+const ogImage = `https://www.sidestackers.com/blog/best-freelance-writing-platforms/opengraph-image`;
 
 const post = {
   title: "15 Best Freelance Writing Sites & Platforms (Real Rates + How to Get Started)",
@@ -35,12 +35,12 @@ export const metadata: Metadata = {
   description: post.description,
   keywords: post.keywords,
   alternates: {
-    canonical: `https://sidestackers.com/blog/${post.slug}`,
+    canonical: `https://www.sidestackers.com/blog/${post.slug}`,
   },
   openGraph: {
     title: post.title,
     description: post.description,
-    url: `https://sidestackers.com/blog/${post.slug}`,
+    url: `https://www.sidestackers.com/blog/${post.slug}`,
     siteName: 'SideStackers',
     type: 'article',
     images: [
@@ -352,7 +352,7 @@ export default function BestFreelanceWritingPlatforms() {
     "publisher": {
       "@type": "Organization",
       "name": "SideStackers",
-      "url": "https://sidestackers.com",
+      "url": "https://www.sidestackers.com",
       "logo": {
         "@type": "ImageObject",
         "url": ogImage
@@ -360,10 +360,10 @@ export default function BestFreelanceWritingPlatforms() {
     },
     "image": ogImage,
     "keywords": post.keywords?.join(', ') || "",
-    "url": `https://sidestackers.com/blog/${post.slug}`,
+    "url": `https://www.sidestackers.com/blog/${post.slug}`,
     "mainEntityOfPage": {
       "@type": "WebPage",
-      "@id": `https://sidestackers.com/blog/${post.slug}`
+      "@id": `https://www.sidestackers.com/blog/${post.slug}`
     }
   };
 

@@ -8,7 +8,7 @@ export const metadata: Metadata = {
     title: "Freelance Rate Calculator",
     description:
       "Calculate a realistic freelance hourly rate based on income goals, expenses, platform fees, and taxes.",
-    url: "https://sidestackers.com/freelance-rate-calculator",
+    url: "https://www.sidestackers.com/freelance-rate-calculator",
     siteName: "SideStackers",
     type: "website",
   },

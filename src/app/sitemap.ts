@@ -1,7 +1,7 @@
 import type { MetadataRoute } from 'next';
 import { blogPosts } from '@/lib/blog';
 
-const baseUrl = 'https://sidestackers.com';
+const baseUrl = 'https://www.sidestackers.com';
 
 const staticRoutes = [
   { path: '', changeFrequency: 'weekly', priority: 1 },

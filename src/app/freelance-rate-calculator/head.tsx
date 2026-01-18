@@ -16,16 +16,16 @@ export default function Head() {
         content="Learn the psychology behind freelance pricing and calculate your optimal hourly rate in minutes."
       />
       <meta property="og:type" content="website" />
-      <meta property="og:url" content="https://sidestackers.com/freelance-rate-calculator" />
-      <meta property="og:image" content="https://sidestackers.com/freelance-rate-calculator/opengraph-image" />
+      <meta property="og:url" content="https://www.sidestackers.com/freelance-rate-calculator" />
+      <meta property="og:image" content="https://www.sidestackers.com/freelance-rate-calculator/opengraph-image" />
       <meta name="twitter:card" content="summary_large_image" />
       <meta name="twitter:title" content="Freelance Rate Calculator: What Should You REALLY Charge?" />
       <meta
         name="twitter:description"
         content="Learn the psychology behind freelance pricing and calculate your optimal hourly rate in minutes."
       />
-      <meta name="twitter:image" content="https://sidestackers.com/freelance-rate-calculator/opengraph-image" />
-      <link rel="canonical" href="https://sidestackers.com/freelance-rate-calculator" />
+      <meta name="twitter:image" content="https://www.sidestackers.com/freelance-rate-calculator/opengraph-image" />
+      <link rel="canonical" href="https://www.sidestackers.com/freelance-rate-calculator" />
     </>
   );
 }

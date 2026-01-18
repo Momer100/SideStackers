@@ -6,7 +6,7 @@ import { Calendar, Clock, ArrowLeft, Share2, Heart, ExternalLink, Users, Zap, Do
 import Link from 'next/link';
 
 const AFFILIATE_LINK = 'https://www.beehiiv.com?via=M-Omer';
-const ogImage = `https://sidestackers.com/blog/beehiiv-vs-substack/opengraph-image`;
+const ogImage = `https://www.sidestackers.com/blog/beehiiv-vs-substack/opengraph-image`;
 
 const post = {
   title: 'Beehiiv vs Substack (2026): Best for Freelancers?',
@@ -33,12 +33,12 @@ export const metadata: Metadata = {
   description: post.description,
   keywords: post.keywords,
   alternates: {
-    canonical: `https://sidestackers.com/blog/${post.slug}`,
+    canonical: `https://www.sidestackers.com/blog/${post.slug}`,
   },
   openGraph: {
     title: post.title,
     description: post.description,
-    url: `https://sidestackers.com/blog/${post.slug}`,
+    url: `https://www.sidestackers.com/blog/${post.slug}`,
     siteName: 'SideStackers',
     type: 'article',
     images: [
@@ -73,18 +73,18 @@ export default function BeehiivVsSubstackPost() {
     publisher: {
       '@type': 'Organization',
       name: 'SideStackers',
-      url: 'https://sidestackers.com',
+      url: 'https://www.sidestackers.com',
       logo: {
         '@type': 'ImageObject',
-        url: 'https://sidestackers.com/sidestackers.png',
+        url: 'https://www.sidestackers.com/sidestackers.png',
       },
     },
-    image: [ogImage, 'https://sidestackers.com/beehiiv.png'],
+    image: [ogImage, 'https://www.sidestackers.com/beehiiv.png'],
     keywords: post.keywords?.join(', ') || '',
-    url: `https://sidestackers.com/blog/${post.slug}`,
+    url: `https://www.sidestackers.com/blog/${post.slug}`,
     mainEntityOfPage: {
       '@type': 'WebPage',
-      '@id': `https://sidestackers.com/blog/${post.slug}`,
+      '@id': `https://www.sidestackers.com/blog/${post.slug}`,
     },
   };
 

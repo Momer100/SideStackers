@@ -89,15 +89,16 @@ export default function IncomeTrackerCalculator() {
 
   const structuredData = {
     "@context": "https://schema.org",
-    "@type": "WebApplication",
+    "@type": "SoftwareApplication",
     "name": "Income Tracker Calculator",
     "description": "Track multiple income streams from freelancing, side hustles, and passive income sources",
-    "url": "https://sidestackers.com/income-tracker-calculator",
+    "url": "https://www.sidestackers.com/income-tracker-calculator",
     "applicationCategory": "FinanceApplication",
-    "operatingSystem": "Any",
+    "operatingSystem": "Web",
+    "isAccessibleForFree": true,
     "offers": {
       "@type": "Offer",
-      "price": "0",
+      "price": 0,
       "priceCurrency": "USD"
     }
   };

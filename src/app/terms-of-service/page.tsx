@@ -4,7 +4,7 @@ export const metadata: Metadata = {
   title: 'Terms of Service',
   description: 'SideStackers terms of service and usage guidelines.',
   alternates: {
-    canonical: 'https://sidestackers.com/terms-of-service',
+    canonical: 'https://www.sidestackers.com/terms-of-service',
   },
 };
 

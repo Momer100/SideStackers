@@ -4,7 +4,7 @@ export const metadata: Metadata = {
   title: 'Privacy Policy',
   description: 'SideStackers privacy policy covering analytics, email subscriptions, and third-party services.',
   alternates: {
-    canonical: 'https://sidestackers.com/privacy-policy',
+    canonical: 'https://www.sidestackers.com/privacy-policy',
   },
 };
 

@@ -5,18 +5,18 @@ import { Button } from '@/components/ui/button';
 import { ArrowLeft, Calculator, TrendingUp, DollarSign } from 'lucide-react';
 import Link from 'next/link';
 
-const ogImage = 'https://sidestackers.com/tools/opengraph-image';
+const ogImage = 'https://www.sidestackers.com/tools/opengraph-image';
 
 export const metadata: Metadata = {
   title: 'SideStackers Tools: Free Freelance Calculators',
   description: 'Explore free calculators to set your freelance rate and track multiple income streams. Built for freelancers and side hustlers.',
   alternates: {
-    canonical: 'https://sidestackers.com/tools',
+    canonical: 'https://www.sidestackers.com/tools',
   },
   openGraph: {
     title: 'SideStackers Tools: Free Freelance Calculators',
     description: 'Explore free calculators to set your freelance rate and track multiple income streams.',
-    url: 'https://sidestackers.com/tools',
+    url: 'https://www.sidestackers.com/tools',
     siteName: 'SideStackers',
     type: 'website',
     images: [

@@ -3,7 +3,7 @@ export default function Head() {
     "@context": "https://schema.org",
     "@type": "WebSite",
     "name": "SideStackers",
-    "url": "https://sidestackers.com",
+    "url": "https://www.sidestackers.com",
     "description": "Free tools and guides for freelancers and side hustlers"
   };
 
