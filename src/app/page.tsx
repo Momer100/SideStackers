@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import Script from 'next/script';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { ArrowRight, TrendingUp, DollarSign, Users, Check, Calculator, BarChart3, Briefcase } from 'lucide-react';
@@ -110,9 +111,9 @@ export default function SideStackers() {
   ];
 
   const stats = [
-    { number: "1,000+", label: "Freelancers" },
-    { number: "3", label: "Free Tools" },
-    { number: "$67", label: "Avg. Calculated Rate" }
+    { number: "2", label: "Free Tools" },
+    { number: "4", label: "Guides" },
+    { number: "$0", label: "Cost to Start" }
   ];
   const currentYear = new Date().getFullYear();
 
@@ -140,7 +141,7 @@ export default function SideStackers() {
                   Calculate Your Freelance Rate (Free)
                 </Button>
               </Link>
-              <Link href="/blog/upwork-fiverr-freelancer-comparison">
+              <Link href="/blog">
                 <Button variant="outline" className="text-lg px-8 py-3">
                   Start Your Side Hustle
                 </Button>
@@ -148,7 +149,7 @@ export default function SideStackers() {
             </div>
             
             <div className="flex flex-wrap justify-center gap-6 text-sm text-gray-600">
-              <span className="flex items-center"><Check className="w-4 h-4 mr-2 text-emerald-600" /> 1,000+ Freelancers</span>
+              <span className="flex items-center"><Check className="w-4 h-4 mr-2 text-emerald-600" /> Freelancers building income streams</span>
               <span className="flex items-center"><Check className="w-4 h-4 mr-2 text-emerald-600" /> Free Tools</span>
               <span className="flex items-center"><Check className="w-4 h-4 mr-2 text-emerald-600" /> Zero Fluff</span>
             </div>
@@ -278,19 +279,13 @@ export default function SideStackers() {
         {/* SOCIAL PROOF SECTION */}
         <section className="px-4 pb-16 bg-gray-50">
           <div className="container mx-auto max-w-4xl">
-            <div className="text-center mb-12">
-              <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
-                Join 1,000+ Freelancers Building Income
+            <div className="text-center mb-10">
+              <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-3">
+                Join freelancers building income streams
               </h2>
-            </div>
-
-            <div className="bg-white rounded-lg p-8 mb-12">
-              <blockquote className="text-center">
-                <p className="text-xl text-gray-700 mb-4 italic">
-                  "Used the calculator, raised my rates 30%, clients accepted without hesitation"
-                </p>
-                <cite className="text-gray-600">— Sarah M., Freelance Designer</cite>
-              </blockquote>
+              <p className="text-lg text-gray-600">
+                Free tools, practical guides, and zero fluff. Built for real freelancers.
+              </p>
             </div>
 
             <div className="grid md:grid-cols-3 gap-8 text-center">
@@ -316,18 +311,39 @@ export default function SideStackers() {
                 Get Weekly Income-Building Tips (No Fluff)
               </h2>
               <p className="text-emerald-100 mb-6 text-lg">
-                Join 1,000+ freelancers getting strategies to earn $500-$5K/month
+                Join freelancers getting strategies to earn $500-$5K/month
               </p>
-              
-              <div className="flex flex-col sm:flex-row gap-3 max-w-md mx-auto">
-                <input
-                  type="email"
-                  placeholder="Enter your email"
-                  className="flex-1 px-4 py-3 rounded-lg text-gray-900 focus:outline-none focus:ring-2 focus:ring-emerald-300"
-                />
-                <Button className="bg-white text-emerald-600 hover:bg-gray-100 px-6 py-3">
-                  Get Free Tips
-                </Button>
+
+              <div className="flex justify-center">
+                <div className="w-full max-w-[560px]">
+                  <Script
+                    async
+                    src="https://subscribe-forms.beehiiv.com/embed.js"
+                    strategy="afterInteractive"
+                  />
+                  <iframe
+                    title="SideStackers newsletter signup"
+                    src="https://subscribe-forms.beehiiv.com/397a8dd5-8bcf-4a1b-aa9f-d6fb81340e93"
+                    className="beehiiv-embed w-full"
+                    data-test-id="beehiiv-embed"
+                    frameBorder="0"
+                    scrolling="no"
+                    loading="lazy"
+                    style={{
+                      height: '291px',
+                      margin: 0,
+                      borderRadius: 0,
+                      backgroundColor: 'transparent',
+                      boxShadow: '0 0 #0000',
+                      maxWidth: '100%',
+                    }}
+                  />
+                  <Script
+                    async
+                    src="https://subscribe-forms.beehiiv.com/attribution.js"
+                    strategy="afterInteractive"
+                  />
+                </div>
               </div>
               
               <p className="text-emerald-100 text-sm mt-4">
@@ -363,8 +379,8 @@ export default function SideStackers() {
                 <h4 className="text-lg font-bold mb-4">About</h4>
                 <ul className="space-y-2">
                   <li><Link href="/blog" className="text-gray-300 hover:text-white">About SideStackers</Link></li>
-                  <li><Link href="#" className="text-gray-300 hover:text-white">Privacy Policy</Link></li>
-                  <li><Link href="#" className="text-gray-300 hover:text-white">Terms of Service</Link></li>
+                  <li><Link href="/privacy-policy" className="text-gray-300 hover:text-white">Privacy Policy</Link></li>
+                  <li><Link href="/terms-of-service" className="text-gray-300 hover:text-white">Terms of Service</Link></li>
                 </ul>
               </div>
             </div>
