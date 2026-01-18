@@ -118,13 +118,24 @@ export default function SideStackers() {
   const currentYear = new Date().getFullYear();
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-slate-50 to-slate-100">
+    <div className="min-h-screen bg-gradient-to-br from-slate-50 via-white to-slate-100 relative overflow-hidden">
 
         {/* HERO SECTION (Above the Fold) */}
-        <section className="py-16 px-4">
-          <div className="container mx-auto text-center max-w-4xl">
-            <h1 className="text-4xl md:text-6xl font-bold text-gray-900 mb-6 leading-tight">
-              Build Multiple Income Streams with Freelance Work & Side Hustles
+        <section className="relative py-20 px-4">
+          <div className="pointer-events-none absolute -top-24 left-1/2 h-72 w-[520px] -translate-x-1/2 rounded-full bg-emerald-300/30 blur-3xl" />
+          <div className="pointer-events-none absolute -bottom-20 left-6 h-64 w-64 rounded-full bg-sky-300/20 blur-3xl" />
+          <div className="pointer-events-none absolute -top-10 right-10 h-56 w-56 rounded-full bg-amber-200/30 blur-3xl" />
+          <div className="container mx-auto text-center max-w-4xl relative z-10">
+            <div className="inline-flex items-center gap-2 rounded-full border border-emerald-200/70 bg-white/70 px-4 py-1 text-xs font-semibold uppercase tracking-[0.2em] text-emerald-700 shadow-sm">
+              <span className="h-2 w-2 rounded-full bg-emerald-500" />
+              Freelancer Income Stack
+            </div>
+            <h1 className="text-4xl md:text-6xl font-bold text-gray-900 mb-6 mt-6 leading-tight">
+              Build{" "}
+              <span className="bg-gradient-to-r from-emerald-600 via-teal-500 to-sky-500 bg-clip-text text-transparent">
+                Multiple Income Streams
+              </span>{" "}
+              with Freelance Work & Side Hustles
             </h1>
             
             <p className="text-xl text-gray-600 mb-8 max-w-3xl mx-auto">
@@ -135,23 +146,32 @@ export default function SideStackers() {
               </Link>
             </p>
             
-            <div className="flex flex-col sm:flex-row gap-4 justify-center mb-8">
+            <div className="flex flex-col sm:flex-row gap-4 justify-center mb-10">
               <Link href="/freelance-rate-calculator">
-                <Button className="bg-emerald-600 hover:bg-emerald-700 text-lg px-8 py-3">
+                <Button className="bg-emerald-600 hover:bg-emerald-700 text-lg px-8 py-3 shadow-lg shadow-emerald-500/20">
                   Calculate Your Freelance Rate (Free)
                 </Button>
               </Link>
               <Link href="/blog">
-                <Button variant="outline" className="text-lg px-8 py-3">
+                <Button variant="outline" className="text-lg px-8 py-3 bg-white/70 border-emerald-200/80 hover:border-emerald-300">
                   Start Your Side Hustle
                 </Button>
               </Link>
             </div>
             
-            <div className="flex flex-wrap justify-center gap-6 text-sm text-gray-600">
-              <span className="flex items-center"><Check className="w-4 h-4 mr-2 text-emerald-600" /> Freelancers building income streams</span>
-              <span className="flex items-center"><Check className="w-4 h-4 mr-2 text-emerald-600" /> Free Tools</span>
-              <span className="flex items-center"><Check className="w-4 h-4 mr-2 text-emerald-600" /> Zero Fluff</span>
+            <div className="flex flex-wrap justify-center gap-3 text-sm text-gray-600">
+              <span className="flex items-center gap-2 rounded-full border border-emerald-200/70 bg-white/70 px-4 py-2 shadow-sm">
+                <Check className="w-4 h-4 text-emerald-600" />
+                Freelancers building income streams
+              </span>
+              <span className="flex items-center gap-2 rounded-full border border-slate-200/80 bg-white/70 px-4 py-2 shadow-sm">
+                <Check className="w-4 h-4 text-emerald-600" />
+                Free tools
+              </span>
+              <span className="flex items-center gap-2 rounded-full border border-slate-200/80 bg-white/70 px-4 py-2 shadow-sm">
+                <Check className="w-4 h-4 text-emerald-600" />
+                Zero fluff
+              </span>
             </div>
           </div>
         </section>
@@ -170,9 +190,9 @@ export default function SideStackers() {
 
             <div className="grid md:grid-cols-3 gap-6">
               {tools.map((tool, index) => (
-                <Card key={index} className="hover:shadow-lg transition-shadow duration-300">
+                <Card key={index} className="group relative overflow-hidden border border-slate-200/70 bg-white/80 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-xl">
                   <CardHeader>
-                    <div className="w-12 h-12 bg-emerald-100 rounded-lg flex items-center justify-center text-emerald-600 mb-4">
+                    <div className="w-12 h-12 bg-emerald-100/80 rounded-xl flex items-center justify-center text-emerald-600 mb-4 shadow-sm">
                       {tool.icon}
                     </div>
                     <CardTitle className="text-xl mb-2">
@@ -209,7 +229,7 @@ export default function SideStackers() {
 
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
               {latestPosts.map((post, index) => (
-                <Card key={index} className="hover:shadow-lg transition-shadow duration-300">
+                <Card key={index} className="group relative overflow-hidden border border-slate-200/70 bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-xl">
                   <CardHeader>
                     <div className="flex items-center justify-between mb-2">
                       <span className="bg-blue-100 text-blue-800 text-xs font-medium px-2.5 py-0.5 rounded">
@@ -260,8 +280,8 @@ export default function SideStackers() {
 
             <div className="grid md:grid-cols-3 gap-8">
               {steps.map((step, index) => (
-                <div key={index} className="text-center">
-                  <div className="w-16 h-16 bg-emerald-100 rounded-full flex items-center justify-center text-emerald-600 font-bold text-xl mx-auto mb-4">
+                <div key={index} className="text-center bg-white/80 border border-slate-200/70 rounded-2xl p-6 shadow-sm">
+                  <div className="w-16 h-16 bg-gradient-to-r from-emerald-500 to-teal-500 rounded-full flex items-center justify-center text-white font-bold text-xl mx-auto mb-4 shadow-md">
                     {step.number}
                   </div>
                   <h3 className="text-xl font-bold text-gray-900 mb-3">
@@ -288,9 +308,9 @@ export default function SideStackers() {
               </p>
             </div>
 
-            <div className="grid md:grid-cols-3 gap-8 text-center">
+            <div className="grid md:grid-cols-3 gap-6 text-center">
               {stats.map((stat, index) => (
-                <div key={index} className="p-6">
+                <div key={index} className="p-6 rounded-2xl bg-white/80 border border-slate-200/70 shadow-sm">
                   <div className="text-4xl font-bold text-emerald-600 mb-2">
                     {stat.number}
                   </div>
@@ -306,7 +326,9 @@ export default function SideStackers() {
         {/* EMAIL SIGNUP CTA */}
         <section className="px-4 pb-16">
           <div className="container mx-auto max-w-2xl">
-            <div className="bg-gradient-to-r from-emerald-500 to-teal-600 rounded-2xl p-8 text-center text-white">
+            <div className="relative overflow-hidden bg-gradient-to-r from-emerald-600 via-teal-500 to-sky-500 rounded-2xl p-8 text-center text-white shadow-xl shadow-emerald-500/20">
+              <div className="pointer-events-none absolute -top-16 right-0 h-40 w-40 rounded-full bg-white/20 blur-2xl" />
+              <div className="pointer-events-none absolute -bottom-16 left-0 h-44 w-44 rounded-full bg-white/20 blur-2xl" />
               <h2 className="text-3xl font-bold mb-4">
                 Get Weekly Income-Building Tips (No Fluff)
               </h2>
@@ -315,7 +337,7 @@ export default function SideStackers() {
               </p>
 
               <div className="flex justify-center">
-                <div className="w-full max-w-[560px]">
+                <div className="w-full max-w-[560px] rounded-xl bg-white/10 border border-white/20 p-3 backdrop-blur-sm">
                   <Script
                     async
                     src="https://subscribe-forms.beehiiv.com/embed.js"
