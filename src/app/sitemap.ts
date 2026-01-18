@@ -14,10 +14,12 @@ const staticRoutes = [
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {
+  const staticLastModified = new Date();
   const staticEntries = staticRoutes.map((route) => ({
     url: `${baseUrl}${route.path}`,
     changeFrequency: route.changeFrequency as MetadataRoute.Sitemap[number]['changeFrequency'],
     priority: route.priority,
+    lastModified: staticLastModified,
   }));
 
   const blogEntries = blogPosts.map((post) => ({

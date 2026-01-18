@@ -1,0 +1,25 @@
+Title: SideStackers
+URL: https://www.sidestackers.com
+Description: SideStackers provides free tools and practical guides to help freelancers and side hustlers build multiple income streams.
+
+Audience:
+- Freelancers
+- Side hustlers
+- Solo founders
+
+Core topics:
+- Freelance pricing and rate setting
+- Platform comparisons (Upwork, Fiverr, Freelancer)
+- Income tracking and diversification
+- Newsletter platforms and growth tools
+
+Key pages:
+- https://www.sidestackers.com/
+- https://www.sidestackers.com/tools
+- https://www.sidestackers.com/blog
+- https://www.sidestackers.com/freelance-rate-calculator
+- https://www.sidestackers.com/income-tracker-calculator
+- https://www.sidestackers.com/blog/beehiiv-vs-substack
+- https://www.sidestackers.com/blog/best-freelance-writing-platforms
+- https://www.sidestackers.com/blog/upwork-fiverr-freelancer-comparison
+- https://www.sidestackers.com/blog/freelance-rate-calculator-post
