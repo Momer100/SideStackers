@@ -31,7 +31,9 @@ const post = {
 };
 
 export const metadata: Metadata = {
-  title: post.title,
+  title: {
+    absolute: post.title,
+  },
   description: post.description,
   keywords: post.keywords,
   alternates: {
