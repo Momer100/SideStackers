@@ -63,6 +63,13 @@ export default function SideStackers() {
 
   const latestPosts = [
     {
+      title: "Beehiiv Newsletter (2026): Start, Grow & Monetize as a Freelancer",
+      excerpt: "Start a Beehiiv newsletter in under an hour. A freelancer-friendly setup guide, growth plan, and realistic monetization paths.",
+      category: "Finance",
+      readTime: "12 min read",
+      href: "/blog/beehiiv-newsletter"
+    },
+    {
       title: "Beehiiv vs Substack (2026): Best for Freelancers?",
       excerpt: "Compare Beehiiv vs Substack for freelancers: pricing, growth tools, monetization, and the best pick for writers, devs, and consultants.",
       category: "Finance",
@@ -83,13 +90,6 @@ export default function SideStackers() {
       readTime: "14 min read",
       href: "/blog/upwork-fiverr-freelancer-comparison"
     },
-    {
-      title: "Freelance Rate Calculator: What Should You REALLY Charge Clients?",
-      excerpt: "Stop underpricing yourself. Use our free freelance rate calculator to determine what you should charge based on your income goals, expenses, and time. Includes real examples and pricing psychology.",
-      category: "Finance",
-      readTime: "12 min read",
-      href: "/blog/freelance-rate-calculator-post"
-    }
   ];
 
   const steps = [

@@ -106,6 +106,13 @@ export default function BlogPage() {
                     </Link>
                   </div>
                 )}
+                {post.slug === "beehiiv-newsletter" && (
+                  <div className="text-sm mb-3">
+                    <Link href="/blog/beehiiv-vs-substack" className="text-blue-600 hover:underline">
+                      Related: Beehiiv vs Substack →
+                    </Link>
+                  </div>
+                )}
                 <Link href={`/blog/${post.slug}`}>
                   <Button variant="outline" size="sm" className="w-full">
                     Read Post
