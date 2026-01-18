@@ -156,18 +156,13 @@ export default function FreelanceRateCalculator() {
 
   const softwareSchema = {
     '@context': 'https://schema.org',
-    '@type': 'SoftwareApplication',
+    '@type': 'WebApplication',
     name: 'Freelance Rate Calculator',
     description: toolDescription,
     url: toolUrl,
     applicationCategory: 'FinanceApplication',
     operatingSystem: 'Web',
     isAccessibleForFree: true,
-    offers: {
-      '@type': 'Offer',
-      price: 0,
-      priceCurrency: 'USD',
-    },
     publisher: {
       '@type': 'Organization',
       name: 'SideStackers',
