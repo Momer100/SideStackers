@@ -2,8 +2,9 @@ import type { Metadata } from 'next';
 import { Card } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
-import { Calendar, Clock, ArrowLeft, Share2, Heart, ExternalLink, Users, Zap, DollarSign } from 'lucide-react';
+import { ExternalLink, Users, Heart, DollarSign } from 'lucide-react';
 import Link from 'next/link';
+import { PostShell } from '@/components/blog/post-shell';
 
 const AFFILIATE_LINK = 'https://www.beehiiv.com?via=M-Omer';
 const ogImage = `https://www.sidestackers.com/blog/beehiiv-vs-substack/opengraph-image`;
@@ -89,66 +90,20 @@ export default function BeehiivVsSubstackPost() {
   };
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-slate-50 to-slate-100">
+    <>
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(blogSchema) }}
       />
-      {/* Header */}
-      <header className="border-b bg-white/80 backdrop-blur-sm sticky top-0 z-50">
-        <div className="container mx-auto px-4 py-4">
-          <div className="flex items-center justify-between">
-            <div className="flex items-center space-x-4">
-              <Link href="/blog">
-                <Button variant="ghost" size="sm" className="text-gray-600">
-                  <ArrowLeft className="w-4 h-4 mr-2" />
-                  Back to Blog
-                </Button>
-              </Link>
-              <div className="flex items-center space-x-2">
-                <div className="w-6 h-6 bg-gradient-to-r from-emerald-500 to-teal-600 rounded-lg flex items-center justify-center">
-                  <Zap className="w-4 h-4 text-white" />
-                </div>
-                <span className="font-bold text-gray-900">SideStackers</span>
-              </div>
-            </div>
-            <div className="flex items-center space-x-2">
-              <Button variant="ghost" size="sm">
-                <Share2 className="w-4 h-4" />
-              </Button>
-              <Button variant="ghost" size="sm">
-                <Heart className="w-4 h-4" />
-              </Button>
-            </div>
-          </div>
-        </div>
-      </header>
-
-      {/* Article Content */}
-      <article className="container mx-auto px-4 py-8 max-w-4xl">
-        {/* Article Header */}
-        <div className="text-center mb-8">
-          <div className="flex items-center justify-center space-x-3 mb-4">
-            <Badge variant="outline" className="text-emerald-700 border-emerald-300">
-              {post.category}
-            </Badge>
-            <div className="flex items-center text-sm text-gray-500">
-              <Calendar className="w-4 h-4 mr-1" />
-              Last updated: Jan 2026
-            </div>
-            <div className="flex items-center text-sm text-gray-500">
-              <Clock className="w-4 h-4 mr-1" />
-              {post.readTime}
-            </div>
-          </div>
-          <h1 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6 leading-tight">
-            Beehiiv vs Substack (2026): Which Newsletter Platform Is Better for Freelancers?
-          </h1>
-          <p className="text-xl text-gray-600 max-w-3xl mx-auto mb-6">
-            If you’re searching beehiiv vs substack, you’re choosing between a writer-first subscription platform and a growth-focused newsletter tool.
-            Here’s the clear freelancer comparison.
-          </p>
-          <div className="flex flex-wrap items-center justify-center gap-3">
+      <PostShell
+        title={post.title}
+        description={post.description}
+        category={post.category}
+        readTime={post.readTime}
+        updatedAt={post.updatedAt}
+      >
+        <article className="space-y-8">
+          <div className="flex flex-wrap items-center gap-3">
             <Badge variant="secondary" className="bg-emerald-100 text-emerald-800">
               Growth vs Subscriptions
             </Badge>
@@ -159,7 +114,6 @@ export default function BeehiivVsSubstackPost() {
               Updated 2026
             </Badge>
           </div>
-        </div>
 
         {/* Featured Image */}
         <div className="mb-8">
@@ -514,7 +468,8 @@ export default function BeehiivVsSubstackPost() {
             </Button>
           </a>
         </div>
-      </article>
-    </div>
+        </article>
+      </PostShell>
+    </>
   );
 }

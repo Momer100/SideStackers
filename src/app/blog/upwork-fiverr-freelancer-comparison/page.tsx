@@ -2,8 +2,9 @@ import type { Metadata } from 'next';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
-import { Clock, User, ArrowLeft, Share2, Heart, MessageCircle, TrendingUp, DollarSign, Target, Zap, Shield, Star, CheckCircle, ExternalLink, BarChart3, Users, Award } from 'lucide-react';
+import { Share2, Heart, MessageCircle, TrendingUp, DollarSign, Target, Zap, Shield, Star, CheckCircle, ExternalLink, BarChart3, Users, Award } from 'lucide-react';
 import Link from 'next/link';
+import { PostShell } from '@/components/blog/post-shell';
 
 const ogImage = `https://www.sidestackers.com/blog/upwork-fiverr-freelancer-comparison/opengraph-image`;
 
@@ -161,70 +162,30 @@ export default function PlatformComparisonPost() {
   };
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-slate-50 to-slate-100">
+    <>
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(blogSchema) }}
       />
-      {/* Header */}
-      <header className="border-b bg-white/80 backdrop-blur-sm sticky top-0 z-50">
-        <div className="container mx-auto px-4 py-4">
-          <div className="flex items-center justify-between">
-            <div className="flex items-center space-x-4">
-              <Link href="/blog">
-                <Button variant="ghost" size="sm" className="text-gray-600">
-                  <ArrowLeft className="w-4 h-4 mr-2" />
-                  Back to Blog
-                </Button>
-              </Link>
-              <div className="flex items-center space-x-2">
-                <div className="w-6 h-6 bg-gradient-to-r from-blue-500 to-indigo-600 rounded-lg flex items-center justify-center">
-                  <BarChart3 className="w-4 h-4 text-white" />
-                </div>
-                <span className="font-bold text-gray-900">SideStackers</span>
-              </div>
-            </div>
-            <div className="flex items-center space-x-2">
-              <Button variant="ghost" size="sm">
-                <Share2 className="w-4 h-4" />
-              </Button>
-              <Button variant="ghost" size="sm">
-                <Heart className="w-4 h-4" />
-              </Button>
-            </div>
-          </div>
-        </div>
-      </header>
-
-      {/* Article Content */}
-      <article className="container mx-auto px-4 py-8 max-w-4xl">
-        {/* Article Header */}
-        <div className="text-center mb-8">
-          <div className="flex items-center justify-center space-x-3 mb-4">
-            <Badge variant="outline" className="text-blue-700 border-blue-300">
-              {post.category}
+      <PostShell
+        title={post.title}
+        description={post.description}
+        category={post.category}
+        readTime={post.readTime}
+        updatedAt={post.updatedAt}
+      >
+        <article className="space-y-8">
+          <div className="flex flex-wrap items-center gap-3">
+            <Badge variant="secondary" className="bg-blue-100 text-blue-800">
+              Platform fees
             </Badge>
-            <div className="flex items-center text-sm text-gray-500">
-              <Clock className="w-4 h-4 mr-1" />
-              {post.readTime}
-            </div>
+            <Badge variant="secondary" className="bg-emerald-100 text-emerald-800">
+              Earning potential
+            </Badge>
+            <Badge variant="secondary" className="bg-orange-100 text-orange-800">
+              Best platform fit
+            </Badge>
           </div>
-          <h1 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6 leading-tight">
-            {post.title}
-          </h1>
-          <p className="text-xl text-gray-600 max-w-3xl mx-auto mb-6">
-            Compare Upwork, Fiverr, and Freelancer for freelancers: platform fees, payment speed, pros & cons, real earning potential. Read before you choose where to work.
-          </p>
-          <div className="flex items-center justify-center space-x-3">
-            <div className="w-12 h-12 bg-gray-300 rounded-full flex items-center justify-center">
-              <User className="w-6 h-6 text-gray-600" />
-            </div>
-            <div className="text-left">
-              <p className="font-semibold text-gray-900">{post.author}</p>
-              <p className="text-sm text-gray-600">Freelance Platform Expert</p>
-            </div>
-          </div>
-        </div>
 
         {/* Featured Image */}
         <div className="mb-8">
@@ -753,7 +714,7 @@ export default function PlatformComparisonPost() {
       </article>
 
       {/* Related Posts */}
-      <section className="container mx-auto px-4 py-8 max-w-4xl">
+      <section className="space-y-6">
         <h3 className="text-2xl font-bold text-gray-900 mb-6">Related Posts</h3>
         <div className="grid md:grid-cols-2 gap-6">
           <Card className="hover:shadow-lg transition-shadow duration-300">
@@ -794,6 +755,7 @@ export default function PlatformComparisonPost() {
           </Card>
         </div>
       </section>
-    </div>
+      </PostShell>
+    </>
   );
 }
