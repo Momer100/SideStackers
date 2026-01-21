@@ -122,26 +122,29 @@ export default function SideStackers() {
 
   const steps = [
     {
-      number: "1",
-      title: "Calculate Your Rate",
-      description: "Use our free calculator to discover what you should charge (most freelancers underprice by 40-60%)"
+      number: "01",
+      title: "Set your rate floor",
+      description: "Pin down a sustainable hourly rate with expenses, taxes, and billable hours baked in.",
+      detail: "5 min setup"
     },
     {
-      number: "2",
-      title: "Find the Right Platform",
-      description: "Compare Upwork, Fiverr, Toptal, and 15+ platforms to find where YOU should work"
+      number: "02",
+      title: "Track every stream",
+      description: "See monthly and annual totals across clients, products, and side projects.",
+      detail: "Live totals"
     },
     {
-      number: "3",
-      title: "Start Earning",
-      description: "Follow our guides to land your first client within 2 weeks and build multiple income streams"
+      number: "03",
+      title: "Choose the best platform",
+      description: "Compare fees, payouts, and best-fit recommendations before you apply.",
+      detail: "2 min scan"
     }
   ];
 
   const stats = [
-    { number: "2", label: "Free Tools" },
-    { number: "4", label: "Guides" },
-    { number: "$0", label: "Cost to Start" }
+    { number: "2", label: "Free calculators", detail: "Rate + income tracking" },
+    { number: "4", label: "Deep guides", detail: "Platforms, pricing, growth" },
+    { number: "$0", label: "Cost to start", detail: "No paywalls, no upsells" }
   ];
   const currentYear = new Date().getFullYear();
 
@@ -391,25 +394,84 @@ export default function SideStackers() {
         </section>
 
         {/* HOW IT WORKS SECTION */}
-        <section className="px-4 pb-16">
-          <div className="container mx-auto max-w-4xl">
-            <div className="text-center mb-12">
-              <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
-                How SideStackers Helps You Build Income
-              </h2>
+        <section className="px-4 pb-20">
+          <div className="container mx-auto max-w-6xl">
+            <div className="flex flex-col gap-4 lg:flex-row lg:items-end lg:justify-between">
+              <div>
+                <div className="inline-flex items-center gap-2 rounded-full border border-emerald-200/70 bg-white/80 px-4 py-1 text-xs font-semibold uppercase tracking-[0.2em] text-emerald-700 shadow-sm">
+                  The System
+                </div>
+                <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mt-4">
+                  Your income stack in three moves
+                </h2>
+              </div>
+              <p className="text-lg text-gray-600 max-w-xl">
+                Price confidently, track what you earn, then choose platforms that actually fit your goals.
+              </p>
             </div>
 
-            <div className="grid md:grid-cols-3 gap-8">
-              {steps.map((step, index) => (
-                <div key={index} className="text-center bg-white/80 border border-slate-200/70 rounded-2xl p-6 shadow-sm">
-                  <div className="w-16 h-16 bg-gradient-to-r from-emerald-500 to-teal-500 rounded-full flex items-center justify-center text-white font-bold text-xl mx-auto mb-4 shadow-md">
-                    {step.number}
+            <div className="relative mt-12">
+              <div className="pointer-events-none absolute left-10 right-10 top-10 hidden h-px bg-gradient-to-r from-transparent via-emerald-200/70 to-transparent md:block" />
+              <div className="grid gap-6 md:grid-cols-3">
+                {steps.map((step) => (
+                  <div
+                    key={step.number}
+                    className="relative rounded-2xl border border-slate-200/70 bg-white/85 p-6 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-xl"
+                  >
+                    <div className="flex items-center justify-between text-xs uppercase tracking-[0.2em] text-slate-500">
+                      <span className="font-semibold text-emerald-600">Step {step.number}</span>
+                      <span>{step.detail}</span>
+                    </div>
+                    <div className="mt-6 flex items-center gap-4">
+                      <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-gradient-to-br from-emerald-500 to-teal-500 text-lg font-semibold text-white shadow-md">
+                        {step.number}
+                      </div>
+                      <div>
+                        <h3 className="text-lg font-semibold text-gray-900">{step.title}</h3>
+                        <p className="text-sm text-slate-600 mt-2">{step.description}</p>
+                      </div>
+                    </div>
                   </div>
-                  <h3 className="text-xl font-bold text-gray-900 mb-3">
-                    {step.title}
-                  </h3>
-                  <p className="text-gray-600">
-                    {step.description}
+                ))}
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* SOCIAL PROOF SECTION */}
+        <section className="px-4 pb-20 bg-slate-50">
+          <div className="container mx-auto max-w-6xl">
+            <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_320px] items-end">
+              <div>
+                <div className="inline-flex items-center gap-2 rounded-full border border-emerald-200/70 bg-white/80 px-4 py-1 text-xs font-semibold uppercase tracking-[0.2em] text-emerald-700 shadow-sm">
+                  Built for real freelancers
+                </div>
+                <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mt-4">
+                  Simple, focused, and honest
+                </h2>
+                <p className="text-lg text-gray-600 max-w-2xl mt-3">
+                  No fake earnings. No upsells. Just practical tools and guides you can apply this week.
+                </p>
+              </div>
+              <div className="rounded-2xl border border-slate-200/70 bg-white/90 p-6 shadow-sm">
+                <p className="text-xs font-semibold uppercase tracking-[0.2em] text-slate-500">Promise</p>
+                <p className="mt-3 text-sm text-slate-600">
+                  We focus on pricing clarity, platform fit, and repeatable income habits.
+                </p>
+              </div>
+            </div>
+
+            <div className="mt-10 grid gap-6 md:grid-cols-3">
+              {stats.map((stat) => (
+                <div key={stat.label} className="rounded-2xl border border-slate-200/70 bg-white/90 p-6 text-left shadow-sm">
+                  <div className="text-4xl font-bold text-emerald-600">
+                    {stat.number}
+                  </div>
+                  <div className="mt-2 text-sm font-semibold uppercase tracking-[0.15em] text-slate-600">
+                    {stat.label}
+                  </div>
+                  <p className="mt-3 text-sm text-slate-500">
+                    {stat.detail}
                   </p>
                 </div>
               ))}
@@ -417,81 +479,71 @@ export default function SideStackers() {
           </div>
         </section>
 
-        {/* SOCIAL PROOF SECTION */}
-        <section className="px-4 pb-16 bg-gray-50">
-          <div className="container mx-auto max-w-4xl">
-            <div className="text-center mb-10">
-              <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-3">
-                Join freelancers building income streams
-              </h2>
-              <p className="text-lg text-gray-600">
-                Free tools, practical guides, and zero fluff. Built for real freelancers.
-              </p>
-            </div>
-
-            <div className="grid md:grid-cols-3 gap-6 text-center">
-              {stats.map((stat, index) => (
-                <div key={index} className="p-6 rounded-2xl bg-white/80 border border-slate-200/70 shadow-sm">
-                  <div className="text-4xl font-bold text-emerald-600 mb-2">
-                    {stat.number}
-                  </div>
-                  <div className="text-gray-600">
-                    {stat.label}
-                  </div>
-                </div>
-              ))}
-            </div>
-          </div>
-        </section>
-
         {/* EMAIL SIGNUP CTA */}
-        <section className="px-4 pb-16">
-          <div className="container mx-auto max-w-2xl">
-            <div className="relative overflow-hidden bg-gradient-to-r from-emerald-600 via-teal-500 to-sky-500 rounded-2xl p-8 text-center text-white shadow-xl shadow-emerald-500/20">
+        <section className="px-4 pb-20">
+          <div className="container mx-auto max-w-5xl">
+            <div className="relative overflow-hidden bg-gradient-to-r from-emerald-600 via-teal-500 to-sky-500 rounded-3xl p-8 text-white shadow-xl shadow-emerald-500/20">
               <div className="pointer-events-none absolute -top-16 right-0 h-40 w-40 rounded-full bg-white/20 blur-2xl" />
               <div className="pointer-events-none absolute -bottom-16 left-0 h-44 w-44 rounded-full bg-white/20 blur-2xl" />
-              <h2 className="text-3xl font-bold mb-4">
-                Get Weekly Income-Building Tips (No Fluff)
-              </h2>
-              <p className="text-emerald-100 mb-6 text-lg">
-                Join freelancers getting strategies to earn $500-$5K/month
-              </p>
+              <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] lg:items-center">
+                <div className="text-center lg:text-left">
+                  <div className="inline-flex items-center gap-2 rounded-full border border-white/30 bg-white/15 px-4 py-1 text-xs font-semibold uppercase tracking-[0.2em]">
+                    Newsletter
+                  </div>
+                  <h2 className="text-3xl md:text-4xl font-bold mt-4">
+                    Get weekly income-building tips
+                  </h2>
+                  <p className="text-emerald-100 mt-4 text-lg">
+                    Join freelancers getting strategies to earn $500-$5K/month without the fluff.
+                  </p>
+                  <div className="mt-6 flex flex-wrap justify-center gap-3 text-sm text-emerald-50 lg:justify-start">
+                    <span className="inline-flex items-center gap-2 rounded-full bg-white/15 px-3 py-1">
+                      <Check className="h-4 w-4" />
+                      Weekly insights
+                    </span>
+                    <span className="inline-flex items-center gap-2 rounded-full bg-white/15 px-3 py-1">
+                      <Check className="h-4 w-4" />
+                      Free tools
+                    </span>
+                    <span className="inline-flex items-center gap-2 rounded-full bg-white/15 px-3 py-1">
+                      <Check className="h-4 w-4" />
+                      Unsubscribe anytime
+                    </span>
+                  </div>
+                </div>
 
-              <div className="flex justify-center">
-                <div className="w-full max-w-[560px] rounded-xl bg-white/10 border border-white/20 p-3 backdrop-blur-sm">
-                  <Script
-                    async
-                    src="https://subscribe-forms.beehiiv.com/embed.js"
-                    strategy="afterInteractive"
-                  />
-                  <iframe
-                    title="SideStackers newsletter signup"
-                    src="https://subscribe-forms.beehiiv.com/397a8dd5-8bcf-4a1b-aa9f-d6fb81340e93"
-                    className="beehiiv-embed w-full"
-                    data-test-id="beehiiv-embed"
-                    frameBorder="0"
-                    scrolling="no"
-                    loading="lazy"
-                    style={{
-                      height: '291px',
-                      margin: 0,
-                      borderRadius: 0,
-                      backgroundColor: 'transparent',
-                      boxShadow: '0 0 #0000',
-                      maxWidth: '100%',
-                    }}
-                  />
-                  <Script
-                    async
-                    src="https://subscribe-forms.beehiiv.com/attribution.js"
-                    strategy="afterInteractive"
-                  />
+                <div className="flex justify-center lg:justify-end">
+                  <div className="w-full max-w-[560px] rounded-2xl bg-white/10 border border-white/20 p-3 backdrop-blur-sm">
+                    <Script
+                      async
+                      src="https://subscribe-forms.beehiiv.com/embed.js"
+                      strategy="afterInteractive"
+                    />
+                    <iframe
+                      title="SideStackers newsletter signup"
+                      src="https://subscribe-forms.beehiiv.com/397a8dd5-8bcf-4a1b-aa9f-d6fb81340e93"
+                      className="beehiiv-embed w-full"
+                      data-test-id="beehiiv-embed"
+                      frameBorder="0"
+                      scrolling="no"
+                      loading="lazy"
+                      style={{
+                        height: '291px',
+                        margin: 0,
+                        borderRadius: 0,
+                        backgroundColor: 'transparent',
+                        boxShadow: '0 0 #0000',
+                        maxWidth: '100%',
+                      }}
+                    />
+                    <Script
+                      async
+                      src="https://subscribe-forms.beehiiv.com/attribution.js"
+                      strategy="afterInteractive"
+                    />
+                  </div>
                 </div>
               </div>
-              
-              <p className="text-emerald-100 text-sm mt-4">
-                ✓ No spam. Unsubscribe anytime. We respect your privacy.
-              </p>
             </div>
           </div>
         </section>
