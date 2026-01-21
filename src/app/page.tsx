@@ -394,7 +394,7 @@ export default function SideStackers() {
         </section>
 
         {/* HOW IT WORKS SECTION */}
-        <section className="px-4 pb-20">
+        <section id="newsletter" className="px-4 pb-20">
           <div className="container mx-auto max-w-6xl">
             <div className="flex flex-col gap-4 lg:flex-row lg:items-end lg:justify-between">
               <div>
