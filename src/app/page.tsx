@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import Script from 'next/script';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
-import { ArrowRight, TrendingUp, DollarSign, Users, Check, Calculator, BarChart3, Briefcase } from 'lucide-react';
+import { TrendingUp, Check, Calculator, Briefcase } from 'lucide-react';
 import Link from 'next/link';
 
 const ogImage = 'https://www.sidestackers.com/opengraph-image';
@@ -40,23 +40,51 @@ export default function SideStackers() {
   const tools = [
     {
       title: "Freelance Rate Calculator",
-      description: "Discover what you should REALLY charge clients based on your goals, expenses, and time",
+      description: "Set a sustainable rate using your income goal, expenses, taxes, and billable hours.",
       href: "/freelance-rate-calculator",
-      cta: "Calculate My Rate →",
+      cta: "Calculate my rate",
+      badge: "Flagship tool",
+      meta: "Free calculator",
+      size: "large",
+      accent: "from-emerald-50 via-white to-teal-50",
+      iconBg: "bg-emerald-100 text-emerald-600",
+      bullets: [
+        "Rate floor in minutes",
+        "Taxes + expenses included",
+        "Billable-hours reality check"
+      ],
       icon: <Calculator className="w-5 h-5" />
     },
     {
       title: "Income Tracker",
-      description: "Track multiple income streams in one place (free spreadsheet template)",
+      description: "Keep every income stream in one view with monthly + annual rollups.",
       href: "/income-tracker-calculator",
-      cta: "Track My Income →",
+      cta: "Track my income",
+      badge: "Template",
+      meta: "Spreadsheet-ready",
+      size: "small",
+      accent: "from-sky-50 via-white to-blue-50",
+      iconBg: "bg-sky-100 text-sky-600",
+      bullets: [
+        "Multi-stream totals",
+        "Clear monthly trends"
+      ],
       icon: <TrendingUp className="w-5 h-5" />
     },
     {
       title: "Platform Comparison",
-      description: "Find the best freelance platforms for your skills (Upwork, Fiverr, Toptal compared)",
+      description: "Find the best platform for your skill, pricing style, and payout speed.",
       href: "/blog/upwork-fiverr-freelancer-comparison",
-      cta: "Compare Platforms →",
+      cta: "Compare platforms",
+      badge: "Decision guide",
+      meta: "Fast comparison",
+      size: "small",
+      accent: "from-amber-50 via-white to-orange-50",
+      iconBg: "bg-amber-100 text-amber-700",
+      bullets: [
+        "Fee clarity",
+        "Best-fit recommendations"
+      ],
       icon: <Briefcase className="w-5 h-5" />
     }
   ];
@@ -212,40 +240,81 @@ export default function SideStackers() {
         </section>
 
         {/* FEATURED TOOLS SECTION */}
-        <section className="px-4 pb-16">
-          <div className="container mx-auto max-w-6xl">
-            <div className="text-center mb-12">
-              <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
-                Free Tools to Start Earning
-              </h2>
-              <p className="text-xl text-gray-600 max-w-2xl mx-auto">
-                Calculate what you should charge, track income, and find the best platforms
-              </p>
+        <section className="relative px-4 pb-20">
+          <div className="pointer-events-none absolute -top-16 right-12 h-56 w-56 rounded-full bg-emerald-200/30 blur-3xl" />
+          <div className="pointer-events-none absolute -bottom-20 left-8 h-64 w-64 rounded-full bg-sky-200/30 blur-3xl" />
+          <div className="container mx-auto max-w-6xl relative z-10">
+            <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_280px] items-end">
+              <div className="space-y-4">
+                <div className="inline-flex items-center gap-2 rounded-full border border-emerald-200/70 bg-white/80 px-4 py-1 text-xs font-semibold uppercase tracking-[0.2em] text-emerald-700 shadow-sm">
+                  Tool Stack
+                </div>
+                <h2 className="text-3xl md:text-4xl font-bold text-gray-900">
+                  The freelancer money stack
+                </h2>
+                <p className="text-lg text-gray-600 max-w-2xl">
+                  Use three focused tools to price, track, and choose the right platforms without the overwhelm.
+                </p>
+              </div>
+              <div className="rounded-2xl border border-slate-200/70 bg-white/80 p-5 shadow-sm">
+                <p className="text-xs font-semibold uppercase tracking-[0.2em] text-slate-500">Zero fluff</p>
+                <p className="mt-2 text-sm text-slate-600">
+                  Start with your rate, track your income, then pick the best platform.
+                </p>
+              </div>
             </div>
 
-            <div className="grid md:grid-cols-3 gap-6">
-              {tools.map((tool, index) => (
-                <Card key={index} className="group relative overflow-hidden border border-slate-200/70 bg-white/80 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-xl">
-                  <CardHeader>
-                    <div className="w-12 h-12 bg-emerald-100/80 rounded-xl flex items-center justify-center text-emerald-600 mb-4 shadow-sm">
-                      {tool.icon}
-                    </div>
-                    <CardTitle className="text-xl mb-2">
-                      {tool.title}
-                    </CardTitle>
-                    <CardDescription className="text-gray-600">
-                      {tool.description}
-                    </CardDescription>
-                  </CardHeader>
-                  <CardContent>
-                    <Link href={tool.href}>
-                      <Button variant="outline" className="w-full">
-                        {tool.cta}
-                      </Button>
-                    </Link>
-                  </CardContent>
-                </Card>
-              ))}
+            <div className="mt-10 grid gap-6 lg:grid-cols-6">
+              {tools.map((tool) => {
+                const isLarge = tool.size === "large";
+
+                return (
+                  <Card
+                    key={tool.title}
+                    className={`group relative overflow-hidden border border-slate-200/70 bg-gradient-to-br ${tool.accent} shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-xl motion-safe:animate-in motion-safe:fade-in motion-safe:slide-in-from-bottom-6 ${isLarge ? "lg:col-span-4 lg:row-span-2" : "lg:col-span-2"}`}
+                  >
+                    <div className="pointer-events-none absolute -top-24 right-6 h-40 w-40 rounded-full bg-white/40 blur-3xl" />
+                    <CardHeader className="relative space-y-4">
+                      <div className="flex items-center justify-between text-xs font-semibold uppercase tracking-[0.15em] text-slate-500">
+                        <span>{tool.badge}</span>
+                        <span className="text-emerald-700">{tool.meta}</span>
+                      </div>
+                      <div className="flex items-start gap-4">
+                        <div className={`flex h-12 w-12 items-center justify-center rounded-2xl shadow-sm ${tool.iconBg}`}>
+                          {tool.icon}
+                        </div>
+                        <div>
+                          <CardTitle className={`${isLarge ? "text-2xl md:text-3xl" : "text-xl"} mb-2`}>
+                            {tool.title}
+                          </CardTitle>
+                          <CardDescription className={`${isLarge ? "text-base" : "text-sm"} text-slate-600`}>
+                            {tool.description}
+                          </CardDescription>
+                        </div>
+                      </div>
+                    </CardHeader>
+                    <CardContent className="relative space-y-5">
+                      <ul className="space-y-2 text-sm text-slate-600">
+                        {tool.bullets.map((bullet) => (
+                          <li key={bullet} className="flex items-center gap-2">
+                            <Check className="h-4 w-4 text-emerald-600" />
+                            <span>{bullet}</span>
+                          </li>
+                        ))}
+                      </ul>
+                      <Link href={tool.href} className="block">
+                        <Button
+                          size={isLarge ? "lg" : "sm"}
+                          variant={isLarge ? "default" : "outline"}
+                          className={`w-full ${isLarge ? "bg-emerald-600 hover:bg-emerald-700" : "bg-white text-emerald-700 border-emerald-200 hover:border-emerald-300 hover:text-emerald-800"}`}
+                        >
+                          {tool.cta}
+                        </Button>
+                      </Link>
+                    </CardContent>
+                  </Card>
+                );
+              })}
             </div>
           </div>
         </section>
