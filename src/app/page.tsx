@@ -320,55 +320,72 @@ export default function SideStackers() {
         </section>
 
         {/* LATEST BLOG POSTS SECTION */}
-        <section className="px-4 pb-16 bg-white">
-          <div className="container mx-auto max-w-6xl">
-            <div className="text-center mb-12">
-              <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
-                Latest Guides & Strategies
-              </h2>
-              <p className="text-xl text-gray-600 max-w-2xl mx-auto">
-                Real strategies for building multiple income streams (no fluff, no false income claims)
-              </p>
-            </div>
-
-            <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-              {latestPosts.map((post, index) => (
-                <Card key={index} className="group relative overflow-hidden border border-slate-200/70 bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-xl">
-                  <CardHeader>
-                    <div className="flex items-center justify-between mb-2">
-                      <span className="bg-blue-100 text-blue-800 text-xs font-medium px-2.5 py-0.5 rounded">
-                        {post.category}
-                      </span>
-                      <span className="text-sm text-gray-500">
-                        {post.readTime}
-                      </span>
-                    </div>
-                    <CardTitle className="text-lg leading-tight mb-2">
-                      <Link href={post.href} className="hover:text-emerald-600">
-                        {post.title}
-                      </Link>
-                    </CardTitle>
-                  </CardHeader>
-                  <CardContent>
-                    <p className="text-gray-600 mb-4 text-sm leading-relaxed">
-                      {post.excerpt}
-                    </p>
-                    <Link href={post.href}>
-                      <Button variant="outline" size="sm" className="w-full">
-                        Read Guide →
-                      </Button>
-                    </Link>
-                  </CardContent>
-                </Card>
-              ))}
-            </div>
-
-            <div className="text-center mt-8">
-              <Link href="/blog">
-                <Button variant="ghost" className="text-emerald-600 hover:text-emerald-700">
-                  View All Guides →
+        <section className="relative px-4 pb-20 bg-white">
+          <div className="pointer-events-none absolute -top-24 left-12 h-60 w-60 rounded-full bg-emerald-200/30 blur-3xl" />
+          <div className="pointer-events-none absolute -bottom-16 right-10 h-64 w-64 rounded-full bg-sky-200/30 blur-3xl" />
+          <div className="container mx-auto max-w-6xl relative z-10">
+            <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
+              <div>
+                <div className="inline-flex items-center gap-2 rounded-full border border-emerald-200/70 bg-white/80 px-4 py-1 text-xs font-semibold uppercase tracking-[0.2em] text-emerald-700 shadow-sm">
+                  Latest Guides
+                </div>
+                <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mt-4">
+                  Practical strategies, no fluff
+                </h2>
+                <p className="text-lg text-gray-600 max-w-2xl mt-3">
+                  Editorial-style walkthroughs for pricing, platforms, and growth tactics you can apply today.
+                </p>
+              </div>
+              <Link href="/blog" className="self-start lg:self-auto">
+                <Button variant="outline" className="border-emerald-200 text-emerald-700 hover:border-emerald-300">
+                  Browse all guides
                 </Button>
               </Link>
+            </div>
+
+            <div className="mt-10 grid gap-6 lg:grid-cols-3 auto-rows-fr">
+              {latestPosts.map((post, index) => {
+                const isFeatured = index === 0;
+
+                return (
+                  <Card
+                    key={post.title}
+                    className={`group relative overflow-hidden border border-slate-200/70 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-xl ${
+                      isFeatured
+                        ? "lg:col-span-2 lg:row-span-2 bg-gradient-to-br from-white via-emerald-50/40 to-sky-50/50"
+                        : "bg-white/90"
+                    }`}
+                  >
+                    <div className="pointer-events-none absolute -top-16 right-6 h-32 w-32 rounded-full bg-white/60 blur-3xl" />
+                    <CardHeader className="space-y-4">
+                      <div className="flex items-center justify-between text-xs uppercase tracking-[0.2em] text-slate-500">
+                        <span className="rounded-full border border-slate-200/80 bg-white/80 px-3 py-1 font-semibold">
+                          {isFeatured ? "Featured" : "Guide"}
+                        </span>
+                        <span className="text-slate-500">{post.readTime}</span>
+                      </div>
+                      <CardTitle className={`${isFeatured ? "text-2xl md:text-3xl" : "text-xl"} leading-tight`}>
+                        <Link href={post.href} className="transition-colors hover:text-emerald-600">
+                          {post.title}
+                        </Link>
+                      </CardTitle>
+                    </CardHeader>
+                    <CardContent className="flex h-full flex-col justify-between gap-6">
+                      <p className={`${isFeatured ? "text-base" : "text-sm"} text-slate-600 leading-relaxed`}>
+                        {post.excerpt}
+                      </p>
+                      <div className="flex flex-wrap items-center justify-between gap-3">
+                        <span className="inline-flex items-center rounded-full bg-emerald-100/80 px-3 py-1 text-xs font-semibold text-emerald-700">
+                          {post.category}
+                        </span>
+                        <Link href={post.href} className="text-sm font-semibold text-emerald-700 hover:text-emerald-800">
+                          Read guide →
+                        </Link>
+                      </div>
+                    </CardContent>
+                  </Card>
+                );
+              })}
             </div>
           </div>
         </section>
