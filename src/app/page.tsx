@@ -549,39 +549,58 @@ export default function SideStackers() {
         </section>
 
         {/* FOOTER */}
-        <footer className="bg-gray-900 text-white py-12 px-4">
+        <footer className="relative bg-slate-950 text-white py-14 px-4">
+          <div className="pointer-events-none absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-emerald-500/40 to-transparent" />
           <div className="container mx-auto max-w-6xl">
-            <div className="grid md:grid-cols-3 gap-8 mb-8">
+            <div className="grid gap-10 lg:grid-cols-[1.2fr_1fr_1fr_1fr]">
+              <div className="space-y-4">
+                <Link href="/" className="flex items-center gap-2 text-xl font-semibold">
+                  <span className="inline-flex h-9 w-9 items-center justify-center rounded-xl bg-emerald-500/20">
+                    <img src="/sidestackers.png" alt="SideStackers" className="h-6 w-6" />
+                  </span>
+                  SideStackers
+                </Link>
+                <p className="text-sm text-slate-300 max-w-xs">
+                  Free tools and honest guides to help freelancers build multiple income streams.
+                </p>
+                <div className="flex flex-wrap gap-2 text-xs text-emerald-200">
+                  <span className="rounded-full border border-emerald-500/30 bg-emerald-500/10 px-3 py-1">No fluff</span>
+                  <span className="rounded-full border border-emerald-500/30 bg-emerald-500/10 px-3 py-1">Free tools</span>
+                  <span className="rounded-full border border-emerald-500/30 bg-emerald-500/10 px-3 py-1">Weekly guides</span>
+                </div>
+              </div>
+
               <div>
-                <h4 className="text-lg font-bold mb-4">Free Tools</h4>
-                <ul className="space-y-2">
-                  <li><Link href="/freelance-rate-calculator" className="text-gray-300 hover:text-white">Freelance Rate Calculator</Link></li>
-                  <li><Link href="/income-tracker-calculator" className="text-gray-300 hover:text-white">Income Tracker Template</Link></li>
-                  <li><Link href="/blog/upwork-fiverr-freelancer-comparison" className="text-gray-300 hover:text-white">Platform Comparison</Link></li>
+                <h4 className="text-sm font-semibold uppercase tracking-[0.2em] text-slate-400 mb-4">Tools</h4>
+                <ul className="space-y-2 text-sm text-slate-300">
+                  <li><Link href="/freelance-rate-calculator" className="hover:text-white">Freelance Rate Calculator</Link></li>
+                  <li><Link href="/income-tracker-calculator" className="hover:text-white">Income Tracker Template</Link></li>
+                  <li><Link href="/tools" className="hover:text-white">All Tools</Link></li>
                 </ul>
               </div>
-              
+
               <div>
-                <h4 className="text-lg font-bold mb-4">Popular Guides</h4>
-                <ul className="space-y-2">
-                  <li><Link href="/blog/best-freelance-writing-platforms" className="text-gray-300 hover:text-white">Best Freelance Platforms</Link></li>
-                  <li><Link href="/blog/upwork-fiverr-freelancer-comparison" className="text-gray-300 hover:text-white">How to Find Freelance Work</Link></li>
-                  <li><Link href="/freelance-rate-calculator" className="text-gray-300 hover:text-white">Freelance Pricing Guide</Link></li>
+                <h4 className="text-sm font-semibold uppercase tracking-[0.2em] text-slate-400 mb-4">Guides</h4>
+                <ul className="space-y-2 text-sm text-slate-300">
+                  <li><Link href="/blog/beehiiv-newsletter" className="hover:text-white">Beehiiv Newsletter Guide</Link></li>
+                  <li><Link href="/blog/best-freelance-writing-platforms" className="hover:text-white">Best Freelance Platforms</Link></li>
+                  <li><Link href="/blog/upwork-fiverr-freelancer-comparison" className="hover:text-white">Platform Comparison</Link></li>
                 </ul>
               </div>
-              
+
               <div>
-                <h4 className="text-lg font-bold mb-4">About</h4>
-                <ul className="space-y-2">
-                  <li><Link href="/blog" className="text-gray-300 hover:text-white">About SideStackers</Link></li>
-                  <li><Link href="/privacy-policy" className="text-gray-300 hover:text-white">Privacy Policy</Link></li>
-                  <li><Link href="/terms-of-service" className="text-gray-300 hover:text-white">Terms of Service</Link></li>
+                <h4 className="text-sm font-semibold uppercase tracking-[0.2em] text-slate-400 mb-4">Company</h4>
+                <ul className="space-y-2 text-sm text-slate-300">
+                  <li><Link href="/blog" className="hover:text-white">About SideStackers</Link></li>
+                  <li><Link href="/privacy-policy" className="hover:text-white">Privacy Policy</Link></li>
+                  <li><Link href="/terms-of-service" className="hover:text-white">Terms of Service</Link></li>
                 </ul>
               </div>
             </div>
-            
-            <div className="border-t border-gray-800 pt-8 text-center text-gray-400">
+
+            <div className="mt-12 flex flex-col items-center justify-between gap-4 border-t border-slate-800/80 pt-6 text-xs text-slate-500 md:flex-row">
               <p>© {currentYear} SideStackers. All rights reserved.</p>
+              <p>Built for freelancers who value clarity over hype.</p>
             </div>
           </div>
         </footer>
