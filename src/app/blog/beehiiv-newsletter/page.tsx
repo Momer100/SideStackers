@@ -10,9 +10,9 @@ const AFFILIATE_LINK = 'https://www.beehiiv.com?via=M-Omer';
 const ogImage = 'https://www.sidestackers.com/blog/beehiiv-newsletter/opengraph-image';
 
 const post = {
-  title: 'Beehiiv Newsletter (2026): Start, Grow & Monetize as a Freelancer',
+  title: 'Beehiiv Newsletter (2026): Start, Grow & Monetize (Freelancers)',
   description:
-    'Start a Beehiiv newsletter in under an hour. A freelancer-friendly setup guide + growth plan, monetization options, and templates. Updated 2026.',
+    'How to start a Beehiiv newsletter in under an hour - setup, growth plan, monetization, and templates for freelancers. Updated 2026.',
   category: 'Finance',
   readTime: '12 min read',
   publishedAt: '2026-01-16',
@@ -28,6 +28,10 @@ const post = {
     'beehiiv setup guide',
   ],
 };
+
+const BEEHIIV_FORMS_URL = 'https://www.beehiiv.com/support/article/12977090590487-creating-and-embedding-beehiiv-subscribe-forms';
+const BEEHIIV_PRICING_URL = 'https://www.beehiiv.com/pricing';
+const BEEHIIV_PARTNERS_URL = 'https://www.beehiiv.com/partners';
 
 const toc = [
   { id: 'what-is-beehiiv', label: 'What is a Beehiiv newsletter?' },
@@ -189,6 +193,45 @@ export default function BeehiivNewsletterPost() {
             />
           </div>
 
+          <section className="space-y-4">
+            <h2 className="text-2xl md:text-3xl font-bold text-gray-900">
+              Beehiiv newsletter setup checklist (10 minutes)
+            </h2>
+            <div className="overflow-x-auto">
+              <table className="w-full border-collapse text-left">
+                <thead>
+                  <tr className="bg-slate-100">
+                    <th className="border border-slate-200 p-3 text-sm font-semibold text-slate-700">Step</th>
+                    <th className="border border-slate-200 p-3 text-sm font-semibold text-slate-700">What to do</th>
+                    <th className="border border-slate-200 p-3 text-sm font-semibold text-slate-700">Time</th>
+                  </tr>
+                </thead>
+                <tbody className="text-sm text-slate-600">
+                  <tr>
+                    <td className="border border-slate-200 p-3 font-semibold text-slate-700">1</td>
+                    <td className="border border-slate-200 p-3">Pick your niche + promise (one sentence)</td>
+                    <td className="border border-slate-200 p-3">2 min</td>
+                  </tr>
+                  <tr className="bg-white">
+                    <td className="border border-slate-200 p-3 font-semibold text-slate-700">2</td>
+                    <td className="border border-slate-200 p-3">Create publication + basic branding</td>
+                    <td className="border border-slate-200 p-3">3 min</td>
+                  </tr>
+                  <tr>
+                    <td className="border border-slate-200 p-3 font-semibold text-slate-700">3</td>
+                    <td className="border border-slate-200 p-3">Create an embedded subscribe form</td>
+                    <td className="border border-slate-200 p-3">3 min</td>
+                  </tr>
+                  <tr className="bg-white">
+                    <td className="border border-slate-200 p-3 font-semibold text-slate-700">4</td>
+                    <td className="border border-slate-200 p-3">Write a welcome email</td>
+                    <td className="border border-slate-200 p-3">2 min</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
           <section className="grid gap-6 lg:grid-cols-[minmax(0,1fr)_260px]">
             <div className="space-y-6">
               <p className="text-lg text-gray-700">
@@ -218,7 +261,11 @@ export default function BeehiivNewsletterPost() {
             <h2 className="text-3xl font-bold text-gray-900">What is a Beehiiv newsletter (and why freelancers should care)?</h2>
             <p className="text-gray-700">
               Beehiiv lets you publish emails and present them as web posts, which helps with SEO and sharing. It also offers subscribe forms you can
-              embed directly on your website so visitors can join without leaving your site.
+              embed directly on your website so visitors can join without leaving your site (see{' '}
+              <a href={BEEHIIV_FORMS_URL} rel="nofollow noopener noreferrer" target="_blank" className="text-emerald-700 hover:underline">
+                Beehiiv embed forms
+              </a>
+              ).
             </p>
             <ul className="list-disc list-inside text-gray-700 space-y-2">
               <li>One newsletter can repeatedly send people to your services, portfolio, tools, or resources.</li>
@@ -250,12 +297,23 @@ export default function BeehiivNewsletterPost() {
                 <li>Profile image or logo</li>
                 <li>Clean header</li>
               </ul>
+              <p className="text-sm text-gray-600">
+                Check plan details on the{' '}
+                <a href={BEEHIIV_PRICING_URL} rel="nofollow noopener noreferrer" target="_blank" className="text-emerald-700 hover:underline">
+                  Beehiiv pricing page
+                </a>
+                .
+              </p>
             </div>
 
             <div className="space-y-4">
               <h3 className="text-xl font-semibold text-gray-900">Step 3 — Set up a subscribe form (important)</h3>
               <p className="text-gray-700">
-                Beehiiv supports embedded subscribe forms so you can collect emails directly on your website. Do this immediately:
+                Beehiiv supports embedded subscribe forms so you can collect emails directly on your website (see{' '}
+                <a href={BEEHIIV_FORMS_URL} rel="nofollow noopener noreferrer" target="_blank" className="text-emerald-700 hover:underline">
+                  the official guide
+                </a>
+                ). Do this immediately:
               </p>
               <ul className="list-disc list-inside text-gray-700 space-y-2">
                 <li>Create one embedded form</li>
@@ -401,7 +459,11 @@ export default function BeehiivNewsletterPost() {
               <Card className="border-slate-200/70 bg-white/80 p-5">
                 <h3 className="font-semibold text-gray-900 mb-2">Monetization path 4: Sponsorships (later)</h3>
                 <p className="text-gray-700">
-                  Sponsorships become realistic once you have consistent opens and clicks. Beehiiv’s partner program can be upside, not guaranteed.
+                  Sponsorships become realistic once you have consistent opens and clicks. Beehiiv’s partner program can be upside, not guaranteed (see{' '}
+                  <a href={BEEHIIV_PARTNERS_URL} rel="nofollow noopener noreferrer" target="_blank" className="text-emerald-700 hover:underline">
+                    Beehiiv partner program
+                  </a>
+                  ).
                 </p>
               </Card>
             </div>
@@ -419,7 +481,7 @@ export default function BeehiivNewsletterPost() {
             <p className="text-gray-700">
               If you haven’t read it yet, start here:{' '}
               <Link href="/blog/beehiiv-vs-substack" className="text-emerald-700 hover:underline">
-                Beehiiv vs Substack (2026): Which is better for freelancers?
+                Beehiiv vs Substack (2026): Best newsletter for freelancers?
               </Link>
             </p>
             <ul className="list-disc list-inside text-gray-700 space-y-1">

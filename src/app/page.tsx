@@ -91,15 +91,15 @@ export default function SideStackers() {
 
   const latestPosts = [
     {
-      title: "Beehiiv Newsletter (2026): Start, Grow & Monetize as a Freelancer",
-      excerpt: "Start a Beehiiv newsletter in under an hour. A freelancer-friendly setup guide, growth plan, and realistic monetization paths.",
+      title: "Beehiiv Newsletter (2026): Start, Grow & Monetize (Freelancers)",
+      excerpt: "How to start a Beehiiv newsletter in under an hour - setup, growth plan, monetization, and templates for freelancers.",
       category: "Finance",
       readTime: "12 min read",
       href: "/blog/beehiiv-newsletter"
     },
     {
-      title: "Beehiiv vs Substack (2026): Best for Freelancers?",
-      excerpt: "Compare Beehiiv vs Substack for freelancers: pricing, growth tools, monetization, and the best pick for writers, devs, and consultants.",
+      title: "Beehiiv vs Substack (2026): Best Newsletter for Freelancers?",
+      excerpt: "Beehiiv vs Substack for freelancers - pricing, fees, growth tools, monetization, and which one to choose.",
       category: "Finance",
       readTime: "10 min read",
       href: "/blog/beehiiv-vs-substack"

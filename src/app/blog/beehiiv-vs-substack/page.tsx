@@ -10,8 +10,8 @@ const AFFILIATE_LINK = 'https://www.beehiiv.com?via=M-Omer';
 const ogImage = `https://www.sidestackers.com/blog/beehiiv-vs-substack/opengraph-image`;
 
 const post = {
-  title: 'Beehiiv vs Substack (2026): Best for Freelancers?',
-  description: 'Beehiiv vs Substack compared for freelancers: pricing, growth tools, monetization, and the best pick for writers, devs, and consultants. Updated 2026.',
+  title: 'Beehiiv vs Substack (2026): Best Newsletter for Freelancers?',
+  description: 'Beehiiv vs Substack for freelancers - pricing, fees, growth tools, monetization, and which one to choose. Updated 2026.',
   category: 'Finance',
   readTime: '10 min read',
   publishedAt: '2026-01-16',
@@ -28,6 +28,11 @@ const post = {
     'freelancer newsletter',
   ],
 };
+
+const BEEHIIV_PRICING_URL = 'https://www.beehiiv.com/pricing';
+const BEEHIIV_PARTNERS_URL = 'https://www.beehiiv.com/partners';
+const BEEHIIV_FORMS_URL = 'https://www.beehiiv.com/support/article/12977090590487-creating-and-embedding-beehiiv-subscribe-forms';
+const SUBSTACK_FEES_URL = 'https://support.substack.com/hc/en-us/articles/18687769631252-How-can-readers-pay-for-a-subscription-on-my-Substack-publication';
 
 export const metadata: Metadata = {
   title: post.title,
@@ -89,11 +94,46 @@ export default function BeehiivVsSubstackPost() {
     },
   };
 
+  const faqSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: [
+      {
+        '@type': 'Question',
+        name: 'Is Beehiiv better than Substack?',
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: 'For many freelancers, Beehiiv is better if you want growth tools and multiple monetization paths beyond paid subscriptions. Substack can be better if you want a writer-first subscription model.',
+        },
+      },
+      {
+        '@type': 'Question',
+        name: 'Does Substack take a cut?',
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: 'Yes. Substack takes 10% of each paid transaction, and Stripe fees also apply.',
+        },
+      },
+      {
+        '@type': 'Question',
+        name: 'Can I move from one platform to the other later?',
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: 'Yes. Many creators start on one platform and migrate later if their needs change.',
+        },
+      },
+    ],
+  };
+
   return (
     <>
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(blogSchema) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
       />
       <PostShell
         title={post.title}
@@ -138,23 +178,22 @@ export default function BeehiivVsSubstackPost() {
               </ul>
             </section>
 
-            {/* Fast answer */}
+            {/* Quick answer */}
             <section>
-              <h2 className="text-3xl font-bold text-gray-900 mb-4">The fastest answer</h2>
-              <div className="grid md:grid-cols-2 gap-4">
-                <Card className="p-4 border-emerald-200">
-                  <h3 className="font-semibold text-gray-900 mb-2">Pick Beehiiv if:</h3>
-                  <p className="text-gray-600 text-sm">
-                    You want growth + multiple monetization options (sponsors, ads, products, leads, services).
-                  </p>
-                </Card>
-                <Card className="p-4 border-blue-200">
-                  <h3 className="font-semibold text-gray-900 mb-2">Pick Substack if:</h3>
-                  <p className="text-gray-600 text-sm">
-                    You want a writer-first platform and plan to monetize mainly with paid subscriptions.
-                  </p>
-                </Card>
-              </div>
+              <h2 className="text-3xl font-bold text-gray-900 mb-4">Quick answer (for freelancers)</h2>
+              <ul className="list-disc list-inside text-gray-700 space-y-2">
+                <li>
+                  Choose <strong>Beehiiv</strong> if you want <strong>growth tools + referral loops + multiple ways to monetize</strong> (sponsors, products, leads).
+                </li>
+                <li>
+                  Choose <strong>Substack</strong> if you want <strong>the simplest writer-first platform</strong> and plan to monetize mainly with <strong>paid subscriptions</strong>.
+                </li>
+              </ul>
+              <p className="mt-4 text-sm text-emerald-700 font-semibold">
+                <a href={AFFILIATE_LINK} rel="nofollow sponsored noopener noreferrer" target="_blank" className="hover:underline">
+                  Beehiiv deal: 14-day trial + 20% off for 3 months (affiliate).
+                </a>
+              </p>
             </section>
 
             {/* Disclosure */}
@@ -227,6 +266,54 @@ export default function BeehiivVsSubstackPost() {
               </div>
             </section>
 
+            {/* Pricing & fees mini table */}
+            <section>
+              <h2 className="text-3xl font-bold text-gray-900 mb-4">Pricing & fees (high-level)</h2>
+              <div className="overflow-x-auto">
+                <table className="w-full border-collapse">
+                  <thead>
+                    <tr className="bg-gray-100">
+                      <th className="border p-3 text-left">Platform</th>
+                      <th className="border p-3 text-left">Typical cost model</th>
+                      <th className="border p-3 text-left">Key fee</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td className="border p-3 font-semibold">Substack</td>
+                      <td className="border p-3">Free to publish; pays when you earn</td>
+                      <td className="border p-3">
+                        <a
+                          href={SUBSTACK_FEES_URL}
+                          rel="nofollow noopener noreferrer"
+                          target="_blank"
+                          className="text-emerald-700 hover:underline"
+                        >
+                          Substack takes 10% of paid transactions (+ Stripe fees)
+                        </a>
+                      </td>
+                    </tr>
+                    <tr className="bg-gray-50">
+                      <td className="border p-3 font-semibold">Beehiiv</td>
+                      <td className="border p-3">Tiered plans</td>
+                      <td className="border p-3">
+                        Plan pricing depends on tier; see the{' '}
+                        <a
+                          href={BEEHIIV_PRICING_URL}
+                          rel="nofollow noopener noreferrer"
+                          target="_blank"
+                          className="text-emerald-700 hover:underline"
+                        >
+                          official pricing page
+                        </a>
+                        .
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </section>
+
             {/* Pricing section */}
             <section>
               <h2 className="text-3xl font-bold text-gray-900 mb-4">Pricing: Substack vs Beehiiv (what actually matters)</h2>
@@ -235,14 +322,22 @@ export default function BeehiivVsSubstackPost() {
                   <h3 className="font-semibold text-gray-900 mb-2">Substack pricing</h3>
                   <p className="text-gray-600 text-sm">
                     Publishing is free. If you turn on paid subscriptions, Substack charges 10% of each paid subscription transaction,
-                    plus Stripe processing fees. This is good if you want zero fixed monthly cost and you expect paid subscribers.
+                    plus Stripe processing fees (see{' '}
+                    <a href={SUBSTACK_FEES_URL} rel="nofollow noopener noreferrer" target="_blank" className="text-emerald-700 hover:underline">
+                      Substack fees
+                    </a>
+                    ). This is good if you want zero fixed monthly cost and you expect paid subscribers.
                   </p>
                 </Card>
                 <Card className="p-4 border-emerald-200">
                   <h3 className="font-semibold text-gray-900 mb-2">Beehiiv pricing</h3>
                   <p className="text-gray-600 text-sm">
                     Beehiiv offers multiple plan types (Launch/Scale/Max/Enterprise), with different features and limits by plan.
-                    This is good if you want to invest in growth features and treat your newsletter like a scalable asset.
+                    This is good if you want to invest in growth features and treat your newsletter like a scalable asset (see{' '}
+                    <a href={BEEHIIV_PRICING_URL} rel="nofollow noopener noreferrer" target="_blank" className="text-emerald-700 hover:underline">
+                      Beehiiv pricing
+                    </a>
+                    ).
                   </p>
                 </Card>
               </div>
@@ -267,7 +362,12 @@ export default function BeehiivVsSubstackPost() {
                   <h3 className="font-semibold text-gray-900 mb-2">Why Beehiiv is popular for growth-focused creators</h3>
                   <p className="text-gray-600 text-sm">
                     Beehiiv leans into growth tooling—especially its referral program (paid plans). If you like systems for growth,
-                    Beehiiv feels more like a growth product than a publishing platform.
+                    Beehiiv feels more like a growth product than a publishing platform. It also supports embedded subscribe forms
+                    you can add to your site (see{' '}
+                    <a href={BEEHIIV_FORMS_URL} rel="nofollow noopener noreferrer" target="_blank" className="text-emerald-700 hover:underline">
+                      Beehiiv embed forms
+                    </a>
+                    ).
                   </p>
                 </Card>
               </div>
@@ -288,6 +388,11 @@ export default function BeehiivVsSubstackPost() {
                   <h3 className="font-semibold text-gray-900 mb-2">Beehiiv is multi-stream friendly</h3>
                   <p className="text-gray-600 text-sm">
                     Beehiiv fits freelancers who monetize through sponsorships, products, or services, and use a newsletter as a lead pipeline.
+                    Its partner program can be upside once you have traction (see{' '}
+                    <a href={BEEHIIV_PARTNERS_URL} rel="nofollow noopener noreferrer" target="_blank" className="text-emerald-700 hover:underline">
+                      Beehiiv partner program
+                    </a>
+                    ).
                   </p>
                 </Card>
               </div>
@@ -318,6 +423,9 @@ export default function BeehiivVsSubstackPost() {
                       Start Beehiiv here
                       <ExternalLink className="w-4 h-4 ml-2" />
                     </a>
+                    <p className="text-xs text-emerald-700 mt-2">
+                      Audience perk: 14-day trial + 20% off for 3 months.
+                    </p>
                   </div>
                 </Card>
                 <Card className="p-4 border-blue-200">
@@ -368,28 +476,27 @@ export default function BeehiivVsSubstackPost() {
               </div>
             </section>
 
-            {/* FAQs */}
+            {/* FAQ */}
             <section>
-              <h2 className="text-3xl font-bold text-gray-900 mb-4">FAQs: Substack vs Beehiiv</h2>
+              <h2 className="text-3xl font-bold text-gray-900 mb-4">FAQ: Beehiiv vs Substack</h2>
               <div className="space-y-4">
                 <Card className="p-4">
                   <h3 className="font-semibold text-gray-900 mb-2">Is Beehiiv better than Substack?</h3>
                   <p className="text-gray-600 text-sm">
-                    For many freelancers, Beehiiv is better if you want growth tools and multiple monetization paths. Substack is
-                    better if you want a subscription-first, writer-first platform.
+                    For many freelancers, Beehiiv is better if you want growth tools and multiple monetization paths beyond paid subscriptions.
+                    Substack can be better if you want a writer-first subscription model.
                   </p>
                 </Card>
                 <Card className="p-4">
-                  <h3 className="font-semibold text-gray-900 mb-2">Is Substack free?</h3>
+                  <h3 className="font-semibold text-gray-900 mb-2">Does Substack take a cut?</h3>
                   <p className="text-gray-600 text-sm">
-                    Substack is free to publish. If you enable paid subscriptions, Substack takes 10% of each paid transaction
-                    (plus Stripe fees).
+                    Yes. Substack takes 10% of each paid transaction, and Stripe fees also apply.
                   </p>
                 </Card>
                 <Card className="p-4">
-                  <h3 className="font-semibold text-gray-900 mb-2">Can I migrate later?</h3>
+                  <h3 className="font-semibold text-gray-900 mb-2">Can I move later?</h3>
                   <p className="text-gray-600 text-sm">
-                    Yes. Most creators start on one, learn what works, and migrate later if needed. The key is: start publishing.
+                    Yes. Many creators start on one platform and migrate later if their needs change.
                   </p>
                 </Card>
               </div>
@@ -433,7 +540,7 @@ export default function BeehiivVsSubstackPost() {
             <section>
               <div className="bg-gradient-to-r from-emerald-50 to-teal-50 border-l-4 border-emerald-500 p-6">
                 <p className="text-gray-700 mb-4">
-                  If you choose Beehiiv, start here:
+                  If you choose Beehiiv, start here (14-day trial + 20% off for 3 months):
                 </p>
                 <a
                   href={AFFILIATE_LINK}
@@ -450,7 +557,7 @@ export default function BeehiivVsSubstackPost() {
         </div>
 
         {/* Engagement Section */}
-        <div className="mt-8 flex items-center justify-between border-t pt-6">
+        <div className="mt-8 flex flex-col gap-4 border-t pt-6 sm:flex-row sm:items-center sm:justify-between">
           <div className="flex items-center space-x-4">
             <Button variant="outline" size="sm">
               <Heart className="w-4 h-4 mr-2" />
@@ -461,12 +568,15 @@ export default function BeehiivVsSubstackPost() {
               Affiliate Link
             </Button>
           </div>
-          <a href={AFFILIATE_LINK} rel="nofollow sponsored noopener noreferrer" target="_blank">
-            <Button variant="default" size="sm" className="bg-emerald-600 hover:bg-emerald-700">
-              <ExternalLink className="w-4 h-4 mr-2" />
-              Start Beehiiv
-            </Button>
-          </a>
+          <div className="text-sm text-emerald-700">
+            <a href={AFFILIATE_LINK} rel="nofollow sponsored noopener noreferrer" target="_blank">
+              <Button variant="default" size="sm" className="bg-emerald-600 hover:bg-emerald-700">
+                <ExternalLink className="w-4 h-4 mr-2" />
+                Start Beehiiv
+              </Button>
+            </a>
+            <p className="mt-2">14-day trial + 20% off for 3 months.</p>
+          </div>
         </div>
         </article>
       </PostShell>
