@@ -13,8 +13,8 @@ import { cn } from "@/lib/utils";
 
 export function Navigation() {
   return (
-    <NavigationMenu className="mx-auto">
-      <NavigationMenuList>
+    <NavigationMenu className="ml-auto flex-none">
+      <NavigationMenuList className="justify-end gap-2">
         <NavigationMenuItem>
           <Link href="/" legacyBehavior passHref>
             <NavigationMenuLink className={cn(navigationMenuTriggerStyle(), "text-sm font-semibold rounded-full px-4 py-2 hover:bg-emerald-50 hover:text-emerald-700")}>
