@@ -16,6 +16,16 @@ const getTodayIsoDate = (): string => new Date().toISOString().split('T')[0];
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "substack-alternatives",
+    title: "Substack Alternatives (2026): 9 Best Newsletter Platforms (Free + Paid)",
+    excerpt: "Compare 9 newsletter platforms by pricing, fees, growth tools, and monetization. Updated 2026.",
+    category: "Finance",
+    readTime: "15 min read",
+    publishedAt: "2026-01-18",
+    updatedAt: "2026-01-18",
+    author: "SideStackers"
+  },
+  {
     slug: "beehiiv-newsletter",
     title: "Beehiiv Newsletter (2026): Start, Grow & Monetize (Freelancers)",
     excerpt: "Start a Beehiiv newsletter in under an hour. A freelancer-friendly setup guide, growth plan, and realistic monetization paths.",

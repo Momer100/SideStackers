@@ -46,6 +46,13 @@ export default function SideStackers() {
 
   const latestPosts = [
     {
+      title: "Substack Alternatives (2026): 9 Best Newsletter Platforms (Free + Paid)",
+      excerpt: "Compare 9 newsletter platforms by pricing, fees, growth tools, and monetization. Updated 2026.",
+      category: "Finance",
+      readTime: "15 min read",
+      href: "/blog/substack-alternatives"
+    },
+    {
       title: "Beehiiv Newsletter (2026): Start, Grow & Monetize (Freelancers)",
       excerpt: "How to start a Beehiiv newsletter in under an hour - setup, growth plan, monetization, and templates for freelancers.",
       category: "Finance",
@@ -65,13 +72,6 @@ export default function SideStackers() {
       category: "Finance",
       readTime: "16 min read",
       href: "/blog/best-freelance-writing-platforms"
-    },
-    {
-      title: "Upwork vs Fiverr vs Freelancer: Which Platform Pays the Most?",
-      excerpt: "Compare Upwork, Fiverr, and Freelancer for freelancers: platform fees, payment speed, pros & cons, real earning potential. Read before you choose where to work.",
-      category: "Finance",
-      readTime: "14 min read",
-      href: "/blog/upwork-fiverr-freelancer-comparison"
     },
   ];
 
