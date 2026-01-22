@@ -39,7 +39,7 @@ export const metadata: Metadata = {
 };
 
 export default function BlogPage() {
-  const [featured, ...rest] = blogPosts;
+  const [featured] = blogPosts;
   const categories = Array.from(new Set(blogPosts.map((post) => post.category)));
 
   return (
@@ -163,7 +163,7 @@ export default function BlogPage() {
           </div>
 
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {rest.map((post) => (
+            {blogPosts.map((post) => (
               <Card key={post.slug} className="group relative overflow-hidden border border-slate-200/70 bg-white/90 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-xl">
                 <CardHeader>
                   <div className="flex items-center justify-between mb-2">

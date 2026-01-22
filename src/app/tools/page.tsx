@@ -2,8 +2,9 @@ import type { Metadata } from 'next';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
-import { Calculator, TrendingUp, Check } from 'lucide-react';
+import { Calculator, TrendingUp, Briefcase, Check } from 'lucide-react';
 import Link from 'next/link';
+import { tools } from '@/lib/tools';
 
 const ogImage = 'https://www.sidestackers.com/tools/opengraph-image';
 
@@ -36,65 +37,12 @@ export const metadata: Metadata = {
   },
 };
 
-interface Tool {
-  title: string;
-  description: string;
-  category: string;
-  badge: string;
-  bullets: string[];
-  icon: React.ReactNode;
-  href: string;
-  cta: string;
-  accent: string;
-  iconBg: string;
-  primary: boolean;
-  helper?: {
-    label: string;
-    href: string;
-  };
-}
-
 export default function ToolsPage() {
-  const tools: Tool[] = [
-    {
-      title: "Freelance Rate Calculator",
-      description: "Calculate your optimal hourly rate using income goals, expenses, taxes, and billable hours.",
-      category: "Calculator",
-      badge: "Flagship",
-      bullets: [
-        "Rate floor in minutes",
-        "Taxes + expenses included",
-        "Billable-hours reality check"
-      ],
-      icon: <Calculator className="w-6 h-6" />,
-      href: "/freelance-rate-calculator",
-      cta: "Open calculator",
-      accent: "from-emerald-50 via-white to-teal-50",
-      iconBg: "bg-emerald-100 text-emerald-700",
-      primary: true,
-      helper: {
-        label: "Read the rate calculator guide →",
-        href: "/blog/freelance-rate-calculator-post"
-      }
-    },
-    {
-      title: "Income Tracker Calculator",
-      description: "Track multiple income streams, view totals, and stay on top of monthly momentum.",
-      category: "Tracker",
-      badge: "Template",
-      bullets: [
-        "Monthly + annual totals",
-        "Multi-stream visibility",
-        "Simple spreadsheet flow"
-      ],
-      icon: <TrendingUp className="w-6 h-6" />,
-      href: "/income-tracker-calculator",
-      cta: "Track income",
-      accent: "from-sky-50 via-white to-blue-50",
-      iconBg: "bg-sky-100 text-sky-700",
-      primary: false
-    }
-  ];
+  const toolIconMap = {
+    calculator: <Calculator className="w-6 h-6" />,
+    'trending-up': <TrendingUp className="w-6 h-6" />,
+    briefcase: <Briefcase className="w-6 h-6" />,
+  } as const;
 
   return (
     <div className="min-h-screen bg-gradient-to-br from-slate-50 via-white to-slate-100 relative overflow-hidden">
@@ -154,7 +102,7 @@ export default function ToolsPage() {
       <section className="px-4 pb-20">
         <div className="container mx-auto max-w-6xl">
           <div className="grid gap-6 lg:grid-cols-2">
-            {tools.map((tool) => (
+            {tools.filter((tool) => tool.showOnToolsPage !== false).map((tool) => (
               <Card key={tool.title} className={`group relative overflow-hidden border border-slate-200/70 bg-gradient-to-br ${tool.accent} shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-xl`}>
                 <div className="pointer-events-none absolute -top-20 right-6 h-32 w-32 rounded-full bg-white/60 blur-3xl" />
                 <CardHeader className="space-y-4">
@@ -166,7 +114,7 @@ export default function ToolsPage() {
                   </div>
                   <div className="flex items-start gap-4">
                     <div className={`flex h-12 w-12 items-center justify-center rounded-2xl shadow-sm ${tool.iconBg}`}>
-                      {tool.icon}
+                      {toolIconMap[tool.icon]}
                     </div>
                     <div>
                       <CardTitle className="text-2xl mb-2">{tool.title}</CardTitle>
@@ -189,7 +137,7 @@ export default function ToolsPage() {
                         variant={tool.primary ? "default" : "outline"}
                         className={`w-full ${tool.primary ? "bg-emerald-600 hover:bg-emerald-700" : "border-emerald-200 text-emerald-700 hover:border-emerald-300"}`}
                       >
-                        {tool.cta}
+                        {tool.ctaTools}
                       </Button>
                     </Link>
                     <Link href="/blog" className="flex-1">

@@ -4,6 +4,7 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/com
 import { Button } from '@/components/ui/button';
 import { TrendingUp, Check, Calculator, Briefcase } from 'lucide-react';
 import Link from 'next/link';
+import { tools } from '@/lib/tools';
 
 const ogImage = 'https://www.sidestackers.com/opengraph-image';
 
@@ -37,57 +38,11 @@ export const metadata: Metadata = {
 };
 
 export default function SideStackers() {
-  const tools = [
-    {
-      title: "Freelance Rate Calculator",
-      description: "Set a sustainable rate using your income goal, expenses, taxes, and billable hours.",
-      href: "/freelance-rate-calculator",
-      cta: "Calculate my rate",
-      badge: "Flagship tool",
-      meta: "Free calculator",
-      size: "large",
-      accent: "from-emerald-50 via-white to-teal-50",
-      iconBg: "bg-emerald-100 text-emerald-600",
-      bullets: [
-        "Rate floor in minutes",
-        "Taxes + expenses included",
-        "Billable-hours reality check"
-      ],
-      icon: <Calculator className="w-5 h-5" />
-    },
-    {
-      title: "Income Tracker",
-      description: "Keep every income stream in one view with monthly + annual rollups.",
-      href: "/income-tracker-calculator",
-      cta: "Track my income",
-      badge: "Template",
-      meta: "Spreadsheet-ready",
-      size: "small",
-      accent: "from-sky-50 via-white to-blue-50",
-      iconBg: "bg-sky-100 text-sky-600",
-      bullets: [
-        "Multi-stream totals",
-        "Clear monthly trends"
-      ],
-      icon: <TrendingUp className="w-5 h-5" />
-    },
-    {
-      title: "Platform Comparison",
-      description: "Find the best platform for your skill, pricing style, and payout speed.",
-      href: "/blog/upwork-fiverr-freelancer-comparison",
-      cta: "Compare platforms",
-      badge: "Decision guide",
-      meta: "Fast comparison",
-      size: "small",
-      accent: "from-amber-50 via-white to-orange-50",
-      iconBg: "bg-amber-100 text-amber-700",
-      bullets: [
-        "Fee clarity",
-        "Best-fit recommendations"
-      ],
-      icon: <Briefcase className="w-5 h-5" />
-    }
-  ];
+  const toolIconMap = {
+    calculator: <Calculator className="w-5 h-5" />,
+    'trending-up': <TrendingUp className="w-5 h-5" />,
+    briefcase: <Briefcase className="w-5 h-5" />,
+  } as const;
 
   const latestPosts = [
     {
@@ -273,7 +228,7 @@ export default function SideStackers() {
 
                 return (
                   <Card
-                    key={tool.title}
+                    key={tool.id}
                     className={`group relative overflow-hidden border border-slate-200/70 bg-gradient-to-br ${tool.accent} shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-xl motion-safe:animate-in motion-safe:fade-in motion-safe:slide-in-from-bottom-6 ${isLarge ? "lg:col-span-4 lg:row-span-2" : "lg:col-span-2"}`}
                   >
                     <div className="pointer-events-none absolute -top-24 right-6 h-40 w-40 rounded-full bg-white/40 blur-3xl" />
@@ -284,7 +239,7 @@ export default function SideStackers() {
                       </div>
                       <div className="flex items-start gap-4">
                         <div className={`flex h-12 w-12 items-center justify-center rounded-2xl shadow-sm ${tool.iconBg}`}>
-                          {tool.icon}
+                          {toolIconMap[tool.icon]}
                         </div>
                         <div>
                           <CardTitle className={`${isLarge ? "text-2xl md:text-3xl" : "text-xl"} mb-2`}>
@@ -311,7 +266,7 @@ export default function SideStackers() {
                           variant={isLarge ? "default" : "outline"}
                           className={`w-full ${isLarge ? "bg-emerald-600 hover:bg-emerald-700" : "bg-white text-emerald-700 border-emerald-200 hover:border-emerald-300 hover:text-emerald-800"}`}
                         >
-                          {tool.cta}
+                          {tool.ctaHome}
                         </Button>
                       </Link>
                     </CardContent>
