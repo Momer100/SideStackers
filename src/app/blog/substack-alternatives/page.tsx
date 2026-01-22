@@ -177,7 +177,7 @@ export default function SubstackAlternativesPost() {
 
           <div className="rounded-3xl border border-slate-200/70 bg-white/80 p-6 shadow-sm">
             <img
-              src="/beehiiv.png"
+              src="/substack.png"
               alt="Substack alternatives comparison for freelancers: Beehiiv, Kit, Ghost, MailerLite, Mailchimp, Buttondown"
               className="w-full rounded-2xl border border-slate-200/70 object-cover"
               loading="lazy"
