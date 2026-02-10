@@ -133,6 +133,9 @@ export default function SideStackers() {
                     Use our tools →
                   </Link>
                 </p>
+                <p className="mt-2 text-sm text-gray-500 italic">
+                  Results vary. Income figures represent possibilities, not guarantees.
+                </p>
 
                 <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start mb-10">
                   <Link href="/freelance-rate-calculator">
@@ -451,6 +454,9 @@ export default function SideStackers() {
                   <p className="text-emerald-100 mt-4 text-lg">
                     Join freelancers getting strategies to earn $500-$5K/month without the fluff.
                   </p>
+                  <p className="mt-2 text-sm text-emerald-100/70 italic">
+                    Results vary. Income figures represent possibilities, not guarantees.
+                  </p>
                   <div className="mt-6 flex flex-wrap justify-center gap-3 text-sm text-emerald-50 lg:justify-start">
                     <span className="inline-flex items-center gap-2 rounded-full bg-white/15 px-3 py-1">
                       <Check className="h-4 w-4" />
@@ -468,7 +474,16 @@ export default function SideStackers() {
                 </div>
 
                 <div className="flex justify-center lg:justify-end">
-                  <div className="w-full max-w-[560px] rounded-2xl bg-white/10 border border-white/20 p-3 backdrop-blur-sm">
+                  <div className="w-full max-w-[560px] space-y-3">
+                    <div className="text-center text-sm text-emerald-50 lg:text-left">
+                      Get free guides and strategies delivered weekly.
+                    </div>
+                    <div className="text-xs text-emerald-100/70 italic space-y-1 text-center lg:text-left">
+                      <p>By subscribing you agree to receive emails from SideStackers</p>
+                      <p>You can unsubscribe anytime</p>
+                      <p>Income examples shown on this site represent potential outcomes, not typical results</p>
+                    </div>
+                    <div className="rounded-2xl bg-white/10 border border-white/20 p-3 backdrop-blur-sm">
                     <Script
                       async
                       src="https://subscribe-forms.beehiiv.com/embed.js"
@@ -496,6 +511,7 @@ export default function SideStackers() {
                       src="https://subscribe-forms.beehiiv.com/attribution.js"
                       strategy="afterInteractive"
                     />
+                    </div>
                   </div>
                 </div>
               </div>
@@ -557,6 +573,9 @@ export default function SideStackers() {
               <p>© {currentYear} SideStackers. All rights reserved.</p>
               <p>Built for freelancers who value clarity over hype.</p>
             </div>
+            <p className="mt-6 text-[10px] text-slate-500/70 text-center">
+              SideStackers is not a registered company, operated as a sole proprietorship. Income examples are for illustration only and do not represent typical results.
+            </p>
           </div>
         </footer>
       </div>

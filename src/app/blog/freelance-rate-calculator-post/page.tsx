@@ -151,6 +151,9 @@ export default function FreelanceRateCalculatorPost() {
               <p className="text-gray-700 leading-relaxed mt-4">
                 If you're a freelancer, consultant, or independent contractor, you've probably felt this frustration too. Maybe you're charging what "seems reasonable" without actually knowing if it covers your costs and goals. Or maybe you're charging what competitors charge, not realizing they might be underpriced too.
               </p>
+              <p className="text-sm text-gray-500 italic mt-4">
+                Results vary. No guarantee of earnings.
+              </p>
             </section>
 
             {/* The Problem */}
@@ -684,6 +687,9 @@ export default function FreelanceRateCalculatorPost() {
               <h2 className="text-3xl font-bold text-gray-900 mb-4">The Math That Actually Matters</h2>
               <p className="text-gray-700 leading-relaxed mb-4">
                 Here's the calculation the calculator does behind the scenes:
+              </p>
+              <p className="text-sm text-gray-500 italic mb-4">
+                Results vary. No guarantee of earnings.
               </p>
               
               <div className="bg-gray-50 p-6 rounded-lg mb-4">

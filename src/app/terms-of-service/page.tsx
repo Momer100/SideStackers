@@ -23,8 +23,22 @@ export default function TermsOfServicePage() {
           <div>
             <h2 className="text-xl font-semibold text-gray-900 mb-2">Content is informational</h2>
             <p>
-              All content, tools, and guides are provided for informational purposes only. We do not
-              guarantee results, income, or outcomes from using the site.
+              All content, tools, and guides are provided for informational purposes only.
+            </p>
+            <div className="mt-4 rounded-lg border border-amber-200/60 bg-amber-50/60 p-4">
+              <h3 className="text-lg font-semibold text-amber-900 mb-2">Earnings Disclaimer</h3>
+              <p className="text-gray-700">
+                Any income figures mentioned on the site (like $500-$5,000/month) represent potential
+                possibilities, not typical results or guarantees.
+              </p>
+              <ul className="list-disc list-inside mt-3 space-y-1 text-gray-700">
+                <li>Individual results vary significantly based on effort, skills, experience, and market conditions.</li>
+                <li>Most people who use this information will earn little to no money.</li>
+                <li>We make no promise or guarantee of your earnings or results.</li>
+              </ul>
+            </div>
+            <p className="mt-4">
+              We do not guarantee results, income, or outcomes from using the site.
             </p>
           </div>
 

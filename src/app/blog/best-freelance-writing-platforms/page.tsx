@@ -440,6 +440,9 @@ export default function BestFreelanceWritingPlatforms() {
               <p className="text-gray-700 leading-relaxed mb-4">
                 Most freelance writers earn between $20-$100/hour.
               </p>
+              <p className="text-sm text-gray-500 italic mb-4">
+                Results vary. No guarantee of earnings.
+              </p>
               <p className="text-gray-700 leading-relaxed mb-4">
                 But here's the catch: That varies wildly depending on:
               </p>
@@ -1089,6 +1092,9 @@ export default function BestFreelanceWritingPlatforms() {
             {/* Real Numbers */}
             <section>
               <h2 className="text-3xl font-bold text-gray-900 mb-4">Real Numbers: What Different Types of Writing Pay</h2>
+              <p className="text-sm text-gray-500 italic mb-4">
+                Results vary. No guarantee of earnings.
+              </p>
               
               <div className="overflow-x-auto">
                 <table className="w-full border-collapse">

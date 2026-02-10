@@ -46,6 +46,30 @@ export default function PrivacyPolicyPage() {
           </div>
 
           <div>
+            <h2 className="text-xl font-semibold text-gray-900 mb-2">Data retention</h2>
+            <ul className="list-disc list-inside space-y-2">
+              <li>We keep your email address until you unsubscribe from our newsletter.</li>
+              <li>Analytics data is aggregated and anonymized.</li>
+            </ul>
+          </div>
+
+          <div>
+            <h2 className="text-xl font-semibold text-gray-900 mb-2">Your rights</h2>
+            <ul className="list-disc list-inside space-y-2">
+              <li>You can request to access, update, or delete your personal data by emailing sidestackersinfo@gmail.com.</li>
+              <li>You can unsubscribe from emails at any time using the unsubscribe link.</li>
+            </ul>
+          </div>
+
+          <div>
+            <h2 className="text-xl font-semibold text-gray-900 mb-2">California residents</h2>
+            <p>
+              California residents have additional rights under the CCPA, including the right to know
+              what personal information we collect and the right to request deletion.
+            </p>
+          </div>
+
+          <div>
             <h2 className="text-xl font-semibold text-gray-900 mb-2">Affiliate links</h2>
             <p>
               Some pages contain affiliate links. If you click an affiliate link, the destination site

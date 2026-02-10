@@ -496,6 +496,9 @@ export default function FreelanceRateCalculator() {
                 <CardTitle>Real examples: what happens when you price right</CardTitle>
               </CardHeader>
               <CardContent className="space-y-4">
+                <p className="text-xs text-slate-500 italic">
+                  Results vary. No guarantee of earnings.
+                </p>
                 <div className="space-y-4">
                   <h3 className="text-lg font-semibold text-gray-900 mb-2">Case study: a designer who raised rates</h3>
                   <p className="text-gray-700">

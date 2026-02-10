@@ -383,6 +383,9 @@ export default function PlatformComparisonPost() {
             {/* Earning Potential */}
             <section>
               <h2 className="text-3xl font-bold text-gray-900 mb-4">Who Earns More? Earning Potential by Platform</h2>
+              <p className="text-sm text-gray-500 italic mb-6">
+                Results vary. No guarantee of earnings.
+              </p>
               
               <div className="space-y-6">
                 <Card className="p-6 border-blue-200">
