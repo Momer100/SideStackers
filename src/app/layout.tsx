@@ -5,6 +5,7 @@ import { SpeedInsights } from "@vercel/speed-insights/next";
 import "./globals.css";
 import { Toaster } from "@/components/ui/toaster";
 import { Navigation } from "@/components/navigation";
+import { CookieBanner } from "@/components/CookieBanner";
 import Link from "next/link";
 
 const geistSans = Geist({
@@ -60,14 +61,16 @@ export default function RootLayout({
       >
         <script
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify({
-            "@context": "https://schema.org",
-            "@type": "Organization",
-            "name": "SideStackers",
-            "url": "https://www.sidestackers.com",
-            "logo": "https://www.sidestackers.com/sidestackers.png",
-            "description": "Free calculators and guides to help you earn $500-$5K/month from freelancing and side hustles."
-          })}}
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "Organization",
+              "name": "SideStackers",
+              "url": "https://www.sidestackers.com",
+              "logo": "https://www.sidestackers.com/sidestackers.png",
+              "description": "Free calculators and guides to help you earn $500-$5K/month from freelancing and side hustles."
+            })
+          }}
         />
         <header className="sticky top-0 z-50 border-b border-slate-200/70 bg-white/70 backdrop-blur-xl shadow-sm">
           <div className="container mx-auto px-4 py-3">
@@ -91,6 +94,7 @@ export default function RootLayout({
         <Toaster />
         <Analytics />
         <SpeedInsights />
+        <CookieBanner />
       </body>
     </html>
   );

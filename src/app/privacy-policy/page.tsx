@@ -46,6 +46,32 @@ export default function PrivacyPolicyPage() {
           </div>
 
           <div>
+            <h2 className="text-xl font-semibold text-gray-900 mb-2">Cookies</h2>
+            <p className="mb-3">
+              This site uses cookies to improve your browsing experience and provide essential functionality.
+              You can manage your cookie preferences through the cookie consent banner that appears on your first visit.
+            </p>
+            <ul className="list-disc list-inside space-y-2">
+              <li>
+                <strong>Cookie Consent Cookie</strong> - We store your cookie consent preference
+                (sidestackers-cookie-consent) for 365 days to remember your choice.
+              </li>
+              <li>
+                <strong>Analytics Cookies</strong> - Vercel Analytics may set cookies to measure
+                site performance and understand how visitors use our site.
+              </li>
+              <li>
+                <strong>Newsletter Cookies</strong> - Our newsletter provider (Beehiiv) may set
+                cookies for newsletter subscription management and attribution tracking.
+              </li>
+            </ul>
+            <p className="mt-3 text-sm">
+              You can change your cookie settings at any time by clearing your browser cookies,
+              which will cause the consent banner to appear again on your next visit.
+            </p>
+          </div>
+
+          <div>
             <h2 className="text-xl font-semibold text-gray-900 mb-2">Data retention</h2>
             <ul className="list-disc list-inside space-y-2">
               <li>We keep your email address until you unsubscribe from our newsletter.</li>
