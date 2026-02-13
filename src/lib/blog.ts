@@ -16,6 +16,16 @@ const getTodayIsoDate = (): string => new Date().toISOString().split('T')[0];
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "effective-saas-marketing-strategies",
+    title: "Effective SaaS Marketing Strategies",
+    excerpt: "Discover the best SaaS marketing strategies to grow your online business and increase revenue",
+    category: "SaaS",
+    readTime: "6 min read",
+    publishedAt: "2026-02-13",
+    updatedAt: "2026-02-13",
+    author: "SideStackers"
+  },
+  {
     slug: "substack-alternatives",
     title: "Substack Alternatives (2026): 9 Best Newsletter Platforms (Free + Paid)",
     excerpt: "Compare 9 newsletter platforms by pricing, fees, growth tools, and monetization. Updated 2026.",
