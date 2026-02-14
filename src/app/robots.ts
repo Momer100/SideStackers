@@ -5,7 +5,14 @@ export default function robots(): MetadataRoute.Robots {
         rules: {
             userAgent: '*',
             allow: '/',
-            disallow: ['/private/', '/api/'],
+            disallow: [
+                '/api/',
+                '/_next/',
+                '/static/',
+                '/private/',
+                '/admin/',
+                '/auth/',
+            ],
         },
         sitemap: 'https://www.sidestackers.com/sitemap.xml',
     };
