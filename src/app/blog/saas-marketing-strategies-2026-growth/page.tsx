@@ -14,7 +14,7 @@ const post = {
   readTime: "18 min read",
   publishedAt: "2026-02-14",
   updatedAt: "2026-02-14",
-  author: "SideStackers Team",
+  author: "Momer",
   slug: "saas-marketing-strategies-2026-growth",
   keywords: [
     "saas marketing strategies",
@@ -105,7 +105,21 @@ export default function SaasMarketingStrategies2026GrowthPost() {
             </p>
           </div>
 
-          <h2>The Brutal Truth About SaaS Marketing That Nobody Tells Bootstrappers</h2>
+          <div className="bg-slate-50 p-6 rounded-xl border border-slate-200 my-8">
+            <h3 className="font-bold text-lg mb-4">Table of Contents</h3>
+            <ul className="space-y-2 text-sm text-slate-700">
+              <li><a href="#brutal-truth" className="hover:text-emerald-600 hover:underline">The Brutal Truth About SaaS Marketing</a></li>
+              <li><a href="#strategies-that-work" className="hover:text-emerald-600 hover:underline">The 3 Strategies That Actually Work</a></li>
+              <li><a href="#marketing-by-stage" className="hover:text-emerald-600 hover:underline">SaaS Marketing by Stage ($0-$1M+)</a></li>
+              <li><a href="#marketing-stack" className="hover:text-emerald-600 hover:underline">The $5K/Month Marketing Stack</a></li>
+              <li><a href="#roadmap" className="hover:text-emerald-600 hover:underline">90-Day Implementation Roadmap</a></li>
+              <li><a href="#mistakes" className="hover:text-emerald-600 hover:underline">7 Mistakes to Avoid</a></li>
+              <li><a href="#metrics" className="hover:text-emerald-600 hover:underline">6 Metrics That Matter</a></li>
+              <li><a href="#faq" className="hover:text-emerald-600 hover:underline">Common Questions (FAQ)</a></li>
+            </ul>
+          </div>
+
+          <h2 id="brutal-truth">The Brutal Truth About SaaS Marketing That Nobody Tells Bootstrappers</h2>
           <div className="relative w-full h-auto my-8">
             <Image
               src="/images/blog/saas-2026/saas-marketing-strategy-old-vs-new-comparison.png"
@@ -163,7 +177,7 @@ export default function SaasMarketingStrategies2026GrowthPost() {
           </ol>
           <p><strong>The real issue?</strong> SaaS marketing strategies that work at $100M ARR actively hurt you at $0 ARR.</p>
 
-          <h3>The 3 Strategies That Actually Work (At Every Stage)</h3>
+          <h3 id="strategies-that-work">The 3 Strategies That Actually Work (At Every Stage)</h3>
           <p>After analyzing 47 SaaS companies from $0-$5M ARR, I found <strong>only 3 strategies</strong> were universal:</p>
 
           <div className="space-y-8 mt-6">
@@ -220,7 +234,7 @@ export default function SaasMarketingStrategies2026GrowthPost() {
               className="rounded-lg shadow-md border w-full"
             />
           </div>
-          <h2>SaaS Marketing by Stage: What to Do When (With Real Budget Breakdowns)</h2>
+          <h2 id="marketing-by-stage">SaaS Marketing by Stage: What to Do When (With Real Budget Breakdowns)</h2>
           <p>Here's the framework I wish someone had shown me in 2019:</p>
 
           <div className="space-y-12">
@@ -369,7 +383,7 @@ export default function SaasMarketingStrategies2026GrowthPost() {
             </div>
           </div>
 
-          <h2>The $5K/Month SaaS Marketing Stack (What to Buy, What to Skip)</h2>
+          <h2 id="marketing-stack">The $5K/Month SaaS Marketing Stack (What to Buy, What to Skip)</h2>
           <p>When you're pre-$1M ARR, every dollar counts. Here's my exact recommendation:</p>
 
           <div className="overflow-x-auto my-6">
@@ -433,7 +447,7 @@ export default function SaasMarketingStrategies2026GrowthPost() {
             </ul>
           </div>
 
-          <h2>The 90-Day SaaS Marketing Roadmap (Copy This Timeline)</h2>
+          <h2 id="roadmap">The 90-Day SaaS Marketing Roadmap (Copy This Timeline)</h2>
           <div className="relative w-full h-auto my-8">
             <Image
               src="/images/blog/saas-2026/90-day-saas-marketing-plan-timeline.png"
@@ -486,7 +500,7 @@ export default function SaasMarketingStrategies2026GrowthPost() {
             </div>
           </div>
 
-          <h2>The 7 Mistakes That Kill SaaS Marketing</h2>
+          <h2 id="mistakes">The 7 Mistakes That Kill SaaS Marketing</h2>
           <div className="grid gap-6 md:grid-cols-2">
             <Card className="p-5 border-l-4 border-red-500">
               <h5 className="font-bold text-red-700">1. Paid Ads Too Early</h5>
@@ -518,7 +532,7 @@ export default function SaasMarketingStrategies2026GrowthPost() {
             </Card>
           </div>
 
-          <h2>How to Track What Actually Matters (The 6 Metrics)</h2>
+          <h2 id="metrics">How to Track What Actually Matters (The 6 Metrics)</h2>
           <p>Forget vanity metrics. Here's what I track weekly:</p>
           <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
             <div className="bg-slate-50 p-4 rounded-lg">
@@ -554,7 +568,7 @@ export default function SaasMarketingStrategies2026GrowthPost() {
           </div>
           <p className="text-sm text-gray-500 italic mt-2">My setup: Google Sheets + Stripe + GA4 + Mixpanel.</p>
 
-          <h2>Common Questions (Answered Bluntly)</h2>
+          <h2 id="faq">Common Questions (Answered Bluntly)</h2>
           <div className="space-y-6">
             <div>
               <h4 className="font-bold text-lg">"Should I hire a marketing agency?"</h4>

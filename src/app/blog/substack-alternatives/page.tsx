@@ -25,7 +25,7 @@ const post = {
   readTime: '15 min read',
   publishedAt: '2026-01-18',
   updatedAt: '2026-01-18',
-  author: 'SideStackers',
+  author: 'Momer',
   slug: 'substack-alternatives',
   keywords: [
     'substack alternatives',
@@ -554,6 +554,11 @@ export default function SubstackAlternativesPost() {
               <li>
                 <a className="text-emerald-700 hover:underline" href="https://www.sidestackers.com/freelance-rate-calculator">
                   Freelance Rate Calculator (tool)
+                </a>
+              </li>
+              <li>
+                <a className="text-emerald-700 hover:underline" href="https://www.sidestackers.com/blog/saas-marketing-strategies-2026-growth">
+                  SaaS Marketing Strategies 2026 (Playbook)
                 </a>
               </li>
             </ul>
