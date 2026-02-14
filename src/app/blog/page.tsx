@@ -39,8 +39,9 @@ export const metadata: Metadata = {
 };
 
 export default function BlogPage() {
-  const [featured] = blogPosts;
-  const categories = Array.from(new Set(blogPosts.map((post) => post.category)));
+  const sortedPosts = [...blogPosts].sort((a, b) => new Date(b.publishedAt).getTime() - new Date(a.publishedAt).getTime());
+  const [featured] = sortedPosts;
+  const categories = Array.from(new Set(sortedPosts.map((post) => post.category)));
 
   return (
     <div className="min-h-screen bg-gradient-to-br from-slate-50 via-white to-slate-100">
@@ -163,7 +164,7 @@ export default function BlogPage() {
           </div>
 
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {blogPosts.map((post) => (
+            {sortedPosts.map((post) => (
               <Card key={post.slug} className="group relative overflow-hidden border border-slate-200/70 bg-white/90 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-xl">
                 <CardHeader>
                   <div className="flex items-center justify-between mb-2">
