@@ -20,7 +20,7 @@ export const blogPosts: BlogPost[] = [
     title: "SaaS Marketing Strategies (2026): Boost Growth with Data-Driven Tactics",
     excerpt: "Discover the best SaaS marketing strategies with examples, step-by-step guides, and expert insights to drive business growth and revenue.",
     category: "SaaS",
-    readTime: "9 min read",
+    readTime: "20 min read",
     publishedAt: "2026-02-14",
     updatedAt: "2026-02-14",
     author: "SideStackers Team"
