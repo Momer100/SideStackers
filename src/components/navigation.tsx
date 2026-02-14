@@ -16,25 +16,25 @@ export function Navigation() {
     <NavigationMenu className="ml-auto flex-none">
       <NavigationMenuList className="justify-end gap-2">
         <NavigationMenuItem>
-          <Link href="/">
-            <NavigationMenuLink className={cn(navigationMenuTriggerStyle(), "text-sm font-semibold rounded-full px-4 py-2 hover:bg-emerald-50 hover:text-emerald-700")}>
+          <NavigationMenuLink asChild>
+            <Link href="/" className={cn(navigationMenuTriggerStyle(), "text-sm font-semibold rounded-full px-4 py-2 hover:bg-emerald-50 hover:text-emerald-700")}>
               Home
-            </NavigationMenuLink>
-          </Link>
+            </Link>
+          </NavigationMenuLink>
         </NavigationMenuItem>
         <NavigationMenuItem>
-          <Link href="/blog">
-            <NavigationMenuLink className={cn(navigationMenuTriggerStyle(), "text-sm font-semibold rounded-full px-4 py-2 hover:bg-emerald-50 hover:text-emerald-700")}>
+          <NavigationMenuLink asChild>
+            <Link href="/blog" className={cn(navigationMenuTriggerStyle(), "text-sm font-semibold rounded-full px-4 py-2 hover:bg-emerald-50 hover:text-emerald-700")}>
               Blog
-            </NavigationMenuLink>
-          </Link>
+            </Link>
+          </NavigationMenuLink>
         </NavigationMenuItem>
         <NavigationMenuItem>
-          <Link href="/tools">
-            <NavigationMenuLink className={cn(navigationMenuTriggerStyle(), "text-sm font-semibold rounded-full px-4 py-2 hover:bg-emerald-50 hover:text-emerald-700")}>
+          <NavigationMenuLink asChild>
+            <Link href="/tools" className={cn(navigationMenuTriggerStyle(), "text-sm font-semibold rounded-full px-4 py-2 hover:bg-emerald-50 hover:text-emerald-700")}>
               Tools
-            </NavigationMenuLink>
-          </Link>
+            </Link>
+          </NavigationMenuLink>
         </NavigationMenuItem>
       </NavigationMenuList>
     </NavigationMenu>
