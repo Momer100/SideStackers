@@ -101,8 +101,26 @@ When including affiliate links:
 3. Use proper `target="_blank"` and `rel="noopener noreferrer"`
 4. Style prominently but professionally
 
+## SEO & Quality Assurance (CRITICAL)
+
+**Before writing a single word**, you must follow the `SEO_CHECKLIST.md` in the project root.
+
+This 90+ point checklist covers:
+1. **Research**: Topic validation and competitor gap analysis
+2. **Content Engineering**: Hooks, H1/H2 optimization, and data proof
+3. **Visuals**: Required charts, comparisons, and interactive elements
+4. **On-Page SEO**: Title tags, meta descriptions, and URL structure
+5. **Technical**: Schema markup and Core Web Vitals
+6. **Promotion**: Pre-launch checklist
+
+### Quick Check
+- [ ] Have you completed Phase A (Research) of `SEO_CHECKLIST.md`?
+- [ ] Is your unique angle defined?
+- [ ] Do you have your 2+ unique value assets planned?
+
 ## Quality Checklist
 
+- [ ] **Passed `SEO_CHECKLIST.md` with 90+ score**
 - [ ] All dates are consistent
 - [ ] Proper category styling
 - [ ] Working navigation links
@@ -110,6 +128,4 @@ When including affiliate links:
 - [ ] Professional typography
 - [ ] Engagement elements included
 - [ ] Related posts section
-- [ ] SEO-friendly meta information
-- [ ] Proper alt text for images
-- [ ] Consistent author information
+- [ ] consistent author information
