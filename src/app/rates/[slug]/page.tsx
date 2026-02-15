@@ -33,6 +33,9 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
             type: 'article',
             url: `https://www.sidestackers.com/rates/${rate.slug}`,
         },
+        alternates: {
+            canonical: `https://www.sidestackers.com/rates/${rate.slug}`,
+        },
     };
 }
 
@@ -82,6 +85,35 @@ export default async function RatePage({ params }: { params: Promise<{ slug: str
         })),
     };
 
+    const howToSchema = {
+        '@context': 'https://schema.org',
+        '@type': 'HowTo',
+        name: `How to Calculate Your ${rate.profession} Rate`,
+        description: `Step-by-step guide to calculating a profitable freelance ${rate.profession} hourly rate.`,
+        step: [
+            {
+                '@type': 'HowToStep',
+                name: 'Calculate Annual Business Expenses',
+                text: 'Sum up software subscriptions, hardware depreciation, and office costs.',
+            },
+            {
+                '@type': 'HowToStep',
+                name: 'Determine Billable Hours',
+                text: 'Estimate your actual billable client hours per week (usually 20-30).',
+            },
+            {
+                '@type': 'HowToStep',
+                name: 'Set Desired Net Income',
+                text: 'Target a realistic annual take-home pay based on market averages.',
+            },
+            {
+                '@type': 'HowToStep',
+                name: 'Add Tax and Profit Margin',
+                text: 'Factor in 30% for taxes and 20% for business profit margin.',
+            }
+        ]
+    };
+
     return (
         <div className="min-h-screen bg-slate-50">
             <script
@@ -91,6 +123,10 @@ export default async function RatePage({ params }: { params: Promise<{ slug: str
             <script
                 type="application/ld+json"
                 dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+            />
+            <script
+                type="application/ld+json"
+                dangerouslySetInnerHTML={{ __html: JSON.stringify(howToSchema) }}
             />
 
             {/* Breadcrumb */}
@@ -167,6 +203,73 @@ export default async function RatePage({ params }: { params: Promise<{ slug: str
                         </CardContent>
                     </Card>
                 </section>
+
+                {/* Pro Insights (Unique Content) */}
+                <section className="space-y-8">
+                    <div className="space-y-4">
+                        <h2 className="text-3xl font-bold text-slate-900">2026 Market Analysis & Pricing Strategy</h2>
+                        <p className="text-slate-600 text-lg max-w-3xl">
+                            Real-world advice for {rate.profession}s looking to move upmarket.
+                        </p>
+                    </div>
+
+                    {/* Market Outlook */}
+                    <Card className="bg-slate-900 text-slate-100 border-none shadow-xl">
+                        <CardHeader>
+                            <CardTitle className="flex items-center gap-2 text-emerald-400">
+                                <TrendingUp className="w-5 h-5" /> Market Outlook
+                            </CardTitle>
+                        </CardHeader>
+                        <CardContent>
+                            <p className="leading-relaxed text-slate-300">
+                                {rate.content?.market_outlook || rate.description}
+                            </p>
+                        </CardContent>
+                    </Card>
+
+                    {/* Hidden Costs Grid */}
+                    <div className="grid md:grid-cols-2 gap-6">
+                        <Card className="border-red-100 bg-red-50/30">
+                            <CardHeader>
+                                <CardTitle className="text-red-700 text-lg">
+                                    Hidden Cost #1: {rate.content?.factor_1.title}
+                                </CardTitle>
+                            </CardHeader>
+                            <CardContent>
+                                <p className="text-slate-700">
+                                    {rate.content?.factor_1.text}
+                                </p>
+                            </CardContent>
+                        </Card>
+                        <Card className="border-red-100 bg-red-50/30">
+                            <CardHeader>
+                                <CardTitle className="text-red-700 text-lg">
+                                    Hidden Cost #2: {rate.content?.factor_2.title}
+                                </CardTitle>
+                            </CardHeader>
+                            <CardContent>
+                                <p className="text-slate-700">
+                                    {rate.content?.factor_2.text}
+                                </p>
+                            </CardContent>
+                        </Card>
+                    </div>
+
+                    {/* Strategy */}
+                    <Card className="border-emerald-200 bg-emerald-50/50">
+                        <CardHeader>
+                            <CardTitle className="text-emerald-800 flex items-center gap-2">
+                                <CheckCircle className="w-5 h-5" /> Recommended Pricing Strategy
+                            </CardTitle>
+                        </CardHeader>
+                        <CardContent>
+                            <p className="text-emerald-900 font-medium leading-relaxed">
+                                {rate.content?.pricing_strategy}
+                            </p>
+                        </CardContent>
+                    </Card>
+                </section>
+
 
                 {/* Skills & Tools */}
                 <section className="grid md:grid-cols-2 gap-12">

@@ -202,11 +202,12 @@ export function FreelanceRateCalculator({
                                 <Input
                                     id="desiredIncome"
                                     type="number"
+                                    aria-describedby="desiredIncome-hint"
                                     value={calculatorInputs.desiredIncome}
                                     onChange={(e) => handleInputChange('desiredIncome', e.target.value)}
                                     placeholder="60000"
                                 />
-                                <p className="text-sm text-gray-500">What you want to take home per year</p>
+                                <p id="desiredIncome-hint" className="text-sm text-gray-500">What you want to take home per year</p>
                             </div>
 
                             <div className="space-y-2">
@@ -214,11 +215,12 @@ export function FreelanceRateCalculator({
                                 <Input
                                     id="billableHours"
                                     type="number"
+                                    aria-describedby="billableHours-hint"
                                     value={calculatorInputs.billableHours}
                                     onChange={(e) => handleInputChange('billableHours', e.target.value)}
                                     placeholder="25"
                                 />
-                                <p className="text-sm text-gray-500">Real client hours you can invoice</p>
+                                <p id="billableHours-hint" className="text-sm text-gray-500">Real client hours you can invoice</p>
                             </div>
 
                             <div className="space-y-2">
@@ -226,11 +228,12 @@ export function FreelanceRateCalculator({
                                 <Input
                                     id="monthlyExpenses"
                                     type="number"
+                                    aria-describedby="monthlyExpenses-hint"
                                     value={calculatorInputs.monthlyExpenses}
                                     onChange={(e) => handleInputChange('monthlyExpenses', e.target.value)}
                                     placeholder="1000"
                                 />
-                                <p className="text-sm text-gray-500">Software, tools, equipment, subscriptions</p>
+                                <p id="monthlyExpenses-hint" className="text-sm text-gray-500">Software, tools, equipment, subscriptions</p>
                             </div>
 
                             <div className="space-y-2">
@@ -238,11 +241,12 @@ export function FreelanceRateCalculator({
                                 <Input
                                     id="platformFees"
                                     type="number"
+                                    aria-describedby="platformFees-hint"
                                     value={calculatorInputs.platformFees}
                                     onChange={(e) => handleInputChange('platformFees', e.target.value)}
                                     placeholder="15"
                                 />
-                                <p className="text-sm text-gray-500">Upwork, Fiverr, or marketplace fees</p>
+                                <p id="platformFees-hint" className="text-sm text-gray-500">Upwork, Fiverr, or marketplace fees</p>
                             </div>
                         </div>
 
@@ -251,11 +255,12 @@ export function FreelanceRateCalculator({
                             <Input
                                 id="taxBuffer"
                                 type="number"
+                                aria-describedby="taxBuffer-hint"
                                 value={calculatorInputs.taxBuffer}
                                 onChange={(e) => handleInputChange('taxBuffer', e.target.value)}
                                 placeholder="30"
                             />
-                            <p className="text-sm text-gray-500">Set aside for taxes and surprises</p>
+                            <p id="taxBuffer-hint" className="text-sm text-gray-500">Set aside for taxes and surprises</p>
                         </div>
 
                         <div className="rounded-xl border border-slate-200/70 bg-slate-50/80 p-4 text-sm text-slate-600">
@@ -272,7 +277,7 @@ export function FreelanceRateCalculator({
                                 Your rate floor
                             </CardTitle>
                         </CardHeader>
-                        <CardContent>
+                        <CardContent role="region" aria-live="polite">
                             <div className="flex items-end gap-3">
                                 <span className="text-4xl font-bold text-emerald-600">
                                     {formatCurrency(calculation.hourlyRate, 2)}
