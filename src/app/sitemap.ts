@@ -1,5 +1,6 @@
 import type { MetadataRoute } from 'next';
 import { blogPosts } from '@/lib/blog';
+import { rates } from '@/data/rates';
 
 const baseUrl = 'https://www.sidestackers.com';
 
@@ -22,12 +23,20 @@ export default function sitemap(): MetadataRoute.Sitemap {
     lastModified: staticLastModified,
   }));
 
+
+  const rateEntries = rates.map((rate) => ({
+    url: `${baseUrl}/rates/${rate.slug}`,
+    lastModified: staticLastModified,
+    changeFrequency: 'weekly' as const,
+    priority: 0.9,
+  }));
+
   const blogEntries = blogPosts.map((post) => ({
     url: `${baseUrl}/blog/${post.slug}`,
-    lastModified: post.updatedAt,
+    lastModified: new Date(post.publishedAt || staticLastModified),
     changeFrequency: 'monthly' as const,
     priority: 0.7,
   }));
 
-  return [...staticEntries, ...blogEntries];
+  return [...staticEntries, ...rateEntries, ...blogEntries];
 }

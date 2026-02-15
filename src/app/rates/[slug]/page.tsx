@@ -1,0 +1,259 @@
+import { Metadata } from 'next';
+import { rates } from '@/data/rates';
+import { FreelanceRateCalculator } from '@/components/tools/FreelanceRateCalculator';
+import { notFound } from 'next/navigation';
+import Link from 'next/link';
+import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
+import { Badge } from '@/components/ui/badge';
+import { CheckCircle, TrendingUp, DollarSign, ArrowRight } from 'lucide-react';
+import { Button } from '@/components/ui/button';
+
+export async function generateStaticParams() {
+    return rates.map((rate) => ({
+        slug: rate.slug,
+    }));
+}
+
+export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
+    const { slug } = await params;
+    const rate = rates.find((r) => r.slug === slug);
+
+    if (!rate) {
+        return {
+            title: 'Rate Guide Not Found',
+        };
+    }
+
+    return {
+        title: rate.title,
+        description: rate.metaDescription,
+        openGraph: {
+            title: rate.title,
+            description: rate.metaDescription,
+            type: 'article',
+            url: `https://www.sidestackers.com/rates/${rate.slug}`,
+        },
+    };
+}
+
+export default async function RatePage({ params }: { params: Promise<{ slug: string }> }) {
+    const { slug } = await params;
+    const rate = rates.find((r) => r.slug === slug);
+
+    if (!rate) {
+        notFound();
+    }
+
+    const relatedRates = rates.filter((r) => rate.relatedSlugs?.includes(r.slug));
+
+    const jsonLd = {
+        '@context': 'https://schema.org',
+        '@type': 'Article',
+        headline: rate.title,
+        description: rate.metaDescription,
+        author: {
+            '@type': 'Organization',
+            name: 'SideStackers',
+        },
+        publisher: {
+            '@type': 'Organization',
+            name: 'SideStackers',
+            logo: {
+                '@type': 'ImageObject',
+                url: 'https://www.sidestackers.com/sidestackers.png',
+            },
+        },
+        mainEntityOfPage: {
+            '@type': 'WebPage',
+            '@id': `https://www.sidestackers.com/rates/${rate.slug}`,
+        },
+    };
+
+    const faqSchema = {
+        '@context': 'https://schema.org',
+        '@type': 'FAQPage',
+        mainEntity: rate.faqs.map((faq) => ({
+            '@type': 'Question',
+            name: faq.question,
+            acceptedAnswer: {
+                '@type': 'Answer',
+                text: faq.answer,
+            },
+        })),
+    };
+
+    return (
+        <div className="min-h-screen bg-slate-50">
+            <script
+                type="application/ld+json"
+                dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+            />
+            <script
+                type="application/ld+json"
+                dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+            />
+
+            {/* Breadcrumb */}
+            <div className="bg-white border-b border-slate-200">
+                <div className="container mx-auto px-4 py-4 max-w-6xl">
+                    <nav className="text-sm text-slate-500 flex items-center gap-2">
+                        <Link href="/" className="hover:text-emerald-600">Home</Link>
+                        <span>/</span>
+                        <Link href="/freelance-rate-calculator" className="hover:text-emerald-600">Calculators</Link>
+                        <span>/</span>
+                        <span className="text-emerald-700 font-medium capitalize">{rate.profession} Rates</span>
+                    </nav>
+                </div>
+            </div>
+
+            <main className="container mx-auto px-4 py-10 max-w-6xl space-y-16">
+                {/* Header Section */}
+                <section className="text-center space-y-6 max-w-4xl mx-auto">
+                    <Badge className="bg-emerald-100 text-emerald-700 hover:bg-emerald-200">
+                        {rate.profession} Rate Guide 2026
+                    </Badge>
+                    <h1 className="text-4xl md:text-5xl font-bold text-slate-900 leading-tight">
+                        {rate.title}
+                    </h1>
+                    <p className="text-xl text-slate-600">
+                        {rate.description} Use the calculator below to find your specific rate floor based on your expenses.
+                    </p>
+                </section>
+
+                {/* Calculator Embed */}
+                <section id="calculator" className="scroll-mt-24">
+                    <FreelanceRateCalculator
+                        profession={rate.profession}
+                        defaultHours={25}
+                        defaultIncome={60000} // Could vary by profession tier visually, but let's stick to standard default
+                        hideHeader={true}
+                        className="ring-1 ring-slate-200 shadow-xl rounded-3xl bg-white p-6 md:p-8"
+                    />
+                </section>
+
+                {/* Data Grid */}
+                <section className="grid md:grid-cols-3 gap-6">
+                    <Card className="border-emerald-100 bg-emerald-50/50">
+                        <CardHeader>
+                            <CardTitle className="text-emerald-700 flex items-center gap-2">
+                                <DollarSign className="w-5 h-5" /> Junior Rate
+                            </CardTitle>
+                        </CardHeader>
+                        <CardContent>
+                            <div className="text-3xl font-bold text-slate-900">${rate.hourly_low}<span className="text-base font-normal text-slate-500">/hr</span></div>
+                            <p className="text-sm text-slate-600 mt-2">Entry-level, building portfolio, 0-2 years exp.</p>
+                        </CardContent>
+                    </Card>
+                    <Card className="border-blue-100 bg-blue-50/50">
+                        <CardHeader>
+                            <CardTitle className="text-blue-700 flex items-center gap-2">
+                                <TrendingUp className="w-5 h-5" /> Mid-Level
+                            </CardTitle>
+                        </CardHeader>
+                        <CardContent>
+                            <div className="text-3xl font-bold text-slate-900">${rate.hourly_mid}<span className="text-base font-normal text-slate-500">/hr</span></div>
+                            <p className="text-sm text-slate-600 mt-2">Proficient, strong portfolio, 3-5 years exp.</p>
+                        </CardContent>
+                    </Card>
+                    <Card className="border-purple-100 bg-purple-50/50">
+                        <CardHeader>
+                            <CardTitle className="text-purple-700 flex items-center gap-2">
+                                <CheckCircle className="w-5 h-5" /> Senior/Expert
+                            </CardTitle>
+                        </CardHeader>
+                        <CardContent>
+                            <div className="text-3xl font-bold text-slate-900">${rate.hourly_high}+<span className="text-base font-normal text-slate-500">/hr</span></div>
+                            <p className="text-sm text-slate-600 mt-2">Specialized niche, proven ROI, 5+ years exp.</p>
+                        </CardContent>
+                    </Card>
+                </section>
+
+                {/* Skills & Tools */}
+                <section className="grid md:grid-cols-2 gap-12">
+                    <div className="space-y-6">
+                        <h3 className="text-2xl font-bold text-slate-900">High-Value Skills</h3>
+                        <p className="text-slate-600">Clients pay premiums for these specific skills in 2026.</p>
+                        <div className="flex flex-wrap gap-2">
+                            {rate.skills.map(skill => (
+                                <Badge key={skill} variant="secondary" className="px-3 py-1 text-sm bg-slate-100 text-slate-700">
+                                    {skill}
+                                </Badge>
+                            ))}
+                        </div>
+                    </div>
+                    <div className="space-y-6">
+                        <h3 className="text-2xl font-bold text-slate-900">Standard Tool Stack</h3>
+                        <p className="text-slate-600">Proficiency in these tools is expected at mid-senior levels.</p>
+                        <div className="flex flex-wrap gap-2">
+                            {rate.tools.map(tool => (
+                                <Badge key={tool} variant="outline" className="px-3 py-1 text-sm border-slate-300 text-slate-700">
+                                    {tool}
+                                </Badge>
+                            ))}
+                        </div>
+                    </div>
+                </section>
+
+                {/* FAQs */}
+                <section className="space-y-8">
+                    <div className="text-center max-w-2xl mx-auto">
+                        <h2 className="text-3xl font-bold text-slate-900">Common Questions</h2>
+                        <p className="text-slate-600 mt-2">Specific pricing advice for {rate.profession}s.</p>
+                    </div>
+                    <div className="grid md:grid-cols-2 gap-6">
+                        {rate.faqs.map((faq, i) => (
+                            <Card key={i} className="hover:shadow-md transition-shadow">
+                                <CardHeader>
+                                    <CardTitle className="text-lg">{faq.question}</CardTitle>
+                                </CardHeader>
+                                <CardContent>
+                                    <p className="text-slate-600 leading-relaxed">{faq.answer}</p>
+                                </CardContent>
+                            </Card>
+                        ))}
+                    </div>
+                </section>
+
+                {/* Related Guides */}
+                {relatedRates.length > 0 && (
+                    <section className="border-t border-slate-200 pt-12">
+                        <h3 className="text-2xl font-bold text-slate-900 mb-8">Compare Other Rates</h3>
+                        <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
+                            {relatedRates.map((related) => (
+                                <Link key={related.slug} href={`/rates/${related.slug}`} className="group block">
+                                    <Card className="h-full hover:border-emerald-200 hover:shadow-md transition-all">
+                                        <CardContent className="p-4">
+                                            <div className="font-semibold text-slate-900 group-hover:text-emerald-700">
+                                                {related.profession}
+                                            </div>
+                                            <div className="text-sm text-slate-500 mt-1 flex items-center gap-1">
+                                                View Rates <ArrowRight className="w-3 h-3 transition-transform group-hover:translate-x-1" />
+                                            </div>
+                                        </CardContent>
+                                    </Card>
+                                </Link>
+                            ))}
+                        </div>
+                    </section>
+                )}
+
+                {/* CTA */}
+                <section className="bg-slate-900 rounded-3xl p-8 md:p-12 text-center text-white">
+                    <h2 className="text-3xl font-bold mb-4">Ready to standardize your income?</h2>
+                    <p className="text-slate-300 mb-8 max-w-2xl mx-auto">
+                        Stop guessing. Use the calculator above to find your floor, then add your profit margin.
+                    </p>
+                    <Button
+                        asChild
+                        className="bg-emerald-500 hover:bg-emerald-600 text-white px-8 py-6 text-lg rounded-xl font-bold"
+                    >
+                        <Link href="#calculator">
+                            Calculate My {rate.profession} Rate
+                        </Link>
+                    </Button>
+                </section>
+
+            </main>
+        </div>
+    );
+}

@@ -1,50 +1,15 @@
 'use client';
 
-import { useMemo, useState } from 'react';
-import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
+import { FreelanceRateCalculator } from '@/components/tools/FreelanceRateCalculator';
 import { Badge } from '@/components/ui/badge';
+import { CheckCircle } from 'lucide-react';
+import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
+import { TrendingUp, Calculator, Copy } from 'lucide-react';
 import { Button } from '@/components/ui/button';
-import { Input } from '@/components/ui/input';
-import { Label } from '@/components/ui/label';
-import { Calculator, Target, DollarSign, TrendingUp, CheckCircle, Copy } from 'lucide-react';
-import Link from 'next/link';
 
 const toolTitle = 'Freelance Rate Calculator (2026): Calculate Your Hourly Rate';
 const toolDescription = 'Calculate a realistic freelance hourly rate based on income goals, expenses, platform fees, and taxes.';
 const toolUrl = 'https://www.sidestackers.com/freelance-rate-calculator';
-
-const presets = [
-  {
-    label: 'Starter',
-    values: {
-      desiredIncome: 45000,
-      billableHours: 20,
-      monthlyExpenses: 500,
-      platformFees: 15,
-      taxBuffer: 25,
-    },
-  },
-  {
-    label: 'Growth',
-    values: {
-      desiredIncome: 75000,
-      billableHours: 25,
-      monthlyExpenses: 1200,
-      platformFees: 10,
-      taxBuffer: 30,
-    },
-  },
-  {
-    label: 'Premium',
-    values: {
-      desiredIncome: 120000,
-      billableHours: 30,
-      monthlyExpenses: 2000,
-      platformFees: 5,
-      taxBuffer: 30,
-    },
-  },
-];
 
 const faqs = [
   {
@@ -79,81 +44,7 @@ const faqs = [
   },
 ];
 
-const embedCode = `<iframe src="${toolUrl}" title="Freelance Rate Calculator" style="width:100%;height:900px;border:0;border-radius:16px;" loading="lazy"></iframe>`;
-
-export default function FreelanceRateCalculator() {
-  const [calculatorInputs, setCalculatorInputs] = useState({
-    desiredIncome: 60000,
-    billableHours: 25,
-    monthlyExpenses: 1000,
-    platformFees: 15,
-    taxBuffer: 30,
-  });
-  const [copied, setCopied] = useState(false);
-
-  const calculation = useMemo(() => {
-    const {
-      desiredIncome,
-      billableHours,
-      monthlyExpenses,
-      platformFees,
-      taxBuffer,
-    } = calculatorInputs;
-
-    const annualExpenses = monthlyExpenses * 12;
-    const platformFeesAmount = (desiredIncome + annualExpenses) * (platformFees / 100);
-    const taxBufferAmount = (desiredIncome + annualExpenses + platformFeesAmount) * (taxBuffer / 100);
-    const totalCosts = desiredIncome + annualExpenses + platformFeesAmount + taxBufferAmount;
-    const totalBillableHours = Math.max(billableHours * 52, 0);
-    const hourlyRate = totalBillableHours > 0 ? totalCosts / totalBillableHours : 0;
-    const dailyRate = hourlyRate * 8;
-    const weeklyRate = hourlyRate * billableHours;
-    const monthlyRate = weeklyRate * 4.33;
-
-    return {
-      hourlyRate,
-      dailyRate,
-      weeklyRate,
-      monthlyRate,
-      totalCosts,
-      totalBillableHours,
-      annualExpenses,
-      platformFeesAmount,
-      taxBufferAmount,
-    };
-  }, [calculatorInputs]);
-
-  const formatCurrency = (amount: number, fractionDigits = 0) => {
-    return new Intl.NumberFormat('en-US', {
-      style: 'currency',
-      currency: 'USD',
-      minimumFractionDigits: fractionDigits,
-      maximumFractionDigits: fractionDigits,
-    }).format(amount || 0);
-  };
-
-  const handleInputChange = (field: string, value: string) => {
-    const numValue = Number(value) || 0;
-    setCalculatorInputs((prev) => ({
-      ...prev,
-      [field]: numValue,
-    }));
-  };
-
-  const applyPreset = (values: typeof calculatorInputs) => {
-    setCalculatorInputs(values);
-  };
-
-  const handleCopyEmbed = async () => {
-    try {
-      await navigator.clipboard.writeText(embedCode);
-      setCopied(true);
-      window.setTimeout(() => setCopied(false), 2000);
-    } catch (error) {
-      setCopied(false);
-    }
-  };
-
+export default function FreelanceRateCalculatorPage() {
   const softwareSchema = {
     '@context': 'https://schema.org',
     '@type': 'WebApplication',
@@ -233,194 +124,8 @@ export default function FreelanceRateCalculator() {
             </div>
           </section>
 
-          <section id="calculator" className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_360px]">
-            <Card className="border-slate-200/70 bg-white/90 shadow-sm">
-              <CardHeader className="space-y-4">
-                <div className="flex items-center gap-2 text-sm text-emerald-700">
-                  <Target className="w-4 h-4" />
-                  Calculator inputs
-                </div>
-                <CardTitle className="text-2xl">Build your rate in minutes</CardTitle>
-                <div className="flex flex-wrap gap-2">
-                  {presets.map((preset) => (
-                    <Button
-                      key={preset.label}
-                      variant="outline"
-                      size="sm"
-                      onClick={() => applyPreset(preset.values)}
-                    >
-                      {preset.label}
-                    </Button>
-                  ))}
-                </div>
-              </CardHeader>
-              <CardContent className="space-y-6">
-                <div className="grid md:grid-cols-2 gap-4">
-                  <div className="space-y-2">
-                    <Label htmlFor="desiredIncome">Desired Annual Income ($)</Label>
-                    <Input
-                      id="desiredIncome"
-                      type="number"
-                      value={calculatorInputs.desiredIncome}
-                      onChange={(e) => handleInputChange('desiredIncome', e.target.value)}
-                      placeholder="60000"
-                    />
-                    <p className="text-sm text-gray-500">What you want to take home per year</p>
-                  </div>
-
-                  <div className="space-y-2">
-                    <Label htmlFor="billableHours">Billable Hours Per Week</Label>
-                    <Input
-                      id="billableHours"
-                      type="number"
-                      value={calculatorInputs.billableHours}
-                      onChange={(e) => handleInputChange('billableHours', e.target.value)}
-                      placeholder="25"
-                    />
-                    <p className="text-sm text-gray-500">Real client hours you can invoice</p>
-                  </div>
-
-                  <div className="space-y-2">
-                    <Label htmlFor="monthlyExpenses">Monthly Business Expenses ($)</Label>
-                    <Input
-                      id="monthlyExpenses"
-                      type="number"
-                      value={calculatorInputs.monthlyExpenses}
-                      onChange={(e) => handleInputChange('monthlyExpenses', e.target.value)}
-                      placeholder="1000"
-                    />
-                    <p className="text-sm text-gray-500">Software, tools, equipment, subscriptions</p>
-                  </div>
-
-                  <div className="space-y-2">
-                    <Label htmlFor="platformFees">Platform Fees (%)</Label>
-                    <Input
-                      id="platformFees"
-                      type="number"
-                      value={calculatorInputs.platformFees}
-                      onChange={(e) => handleInputChange('platformFees', e.target.value)}
-                      placeholder="15"
-                    />
-                    <p className="text-sm text-gray-500">Upwork, Fiverr, or marketplace fees</p>
-                  </div>
-                </div>
-
-                <div className="space-y-2">
-                  <Label htmlFor="taxBuffer">Tax Buffer (%)</Label>
-                  <Input
-                    id="taxBuffer"
-                    type="number"
-                    value={calculatorInputs.taxBuffer}
-                    onChange={(e) => handleInputChange('taxBuffer', e.target.value)}
-                    placeholder="30"
-                  />
-                  <p className="text-sm text-gray-500">Set aside for taxes and surprises</p>
-                </div>
-
-                <div className="rounded-xl border border-slate-200/70 bg-slate-50/80 p-4 text-sm text-slate-600">
-                  Your hourly rate below is the minimum you need to cover income, expenses, platform fees, and taxes.
-                </div>
-              </CardContent>
-            </Card>
-
-            <div className="lg:sticky lg:top-24 h-fit">
-              <Card className="border-emerald-200/70 bg-gradient-to-br from-emerald-50 via-white to-sky-50 shadow-sm">
-                <CardHeader>
-                  <CardTitle className="flex items-center gap-2 text-emerald-900">
-                    <DollarSign className="w-5 h-5" />
-                    Your rate floor
-                  </CardTitle>
-                </CardHeader>
-                <CardContent>
-                  <div className="flex items-end gap-3">
-                    <span className="text-4xl font-bold text-emerald-600">
-                      {formatCurrency(calculation.hourlyRate, 2)}
-                    </span>
-                    <span className="text-sm text-slate-600 pb-1">per hour</span>
-                  </div>
-
-                  <div className="mt-6 grid grid-cols-2 gap-3">
-                    <div className="rounded-xl bg-white/80 border border-emerald-100 p-3">
-                      <p className="text-xs uppercase tracking-wide text-slate-500">Day rate</p>
-                      <p className="text-lg font-semibold text-slate-800">
-                        {formatCurrency(calculation.dailyRate)}
-                      </p>
-                    </div>
-                    <div className="rounded-xl bg-white/80 border border-emerald-100 p-3">
-                      <p className="text-xs uppercase tracking-wide text-slate-500">Weekly</p>
-                      <p className="text-lg font-semibold text-slate-800">
-                        {formatCurrency(calculation.weeklyRate)}
-                      </p>
-                    </div>
-                    <div className="rounded-xl bg-white/80 border border-emerald-100 p-3">
-                      <p className="text-xs uppercase tracking-wide text-slate-500">Monthly</p>
-                      <p className="text-lg font-semibold text-slate-800">
-                        {formatCurrency(calculation.monthlyRate)}
-                      </p>
-                    </div>
-                    <div className="rounded-xl bg-white/80 border border-emerald-100 p-3">
-                      <p className="text-xs uppercase tracking-wide text-slate-500">Annual</p>
-                      <p className="text-lg font-semibold text-slate-800">
-                        {formatCurrency(calculation.totalCosts)}
-                      </p>
-                    </div>
-                  </div>
-
-                  <div className="mt-6 rounded-xl bg-white/80 border border-emerald-100 p-4 text-sm text-slate-600">
-                    <div className="flex items-center gap-2 text-emerald-700 font-semibold">
-                      <CheckCircle className="w-4 h-4" />
-                      Minimum sustainable rate
-                    </div>
-                    <p className="mt-2">
-                      This rate assumes {calculatorInputs.billableHours} billable hours per week and keeps your income goals intact.
-                    </p>
-                  </div>
-
-                  <div className="mt-6 space-y-2 text-sm text-slate-600">
-                    <div className="flex items-center justify-between">
-                      <span>Annual expenses</span>
-                      <span className="font-semibold">{formatCurrency(calculation.annualExpenses)}</span>
-                    </div>
-                    <div className="flex items-center justify-between">
-                      <span>Platform fees</span>
-                      <span className="font-semibold">{formatCurrency(calculation.platformFeesAmount)}</span>
-                    </div>
-                    <div className="flex items-center justify-between">
-                      <span>Tax buffer</span>
-                      <span className="font-semibold">{formatCurrency(calculation.taxBufferAmount)}</span>
-                    </div>
-                    <div className="flex items-center justify-between">
-                      <span>Billable hours/year</span>
-                      <span className="font-semibold">{Math.round(calculation.totalBillableHours)}</span>
-                    </div>
-                  </div>
-                </CardContent>
-              </Card>
-            </div>
-          </section>
-
-          <section>
-            <Card className="border-slate-200/70 bg-white/80 shadow-sm">
-              <CardHeader>
-                <CardTitle className="flex items-center gap-2">
-                  <Copy className="w-5 h-5" />
-                  Embed this calculator
-                </CardTitle>
-              </CardHeader>
-              <CardContent className="space-y-4">
-                <p className="text-sm text-slate-600">
-                  Want backlinks and referrals? Embed this calculator on your blog or resources page.
-                </p>
-                <div className="rounded-xl border border-slate-200 bg-slate-950 text-slate-100 p-4 text-xs">
-                  <pre className="whitespace-pre-wrap break-words">{embedCode}</pre>
-                </div>
-                <Button variant="outline" className="gap-2" onClick={handleCopyEmbed}>
-                  <Copy className="w-4 h-4" />
-                  {copied ? 'Embed code copied' : 'Copy embed code'}
-                </Button>
-              </CardContent>
-            </Card>
-          </section>
+          {/* Render the reusable component, passing hideHeader since we have a custom header above */}
+          <FreelanceRateCalculator hideHeader={true} />
 
           <div className="space-y-8">
             <Card className="border-slate-200/70 bg-white/80 shadow-sm">
@@ -558,7 +263,8 @@ export default function FreelanceRateCalculator() {
                   <Button
                     className="bg-emerald-600 hover:bg-emerald-700 text-white px-8 py-3 text-lg font-semibold"
                     onClick={() => {
-                      const calculatorElement = document.getElementById('calculator');
+                      // Simple scroll to top or calculator element via ID (which is in the component now)
+                      const calculatorElement = document.getElementById('rate-calculator');
                       if (calculatorElement) {
                         calculatorElement.scrollIntoView({ behavior: 'smooth' });
                       }
