@@ -26,6 +26,16 @@ export const blogPosts: BlogPost[] = [
     author: "SideStackers Team"
   },
   {
+    slug: "adobe-illustrator-alternatives",
+    title: "Adobe Illustrator Alternative: 7 Best Tools in 2026 (Free & Paid)",
+    excerpt: "Looking for an Adobe Illustrator alternative? Discover 7 powerful design tools (free & paid) that save you $600/year.",
+    category: "Design",
+    readTime: "13 min read",
+    publishedAt: "2026-02-15",
+    updatedAt: "2026-02-15",
+    author: "Momer"
+  },
+  {
     slug: "substack-alternatives",
     title: "Substack Alternatives (2026): 9 Best Newsletter Platforms (Free + Paid)",
     excerpt: "Compare 9 newsletter platforms by pricing, fees, growth tools, and monetization. Updated 2026.",
