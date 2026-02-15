@@ -567,7 +567,7 @@ export default function AdobeIllustratorAlternativePost() {
                                 </CardHeader>
                                 <CardContent>
                                     <ul className="list-disc pl-5 space-y-2 text-sm text-slate-700">
-                                        <li><strong><Link href="https://www.notion.so/" className="text-emerald-600 underline">Notion</Link>:</strong> Project management & rate tracking</li>
+                                        <li><strong><Link href="https://www.notion.so/" className="text-emerald-600 underline">Notion</Link>:</strong> Project management & rate tracking (here's my <Link href="/rates/graphic-designer" className="text-emerald-600 underline">graphic designer rate guide</Link>)</li>
                                         <li><strong>Grammarly:</strong> Proofreading briefs (professionalism matters!)</li>
                                         <li><strong>Loom:</strong> Recording design walkthroughs for clients</li>
                                     </ul>
