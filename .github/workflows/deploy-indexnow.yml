@@ -3,6 +3,7 @@ name: Submit to IndexNow
 on:
   push:
     branches: [ "main" ]
+  workflow_dispatch:
 
 jobs:
   indexnow:
