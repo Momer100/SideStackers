@@ -466,20 +466,18 @@ export default function SideStackers() {
                   </div>
                   <div className="rounded-2xl bg-white/10 border border-white/20 p-3 backdrop-blur-sm">
                     <Script
-                      async
                       src="https://subscribe-forms.beehiiv.com/embed.js"
                       strategy="afterInteractive"
                     />
                     <iframe
                       title="SideStackers newsletter signup"
-                      src="https://subscribe-forms.beehiiv.com/397a8dd5-8bcf-4a1b-aa9f-d6fb81340e93"
+                      src="https://subscribe-forms.beehiiv.com/ac803ddd-e4e1-4427-910a-b868a950846c"
                       className="beehiiv-embed w-full"
                       data-test-id="beehiiv-embed"
                       frameBorder="0"
                       scrolling="no"
-                      loading="lazy"
                       style={{
-                        height: '291px',
+                        height: '351px',
                         margin: 0,
                         borderRadius: 0,
                         backgroundColor: 'transparent',
@@ -488,7 +486,6 @@ export default function SideStackers() {
                       }}
                     />
                     <Script
-                      async
                       src="https://subscribe-forms.beehiiv.com/attribution.js"
                       strategy="afterInteractive"
                     />
