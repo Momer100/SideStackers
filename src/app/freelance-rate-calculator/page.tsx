@@ -6,6 +6,7 @@ import { CheckCircle } from 'lucide-react';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { TrendingUp, Calculator, Copy } from 'lucide-react';
 import { Button } from '@/components/ui/button';
+import { Newsletter } from '@/components/Newsletter';
 
 const toolTitle = 'Freelance Rate Calculator (2026): Calculate Your Hourly Rate';
 const toolDescription = 'Calculate a realistic freelance hourly rate based on income goals, expenses, platform fees, and taxes.';
@@ -278,6 +279,8 @@ export default function FreelanceRateCalculatorPage() {
             </Card>
           </section>
         </main>
+
+        <Newsletter />
 
         <footer className="bg-white border-t py-8 px-4 mt-12">
           <div className="container mx-auto text-center">
