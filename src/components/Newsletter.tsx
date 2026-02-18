@@ -81,11 +81,11 @@ export function Newsletter({
                             <div className="relative flex flex-col items-center lg:items-end">
                                 <div className="w-full max-w-[440px] space-y-4">
                                     <div className="rounded-[2rem] bg-white p-6 md:p-8 shadow-2xl shadow-emerald-950/20">
-                                        <h3 className="text-xl font-bold text-slate-900 mb-1 text-center lg:text-left">Claim your free copy</h3>
-                                        <p className="text-slate-500 mb-6 text-center lg:text-left text-sm">Enter your email to receive the income tracker and join the newsletter.</p>
+                                        <h3 className="text-xl font-bold text-slate-900 mb-1 text-center">Claim your free copy</h3>
+                                        <p className="text-slate-500 mb-6 text-center text-sm">Enter your email to receive the income tracker and join the newsletter.</p>
 
-                                        {/* VISUAL MASK: Tighter Cropping */}
-                                        <div className="relative h-[100px] w-full overflow-hidden rounded-xl border border-slate-100 bg-slate-50/50 p-0 shadow-inner">
+                                        {/* VISUAL MASK: Ultra-precise cropping to hide serif leakage */}
+                                        <div className="relative h-[118px] w-full overflow-hidden rounded-xl border border-slate-100 bg-slate-50/50 p-0 shadow-inner">
                                             <Script
                                                 src="https://subscribe-forms.beehiiv.com/embed.js"
                                                 strategy="afterInteractive"
@@ -99,7 +99,7 @@ export function Newsletter({
                                                 scrolling="no"
                                                 style={{
                                                     height: '400px',
-                                                    top: '-232px', // Fine-tuned mask offset
+                                                    top: '-278px', // Deep crop to hide all internal headers
                                                     margin: 0,
                                                     backgroundColor: 'transparent',
                                                     maxWidth: '100%',
