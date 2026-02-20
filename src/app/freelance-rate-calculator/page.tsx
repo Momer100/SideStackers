@@ -7,6 +7,7 @@ import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { TrendingUp, Calculator, Copy } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Newsletter } from '@/components/Newsletter';
+import { LeadMagnetBox } from '@/components/LeadMagnetBox';
 
 const toolTitle = 'Freelance Rate Calculator (2026): Calculate Your Hourly Rate';
 const toolDescription = 'Calculate a realistic freelance hourly rate based on income goals, expenses, platform fees, and taxes.';
@@ -127,6 +128,9 @@ export default function FreelanceRateCalculatorPage() {
 
           {/* Render the reusable component, passing hideHeader since we have a custom header above */}
           <FreelanceRateCalculator hideHeader={true} />
+
+          {/* Mega Box Lead Magnet - Centered & Full Width */}
+          <LeadMagnetBox />
 
           <div className="space-y-8">
             <Card className="border-slate-200/70 bg-white/80 shadow-sm">
@@ -280,7 +284,6 @@ export default function FreelanceRateCalculatorPage() {
           </section>
         </main>
 
-        <Newsletter />
 
         <footer className="bg-white border-t py-8 px-4 mt-12">
           <div className="container mx-auto text-center">

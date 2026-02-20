@@ -7,6 +7,7 @@ import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
 import { CheckCircle, TrendingUp, DollarSign, ArrowRight } from 'lucide-react';
 import { Button } from '@/components/ui/button';
+import { LeadMagnetBox } from '@/components/LeadMagnetBox';
 
 export async function generateStaticParams() {
     return rates.map((rate) => ({
@@ -166,6 +167,8 @@ export default async function RatePage({ params }: { params: Promise<{ slug: str
                         className="ring-1 ring-slate-200 shadow-xl rounded-3xl bg-white p-6 md:p-8"
                     />
                 </section>
+
+                <LeadMagnetBox />
 
                 {/* Data Grid */}
                 <section className="grid md:grid-cols-3 gap-6">
