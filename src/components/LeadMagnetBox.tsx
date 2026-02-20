@@ -126,7 +126,7 @@ export function LeadMagnetBox({
                 </div>
 
                 <div className="flex flex-wrap items-center justify-center gap-x-8 gap-y-4 py-4 border-y border-white/10 w-full max-w-3xl mb-10">
-                    {['Track clients', 'Never miss $', '1,247 use this'].map((benefit, i) => (
+                    {['Track clients', 'Never miss $', '100% free'].map((benefit, i) => (
                         <div key={i} className="flex items-center gap-2.5 text-white font-semibold filter drop-shadow-sm">
                             <CheckCircle2 className="w-6 h-6 text-emerald-300 flex-shrink-0" />
                             <span>{benefit}</span>
