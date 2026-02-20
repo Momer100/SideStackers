@@ -421,7 +421,7 @@ export default function SideStackers() {
 
       {/* EMAIL SIGNUP CTA */}
       <div className="py-8 px-4">
-        <LeadMagnetBox />
+        <LeadMagnetBox headline={<>Start earning more — grab your <span className="text-amber-300 font-bold">FREE</span> Income Tracker</>} />
       </div>
 
       {/* FOOTER */}

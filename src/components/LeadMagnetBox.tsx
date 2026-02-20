@@ -3,10 +3,12 @@
 import Script from 'next/script';
 import { Gift, CheckCircle2, ShieldCheck } from 'lucide-react';
 
+import { type ReactNode } from 'react';
+
 interface LeadMagnetBoxProps {
     variant?: 'full' | 'compact';
-    headline?: string;
-    subheadline?: string;
+    headline?: ReactNode;
+    subheadline?: ReactNode;
 }
 
 export function LeadMagnetBox({
@@ -30,7 +32,7 @@ export function LeadMagnetBox({
                         )}
                     </h3>
                     <p className="text-white/90 text-base md:text-lg font-medium mb-6 max-w-lg">
-                        {subheadline || 'Track clients, invoices & payments — never miss a dollar.'}
+                        {subheadline || 'Drop your email — we\'ll send it straight to your inbox.'}
                     </p>
 
                     {/* Native Kit Form - Compact */}
@@ -118,11 +120,7 @@ export function LeadMagnetBox({
                     </h2>
                     <p className="text-white/95 text-lg md:text-xl font-medium">
                         {subheadline || (
-                            <>Get our{' '}
-                                <span className="text-amber-300 font-bold underline decoration-amber-300/30 underline-offset-4">
-                                    FREE Income Tracker Spreadsheet
-                                </span>{' '}
-                                + learn how to never miss a payment.</>
+                            <>Enter your email and we'll send the tracker straight to your inbox — plus an exclusive 50% off deal.</>
                         )}
                     </p>
                 </div>
