@@ -1,5 +1,6 @@
 import type { ReactNode } from 'react';
 import { Badge } from '@/components/ui/badge';
+import { LeadMagnetBox } from '@/components/LeadMagnetBox';
 
 interface PostShellProps {
   title: string;
@@ -52,6 +53,9 @@ export function PostShell({
         </section>
 
         <div className="space-y-10">{children}</div>
+
+        {/* Lead Magnet CTA — auto-injected on all blog posts */}
+        <LeadMagnetBox variant="compact" />
       </div>
     </div>
   );

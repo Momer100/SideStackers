@@ -6,7 +6,7 @@ import { TrendingUp, Check, Calculator, Briefcase } from 'lucide-react';
 import Link from 'next/link';
 import { tools } from '@/lib/tools';
 import { blogPosts } from '@/lib/blog';
-import { Newsletter } from '@/components/Newsletter';
+import { LeadMagnetBox } from '@/components/LeadMagnetBox';
 
 const ogImage = 'https://www.sidestackers.com/opengraph-image';
 
@@ -420,7 +420,9 @@ export default function SideStackers() {
       </section>
 
       {/* EMAIL SIGNUP CTA */}
-      <Newsletter />
+      <div className="py-8 px-4">
+        <LeadMagnetBox />
+      </div>
 
       {/* FOOTER */}
       <footer className="relative bg-slate-950 text-white py-14 px-4">
