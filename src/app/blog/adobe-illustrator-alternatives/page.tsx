@@ -85,13 +85,13 @@ export default function AdobeIllustratorAlternativePost() {
 
     const blogSchema = {
         '@context': 'https://schema.org',
-        '@type': 'BlogPosting',
+        '@type': ['BlogPosting', 'Article'],
         headline: post.title,
         description: post.description,
         datePublished: post.publishedAt,
         dateModified: post.updatedAt,
         author: {
-            '@type': 'Organization',
+            '@type': 'Person',
             name: post.author,
         },
         publisher: {
@@ -103,6 +103,9 @@ export default function AdobeIllustratorAlternativePost() {
                 url: 'https://www.sidestackers.com/sidestackers.png',
             },
         },
+        image: 'https://www.sidestackers.com/blog/adobe-illustrator-alternatives/opengraph-image',
+        keywords: post.keywords?.join(', ') || "",
+        url: `https://www.sidestackers.com/blog/${post.slug}`,
         mainEntityOfPage: {
             '@type': 'WebPage',
             '@id': `https://www.sidestackers.com/blog/${post.slug}`,
@@ -120,6 +123,30 @@ export default function AdobeIllustratorAlternativePost() {
                 text: faq.answer
             }
         }))
+    };
+
+    const howToSchema = {
+        "@context": "https://schema.org",
+        "@type": "HowTo",
+        "name": "How to Switch from Adobe Illustrator to an Alternative",
+        "description": "A 3-step guide to migrating off Adobe Illustrator without losing work or disrupting client projects.",
+        "step": [
+            {
+                "@type": "HowToStep",
+                "name": "Export Your Adobe Files First",
+                "text": "Before canceling Adobe, export all .AI files to SVG format, export final PDFs, and save high-resolution PNG backups."
+            },
+            {
+                "@type": "HowToStep",
+                "name": "Learn the New Interface",
+                "text": "Spend 1-2 hours watching YouTube tutorials for your new tool and recreate one old project to build muscle memory."
+            },
+            {
+                "@type": "HowToStep",
+                "name": "Keep Adobe for a 1-Month Overlap",
+                "text": "Don't cancel immediately. Run both tools for 30 days, completing current projects in Adobe while starting new ones in the alternative."
+            }
+        ]
     };
 
     const tools = [
@@ -327,6 +354,7 @@ export default function AdobeIllustratorAlternativePost() {
         <>
             <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(blogSchema) }} />
             <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
+            <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(howToSchema) }} />
 
             <PostShell
                 title={post.title}

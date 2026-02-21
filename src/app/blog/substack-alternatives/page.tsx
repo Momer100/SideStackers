@@ -3,6 +3,7 @@ import { Card } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { ExternalLink } from 'lucide-react';
+import Link from 'next/link';
 import { PostShell } from '@/components/blog/post-shell';
 
 const AFFILIATE_LINK = 'https://www.beehiiv.com?via=M-Omer';
@@ -89,13 +90,13 @@ export const metadata: Metadata = {
 export default function SubstackAlternativesPost() {
   const blogSchema = {
     '@context': 'https://schema.org',
-    '@type': 'BlogPosting',
+    '@type': ['BlogPosting', 'Article'],
     headline: post.title,
     description: post.description,
     datePublished: post.publishedAt,
     dateModified: post.updatedAt,
     author: {
-      '@type': 'Organization',
+      '@type': 'Person',
       name: post.author,
     },
     publisher: {
@@ -107,6 +108,9 @@ export default function SubstackAlternativesPost() {
         url: 'https://www.sidestackers.com/sidestackers.png',
       },
     },
+    image: ogImage,
+    keywords: post.keywords?.join(', ') || '',
+    url: `https://www.sidestackers.com/blog/${post.slug}`,
     mainEntityOfPage: {
       '@type': 'WebPage',
       '@id': `https://www.sidestackers.com/blog/${post.slug}`,
@@ -126,10 +130,35 @@ export default function SubstackAlternativesPost() {
     })),
   };
 
+  const howToSchema = {
+    "@context": "https://schema.org",
+    "@type": "HowTo",
+    "name": "How to Choose the Best Substack Alternative",
+    "description": "A 3-step guide to evaluating and selecting the right newsletter platform based on your specific freelance goals.",
+    "step": [
+      {
+        "@type": "HowToStep",
+        "name": "Define Your Newsletter Goals",
+        "text": "Decide if your primary goal is to monetize via paid subscriptions, use the newsletter as a lead generation tool, or build automated sequences for digital products."
+      },
+      {
+        "@type": "HowToStep",
+        "name": "Compare Growth Tools and Pricing",
+        "text": "Evaluate the platforms based on their growth tools (like referrals and recommendations) and their pricing models. Compare tiered flat-rate pricing against revenue-sharing models like Substack's 10% fee."
+      },
+      {
+        "@type": "HowToStep",
+        "name": "Match Your Needs to the Right Platform",
+        "text": "Select Beehiiv or MailerLite if you prioritize growth and multiple monetization options. Choose Ghost if you want brand ownership and website memberships. Go with Kit or Mailchimp if you need robust email marketing automation."
+      }
+    ]
+  };
+
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(blogSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(howToSchema) }} />
 
       <PostShell
         title={post.title}
@@ -542,24 +571,24 @@ export default function SubstackAlternativesPost() {
             <h2 className="text-2xl font-bold text-gray-900">Related SideStackers guides (internal links)</h2>
             <ul className="list-disc list-inside text-gray-700 space-y-2">
               <li>
-                <a className="text-emerald-700 hover:underline" href="https://www.sidestackers.com/blog/beehiiv-vs-substack">
+                <Link className="text-emerald-700 hover:underline" href="/blog/beehiiv-vs-substack">
                   Beehiiv vs Substack (2026)
-                </a>
+                </Link>
               </li>
               <li>
-                <a className="text-emerald-700 hover:underline" href="https://www.sidestackers.com/blog/beehiiv-newsletter">
+                <Link className="text-emerald-700 hover:underline" href="/blog/beehiiv-newsletter">
                   Beehiiv Newsletter (2026)
-                </a>
+                </Link>
               </li>
               <li>
-                <a className="text-emerald-700 hover:underline" href="https://www.sidestackers.com/freelance-rate-calculator">
+                <Link className="text-emerald-700 hover:underline" href="/freelance-rate-calculator">
                   Freelance Rate Calculator (tool)
-                </a>
+                </Link>
               </li>
               <li>
-                <a className="text-emerald-700 hover:underline" href="https://www.sidestackers.com/blog/saas-marketing-strategies-2026-growth">
+                <Link className="text-emerald-700 hover:underline" href="/blog/saas-marketing-strategies-2026-growth">
                   SaaS Marketing Strategies 2026 (Playbook)
-                </a>
+                </Link>
               </li>
             </ul>
           </section>

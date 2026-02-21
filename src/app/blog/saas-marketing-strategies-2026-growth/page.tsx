@@ -50,13 +50,13 @@ export const metadata: Metadata = {
 export default function SaasMarketingStrategies2026GrowthPost() {
   const blogSchema = {
     '@context': 'https://schema.org',
-    '@type': 'BlogPosting',
+    '@type': ['BlogPosting', 'Article'],
     headline: post.title,
     description: post.description,
     datePublished: post.publishedAt,
     dateModified: post.updatedAt,
     author: {
-      '@type': 'Organization',
+      '@type': 'Person',
       name: post.author,
     },
     publisher: {
@@ -68,15 +68,83 @@ export default function SaasMarketingStrategies2026GrowthPost() {
         url: 'https://www.sidestackers.com/sidestackers.png',
       },
     },
+    image: 'https://www.sidestackers.com/blog/saas-marketing-strategies-2026-growth/opengraph-image',
+    keywords: post.keywords?.join(', ') || "",
+    url: `https://www.sidestackers.com/blog/${post.slug}`,
     mainEntityOfPage: {
       '@type': 'WebPage',
       '@id': `https://www.sidestackers.com/blog/${post.slug}`,
     },
   };
 
+  const faqSchema = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Should I hire a marketing agency for my SaaS?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "At <$100K MRR, agencies are too expensive. Do it yourself pre-$50K. Hire freelancers $50k-$100k. Hire a part-time growth marketer $100k-$300k. Full-time only after $300k+."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How long until I see ROI from SaaS content marketing and SEO?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Realistically: Months 1-3 yield zero traffic. Months 7-12 bring 500-3,000 visitors. Month 13+ results in compounding free growth. Consistency is the key."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What's the fastest way to get the first 10 SaaS customers?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Manual outreach to your personal network and niche communities. Cost: $0. Time: 2-4 weeks."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Should my SaaS offer a Freemium model or a Free Trial?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "A Free Trial (7-14 days) is usually better for B2B SaaS. Freemium only works if you have viral growth mechanics (like Notion or Loom) and a massive total addressable market."
+        }
+      }
+    ]
+  };
+
+  const howToSchema = {
+    "@context": "https://schema.org",
+    "@type": "HowTo",
+    "name": "How to Build a 90-Day SaaS Marketing Roadmap",
+    "description": "A 90-day step-by-step marketing sprint to take a SaaS product from zero to its first 50 paying customers.",
+    "step": [
+      {
+        "@type": "HowToStep",
+        "name": "Days 1-30: Foundation and Discovery",
+        "text": "Define your ICP, research competitors, and write your first 4 bottom-funnel blog posts."
+      },
+      {
+        "@type": "HowToStep",
+        "name": "Days 31-60: Build and Launch",
+        "text": "Launch your optimized landing page, set up Google Analytics 4, and distribute your content across 5 niche communities."
+      },
+      {
+        "@type": "HowToStep",
+        "name": "Days 61-90: Optimize and Scale",
+        "text": "Create a 5-email onboarding sequence to improve conversion and test a small $200 retargeting ad campaign."
+      }
+    ]
+  };
+
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(blogSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(howToSchema) }} />
 
       <PostShell
         title={post.title}
@@ -528,6 +596,9 @@ export default function SaasMarketingStrategies2026GrowthPost() {
             <Card className="p-5 border-l-4 border-red-500">
               <h5 className="font-bold text-red-700">6. No Email List</h5>
               <p className="text-sm mt-2">Don't let visitors leave. Capture emails everywhere (landing page, blog, exit intent) and nurture them.</p>
+              <p className="text-sm mt-2 text-gray-600">
+                <strong className="text-gray-800">Tip:</strong> Read our guide on <Link href="/blog/beehiiv-newsletter" className="text-blue-600 hover:underline">starting a Beehiiv newsletter</Link> or comparing <Link href="/blog/substack-alternatives" className="text-blue-600 hover:underline">Substack alternatives</Link> to build an audience asset.
+              </p>
             </Card>
             <Card className="p-5 border-l-4 border-red-500">
               <h5 className="font-bold text-red-700">7. Trying Everything</h5>
@@ -571,32 +642,31 @@ export default function SaasMarketingStrategies2026GrowthPost() {
           </div>
           <p className="text-sm text-gray-500 italic mt-2">My setup: Google Sheets + Stripe + GA4 + Mixpanel.</p>
 
-          <h2 id="faq">Common Questions (Answered Bluntly)</h2>
-          <div className="space-y-6">
-            <div>
-              <h4 className="font-bold text-lg">"Should I hire a marketing agency?"</h4>
-              <p><strong>Short answer:</strong> Neither, not yet.</p>
-              <p>At &lt;$100K MRR, agencies are too expensive. Do it yourself pre-$50K. Hire freelancers $50k-$100k. Hire part-time growth marketer $100k-$300k. Full-time only after $300k+.</p>
+          <h2 id="faq" className="text-3xl font-bold text-gray-900 mb-6">Common Questions (FAQ)</h2>
+          <div className="space-y-4">
+            <div className="bg-white p-6 rounded-lg border border-gray-200">
+              <h3 className="font-bold text-gray-900 mb-2">Should I hire a marketing agency?</h3>
+              <p className="text-gray-700">At &lt;$100K MRR, agencies are too expensive. Do it yourself pre-$50K. Hire freelancers $50k-$100k. Hire a part-time growth marketer $100k-$300k. Full-time only after $300k+.</p>
             </div>
-            <div>
-              <h4 className="font-bold text-lg">"How long until I see ROI from content/SEO?"</h4>
-              <p>Realistic: Months 1-3 = zero traffic. Months 7-12 = 500-3,000 visitors. Month 13+: Compounding free growth. Consistency (4-8 posts/mo) is the key.</p>
+            <div className="bg-white p-6 rounded-lg border border-gray-200">
+              <h3 className="font-bold text-gray-900 mb-2">How long until I see ROI from content/SEO?</h3>
+              <p className="text-gray-700">Realistic: Months 1-3 = zero traffic. Months 7-12 = 500-3,000 visitors. Month 13+: Compounding organic growth. Consistency (4-8 posts/mo) is the key.</p>
             </div>
-            <div>
-              <h4 className="font-bold text-lg">"What's the fastest way to get first 10 customers?"</h4>
-              <p>Manual outreach to your personal network and niche communities. "Hey, I'm building X to solve Y. Would you try it?" Cost: $0. Time: 2-4 weeks.</p>
+            <div className="bg-white p-6 rounded-lg border border-gray-200">
+              <h3 className="font-bold text-gray-900 mb-2">What's the fastest way to get first 10 customers?</h3>
+              <p className="text-gray-700">Manual outreach to your personal network and niche communities. "Hey, I'm building X to solve Y. Would you try it?" Cost: $0. Time: 2-4 weeks.</p>
             </div>
-            <div>
-              <h4 className="font-bold text-lg">"Freemium or Free Trial?"</h4>
-              <p><strong>Free Trial (7-14 days)</strong> is usually better for B2B SaaS. It's simpler and forces users to discover value quickly. Freemium works if you have viral growth (Notion, Loom) and a huge market.</p>
+            <div className="bg-white p-6 rounded-lg border border-gray-200">
+              <h3 className="font-bold text-gray-900 mb-2">Freemium or Free Trial?</h3>
+              <p className="text-gray-700"><strong>Free Trial (7-14 days)</strong> is usually better for B2B SaaS. It's simpler and forces users to discover value quickly. Freemium works if you have viral growth (Notion, Loom) and a huge market.</p>
             </div>
-            <div>
-              <h4 className="font-bold text-lg">"How much spend on paid ads?"</h4>
-              <p>Don't spend &gt;30% of budget on ads until organic works. Pre-$50k: $0-$500/mo test. Rule: Only scale if CAC &lt; 1/3 LTV.</p>
+            <div className="bg-white p-6 rounded-lg border border-gray-200">
+              <h3 className="font-bold text-gray-900 mb-2">How much spend on paid ads?</h3>
+              <p className="text-gray-700">Don't spend &gt;30% of budget on ads until organic works. Pre-$50k: $0-$500/mo test. Rule: Only scale if CAC &lt; 1/3 LTV.</p>
             </div>
-            <div>
-              <h4 className="font-bold text-lg">"Best channel for B2B SaaS?"</h4>
-              <ul className="list-disc pl-6 text-sm">
+            <div className="bg-white p-6 rounded-lg border border-gray-200">
+              <h3 className="font-bold text-gray-900 mb-2">Best channel for B2B SaaS?</h3>
+              <ul className="list-disc pl-6 text-sm text-gray-700 mt-2 space-y-1">
                 <li>High ACV ($10k+): LinkedIn (organic + ads), ABM, Outbound.</li>
                 <li>Mid ACV ($1k-$10k): SEO, Content, Partnerships.</li>
                 <li>Low ACV ($100-$1k): SEO (must-have), Product-led growth, Affiliates.</li>

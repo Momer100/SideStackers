@@ -343,7 +343,7 @@ export default function BestFreelanceWritingPlatforms() {
 
   const blogSchema = {
     "@context": "https://schema.org",
-    "@type": "BlogPosting",
+    "@type": ["BlogPosting", "Article"],
     "headline": post.title,
     "description": post.description,
     "datePublished": post.publishedAt,
@@ -370,11 +370,79 @@ export default function BestFreelanceWritingPlatforms() {
     }
   };
 
+  const faqSchema = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Can you make a living on freelance writing platforms?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes, but only if you avoid content mills and target Tier 1 and Tier 2 platforms like Contently, LinkedIn, and Upwork where clients pay $50-$150+/hour."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Which freelance writing platform is best for beginners with no experience?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Fiverr and WriterAccess are the fastest ways to get your first paid writing job without a portfolio, though the starting pay is lower ($20-$30/hour). Upwork is also excellent for beginners."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do I need a portfolio to get accepted on freelance writing sites?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "To get on premium platforms like Contently, yes. But you can start on Upwork or Fiverr with just 2-3 sample articles written on your own blog or medium account."
+        }
+      }
+    ]
+  };
+
+  const howToSchema = {
+    "@context": "https://schema.org",
+    "@type": "HowTo",
+    "name": "How to Get Started as a Freelance Writer This Week",
+    "description": "A step-by-step action plan to land your first freelance writing client within a week.",
+    "step": [
+      {
+        "@type": "HowToStep",
+        "name": "Calculate Your Minimum Rate",
+        "text": "Use a Freelance Rate Calculator to determine your minimum hourly rate before applying anywhere to ensure you don't underprice yourself."
+      },
+      {
+        "@type": "HowToStep",
+        "name": "Create 3-5 Portfolio Samples",
+        "text": "Write 3-5 strong writing samples in a specific niche (like SaaS or Finance) and publish them on Medium or your own blog."
+      },
+      {
+        "@type": "HowToStep",
+        "name": "Set Up Your Platform Profile",
+        "text": "Choose 1-2 platforms (like Upwork or Contently) and create a highly specialized profile bio highlighting your niche expertise."
+      },
+      {
+        "@type": "HowToStep",
+        "name": "Send Customized Pitches",
+        "text": "Apply to 10-20 high-quality jobs directly. Customize each application completely, referencing the client's specific needs and providing relevant samples."
+      }
+    ]
+  };
+
   return (
     <>
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(blogSchema) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(howToSchema) }}
       />
       <PostShell
         title={post.title}
@@ -1125,24 +1193,24 @@ export default function BestFreelanceWritingPlatforms() {
                 </div>
               </section>
 
-              {/* Internal Links */}
+              {/* More Freelance Resources */}
               <section>
-                <h2 className="text-3xl font-bold text-gray-900 mb-4">Internal Links</h2>
+                <h2 className="text-3xl font-bold text-gray-900 mb-4">More Freelance Resources</h2>
 
                 <div className="space-y-4">
-                  <Card className="p-4">
+                  <Card className="p-4 border-slate-200">
                     <p className="text-gray-700">
-                      After "Know Your Rate" section: Link to <Link href="/freelance-rate-calculator" className="text-blue-600 hover:underline">Freelance Rate Calculator</Link> — "Calculate your minimum rate before applying"
+                      <strong>Need to build an audience?</strong> Review the <Link href="/blog/substack-alternatives" className="text-emerald-700 font-medium hover:underline">9 Best Substack Alternatives</Link> or compare <Link href="/blog/beehiiv-vs-substack" className="text-emerald-700 font-medium hover:underline">Beehiiv vs Substack</Link>.
                     </p>
                   </Card>
-                  <Card className="p-4">
+                  <Card className="p-4 border-slate-200">
                     <p className="text-gray-700">
-                      In "Choose Your Platform" section: Link to <Link href="/blog/upwork-fiverr-freelancer-comparison" className="text-blue-600 hover:underline">Upwork vs Fiverr vs Freelancer</Link> — "Compare platforms side-by-side"
+                      <strong>Need to deliver marketing assets?</strong> Check out our guide to the <Link href="/blog/free-canva-alternatives" className="text-emerald-700 font-medium hover:underline">7 Best Free Canva Alternatives</Link>.
                     </p>
                   </Card>
-                  <Card className="p-4">
+                  <Card className="p-4 border-slate-200">
                     <p className="text-gray-700">
-                      In earnings examples: Link to <Link href="/income-tracker-calculator" className="text-blue-600 hover:underline">Income Tracker</Link> (optional) — "Track your earnings across multiple platforms"
+                      <strong>Not sure what to charge?</strong> Use our free <Link href="/freelance-rate-calculator" className="text-emerald-700 font-medium hover:underline">Freelance Rate Calculator</Link> before applying.
                     </p>
                   </Card>
                 </div>
@@ -1170,6 +1238,24 @@ export default function BestFreelanceWritingPlatforms() {
                         <ExternalLink className="w-4 h-4 ml-2" />
                       </Button>
                     </Link>
+                  </div>
+                </div>
+              </section>
+              {/* FAQs */}
+              <section className="mb-8">
+                <h2 className="text-3xl font-bold text-gray-900 mb-6">Frequently Asked Questions</h2>
+                <div className="space-y-4">
+                  <div className="bg-white p-6 rounded-lg border border-gray-200">
+                    <h3 className="font-bold text-gray-900 mb-2">Can you make a living on freelance writing platforms?</h3>
+                    <p className="text-gray-700">Yes, but only if you avoid content mills and target Tier 1 and Tier 2 platforms like Contently, LinkedIn, and Upwork where clients pay $50-$150+/hour.</p>
+                  </div>
+                  <div className="bg-white p-6 rounded-lg border border-gray-200">
+                    <h3 className="font-bold text-gray-900 mb-2">Which platform is best for beginners with no experience?</h3>
+                    <p className="text-gray-700">Fiverr and WriterAccess are the fastest ways to get your first paid writing job, though the starting pay is lower ($20-$30/hour).</p>
+                  </div>
+                  <div className="bg-white p-6 rounded-lg border border-gray-200">
+                    <h3 className="font-bold text-gray-900 mb-2">Do I need a portfolio to get accepted?</h3>
+                    <p className="text-gray-700">To get on premium platforms like Contently, yes. But you can start on Upwork or Fiverr with just 2-3 sample articles written on your own blog or Medium.</p>
                   </div>
                 </div>
               </section>

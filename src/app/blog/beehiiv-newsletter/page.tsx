@@ -101,7 +101,7 @@ export const metadata: Metadata = {
 export default function BeehiivNewsletterPost() {
   const blogSchema = {
     '@context': 'https://schema.org',
-    '@type': 'BlogPosting',
+    '@type': ['BlogPosting', 'Article'],
     headline: post.title,
     description: post.description,
     datePublished: post.publishedAt,
@@ -141,10 +141,45 @@ export default function BeehiivNewsletterPost() {
     })),
   };
 
+  const howToSchema = {
+    "@context": "https://schema.org",
+    "@type": "HowTo",
+    "name": "How to Start a Beehiiv Newsletter in Under 60 Minutes",
+    "description": "A quick 5-step checklist for freelancers to get their Beehiiv newsletter setup, branded, and ready to capture leads.",
+    "step": [
+      {
+        "@type": "HowToStep",
+        "name": "Pick Your Niche and Promise",
+        "text": "Spend 2 minutes defining your newsletter's angle in one sentence: 'I help [audience] achieve [result] through [topic].'"
+      },
+      {
+        "@type": "HowToStep",
+        "name": "Create Publication and Basic Branding",
+        "text": "Spend 3 minutes setting up your publication name, tagline, profile image, and a clean header inside Beehiiv."
+      },
+      {
+        "@type": "HowToStep",
+        "name": "Set Up a Subscribe Form",
+        "text": "Spend 3 minutes creating an embedded subscribe form in Beehiiv and placing it on your website's homepage and blog posts."
+      },
+      {
+        "@type": "HowToStep",
+        "name": "Write a Welcome Email",
+        "text": "Spend 2 minutes writing a welcome email that sets expectations and asks a simple question to drive replies."
+      },
+      {
+        "@type": "HowToStep",
+        "name": "Publish Your First 3 Issues",
+        "text": "Draft your first three issues focusing on your story, your best practical tip, and a short resource list."
+      }
+    ]
+  };
+
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(blogSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(howToSchema) }} />
 
       <PostShell
         title={post.title}
@@ -488,6 +523,9 @@ export default function BeehiivNewsletterPost() {
               <li>want growth tooling + flexibility → Beehiiv</li>
               <li>want simplest writer-first subscriptions → Substack</li>
             </ul>
+            <p className="text-gray-700 mt-4">
+              Still not sure? Compare the entire market in our <Link href="/blog/substack-alternatives" className="text-emerald-700 hover:underline">9 Best Substack Alternatives</Link> guide.
+            </p>
           </section>
 
           <section id="faq" className="space-y-6">

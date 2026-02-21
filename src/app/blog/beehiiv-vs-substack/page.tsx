@@ -67,13 +67,13 @@ export const metadata: Metadata = {
 export default function BeehiivVsSubstackPost() {
   const blogSchema = {
     '@context': 'https://schema.org',
-    '@type': 'BlogPosting',
+    '@type': ['BlogPosting', 'Article'],
     headline: post.title,
     description: post.description,
     datePublished: post.publishedAt,
     dateModified: post.updatedAt,
     author: {
-      '@type': 'Person',
+      '@type': 'Person', // Fixed Organization to Person
       name: post.author,
     },
     publisher: {
@@ -125,6 +125,30 @@ export default function BeehiivVsSubstackPost() {
     ],
   };
 
+  const howToSchema = {
+    "@context": "https://schema.org",
+    "@type": "HowTo",
+    "name": "How to Choose Between Beehiiv and Substack",
+    "description": "A 3-step guide for freelancers to evaluate which newsletter platform is best for their business model.",
+    "step": [
+      {
+        "@type": "HowToStep",
+        "name": "Determine Your Priority: Growth vs Subscriptions",
+        "text": "Identify your primary goal. If you want built-in paid subscriptions and a writer-first platform, choose Substack. If you want marketing tools, referrals, and multiple monetization paths, choose Beehiiv."
+      },
+      {
+        "@type": "HowToStep",
+        "name": "Evaluate the Pricing Structure",
+        "text": "Calculate your costs. Substack takes 10% of your paid subscriptions but is otherwise free. Beehiiv charges a flat monthly fee based on your tier and list size, but lets you keep 100% of your earnings."
+      },
+      {
+        "@type": "HowToStep",
+        "name": "Match Your Freelancer Persona",
+        "text": "If you're a freelance writer selling your words, pick Substack. If you are a consultant, developer, or coach using your newsletter as a lead generation engine, build on Beehiiv."
+      }
+    ]
+  };
+
   return (
     <>
       <script
@@ -134,6 +158,10 @@ export default function BeehiivVsSubstackPost() {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(howToSchema) }}
       />
       <PostShell
         title={post.title}
@@ -155,429 +183,435 @@ export default function BeehiivVsSubstackPost() {
             </Badge>
           </div>
 
-        {/* Featured Image */}
-        <div className="mb-8">
-          <div className="bg-gradient-to-br from-emerald-400 via-teal-500 to-cyan-600 h-64 rounded-lg flex items-center justify-center">
-            <div className="text-white text-center">
-              <Users className="w-16 h-16 mx-auto mb-4" />
-              <p className="text-xl font-semibold">Beehiiv vs Substack</p>
+          {/* Featured Image */}
+          <div className="mb-8">
+            <div className="bg-gradient-to-br from-emerald-400 via-teal-500 to-cyan-600 h-64 rounded-lg flex items-center justify-center">
+              <div className="text-white text-center">
+                <Users className="w-16 h-16 mx-auto mb-4" />
+                <p className="text-xl font-semibold">Beehiiv vs Substack</p>
+              </div>
             </div>
           </div>
-        </div>
 
-        <div className="prose prose-lg max-w-none">
-          <div className="bg-white rounded-lg p-8 shadow-sm space-y-8">
-            {/* Intro */}
-            <section>
-              <p className="text-gray-700 leading-relaxed mb-4">
-                If you’re searching beehiiv vs substack or substack vs beehiiv, you’re probably deciding between two different paths:
-              </p>
-              <ul className="list-disc list-inside text-gray-700 space-y-2">
-                <li><strong>Substack:</strong> simplest way to publish and monetize with paid subscriptions + built-in discovery.</li>
-                <li><strong>Beehiiv:</strong> newsletter platform built for growth with more marketing-style tools.</li>
-              </ul>
-            </section>
+          <div className="prose prose-lg max-w-none">
+            <div className="bg-white rounded-lg p-8 shadow-sm space-y-8">
+              {/* Intro */}
+              <section>
+                <p className="text-gray-700 leading-relaxed mb-4">
+                  If you’re searching beehiiv vs substack or substack vs beehiiv, you’re probably deciding between two different paths:
+                </p>
+                <ul className="list-disc list-inside text-gray-700 space-y-2">
+                  <li><strong>Substack:</strong> simplest way to publish and monetize with paid subscriptions + built-in discovery.</li>
+                  <li><strong>Beehiiv:</strong> newsletter platform built for growth with more marketing-style tools.</li>
+                </ul>
+              </section>
 
-            {/* Quick answer */}
-            <section>
-              <h2 className="text-3xl font-bold text-gray-900 mb-4">Quick answer (for freelancers)</h2>
-              <ul className="list-disc list-inside text-gray-700 space-y-2">
-                <li>
-                  Choose <strong>Beehiiv</strong> if you want <strong>growth tools + referral loops + multiple ways to monetize</strong> (sponsors, products, leads).
-                </li>
-                <li>
-                  Choose <strong>Substack</strong> if you want <strong>the simplest writer-first platform</strong> and plan to monetize mainly with <strong>paid subscriptions</strong>.
-                </li>
-              </ul>
-              <p className="mt-4 text-sm text-emerald-700 font-semibold">
-                <a href={AFFILIATE_LINK} rel="nofollow sponsored noopener noreferrer" target="_blank" className="hover:underline">
-                  Beehiiv deal: 14-day trial + 20% off for 3 months (affiliate).
-                </a>
-              </p>
-            </section>
+              {/* Quick answer */}
+              <section>
+                <h2 className="text-3xl font-bold text-gray-900 mb-4">Quick answer (for freelancers)</h2>
+                <ul className="list-disc list-inside text-gray-700 space-y-2">
+                  <li>
+                    Choose <strong>Beehiiv</strong> if you want <strong>growth tools + referral loops + multiple ways to monetize</strong> (sponsors, products, leads).
+                  </li>
+                  <li>
+                    Choose <strong>Substack</strong> if you want <strong>the simplest writer-first platform</strong> and plan to monetize mainly with <strong>paid subscriptions</strong>.
+                  </li>
+                </ul>
+                <p className="mt-4 text-sm text-emerald-700 font-semibold">
+                  <a href={AFFILIATE_LINK} rel="nofollow sponsored noopener noreferrer" target="_blank" className="hover:underline">
+                    Beehiiv deal: 14-day trial + 20% off for 3 months (affiliate).
+                  </a>
+                </p>
+              </section>
 
-            {/* Disclosure */}
-            <section>
-              <div className="bg-amber-50 border-l-4 border-amber-400 p-4 text-sm text-amber-900">
-                <strong>Affiliate disclosure:</strong> This post contains affiliate links. If you sign up through my link, I may earn a commission at no extra cost to you.
-              </div>
-            </section>
+              {/* Disclosure */}
+              <section>
+                <div className="bg-amber-50 border-l-4 border-amber-400 p-4 text-sm text-amber-900">
+                  <strong>Affiliate disclosure:</strong> This post contains affiliate links. If you sign up through my link, I may earn a commission at no extra cost to you.
+                </div>
+              </section>
 
-            {/* Beehiiv logo */}
-            <section className="flex justify-center">
-              <img
-                src="/beehiiv.png"
-                alt="Beehiiv logo"
-                className="w-full max-w-md sm:max-w-lg md:max-w-xl h-auto"
-                loading="lazy"
-              />
-            </section>
+              {/* Beehiiv logo */}
+              <section className="flex justify-center">
+                <img
+                  src="/beehiiv.png"
+                  alt="Beehiiv logo"
+                  className="w-full max-w-md sm:max-w-lg md:max-w-xl h-auto"
+                  loading="lazy"
+                />
+              </section>
 
-            {/* Comparison table */}
-            <section>
-              <h2 className="text-3xl font-bold text-gray-900 mb-4">Beehiiv vs Substack: Side-by-side comparison</h2>
-              <div className="overflow-x-auto">
-                <table className="w-full border-collapse">
-                  <thead>
-                    <tr className="bg-gray-100">
-                      <th className="border p-3 text-left">Feature</th>
-                      <th className="border p-3 text-left">Beehiiv</th>
-                      <th className="border p-3 text-left">Substack</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    <tr>
-                      <td className="border p-3 font-semibold">Best for</td>
-                      <td className="border p-3">Growth-focused newsletters + creators</td>
-                      <td className="border p-3">Writer-first newsletters + subscriptions</td>
-                    </tr>
-                    <tr className="bg-gray-50">
-                      <td className="border p-3 font-semibold">Pricing model</td>
-                      <td className="border p-3">Tiered plans (free + paid tiers)</td>
-                      <td className="border p-3">Free to publish; fees if you enable paid</td>
-                    </tr>
-                    <tr>
-                      <td className="border p-3 font-semibold">Paid subscription fees</td>
-                      <td className="border p-3">Depends on your setup</td>
-                      <td className="border p-3">10% of paid subscriptions (+ Stripe fees)</td>
-                    </tr>
-                    <tr className="bg-gray-50">
-                      <td className="border p-3 font-semibold">Built-in discovery</td>
-                      <td className="border p-3">Some (depends on distribution strategy)</td>
-                      <td className="border p-3">Strong network tools (Recommendations, app)</td>
-                    </tr>
-                    <tr>
-                      <td className="border p-3 font-semibold">Growth tools</td>
-                      <td className="border p-3">Strong (referrals, growth features)</td>
-                      <td className="border p-3">Moderate (network + recommendations)</td>
-                    </tr>
-                    <tr className="bg-gray-50">
-                      <td className="border p-3 font-semibold">Referral program</td>
-                      <td className="border p-3">Built-in referral program (paid plans)</td>
-                      <td className="border p-3">Discovery relies on network features</td>
-                    </tr>
-                    <tr>
-                      <td className="border p-3 font-semibold">Best for freelancers</td>
-                      <td className="border p-3">Great for leads + multiple income streams</td>
-                      <td className="border p-3">Great for paid writing subscriptions</td>
-                    </tr>
-                  </tbody>
-                </table>
-              </div>
-            </section>
+              {/* Comparison table */}
+              <section>
+                <h2 className="text-3xl font-bold text-gray-900 mb-4">Beehiiv vs Substack: Side-by-side comparison</h2>
+                <div className="overflow-x-auto">
+                  <table className="w-full border-collapse">
+                    <thead>
+                      <tr className="bg-gray-100">
+                        <th className="border p-3 text-left">Feature</th>
+                        <th className="border p-3 text-left">Beehiiv</th>
+                        <th className="border p-3 text-left">Substack</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td className="border p-3 font-semibold">Best for</td>
+                        <td className="border p-3">Growth-focused newsletters + creators</td>
+                        <td className="border p-3">Writer-first newsletters + subscriptions</td>
+                      </tr>
+                      <tr className="bg-gray-50">
+                        <td className="border p-3 font-semibold">Pricing model</td>
+                        <td className="border p-3">Tiered plans (free + paid tiers)</td>
+                        <td className="border p-3">Free to publish; fees if you enable paid</td>
+                      </tr>
+                      <tr>
+                        <td className="border p-3 font-semibold">Paid subscription fees</td>
+                        <td className="border p-3">Depends on your setup</td>
+                        <td className="border p-3">10% of paid subscriptions (+ Stripe fees)</td>
+                      </tr>
+                      <tr className="bg-gray-50">
+                        <td className="border p-3 font-semibold">Built-in discovery</td>
+                        <td className="border p-3">Some (depends on distribution strategy)</td>
+                        <td className="border p-3">Strong network tools (Recommendations, app)</td>
+                      </tr>
+                      <tr>
+                        <td className="border p-3 font-semibold">Growth tools</td>
+                        <td className="border p-3">Strong (referrals, growth features)</td>
+                        <td className="border p-3">Moderate (network + recommendations)</td>
+                      </tr>
+                      <tr className="bg-gray-50">
+                        <td className="border p-3 font-semibold">Referral program</td>
+                        <td className="border p-3">Built-in referral program (paid plans)</td>
+                        <td className="border p-3">Discovery relies on network features</td>
+                      </tr>
+                      <tr>
+                        <td className="border p-3 font-semibold">Best for freelancers</td>
+                        <td className="border p-3">Great for leads + multiple income streams</td>
+                        <td className="border p-3">Great for paid writing subscriptions</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+              </section>
 
-            {/* Pricing & fees mini table */}
-            <section>
-              <h2 className="text-3xl font-bold text-gray-900 mb-4">Pricing & fees (high-level)</h2>
-              <div className="overflow-x-auto">
-                <table className="w-full border-collapse">
-                  <thead>
-                    <tr className="bg-gray-100">
-                      <th className="border p-3 text-left">Platform</th>
-                      <th className="border p-3 text-left">Typical cost model</th>
-                      <th className="border p-3 text-left">Key fee</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    <tr>
-                      <td className="border p-3 font-semibold">Substack</td>
-                      <td className="border p-3">Free to publish; pays when you earn</td>
-                      <td className="border p-3">
-                        <a
-                          href={SUBSTACK_FEES_URL}
-                          rel="nofollow noopener noreferrer"
-                          target="_blank"
-                          className="text-emerald-700 hover:underline"
-                        >
-                          Substack takes 10% of paid transactions (+ Stripe fees)
-                        </a>
-                      </td>
-                    </tr>
-                    <tr className="bg-gray-50">
-                      <td className="border p-3 font-semibold">Beehiiv</td>
-                      <td className="border p-3">Tiered plans</td>
-                      <td className="border p-3">
-                        Plan pricing depends on tier; see the{' '}
-                        <a
-                          href={BEEHIIV_PRICING_URL}
-                          rel="nofollow noopener noreferrer"
-                          target="_blank"
-                          className="text-emerald-700 hover:underline"
-                        >
-                          official pricing page
-                        </a>
-                        .
-                      </td>
-                    </tr>
-                  </tbody>
-                </table>
-              </div>
-            </section>
+              {/* Pricing & fees mini table */}
+              <section>
+                <h2 className="text-3xl font-bold text-gray-900 mb-4">Pricing & fees (high-level)</h2>
+                <div className="overflow-x-auto">
+                  <table className="w-full border-collapse">
+                    <thead>
+                      <tr className="bg-gray-100">
+                        <th className="border p-3 text-left">Platform</th>
+                        <th className="border p-3 text-left">Typical cost model</th>
+                        <th className="border p-3 text-left">Key fee</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td className="border p-3 font-semibold">Substack</td>
+                        <td className="border p-3">Free to publish; pays when you earn</td>
+                        <td className="border p-3">
+                          <a
+                            href={SUBSTACK_FEES_URL}
+                            rel="nofollow noopener noreferrer"
+                            target="_blank"
+                            className="text-emerald-700 hover:underline"
+                          >
+                            Substack takes 10% of paid transactions (+ Stripe fees)
+                          </a>
+                        </td>
+                      </tr>
+                      <tr className="bg-gray-50">
+                        <td className="border p-3 font-semibold">Beehiiv</td>
+                        <td className="border p-3">Tiered plans</td>
+                        <td className="border p-3">
+                          Plan pricing depends on tier; see the{' '}
+                          <a
+                            href={BEEHIIV_PRICING_URL}
+                            rel="nofollow noopener noreferrer"
+                            target="_blank"
+                            className="text-emerald-700 hover:underline"
+                          >
+                            official pricing page
+                          </a>
+                          .
+                        </td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+              </section>
 
-            {/* Pricing section */}
-            <section>
-              <h2 className="text-3xl font-bold text-gray-900 mb-4">Pricing: Substack vs Beehiiv (what actually matters)</h2>
-              <div className="space-y-4">
-                <Card className="p-4 border-blue-200">
-                  <h3 className="font-semibold text-gray-900 mb-2">Substack pricing</h3>
-                  <p className="text-gray-600 text-sm">
-                    Publishing is free. If you turn on paid subscriptions, Substack charges 10% of each paid subscription transaction,
-                    plus Stripe processing fees (see{' '}
-                    <a href={SUBSTACK_FEES_URL} rel="nofollow noopener noreferrer" target="_blank" className="text-emerald-700 hover:underline">
-                      Substack fees
-                    </a>
-                    ). This is good if you want zero fixed monthly cost and you expect paid subscribers.
-                  </p>
-                </Card>
-                <Card className="p-4 border-emerald-200">
-                  <h3 className="font-semibold text-gray-900 mb-2">Beehiiv pricing</h3>
-                  <p className="text-gray-600 text-sm">
-                    Beehiiv offers multiple plan types (Launch/Scale/Max/Enterprise), with different features and limits by plan.
-                    This is good if you want to invest in growth features and treat your newsletter like a scalable asset (see{' '}
-                    <a href={BEEHIIV_PRICING_URL} rel="nofollow noopener noreferrer" target="_blank" className="text-emerald-700 hover:underline">
-                      Beehiiv pricing
-                    </a>
-                    ).
-                  </p>
-                </Card>
-              </div>
-              <div className="mt-4 bg-gray-50 border-l-4 border-emerald-500 p-4 text-sm text-gray-700">
-                <strong>Freelancer shortcut:</strong> If you’re starting with 0 audience, relying only on paid subscriptions is hard.
-                A platform that supports multiple ways to monetize (sponsors, products, leads, services) can be easier early.
-              </div>
-            </section>
-
-            {/* Growth */}
-            <section>
-              <h2 className="text-3xl font-bold text-gray-900 mb-4">Growth & discovery: why people pick each platform</h2>
-              <div className="grid md:grid-cols-2 gap-4">
-                <Card className="p-4">
-                  <h3 className="font-semibold text-gray-900 mb-2">Why Substack grows well for writers</h3>
-                  <p className="text-gray-600 text-sm">
-                    Substack has a network effect: Recommendations can drive a meaningful share of new subscriptions.
-                    If you’re a writer and want built-in discovery, Substack is strong.
-                  </p>
-                </Card>
-                <Card className="p-4">
-                  <h3 className="font-semibold text-gray-900 mb-2">Why Beehiiv is popular for growth-focused creators</h3>
-                  <p className="text-gray-600 text-sm">
-                    Beehiiv leans into growth tooling—especially its referral program (paid plans). If you like systems for growth,
-                    Beehiiv feels more like a growth product than a publishing platform. It also supports embedded subscribe forms
-                    you can add to your site (see{' '}
-                    <a href={BEEHIIV_FORMS_URL} rel="nofollow noopener noreferrer" target="_blank" className="text-emerald-700 hover:underline">
-                      Beehiiv embed forms
-                    </a>
-                    ).
-                  </p>
-                </Card>
-              </div>
-            </section>
-
-            {/* Monetization */}
-            <section>
-              <h2 className="text-3xl font-bold text-gray-900 mb-4">Monetization: which is better for freelancers?</h2>
-              <div className="space-y-4">
-                <Card className="p-4 border-blue-200">
-                  <h3 className="font-semibold text-gray-900 mb-2">Substack monetization is subscription-first</h3>
-                  <p className="text-gray-600 text-sm">
-                    Substack is excellent if your newsletter is valuable enough for paid subscriptions—deep expertise, niche analysis,
-                    and a strong personal voice.
-                  </p>
-                </Card>
-                <Card className="p-4 border-emerald-200">
-                  <h3 className="font-semibold text-gray-900 mb-2">Beehiiv is multi-stream friendly</h3>
-                  <p className="text-gray-600 text-sm">
-                    Beehiiv fits freelancers who monetize through sponsorships, products, or services, and use a newsletter as a lead pipeline.
-                    Its partner program can be upside once you have traction (see{' '}
-                    <a href={BEEHIIV_PARTNERS_URL} rel="nofollow noopener noreferrer" target="_blank" className="text-emerald-700 hover:underline">
-                      Beehiiv partner program
-                    </a>
-                    ).
-                  </p>
-                </Card>
-              </div>
-              <p className="text-gray-700 mt-4">
-                <strong>Freelancer reality check:</strong> For many freelancers, the “newsletter → clients” path is easier than
-                “newsletter → paid subs” in the first 3–6 months.
-              </p>
-            </section>
-
-            {/* Decision guide */}
-            <section>
-              <h2 className="text-3xl font-bold text-gray-900 mb-4">Which should YOU choose? (Freelancer decision guide)</h2>
-              <div className="grid md:grid-cols-2 gap-4">
-                <Card className="p-4 border-emerald-200">
-                  <h3 className="font-semibold text-gray-900 mb-2">Choose Beehiiv if you:</h3>
-                  <ul className="list-disc list-inside text-sm text-gray-600 space-y-1">
-                    <li>want growth features and referral loops</li>
-                    <li>want sponsors/products/leads, not only paid subs</li>
-                    <li>want a multiple-income-streams setup</li>
-                  </ul>
-                  <div className="mt-4">
-                    <a
-                      href={AFFILIATE_LINK}
-                      className="inline-flex items-center text-emerald-700 font-semibold hover:underline"
-                      rel="nofollow sponsored noopener noreferrer"
-                      target="_blank"
-                    >
-                      Start Beehiiv here
-                      <ExternalLink className="w-4 h-4 ml-2" />
-                    </a>
-                    <p className="text-xs text-emerald-700 mt-2">
-                      Audience perk: 14-day trial + 20% off for 3 months.
+              {/* Pricing section */}
+              <section>
+                <h2 className="text-3xl font-bold text-gray-900 mb-4">Pricing: Substack vs Beehiiv (what actually matters)</h2>
+                <div className="space-y-4">
+                  <Card className="p-4 border-blue-200">
+                    <h3 className="font-semibold text-gray-900 mb-2">Substack pricing</h3>
+                    <p className="text-gray-600 text-sm">
+                      Publishing is free. If you turn on paid subscriptions, Substack charges 10% of each paid subscription transaction,
+                      plus Stripe processing fees (see{' '}
+                      <a href={SUBSTACK_FEES_URL} rel="nofollow noopener noreferrer" target="_blank" className="text-emerald-700 hover:underline">
+                        Substack fees
+                      </a>
+                      ). This is good if you want zero fixed monthly cost and you expect paid subscribers.
                     </p>
-                  </div>
-                </Card>
-                <Card className="p-4 border-blue-200">
-                  <h3 className="font-semibold text-gray-900 mb-2">Choose Substack if you:</h3>
-                  <ul className="list-disc list-inside text-sm text-gray-600 space-y-1">
-                    <li>want the simplest writer-first setup</li>
-                    <li>want to focus mainly on paid subscriptions</li>
-                    <li>want built-in discovery via recommendations</li>
-                  </ul>
-                </Card>
-              </div>
-            </section>
+                  </Card>
+                  <Card className="p-4 border-emerald-200">
+                    <h3 className="font-semibold text-gray-900 mb-2">Beehiiv pricing</h3>
+                    <p className="text-gray-600 text-sm">
+                      Beehiiv offers multiple plan types (Launch/Scale/Max/Enterprise), with different features and limits by plan.
+                      This is good if you want to invest in growth features and treat your newsletter like a scalable asset (see{' '}
+                      <a href={BEEHIIV_PRICING_URL} rel="nofollow noopener noreferrer" target="_blank" className="text-emerald-700 hover:underline">
+                        Beehiiv pricing
+                      </a>
+                      ).
+                    </p>
+                  </Card>
+                </div>
+                <div className="mt-4 bg-gray-50 border-l-4 border-emerald-500 p-4 text-sm text-gray-700">
+                  <strong>Freelancer shortcut:</strong> If you’re starting with 0 audience, relying only on paid subscriptions is hard.
+                  A platform that supports multiple ways to monetize (sponsors, products, leads, services) can be easier early.
+                </div>
+              </section>
 
-            {/* Freelancer types */}
-            <section>
-              <h2 className="text-3xl font-bold text-gray-900 mb-4">Beehiiv vs Substack for different freelancer types</h2>
-              <div className="space-y-4">
-                <Card className="p-4">
-                  <h3 className="font-semibold text-gray-900 mb-2">Freelance writers</h3>
-                  <p className="text-gray-600 text-sm">
-                    If your writing is the product and you can sell subscriptions: Substack is a great default.
-                    If you want faster growth systems and multiple monetization paths: Beehiiv.
-                  </p>
-                </Card>
-                <Card className="p-4">
-                  <h3 className="font-semibold text-gray-900 mb-2">Freelance web developers / designers</h3>
-                  <p className="text-gray-600 text-sm">
-                    Most dev/design newsletters are lead engines, not paid newsletters. Beehiiv usually fits better for a
-                    “newsletter → clients” pipeline.
-                  </p>
-                </Card>
-                <Card className="p-4">
-                  <h3 className="font-semibold text-gray-900 mb-2">Consultants / coaches</h3>
-                  <p className="text-gray-600 text-sm">
-                    Beehiiv often wins because a newsletter can support offers, funnels, and lead capture.
-                  </p>
-                </Card>
-              </div>
-            </section>
+              {/* Growth */}
+              <section>
+                <h2 className="text-3xl font-bold text-gray-900 mb-4">Growth & discovery: why people pick each platform</h2>
+                <div className="grid md:grid-cols-2 gap-4">
+                  <Card className="p-4">
+                    <h3 className="font-semibold text-gray-900 mb-2">Why Substack grows well for writers</h3>
+                    <p className="text-gray-600 text-sm">
+                      Substack has a network effect: Recommendations can drive a meaningful share of new subscriptions.
+                      If you’re a writer and want built-in discovery, Substack is strong.
+                    </p>
+                  </Card>
+                  <Card className="p-4">
+                    <h3 className="font-semibold text-gray-900 mb-2">Why Beehiiv is popular for growth-focused creators</h3>
+                    <p className="text-gray-600 text-sm">
+                      Beehiiv leans into growth tooling—especially its referral program (paid plans). If you like systems for growth,
+                      Beehiiv feels more like a growth product than a publishing platform. It also supports embedded subscribe forms
+                      you can add to your site (see{' '}
+                      <a href={BEEHIIV_FORMS_URL} rel="nofollow noopener noreferrer" target="_blank" className="text-emerald-700 hover:underline">
+                        Beehiiv embed forms
+                      </a>
+                      ).
+                    </p>
+                  </Card>
+                </div>
+              </section>
 
-            {/* Common pitfalls */}
-            <section>
-              <h2 className="text-3xl font-bold text-gray-900 mb-4">Common pitfalls (and how to avoid them)</h2>
-              <div className="space-y-3 text-gray-700">
-                <p><strong>Starting too broad:</strong> pick one audience and write for them.</p>
-                <p><strong>No clear CTA:</strong> tell readers what to do next.</p>
-                <p><strong>No proof / specifics:</strong> include numbers where you can and be transparent.</p>
-              </div>
-            </section>
-
-            {/* FAQ */}
-            <section>
-              <h2 className="text-3xl font-bold text-gray-900 mb-4">FAQ: Beehiiv vs Substack</h2>
-              <div className="space-y-4">
-                <Card className="p-4">
-                  <h3 className="font-semibold text-gray-900 mb-2">Is Beehiiv better than Substack?</h3>
-                  <p className="text-gray-600 text-sm">
-                    For many freelancers, Beehiiv is better if you want growth tools and multiple monetization paths beyond paid subscriptions.
-                    Substack can be better if you want a writer-first subscription model.
-                  </p>
-                </Card>
-                <Card className="p-4">
-                  <h3 className="font-semibold text-gray-900 mb-2">Does Substack take a cut?</h3>
-                  <p className="text-gray-600 text-sm">
-                    Yes. Substack takes 10% of each paid transaction, and Stripe fees also apply.
-                  </p>
-                </Card>
-                <Card className="p-4">
-                  <h3 className="font-semibold text-gray-900 mb-2">Can I move later?</h3>
-                  <p className="text-gray-600 text-sm">
-                    Yes. Many creators start on one platform and migrate later if their needs change.
-                  </p>
-                </Card>
-              </div>
-            </section>
-
-            {/* Internal links */}
-            <section>
-              <h2 className="text-3xl font-bold text-gray-900 mb-4">Related guides you’ll want next</h2>
-              <div className="space-y-3">
-                <p className="text-gray-700">
-                  Compare freelance platforms: <Link href="/blog/upwork-fiverr-freelancer-comparison" className="text-blue-600 hover:underline">Upwork vs Fiverr vs Freelancer</Link>
+              {/* Monetization */}
+              <section>
+                <h2 className="text-3xl font-bold text-gray-900 mb-4">Monetization: which is better for freelancers?</h2>
+                <div className="space-y-4">
+                  <Card className="p-4 border-blue-200">
+                    <h3 className="font-semibold text-gray-900 mb-2">Substack monetization is subscription-first</h3>
+                    <p className="text-gray-600 text-sm">
+                      Substack is excellent if your newsletter is valuable enough for paid subscriptions—deep expertise, niche analysis,
+                      and a strong personal voice.
+                    </p>
+                  </Card>
+                  <Card className="p-4 border-emerald-200">
+                    <h3 className="font-semibold text-gray-900 mb-2">Beehiiv is multi-stream friendly</h3>
+                    <p className="text-gray-600 text-sm">
+                      Beehiiv fits freelancers who monetize through sponsorships, products, or services, and use a newsletter as a lead pipeline.
+                      Its partner program can be upside once you have traction (see{' '}
+                      <a href={BEEHIIV_PARTNERS_URL} rel="nofollow noopener noreferrer" target="_blank" className="text-emerald-700 hover:underline">
+                        Beehiiv partner program
+                      </a>
+                      ).
+                    </p>
+                  </Card>
+                </div>
+                <p className="text-gray-700 mt-4">
+                  <strong>Freelancer reality check:</strong> For many freelancers, the “newsletter → clients” path is easier than
+                  “newsletter → paid subs” in the first 3–6 months.
                 </p>
-                <p className="text-gray-700">
-                  Find your pricing floor: <Link href="/blog/freelance-rate-calculator-post" className="text-blue-600 hover:underline">Freelance Rate Calculator Guide</Link>
-                </p>
-                <p className="text-gray-700">
-                  If you’re a writer: <Link href="/blog/best-freelance-writing-platforms" className="text-blue-600 hover:underline">Best Freelance Writing Platforms</Link>
-                </p>
-                <p className="text-gray-700">
-                  Set your rate fast: <Link href="/freelance-rate-calculator" className="text-blue-600 hover:underline">Freelance Rate Calculator Tool</Link>
-                </p>
-              </div>
-            </section>
+              </section>
 
-            {/* Final verdict */}
-            <section>
-              <h2 className="text-3xl font-bold text-gray-900 mb-4">Final verdict (2026)</h2>
-              <div className="space-y-4">
-                <Card className="p-4 border-emerald-200">
-                  <h3 className="font-semibold text-gray-900 mb-2">If you want growth + monetization flexibility:</h3>
-                  <p className="text-gray-600 text-sm">Beehiiv is the freelancer-friendly choice.</p>
-                </Card>
-                <Card className="p-4 border-blue-200">
-                  <h3 className="font-semibold text-gray-900 mb-2">If you want subscriptions + writer-first UX:</h3>
-                  <p className="text-gray-600 text-sm">Substack is the clean, simple pick.</p>
-                </Card>
-              </div>
-            </section>
+              {/* Decision guide */}
+              <section>
+                <h2 className="text-3xl font-bold text-gray-900 mb-4">Which should YOU choose? (Freelancer decision guide)</h2>
+                <div className="grid md:grid-cols-2 gap-4">
+                  <Card className="p-4 border-emerald-200">
+                    <h3 className="font-semibold text-gray-900 mb-2">Choose Beehiiv if you:</h3>
+                    <ul className="list-disc list-inside text-sm text-gray-600 space-y-1">
+                      <li>want growth features and referral loops</li>
+                      <li>want sponsors/products/leads, not only paid subs</li>
+                      <li>want a multiple-income-streams setup</li>
+                    </ul>
+                    <div className="mt-4">
+                      <a
+                        href={AFFILIATE_LINK}
+                        className="inline-flex items-center text-emerald-700 font-semibold hover:underline"
+                        rel="nofollow sponsored noopener noreferrer"
+                        target="_blank"
+                      >
+                        Start Beehiiv here
+                        <ExternalLink className="w-4 h-4 ml-2" />
+                      </a>
+                      <p className="text-xs text-emerald-700 mt-2">
+                        Audience perk: 14-day trial + 20% off for 3 months.
+                      </p>
+                    </div>
+                  </Card>
+                  <Card className="p-4 border-blue-200">
+                    <h3 className="font-semibold text-gray-900 mb-2">Choose Substack if you:</h3>
+                    <ul className="list-disc list-inside text-sm text-gray-600 space-y-1">
+                      <li>want the simplest writer-first setup</li>
+                      <li>want to focus mainly on paid subscriptions</li>
+                      <li>want built-in discovery via recommendations</li>
+                    </ul>
+                  </Card>
+                </div>
+              </section>
 
-            {/* CTA */}
-            <section>
-              <div className="bg-gradient-to-r from-emerald-50 to-teal-50 border-l-4 border-emerald-500 p-6">
-                <p className="text-gray-700 mb-4">
-                  If you choose Beehiiv, start here (14-day trial + 20% off for 3 months):
-                </p>
-                <a
-                  href={AFFILIATE_LINK}
-                  className="inline-flex items-center text-emerald-700 font-semibold hover:underline"
-                  rel="nofollow sponsored noopener noreferrer"
-                  target="_blank"
-                >
-                  {AFFILIATE_LINK}
-                  <ExternalLink className="w-4 h-4 ml-2" />
-                </a>
-              </div>
-            </section>
+              {/* Freelancer types */}
+              <section>
+                <h2 className="text-3xl font-bold text-gray-900 mb-4">Beehiiv vs Substack for different freelancer types</h2>
+                <div className="space-y-4">
+                  <Card className="p-4">
+                    <h3 className="font-semibold text-gray-900 mb-2">Freelance writers</h3>
+                    <p className="text-gray-600 text-sm">
+                      If your writing is the product and you can sell subscriptions: Substack is a great default.
+                      If you want faster growth systems and multiple monetization paths: Beehiiv.
+                    </p>
+                  </Card>
+                  <Card className="p-4">
+                    <h3 className="font-semibold text-gray-900 mb-2">Freelance web developers / designers</h3>
+                    <p className="text-gray-600 text-sm">
+                      Most dev/design newsletters are lead engines, not paid newsletters. Beehiiv usually fits better for a
+                      “newsletter → clients” pipeline.
+                    </p>
+                  </Card>
+                  <Card className="p-4">
+                    <h3 className="font-semibold text-gray-900 mb-2">Consultants / coaches</h3>
+                    <p className="text-gray-600 text-sm">
+                      Beehiiv often wins because a newsletter can support offers, funnels, and lead capture.
+                    </p>
+                  </Card>
+                </div>
+              </section>
+
+              {/* Common pitfalls */}
+              <section>
+                <h2 className="text-3xl font-bold text-gray-900 mb-4">Common pitfalls (and how to avoid them)</h2>
+                <div className="space-y-3 text-gray-700">
+                  <p><strong>Starting too broad:</strong> pick one audience and write for them.</p>
+                  <p><strong>No clear CTA:</strong> tell readers what to do next.</p>
+                  <p><strong>No proof / specifics:</strong> include numbers where you can and be transparent.</p>
+                </div>
+              </section>
+
+              {/* FAQ */}
+              <section>
+                <h2 className="text-3xl font-bold text-gray-900 mb-4">FAQ: Beehiiv vs Substack</h2>
+                <div className="space-y-4">
+                  <Card className="p-4">
+                    <h3 className="font-semibold text-gray-900 mb-2">Is Beehiiv better than Substack?</h3>
+                    <p className="text-gray-600 text-sm">
+                      For many freelancers, Beehiiv is better if you want growth tools and multiple monetization paths beyond paid subscriptions.
+                      Substack can be better if you want a writer-first subscription model.
+                    </p>
+                  </Card>
+                  <Card className="p-4">
+                    <h3 className="font-semibold text-gray-900 mb-2">Does Substack take a cut?</h3>
+                    <p className="text-gray-600 text-sm">
+                      Yes. Substack takes 10% of each paid transaction, and Stripe fees also apply.
+                    </p>
+                  </Card>
+                  <Card className="p-4">
+                    <h3 className="font-semibold text-gray-900 mb-2">Can I move later?</h3>
+                    <p className="text-gray-600 text-sm">
+                      Yes. Many creators start on one platform and migrate later if their needs change.
+                    </p>
+                  </Card>
+                </div>
+              </section>
+
+              {/* Internal links */}
+              <section>
+                <h2 className="text-3xl font-bold text-gray-900 mb-4">Related guides you’ll want next</h2>
+                <div className="space-y-3">
+                  <p className="text-gray-700">
+                    Set up your newsletter fast: <Link href="/blog/beehiiv-newsletter" className="text-blue-600 hover:underline">Beehiiv Newsletter (2026)</Link>
+                  </p>
+                  <p className="text-gray-700">
+                    Explore all email platforms: <Link href="/blog/substack-alternatives" className="text-blue-600 hover:underline">9 Best Substack Alternatives</Link>
+                  </p>
+                  <p className="text-gray-700">
+                    Compare freelance platforms: <Link href="/blog/upwork-fiverr-freelancer-comparison" className="text-blue-600 hover:underline">Upwork vs Fiverr vs Freelancer</Link>
+                  </p>
+                  <p className="text-gray-700">
+                    Find your pricing floor: <Link href="/blog/freelance-rate-calculator-post" className="text-blue-600 hover:underline">Freelance Rate Calculator Guide</Link>
+                  </p>
+                  <p className="text-gray-700">
+                    If you’re a writer: <Link href="/blog/best-freelance-writing-platforms" className="text-blue-600 hover:underline">Best Freelance Writing Platforms</Link>
+                  </p>
+                  <p className="text-gray-700">
+                    Set your rate fast: <Link href="/freelance-rate-calculator" className="text-blue-600 hover:underline">Freelance Rate Calculator Tool</Link>
+                  </p>
+                </div>
+              </section>
+
+              {/* Final verdict */}
+              <section>
+                <h2 className="text-3xl font-bold text-gray-900 mb-4">Final verdict (2026)</h2>
+                <div className="space-y-4">
+                  <Card className="p-4 border-emerald-200">
+                    <h3 className="font-semibold text-gray-900 mb-2">If you want growth + monetization flexibility:</h3>
+                    <p className="text-gray-600 text-sm">Beehiiv is the freelancer-friendly choice.</p>
+                  </Card>
+                  <Card className="p-4 border-blue-200">
+                    <h3 className="font-semibold text-gray-900 mb-2">If you want subscriptions + writer-first UX:</h3>
+                    <p className="text-gray-600 text-sm">Substack is the clean, simple pick.</p>
+                  </Card>
+                </div>
+              </section>
+
+              {/* CTA */}
+              <section>
+                <div className="bg-gradient-to-r from-emerald-50 to-teal-50 border-l-4 border-emerald-500 p-6">
+                  <p className="text-gray-700 mb-4">
+                    If you choose Beehiiv, start here (14-day trial + 20% off for 3 months):
+                  </p>
+                  <a
+                    href={AFFILIATE_LINK}
+                    className="inline-flex items-center text-emerald-700 font-semibold hover:underline"
+                    rel="nofollow sponsored noopener noreferrer"
+                    target="_blank"
+                  >
+                    {AFFILIATE_LINK}
+                    <ExternalLink className="w-4 h-4 ml-2" />
+                  </a>
+                </div>
+              </section>
+            </div>
           </div>
-        </div>
 
-        {/* Engagement Section */}
-        <div className="mt-8 flex flex-col gap-4 border-t pt-6 sm:flex-row sm:items-center sm:justify-between">
-          <div className="flex items-center space-x-4">
-            <Button variant="outline" size="sm">
-              <Heart className="w-4 h-4 mr-2" />
-              0 Likes
-            </Button>
-            <Button variant="outline" size="sm">
-              <DollarSign className="w-4 h-4 mr-2" />
-              Affiliate Link
-            </Button>
-          </div>
-          <div className="text-sm text-emerald-700">
-            <a href={AFFILIATE_LINK} rel="nofollow sponsored noopener noreferrer" target="_blank">
-              <Button variant="default" size="sm" className="bg-emerald-600 hover:bg-emerald-700">
-                <ExternalLink className="w-4 h-4 mr-2" />
-                Start Beehiiv
+          {/* Engagement Section */}
+          <div className="mt-8 flex flex-col gap-4 border-t pt-6 sm:flex-row sm:items-center sm:justify-between">
+            <div className="flex items-center space-x-4">
+              <Button variant="outline" size="sm">
+                <Heart className="w-4 h-4 mr-2" />
+                0 Likes
               </Button>
-            </a>
-            <p className="mt-2">14-day trial + 20% off for 3 months.</p>
+              <Button variant="outline" size="sm">
+                <DollarSign className="w-4 h-4 mr-2" />
+                Affiliate Link
+              </Button>
+            </div>
+            <div className="text-sm text-emerald-700">
+              <a href={AFFILIATE_LINK} rel="nofollow sponsored noopener noreferrer" target="_blank">
+                <Button variant="default" size="sm" className="bg-emerald-600 hover:bg-emerald-700">
+                  <ExternalLink className="w-4 h-4 mr-2" />
+                  Start Beehiiv
+                </Button>
+              </a>
+              <p className="mt-2">14-day trial + 20% off for 3 months.</p>
+            </div>
           </div>
-        </div>
         </article>
       </PostShell>
     </>
