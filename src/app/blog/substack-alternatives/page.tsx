@@ -1,10 +1,11 @@
 import type { Metadata } from 'next';
-import { Card } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
-import { ExternalLink } from 'lucide-react';
+import { Card } from '@/components/ui/card';
+import { Sparkles, ExternalLink, Activity, Users, Mail, TrendingUp } from 'lucide-react';
 import Link from 'next/link';
 import { PostShell } from '@/components/blog/post-shell';
+import { GetPaidKitPromo } from '@/components/LeadMagnet/GetPaidKitPromo';
 
 const AFFILIATE_LINK = 'https://www.beehiiv.com?via=M-Omer';
 const BEEHIIV_PRICING_URL = 'https://www.beehiiv.com/pricing';
@@ -212,6 +213,8 @@ export default function SubstackAlternativesPost() {
               loading="lazy"
             />
           </div>
+
+          <GetPaidKitPromo />
 
           <section id="quick-answer" className="space-y-4">
             <h2 className="text-3xl font-bold text-gray-900">Quick answer (best Substack alternative for most freelancers)</h2>

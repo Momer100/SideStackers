@@ -3,8 +3,9 @@ import Link from 'next/link';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Card } from '@/components/ui/card';
-import { ExternalLink, Sparkles } from 'lucide-react';
+import { Sparkles, ExternalLink, Activity, Users, Mail, TrendingUp } from 'lucide-react';
 import { PostShell } from '@/components/blog/post-shell';
+import { GetPaidKitPromo } from '@/components/LeadMagnet/GetPaidKitPromo';
 
 const AFFILIATE_LINK = 'https://www.beehiiv.com?via=M-Omer';
 const ogImage = 'https://www.sidestackers.com/blog/beehiiv-newsletter/opengraph-image';
@@ -227,6 +228,8 @@ export default function BeehiivNewsletterPost() {
               loading="lazy"
             />
           </div>
+
+          <GetPaidKitPromo />
 
           <section className="space-y-4">
             <h2 className="text-2xl md:text-3xl font-bold text-gray-900">
