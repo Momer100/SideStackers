@@ -26,6 +26,16 @@ export const blogPosts: BlogPost[] = [
     author: "SideStackers Team"
   },
   {
+    slug: "free-canva-alternatives",
+    title: "Free Canva Alternatives: 7 Best Tools (2026)",
+    excerpt: "Looking for free Canva alternatives? Discover 7 powerful design tools (100% free) that rival Canva.",
+    category: "Design Tools",
+    readTime: "14 min read",
+    publishedAt: "2026-02-16",
+    updatedAt: "2026-02-16",
+    author: "SideStackers Team"
+  },
+  {
     slug: "adobe-illustrator-alternatives",
     title: "Adobe Illustrator Alternative: 7 Best Tools in 2026 (Free & Paid)",
     excerpt: "Looking for an Adobe Illustrator alternative? Discover 7 powerful design tools (free & paid) that save you $600/year.",
