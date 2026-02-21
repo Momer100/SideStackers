@@ -191,6 +191,9 @@ export default function SaasMarketingStrategies2026GrowthPost() {
               </ul>
               <p><strong>Why it works:</strong> Trust beats ads. A founder sharing hard-won lessons gets more signups than $50K in Facebook ads.</p>
               <p className="text-sm text-gray-500 mt-2"><strong>Example:</strong> Arvid Kahl (FeedbackPanda) grew to $55K MRR with zero ad spend. Just Twitter threads and blog posts about SaaS metrics.</p>
+              <p className="mt-4 bg-emerald-50 text-emerald-800 p-4 rounded-lg text-sm border border-emerald-100">
+                <strong>Bootstrapper Tip:</strong> Don't pay for expensive design software when creating your LinkedIn carousels or Twitter graphics. Use <Link href="/blog/free-canva-alternatives" className="font-bold underline hover:text-emerald-900">free Canva alternatives</Link> to design professional assets for $0.
+              </p>
             </div>
 
             <div className="border-l-4 border-sky-500 pl-6 py-2">

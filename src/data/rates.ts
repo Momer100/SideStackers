@@ -86,7 +86,7 @@ export const rates: RateData[] = [
             },
             factor_2: {
                 title: "Font Licenses and Stock Assets",
-                text: "Many clients assume the font you used in their logo is free. It rarely is. Commercial font licenses can cost hundreds of dollars. You need to decide: will you buy the license and bill the client, or make the client buy it directly? Never absorb this cost into your general fee without marking it up. Similarly, high-quality mockups and stock vectors are project expenses that should be line-itemed on your invoice."
+                text: "Many clients assume the font you used in their logo is free. It rarely is. Commercial font licenses can cost hundreds of dollars. You need to decide: will you buy the license and bill the client, or make the client buy it directly? Never absorb this cost into your general fee without marking it up. Similarly, high-quality mockups and stock vectors are project expenses that should be line-itemed on your invoice. If you need to keep your own overhead low, take advantage of <a href='/blog/free-canva-alternatives' class='text-emerald-600 underline'>free Canva alternatives</a> for basic assets rather than paying for premium subscriptions."
             },
             pricing_strategy: "Use 'Value-Based Pricing' for identities. A logo for a local coffee shop might be worth $1,000, but that same logo for a funded tech startup is worth $10,000 because of the usage scale. Never charge hourly for a logo; you are selling intellectual property, not your time."
         }
