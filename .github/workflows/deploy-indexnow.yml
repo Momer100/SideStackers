@@ -24,3 +24,8 @@ jobs:
         run: npx tsx scripts/submit-indexnow.ts
         env:
           INDEXNOW_KEY: ${{ secrets.INDEXNOW_KEY }}
+
+      - name: Submit URLs to Google
+        run: npx tsx scripts/submit-google-index.ts
+        env:
+          GOOGLE_APPLICATION_CREDENTIALS_JSON: ${{ secrets.GOOGLE_APPLICATION_CREDENTIALS_JSON }}
