@@ -1,14 +1,14 @@
 "use client";
 
 import Link from 'next/link';
-
+import { Briefcase, Gift } from 'lucide-react';
 export function GetPaidKitPromo() {
     return (
         <div className="my-10 overflow-hidden rounded-2xl border border-purple-200 bg-gradient-to-br from-white to-purple-50 shadow-sm transition-all hover:shadow-md">
             <div className="flex flex-col md:flex-row items-center p-6 md:p-8 gap-6 md:gap-8">
 
-                <div className="flex-shrink-0 flex items-center justify-center w-16 h-16 rounded-full bg-purple-100 text-purple-600 text-3xl shadow-inner">
-                    💼
+                <div className="flex-shrink-0 flex items-center justify-center w-16 h-16 rounded-full bg-purple-100 text-purple-600 shadow-inner">
+                    <Briefcase className="w-8 h-8" />
                 </div>
 
                 <div className="flex-grow text-center md:text-left space-y-2">
@@ -19,7 +19,7 @@ export function GetPaidKitPromo() {
                         Get instant access to the ultimate pricing and client management system.
                     </p>
                     <p className="text-sm font-medium text-emerald-600 !mt-2 !mb-0 flex items-center justify-center md:justify-start gap-1">
-                        <span>🎁</span> 50% off Early Action pricing (Limited availability)
+                        <Gift className="w-4 h-4" /> 50% off Early Action pricing (Limited availability)
                     </p>
                 </div>
 

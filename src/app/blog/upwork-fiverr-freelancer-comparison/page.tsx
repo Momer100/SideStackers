@@ -5,6 +5,7 @@ import { Button } from '@/components/ui/button';
 import { Share2, Heart, MessageCircle, TrendingUp, DollarSign, Target, Zap, Shield, Star, CheckCircle, ExternalLink, BarChart3, Users, Award } from 'lucide-react';
 import Link from 'next/link';
 import { PostShell } from '@/components/blog/post-shell';
+import { GetPaidKitPromo } from '@/components/LeadMagnet/GetPaidKitPromo';
 
 const ogImage = `https://www.sidestackers.com/blog/upwork-fiverr-freelancer-comparison/opengraph-image`;
 
@@ -274,16 +275,22 @@ export default function PlatformComparisonPost() {
                 <p className="text-gray-700 leading-relaxed mb-4">
                   Choosing the right freelance platform is a make-or-break decision for your income this year. Whether you're a new freelancer or scaling up, understanding which site offers the best rates, easiest clients, and the lowest platform fees is critical.
                 </p>
-                <div className="bg-gradient-to-r from-blue-50 to-indigo-50 border-l-4 border-blue-500 p-6">
-                  <p className="text-gray-700 font-semibold text-center">
-                    Here's the no-BS comparison.
+                <p className="text-gray-700 leading-relaxed mt-4">
+                  For the past four years, I've split-tested my freelance business across all three. The reality? They serve completely different stages of your career, and picking the wrong one is the #1 reason freelancers burn out.
+                </p>
+                <div className="bg-emerald-50 border-l-4 border-emerald-500 p-6 mt-6 rounded-r-lg">
+                  <p className="text-emerald-800 font-semibold mb-2">Editor's Note: The 2026 Shift</p>
+                  <p className="text-emerald-700 text-sm m-0">
+                    The landscape changed dramatically this year. Upwork shifted toward B2B retainers. Fiverr became a productized service engine. Freelancer.com doubled down on low-cost volume. Here is exactly how to play the new algorithm on each platform.
                   </p>
                 </div>
               </section>
 
+              <GetPaidKitPromo />
+
               {/* Platform Overview */}
               <section>
-                <h2 className="text-3xl font-bold text-gray-900 mb-6">How Each Platform Works (At a Glance)</h2>
+                <h2 className="text-3xl font-bold text-gray-900 mb-6">The Holy Trinity of Freelancing</h2>
 
                 <div className="grid md:grid-cols-3 gap-6">
                   {platforms.map((platform, index) => (

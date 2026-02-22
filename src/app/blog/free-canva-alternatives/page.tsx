@@ -1,6 +1,8 @@
 import { Metadata } from 'next';
 import { PostShell } from '@/components/blog/post-shell';
 import Link from 'next/link';
+import { GetPaidKitPromo } from '@/components/LeadMagnet/GetPaidKitPromo';
+import { AlertTriangle, CheckCircle2 } from 'lucide-react';
 
 export const metadata: Metadata = {
     title: 'Free Canva Alternatives: 7 Best Tools (2026)',
@@ -163,9 +165,12 @@ export default function FreeCanvaAlternativesPost() {
                 <h2>Why Look for Free Canva Alternatives?</h2>
 
                 <div className="grid md:grid-cols-2 gap-8 my-8">
-                    <div className="bg-red-50 p-6 rounded-xl border border-red-100">
-                        <h3 className="!mt-0 text-red-800 flex items-center gap-2">Canva&apos;s Limitations on Free</h3>
-                        <ul className="space-y-2 text-red-700/80 marker:text-red-500">
+                    <div className="bg-white p-8 rounded-2xl border-2 border-slate-200 shadow-sm">
+                        <h3 className="!mt-0 text-slate-900 flex items-center gap-3 border-b border-slate-100 pb-4">
+                            <AlertTriangle className="w-6 h-6 text-slate-400" />
+                            Canva&apos;s Limitations on Free
+                        </h3>
+                        <ul className="space-y-3 text-slate-600 marker:text-slate-400 mt-6 list-disc pl-5">
                             <li>Only 5GB storage (vs 1TB on Pro)</li>
                             <li>Limited templates (250K free vs 610K Pro)</li>
                             <li>No background remover</li>
@@ -175,9 +180,12 @@ export default function FreeCanvaAlternativesPost() {
                             <li>Can&apos;t download transparent PNGs</li>
                         </ul>
                     </div>
-                    <div className="bg-emerald-50 p-6 rounded-xl border border-emerald-100">
-                        <h3 className="!mt-0 text-emerald-800 flex items-center gap-2">Free Alternatives Solve This</h3>
-                        <ul className="space-y-2 text-emerald-700/80 marker:text-emerald-500">
+                    <div className="bg-slate-900 p-8 rounded-2xl border-2 border-slate-900 shadow-xl">
+                        <h3 className="!mt-0 text-white flex items-center gap-3 border-b border-slate-800 pb-4">
+                            <CheckCircle2 className="w-6 h-6 text-emerald-400" />
+                            Free Alternatives Solve This
+                        </h3>
+                        <ul className="space-y-3 text-slate-300 marker:text-emerald-400 mt-6 list-disc pl-5">
                             <li>More storage on free tiers</li>
                             <li>Unlimited exports</li>
                             <li>Advanced features unlocked</li>
@@ -186,6 +194,8 @@ export default function FreeCanvaAlternativesPost() {
                         </ul>
                     </div>
                 </div>
+
+                <GetPaidKitPromo />
 
                 <h2>Comparison Table: Free Canva Alternatives</h2>
 
@@ -201,49 +211,49 @@ export default function FreeCanvaAlternativesPost() {
                             </tr>
                         </thead>
                         <tbody className="divide-y divide-slate-200">
-                            <tr className="hover:bg-slate-50">
+                            <tr className="hover:bg-slate-50 transition-colors duration-200">
                                 <td className="px-6 py-4 font-medium text-slate-900">Canva Free</td>
                                 <td className="px-6 py-4 text-slate-600">Free</td>
                                 <td className="px-6 py-4 text-slate-600">250K</td>
                                 <td className="px-6 py-4 text-slate-600">5GB</td>
                                 <td className="px-6 py-4 text-slate-600">Social media</td>
                             </tr>
-                            <tr className="hover:bg-emerald-50/50 bg-emerald-50/20">
+                            <tr className="hover:bg-emerald-50/50 bg-emerald-50/20 transition-colors duration-200">
                                 <td className="px-6 py-4 font-bold text-emerald-700">Visme</td>
                                 <td className="px-6 py-4 text-emerald-700 font-medium">Free / $12.25</td>
                                 <td className="px-6 py-4 text-emerald-700 font-medium">10,000+</td>
                                 <td className="px-6 py-4 text-emerald-700 font-medium">100MB</td>
                                 <td className="px-6 py-4 text-emerald-700 font-medium pb-2 border-b-0">Presentations</td>
                             </tr>
-                            <tr className="hover:bg-slate-50">
+                            <tr className="hover:bg-slate-50 transition-colors duration-200">
                                 <td className="px-6 py-4 font-medium text-slate-900">Pixlr</td>
                                 <td className="px-6 py-4 text-slate-600">Free / $7.99</td>
                                 <td className="px-6 py-4 text-slate-600">2,000+</td>
                                 <td className="px-6 py-4 text-slate-600">Cloud</td>
                                 <td className="px-6 py-4 text-slate-600">Quick edits</td>
                             </tr>
-                            <tr className="hover:bg-slate-50">
+                            <tr className="hover:bg-slate-50 transition-colors duration-200">
                                 <td className="px-6 py-4 font-medium text-slate-900">Inkscape</td>
                                 <td className="px-6 py-4 text-slate-600 font-semibold text-emerald-600">100% Free</td>
                                 <td className="px-6 py-4 text-slate-600">N/A</td>
                                 <td className="px-6 py-4 text-slate-600">Unlimited</td>
                                 <td className="px-6 py-4 text-slate-600">Vector design</td>
                             </tr>
-                            <tr className="hover:bg-slate-50">
+                            <tr className="hover:bg-slate-50 transition-colors duration-200">
                                 <td className="px-6 py-4 font-medium text-slate-900">Figma</td>
                                 <td className="px-6 py-4 text-slate-600">Free / $12</td>
                                 <td className="px-6 py-4 text-slate-600">Community</td>
                                 <td className="px-6 py-4 text-slate-600">Unlimited</td>
                                 <td className="px-6 py-4 text-slate-600">UI/UX design</td>
                             </tr>
-                            <tr className="hover:bg-slate-50">
+                            <tr className="hover:bg-slate-50 transition-colors duration-200">
                                 <td className="px-6 py-4 font-medium text-slate-900">VistaCreate</td>
                                 <td className="px-6 py-4 text-slate-600">Free / $10</td>
                                 <td className="px-6 py-4 text-slate-600">10,000+</td>
                                 <td className="px-6 py-4 text-slate-600">Unlimited</td>
                                 <td className="px-6 py-4 text-slate-600">Marketing</td>
                             </tr>
-                            <tr className="hover:bg-slate-50">
+                            <tr className="hover:bg-slate-50 transition-colors duration-200">
                                 <td className="px-6 py-4 font-medium text-slate-900">Photopea</td>
                                 <td className="px-6 py-4 text-slate-600">Free / $5</td>
                                 <td className="px-6 py-4 text-slate-600">N/A</td>

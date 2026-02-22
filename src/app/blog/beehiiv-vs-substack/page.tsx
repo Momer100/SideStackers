@@ -2,9 +2,10 @@ import type { Metadata } from 'next';
 import { Card } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
-import { ExternalLink, Users, Heart, DollarSign } from 'lucide-react';
+import { ExternalLink, Users, Heart, DollarSign, Mail, TrendingUp, CheckCircle, XCircle } from 'lucide-react';
 import Link from 'next/link';
 import { PostShell } from '@/components/blog/post-shell';
+import { GetPaidKitPromo } from '@/components/LeadMagnet/GetPaidKitPromo';
 
 const AFFILIATE_LINK = 'https://www.beehiiv.com?via=M-Omer';
 const ogImage = `https://www.sidestackers.com/blog/beehiiv-vs-substack/opengraph-image`;
@@ -240,6 +241,8 @@ export default function BeehiivVsSubstackPost() {
                   loading="lazy"
                 />
               </section>
+
+              <GetPaidKitPromo />
 
               {/* Comparison table */}
               <section>

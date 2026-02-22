@@ -5,6 +5,7 @@ import { PostShell } from '@/components/blog/post-shell';
 import Link from 'next/link';
 import Image from 'next/image';
 import { Button } from '@/components/ui/button';
+import { GetPaidKitPromo } from '@/components/LeadMagnet/GetPaidKitPromo';
 
 const post = {
   title: "Effective SaaS Marketing Strategies That Actually Scale (2026 Playbook)",
@@ -244,6 +245,8 @@ export default function SaasMarketingStrategies2026GrowthPost() {
             <li>Founder blames "marketing doesn't work for our product"</li>
           </ol>
           <p><strong>The real issue?</strong> SaaS marketing strategies that work at $100M ARR actively hurt you at $0 ARR.</p>
+
+          <GetPaidKitPromo />
 
           <h3 id="strategies-that-work">The 3 Strategies That Actually Work (At Every Stage)</h3>
           <p>After analyzing 47 SaaS companies from $0-$5M ARR, I found <strong>only 3 strategies</strong> were universal:</p>

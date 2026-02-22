@@ -1,7 +1,20 @@
 import type { ReactNode } from 'react';
 import { Badge } from '@/components/ui/badge';
 import { LeadMagnetBox } from '@/components/LeadMagnetBox';
+import { Newsreader, Roboto } from 'next/font/google';
 
+const newsreader = Newsreader({
+  subsets: ['latin'],
+  variable: '--font-newsreader',
+  display: 'swap',
+});
+
+const roboto = Roboto({
+  weight: ['300', '400', '500', '700'],
+  subsets: ['latin'],
+  variable: '--font-roboto',
+  display: 'swap',
+});
 interface PostShellProps {
   title: string;
   description: string;
@@ -32,7 +45,7 @@ export function PostShell({
   children,
 }: PostShellProps) {
   return (
-    <div className="min-h-screen bg-gradient-to-br from-slate-50 via-white to-slate-100">
+    <div className={`min-h-screen bg-gradient-to-br from-slate-50 via-white to-slate-100 ${newsreader.variable} ${roboto.variable} font-blogsans`}>
       <div className="container mx-auto px-4 py-10 max-w-5xl space-y-12">
         <section className="relative overflow-hidden rounded-3xl border border-slate-200/70 bg-white/80 p-8 md:p-12 shadow-sm">
           <div className="absolute -top-24 right-0 h-48 w-48 rounded-full bg-emerald-200/40 blur-3xl" />
@@ -43,19 +56,21 @@ export function PostShell({
               <Badge className="bg-slate-100 text-slate-700">Updated {formatDate(updatedAt)}</Badge>
               <Badge className="bg-blue-100 text-blue-700">{readTime}</Badge>
             </div>
-            <h1 className="text-4xl md:text-6xl font-bold text-gray-900 leading-tight">
+            <h1 className="text-4xl md:text-6xl font-bold text-gray-900 leading-tight font-serif tracking-tight">
               {title}
             </h1>
-            <p className="text-lg md:text-xl text-gray-600 max-w-3xl">
+            <p className="text-lg md:text-xl text-gray-600 max-w-3xl font-blogsans">
               {description}
             </p>
           </div>
         </section>
 
-        <div className="space-y-10">{children}</div>
+        <div className="space-y-10 prose prose-slate max-w-none prose-headings:font-serif prose-headings:font-bold prose-h2:text-4xl prose-h3:text-2xl prose-h4:text-xl font-blogsans text-gray-800 leading-relaxed">{children}</div>
 
         {/* Lead Magnet CTA — auto-injected on all blog posts */}
-        <LeadMagnetBox variant="compact" />
+        <div className="font-blogsans">
+          <LeadMagnetBox variant="compact" />
+        </div>
       </div>
     </div>
   );

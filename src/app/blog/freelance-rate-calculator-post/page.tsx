@@ -5,6 +5,7 @@ import { Button } from '@/components/ui/button';
 import { Share2, Heart, MessageCircle, TrendingUp, DollarSign, Target, Zap, Shield, Star, CheckCircle, ExternalLink, Calculator } from 'lucide-react';
 import Link from 'next/link';
 import { PostShell } from '@/components/blog/post-shell';
+import { GetPaidKitPromo } from '@/components/LeadMagnet/GetPaidKitPromo';
 
 const ogImage = `https://www.sidestackers.com/blog/freelance-rate-calculator-post/opengraph-image`;
 
@@ -223,6 +224,8 @@ export default function FreelanceRateCalculatorPost() {
                   Results vary. No guarantee of earnings.
                 </p>
               </section>
+
+              <GetPaidKitPromo />
 
               {/* The Problem */}
               <section>
