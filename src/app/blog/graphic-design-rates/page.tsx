@@ -83,6 +83,18 @@ export default function GraphicDesignRatesPost() {
                     <p className="!mb-0"><Link href="/rates/graphic-designer" className="text-sky-700 font-bold hover:text-sky-900">Calculate your exact rate →</Link></p>
                 </div>
 
+                <figure className="my-10">
+                    <img
+                        src="/images/graphic-design-rates-infographic.png"
+                        alt="Freelance graphic design rates infographic 2026: Beginner $25-45/hr ($30K-50K/year), Intermediate $50-85/hr ($60K-100K/year), Expert $90-135/hr ($100K-180K/year), Specialist $150-250/hr ($150K-300K+/year)"
+                        width={1024}
+                        height={1024}
+                        className="w-full max-w-2xl mx-auto rounded-2xl shadow-lg border border-slate-200"
+                        loading="eager"
+                    />
+                    <figcaption className="text-center text-sm text-slate-400 mt-3">Freelance graphic design rates by experience level (2026)</figcaption>
+                </figure>
+
                 <h2>Freelance Graphic Design Rates by Experience Level</h2>
 
                 <div className="overflow-x-auto my-8">
@@ -135,7 +147,7 @@ export default function GraphicDesignRatesPost() {
                     <li>Flyer design: $100-250</li>
                     <li>Basic website mockup: $500-1,500</li>
                 </ul>
-                <p>I started at $30/hour in 2016. Within 6 months, I was at $45/hour by niching down to restaurant branding. Specialization = premium pricing, even as a beginner.</p>
+                <p>I started at $30/hour in 2016. Within 6 months, I was at $45/hour by niching down to restaurant branding. Specialization = premium pricing, even as a beginner. Not sure where to start? <Link href="/blog/freelance-rate-calculator-post" className="text-emerald-600 font-semibold hover:text-emerald-800">Use our freelance rate calculator</Link> to find your baseline.</p>
 
                 <hr className="my-10 border-slate-200" />
 
@@ -358,6 +370,7 @@ export default function GraphicDesignRatesPost() {
                             <li>Referrals — 10% finder&apos;s fee to satisfied clients</li>
                             <li>LinkedIn — Post work, engage with target clients</li>
                             <li>Direct outreach — Email companies you want to work with</li>
+                            <li>Need design tools? Check our <Link href="/blog/free-canva-alternatives" className="text-emerald-700 font-bold hover:underline">best free Canva alternatives</Link></li>
                         </ul>
                     </div>
                     <div className="bg-slate-900 p-8 rounded-2xl border-2 border-slate-900 shadow-xl">
