@@ -16,6 +16,16 @@ const getTodayIsoDate = (): string => new Date().toISOString().split('T')[0];
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "graphic-design-rates",
+    title: "Graphic Design Rates 2026: What to Charge (+ Pricing Calculator)",
+    excerpt: "Freelance graphic design rates range from $25-150/hour in 2026. Learn exactly what to charge based on experience, project type, and location. Includes free rate calculator and real pricing examples.",
+    category: "Freelance Pricing",
+    readTime: "28 min read",
+    publishedAt: "2026-02-25",
+    updatedAt: "2026-02-25",
+    author: "SideStackers Team"
+  },
+  {
     slug: "saas-marketing-strategies-2026-growth",
     title: "SaaS Marketing Strategies (2026): Boost Growth with Data-Driven Tactics",
     excerpt: "Discover the best SaaS marketing strategies with examples, step-by-step guides, and expert insights to drive business growth and revenue.",

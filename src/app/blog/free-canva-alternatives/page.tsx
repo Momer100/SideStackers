@@ -2,7 +2,13 @@ import { Metadata } from 'next';
 import { PostShell } from '@/components/blog/post-shell';
 import Link from 'next/link';
 import { GetPaidKitPromo } from '@/components/LeadMagnet/GetPaidKitPromo';
-import { AlertTriangle, CheckCircle2 } from 'lucide-react';
+import { AlertTriangle, CheckCircle2, ArrowRight, Twitter } from 'lucide-react';
+import {
+    Accordion,
+    AccordionContent,
+    AccordionItem,
+    AccordionTrigger,
+} from "@/components/ui/accordion";
 
 export const metadata: Metadata = {
     title: 'Free Canva Alternatives: 7 Best Tools (2026)',
@@ -194,8 +200,6 @@ export default function FreeCanvaAlternativesPost() {
                         </ul>
                     </div>
                 </div>
-
-                <GetPaidKitPromo />
 
                 <h2>Comparison Table: Free Canva Alternatives</h2>
 
@@ -478,7 +482,7 @@ export default function FreeCanvaAlternativesPost() {
                 <div className="bg-emerald-50 border border-emerald-200 p-8 rounded-2xl my-10 shadow-sm text-center">
                     <h3 className="!mt-0 text-emerald-900">My Complete Free Design Toolkit</h3>
                     <p className="text-emerald-800">Here&apos;s what I actually use to run my freelance design business without paying for Canva Pro:</p>
-                    <ul className="text-left text-emerald-800 max-w-md mx-auto">
+                    <ul className="text-left text-emerald-800 max-w-md mx-auto list-disc pl-5">
                         <li><strong>Visme</strong> for client presentations</li>
                         <li><strong>Figma</strong> for web/social graphics</li>
                         <li><strong>Pixlr</strong> for quick photo edits</li>
@@ -490,95 +494,99 @@ export default function FreeCanvaAlternativesPost() {
                     </p>
                 </div>
 
-                <h2>Free Canva Alternative FAQs</h2>
+                <div className="mt-16 mb-8">
+                    <GetPaidKitPromo />
+                </div>
 
-                <h3>What is the best free alternative to Canva?</h3>
-                <p><strong>Visme</strong> is the best overall free Canva alternative. It offers 10,000+ templates, data visualization tools, animation features, and no watermarks on the free plan. For quick edits, <strong>Pixlr</strong> is excellent. For professional design work, <strong>Inkscape</strong> (vector) or <strong>Figma</strong> (UI/UX) are unbeatable.</p>
-
-                <h3>Is there a 100% free version of Canva?</h3>
-                <p>Yes, Canva offers a free plan with 250,000 templates and 5GB storage. However, it limits premium templates, the background remover, brand kits, and transparent PNG downloads. <strong>Better alternatives:</strong> Visme, Pixlr, and Inkscape offer more features on their free plans without these restrictions.</p>
-
-                <h3>Can I use free Canva alternatives for commercial projects?</h3>
-                <p>Yes, most free alternatives allow commercial use, including Visme, Pixlr, Inkscape, Figma, and VistaCreate. Always check each tool&apos;s terms, but these are explicitly allowed for business use.</p>
+                <h2 className="border-b border-slate-200 pb-4">Free Canva Alternative FAQs</h2>
+                <div className="my-8 max-w-3xl mx-auto">
+                    <Accordion type="single" collapsible className="w-full">
+                        <AccordionItem value="item-1" className="border-slate-200">
+                            <AccordionTrigger className="text-left text-lg font-bold hover:text-emerald-600 transition-colors">What is the best free alternative to Canva?</AccordionTrigger>
+                            <AccordionContent className="text-slate-600 text-base leading-relaxed">
+                                <strong>Visme</strong> is the best overall free Canva alternative. It offers 10,000+ templates, data visualization tools, animation features, and no watermarks on the free plan. For quick edits, <strong>Pixlr</strong> is excellent. For professional design work, <strong>Inkscape</strong> (vector) or <strong>Figma</strong> (UI/UX) are unbeatable.
+                            </AccordionContent>
+                        </AccordionItem>
+                        <AccordionItem value="item-2" className="border-slate-200">
+                            <AccordionTrigger className="text-left text-lg font-bold hover:text-emerald-600 transition-colors">Is there a 100% free version of Canva?</AccordionTrigger>
+                            <AccordionContent className="text-slate-600 text-base leading-relaxed">
+                                Yes, Canva offers a free plan with 250,000 templates and 5GB storage. However, it limits premium templates, the background remover, brand kits, and transparent PNG downloads. <strong>Better alternatives:</strong> Visme, Pixlr, and Inkscape offer more features on their free plans without these restrictions.
+                            </AccordionContent>
+                        </AccordionItem>
+                        <AccordionItem value="item-3" className="border-slate-200">
+                            <AccordionTrigger className="text-left text-lg font-bold hover:text-emerald-600 transition-colors">Can I use free Canva alternatives for commercial projects?</AccordionTrigger>
+                            <AccordionContent className="text-slate-600 text-base leading-relaxed">
+                                Yes, most free alternatives allow commercial use, including Visme, Pixlr, Inkscape, Figma, and VistaCreate. Always check each tool&apos;s terms, but these are explicitly allowed for business use.
+                            </AccordionContent>
+                        </AccordionItem>
+                    </Accordion>
+                </div>
 
                 <h2>Making the Switch from Canva</h2>
 
-                <div className="space-y-6 my-8">
-                    <div className="flex gap-4">
-                        <div className="flex-shrink-0 w-8 h-8 rounded-full bg-blue-100 text-blue-600 flex items-center justify-center font-bold">1</div>
-                        <div>
-                            <h4 className="!mt-0 !mb-1 text-lg font-bold">Export Your Canva Designs</h4>
-                            <p className="!m-0 text-slate-600">Download all Canva designs as PNG or PDF. Save templates you created and export any brand assets (logos, colors, fonts).</p>
-                        </div>
+                <div className="space-y-6 my-8 border-l-2 border-slate-200 ml-3 pl-6">
+                    <div className="relative">
+                        <div className="absolute -left-[41px] top-1 w-6 h-6 rounded-full bg-slate-900 border-4 border-white text-white flex items-center justify-center text-xs font-bold shadow-sm">1</div>
+                        <h4 className="!mt-0 !mb-1 text-lg font-bold text-slate-900">Export Your Canva Designs</h4>
+                        <p className="!m-0 text-slate-600 leading-relaxed">Download all Canva designs as PNG or PDF. Save templates you created and export any brand assets (logos, colors, fonts).</p>
                     </div>
-                    <div className="flex gap-4">
-                        <div className="flex-shrink-0 w-8 h-8 rounded-full bg-blue-100 text-blue-600 flex items-center justify-center font-bold">2</div>
-                        <div>
-                            <h4 className="!mt-0 !mb-1 text-lg font-bold">Choose Your Alternative</h4>
-                            <p className="!m-0 text-slate-600">Based on your primary use: Visme for social media and presentations, Pixlr or VistaCreate for quick graphics, Inkscape or Figma for professional design, Photopea or GIMP for photo editing.</p>
-                        </div>
+                    <div className="relative">
+                        <div className="absolute -left-[41px] top-1 w-6 h-6 rounded-full bg-slate-900 border-4 border-white text-white flex items-center justify-center text-xs font-bold shadow-sm">2</div>
+                        <h4 className="!mt-0 !mb-1 text-lg font-bold text-slate-900">Choose Your Alternative</h4>
+                        <p className="!m-0 text-slate-600 leading-relaxed">Based on your primary use: Visme for social media and presentations, Pixlr or VistaCreate for quick graphics, Inkscape or Figma for professional design, Photopea or GIMP for photo editing.</p>
                     </div>
-                    <div className="flex gap-4">
-                        <div className="flex-shrink-0 w-8 h-8 rounded-full bg-blue-100 text-blue-600 flex items-center justify-center font-bold">3</div>
-                        <div>
-                            <h4 className="!mt-0 !mb-1 text-lg font-bold">Recreate Templates</h4>
-                            <p className="!m-0 text-slate-600">Import your brand colors to new tool, upload your logo and fonts, create 2-3 template designs, and save as reusable templates.</p>
-                        </div>
+                    <div className="relative">
+                        <div className="absolute -left-[41px] top-1 w-6 h-6 rounded-full bg-slate-900 border-4 border-white text-white flex items-center justify-center text-xs font-bold shadow-sm">3</div>
+                        <h4 className="!mt-0 !mb-1 text-lg font-bold text-slate-900">Recreate Templates</h4>
+                        <p className="!m-0 text-slate-600 leading-relaxed">Import your brand colors to new tool, upload your logo and fonts, create 2-3 template designs, and save as reusable templates.</p>
                     </div>
-                    <div className="flex gap-4">
-                        <div className="flex-shrink-0 w-8 h-8 rounded-full bg-blue-100 text-blue-600 flex items-center justify-center font-bold">4</div>
-                        <div>
-                            <h4 className="!mt-0 !mb-1 text-lg font-bold">Learn the Interface</h4>
-                            <p className="!m-0 text-slate-600">Spend 1-2 hours watching tutorials, follow the tool&apos;s getting started guide, recreate one old project to learn, and join the community.</p>
-                        </div>
+                    <div className="relative">
+                        <div className="absolute -left-[41px] top-1 w-6 h-6 rounded-full bg-emerald-500 border-4 border-white text-white flex items-center justify-center text-xs font-bold shadow-sm">4</div>
+                        <h4 className="!mt-0 !mb-1 text-lg font-bold text-slate-900">Learn the Interface</h4>
+                        <p className="!m-0 text-slate-600 leading-relaxed">Spend 1-2 hours watching tutorials, follow the tool&apos;s getting started guide, recreate one old project to learn, and join the community.</p>
                     </div>
                 </div>
 
                 <h2>Next Steps: Start Designing for Free</h2>
+                <p className="text-slate-600 mb-6">You don&apos;t need to spend $180/year on Canva Pro. These free alternatives deliver professional results, save you money, and often provide features Canva locks behind paywalls.</p>
 
-                <p><strong>Immediate actions:</strong></p>
-
-                <ol className="space-y-4">
-                    <li>
-                        <strong>Try the free tools:</strong>
-                        <ul className="!mt-2 !mb-0 space-y-1">
-                            <li><a href="https://www.visme.co/?ref=sidestackers" target="_blank" rel="noopener noreferrer">Start with Visme Free</a> (most similar to Canva)</li>
-                            <li><a href="https://pixlr.com/" target="_blank" rel="noopener noreferrer">Try Pixlr</a> for quick edits</li>
-                            <li><a href="https://inkscape.org/release/" target="_blank" rel="noopener noreferrer">Download Inkscape</a> if you need vector design</li>
-                        </ul>
-                    </li>
-                    <li>
-                        <strong>Organize your design business:</strong>
-                        <ul className="!mt-2 !mb-0 space-y-1">
-                            <li>Use <a href="https://www.notion.so/" target="_blank" rel="noopener noreferrer">Notion</a> to track design projects and client work</li>
-                            <li>Check out design <Link href="/rates/graphic-designer">freelance rates</Link> to price your services correctly</li>
-                        </ul>
-                    </li>
-                    <li>
-                        <strong>Find freelance design work:</strong>
-                        <ul className="!mt-2 !mb-0 space-y-1">
-                            <li>Join <a href="https://on.contra.com/hwtMcj" target="_blank" rel="noopener noreferrer">Contra</a> to find clients who pay professional rates</li>
-                        </ul>
-                    </li>
-                </ol>
-
-                <p>You don&apos;t need to spend $180/year on Canva Pro. These free alternatives deliver professional results, save you money, and often provide features Canva locks behind paywalls.</p>
-
-                <div className="bg-sky-50 p-6 rounded-xl border border-sky-100 my-8 text-center">
-                    <p className="text-xl font-bold text-sky-900 !m-0">Which free alternative are you trying first? Let us know on <a href="https://x.com/Momer100" target="_blank" rel="noopener noreferrer" className="text-sky-700 hover:text-sky-800">Twitter/X</a>.</p>
+                <div className="bg-slate-900 p-8 rounded-2xl border-2 border-slate-800 my-10 shadow-xl flex flex-col md:flex-row items-center justify-between gap-6">
+                    <div className="flex items-center gap-4">
+                        <div className="w-12 h-12 bg-white/10 rounded-full flex items-center justify-center text-white shrink-0">
+                            <Twitter className="w-6 h-6" />
+                        </div>
+                        <div>
+                            <h3 className="!mt-0 !mb-1 text-white text-xl">Which alternative are you trying?</h3>
+                            <p className="!m-0 text-slate-300 text-sm">Let us know what you end up choosing.</p>
+                        </div>
+                    </div>
+                    <a href="https://x.com/Momer100" target="_blank" rel="noopener noreferrer" className="bg-white text-slate-900 px-6 py-3 rounded-xl font-bold hover:bg-slate-100 transition-colors whitespace-nowrap inline-flex items-center gap-2">
+                        Tell us on X <ArrowRight className="w-4 h-4" />
+                    </a>
                 </div>
 
-                <h2>Related Resources:</h2>
-                <ul>
-                    <li><Link href="/blog/adobe-illustrator-alternatives">Adobe Illustrator Alternative: 7 Best Tools (2026)</Link></li>
-                    <li><Link href="/rates/graphic-designer">Graphic Designer Rates 2026: What to Charge</Link></li>
-                    <li><a href="https://on.contra.com/hwtMcj" target="_blank" rel="noopener noreferrer">Best Freelance Design Platforms</a></li>
-                </ul>
+                <div className="mt-16 pt-8 border-t border-slate-200">
+                    <h3 className="!mt-0 text-2xl font-bold mb-6">Related Design Resources</h3>
+                    <div className="grid md:grid-cols-3 gap-4">
+                        <Link href="/blog/adobe-illustrator-alternatives" className="group p-5 rounded-2xl border border-slate-200 bg-white hover:border-emerald-500 hover:shadow-md transition-all duration-200 no-underline">
+                            <h4 className="!m-0 text-slate-900 font-bold group-hover:text-emerald-700 transition-colors">7 Adobe Illustrator Alternatives</h4>
+                            <p className="text-sm text-slate-500 mt-2 mb-0 line-clamp-2">The best free and paid vector design tools for professionals.</p>
+                        </Link>
+                        <Link href="/rates/graphic-designer" className="group p-5 rounded-2xl border border-slate-200 bg-white hover:border-emerald-500 hover:shadow-md transition-all duration-200 no-underline">
+                            <h4 className="!m-0 text-slate-900 font-bold group-hover:text-emerald-700 transition-colors">Graphic Designer Rates</h4>
+                            <p className="text-sm text-slate-500 mt-2 mb-0 line-clamp-2">Exactly what to charge for your freelance design services in 2026.</p>
+                        </Link>
+                        <a href="https://on.contra.com/hwtMcj" target="_blank" rel="noopener noreferrer" className="group p-5 rounded-2xl border border-slate-200 bg-white hover:border-emerald-500 hover:shadow-md transition-all duration-200 no-underline">
+                            <h4 className="!m-0 text-slate-900 font-bold group-hover:text-emerald-700 transition-colors flex items-center justify-between">Best Design Platforms <ArrowRight className="w-4 h-4 opacity-0 group-hover:opacity-100 -ml-4 group-hover:ml-0 transition-all" /></h4>
+                            <p className="text-sm text-slate-500 mt-2 mb-0 line-clamp-2">Where to find high-paying freelance design clients right now.</p>
+                        </a>
+                    </div>
+                </div>
 
-                <div className="text-sm text-slate-500 italic mt-12 pt-8 border-t border-slate-200">
-                    <p>Disclosure: This post contains affiliate links. If you sign up for Visme or Notion through my links, I may earn a commission at no extra cost to you. I only recommend tools I&apos;ve personally used and believe will help you as a designer. All opinions are my own, and all tools listed are genuinely free to use.</p>
+                <div className="text-sm text-slate-400 italic mt-12 bg-slate-50 p-4 rounded-xl border border-slate-100">
+                    <p className="!m-0">Disclosure: This post contains affiliate links. If you sign up for Visme or Notion through my links, I may earn a commission at no extra cost to you. I only recommend tools I&apos;ve personally used and believe will help you as a designer. All opinions are my own, and all tools listed are genuinely free to use.</p>
                 </div>
             </article>
-        </PostShell>
+        </PostShell >
     );
 }
