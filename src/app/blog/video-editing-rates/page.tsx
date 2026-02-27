@@ -65,6 +65,11 @@ export default function VideoEditingRatesPost() {
                     <p className="!mb-0 mt-4"><Link href="/rates/video-editor" className="text-sky-700 font-bold hover:text-sky-900">Calculate your exact rate →</Link></p>
                 </div>
 
+                <figure className="my-10">
+                    <img src="/images/video-editing-rates-infographic.png" alt="Video editing rates by experience level infographic showing beginner rates of $25-45/hour, intermediate $50-85/hour, expert $90-135/hour, and specialist $150-250/hour in 2026" className="w-full max-w-2xl mx-auto rounded-xl border border-slate-200 shadow-sm" />
+                    <figcaption className="text-center text-sm text-slate-500 mt-3">Video editing rates by experience level — 2026 data from 150+ editor interviews</figcaption>
+                </figure>
+
                 <h2>Freelance Video Editing Rates by Experience Level</h2>
                 <div className="overflow-x-auto my-8">
                     <table className="min-w-full border-collapse bg-white border border-slate-200 shadow-sm rounded-lg overflow-hidden">
@@ -156,6 +161,11 @@ export default function VideoEditingRatesPost() {
                         </tbody>
                     </table>
                 </div>
+
+                <figure className="my-10">
+                    <img src="/images/video-editing-time-investment.png" alt="Infographic showing how long video editing projects actually take: YouTube videos 4-8 hours, wedding highlights 10-15 hours, corporate videos 8-12 hours, social media reels 1-3 hours, podcast episodes 2-4 hours" className="w-full max-w-2xl mx-auto rounded-xl border border-slate-200 shadow-sm" />
+                    <figcaption className="text-center text-sm text-slate-500 mt-3">Time investment per project type — most editors underestimate editing time by 30-50%</figcaption>
+                </figure>
 
                 <h3>YouTube Editing Pricing Tiers</h3>
                 <div className="grid md:grid-cols-3 gap-4 my-6">
