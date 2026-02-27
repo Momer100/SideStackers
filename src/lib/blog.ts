@@ -16,6 +16,16 @@ const getTodayIsoDate = (): string => new Date().toISOString().split('T')[0];
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "video-editing-rates",
+    title: "Video Editing Rates 2026: What to Charge (Pricing Guide)",
+    excerpt: "Freelance video editing rates range from $25-150/hour in 2026. Learn what to charge for YouTube videos, social media, weddings, and corporate work. Includes pricing calculator and real examples.",
+    category: "Freelance Pricing",
+    readTime: "29 min read",
+    publishedAt: "2026-02-27",
+    updatedAt: "2026-02-27",
+    author: "SideStackers Team"
+  },
+  {
     slug: "graphic-design-rates",
     title: "Graphic Design Rates 2026: What to Charge (+ Pricing Calculator)",
     excerpt: "Freelance graphic design rates range from $25-150/hour in 2026. Learn exactly what to charge based on experience, project type, and location. Includes free rate calculator and real pricing examples.",
