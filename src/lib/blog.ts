@@ -16,6 +16,16 @@ const getTodayIsoDate = (): string => new Date().toISOString().split('T')[0];
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "best-email-marketing-examples",
+    title: "Best Email Marketing Examples: 20 Campaigns That Convert (2026)",
+    excerpt: "Discover 20 best email marketing examples from top brands and marketers. Learn what makes them convert, plus steal-worthy templates for welcome emails, promotions, newsletters, and abandoned carts.",
+    category: "Email Marketing",
+    readTime: "32 min read",
+    publishedAt: "2026-03-06",
+    updatedAt: "2026-03-06",
+    author: "SideStackers Team"
+  },
+  {
     slug: "video-editing-rates",
     title: "Video Editing Rates 2026: What to Charge (Pricing Guide)",
     excerpt: "Freelance video editing rates range from $25-150/hour in 2026. Learn what to charge for YouTube videos, social media, weddings, and corporate work. Includes pricing calculator and real examples.",
