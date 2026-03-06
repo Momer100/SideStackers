@@ -67,6 +67,11 @@ export default function BestEmailMarketingExamplesPost() {
                     <p className="!mb-0"><strong>Top email marketers to study:</strong> Morning Brew, Grammarly, Airbnb, Milk Road, Harry&apos;s</p>
                 </div>
 
+                <figure className="my-10">
+                    <img src="/images/email-anatomy-infographic.png" alt="Anatomy of a high-converting email infographic showing 6 key elements: subject line under 50 chars (+17% open rate), personalization (+6X transactions), opening hook, single CTA button (+371% clicks), social proof, and mobile layout (75% opened on mobile)" className="w-full max-w-2xl mx-auto rounded-xl border border-slate-200 shadow-sm" />
+                    <figcaption className="text-center text-sm text-slate-500 mt-3">The 6 elements every high-converting email needs — based on analysis of 500+ campaigns</figcaption>
+                </figure>
+
                 <h2>The 20 Best Email Marketing Examples</h2>
                 <div className="space-y-8 my-8">
                     {examples.map((ex) => {
@@ -107,6 +112,11 @@ export default function BestEmailMarketingExamplesPost() {
                 </div>
 
                 <hr className="my-10 border-slate-200 border-t-2" />
+
+                <figure className="my-10">
+                    <img src="/images/email-marketing-roi-infographic.png" alt="Email marketing ROI by campaign type infographic: Welcome Series 320% more revenue, Birthday/Lifecycle 342% higher revenue, Abandoned Cart 45% recovery rate, Newsletters 40%+ open rate, Re-engagement 20% win-back rate" className="w-full max-w-2xl mx-auto rounded-xl border border-slate-200 shadow-sm" />
+                    <figcaption className="text-center text-sm text-slate-500 mt-3">Email campaign ROI comparison — welcome series and birthday emails drive the highest revenue per email</figcaption>
+                </figure>
 
                 <h2>What Makes Email Campaigns Convert</h2>
                 <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4 my-8">
