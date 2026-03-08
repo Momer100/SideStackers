@@ -16,6 +16,16 @@ const getTodayIsoDate = (): string => new Date().toISOString().split('T')[0];
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "website-copywriting-examples",
+    title: "Website Copywriting Examples: 15 Pages That Convert (2026)",
+    excerpt: "Discover 15 website copywriting examples from high-converting homepages, landing pages, and product pages. Learn what makes them work, plus steal-worthy formulas for headlines, CTAs, and body copy.",
+    category: "Copywriting",
+    readTime: "33 min read",
+    publishedAt: "2026-03-08",
+    updatedAt: "2026-03-08",
+    author: "SideStackers Team"
+  },
+  {
     slug: "best-email-marketing-examples",
     title: "Best Email Marketing Examples: 20 Campaigns That Convert (2026)",
     excerpt: "Discover 20 best email marketing examples from top brands and marketers. Learn what makes them convert, plus steal-worthy templates for welcome emails, promotions, newsletters, and abandoned carts.",
