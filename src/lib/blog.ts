@@ -16,6 +16,16 @@ const getTodayIsoDate = (): string => new Date().toISOString().split('T')[0];
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "freelance-contract-template",
+    title: "Freelance Contract Template (Free Download + Legal Guide 2026)",
+    excerpt: "Download our free freelance contract template (Word + PDF) and learn how to protect yourself from non-payment, scope creep, and nightmare clients. Clause-by-clause breakdown included.",
+    category: "Freelance Guides",
+    readTime: "28 min read",
+    publishedAt: "2026-03-10",
+    updatedAt: "2026-03-10",
+    author: "SideStackers Team"
+  },
+  {
     slug: "website-copywriting-examples",
     title: "Website Copywriting Examples: 15 Pages That Convert (2026)",
     excerpt: "Discover 15 website copywriting examples from high-converting homepages, landing pages, and product pages. Learn what makes them work, plus steal-worthy formulas for headlines, CTAs, and body copy.",
