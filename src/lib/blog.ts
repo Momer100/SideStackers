@@ -16,6 +16,16 @@ const getTodayIsoDate = (): string => new Date().toISOString().split('T')[0];
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "freelance-proposal-template",
+    title: "Freelance Proposal Template (Win More Clients in 2026)",
+    excerpt: "Download our free freelance proposal template and learn how to write proposals that close 60%+ of leads. Includes winning examples, pricing strategies, and objection-handling techniques for designers, writers, and developers.",
+    category: "Freelance Guides",
+    readTime: "30 min read",
+    publishedAt: "2026-03-15",
+    updatedAt: "2026-03-15",
+    author: "SideStackers Team"
+  },
+  {
     slug: "freelance-contract-template",
     title: "Freelance Contract Template (Free Download + Legal Guide 2026)",
     excerpt: "Download our free freelance contract template (Word + PDF) and learn how to protect yourself from non-payment, scope creep, and nightmare clients. Clause-by-clause breakdown included.",
