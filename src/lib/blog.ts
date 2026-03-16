@@ -16,6 +16,16 @@ const getTodayIsoDate = (): string => new Date().toISOString().split('T')[0];
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "web-development-project-ideas",
+    title: "Web Development Project Ideas: 30 Projects to Build Your Portfolio (2026)",
+    excerpt: "Discover 30 web development project ideas from beginner to advanced. Build real projects that showcase skills, land clients, and solve actual problems. Includes complete feature lists and tech stacks for each.",
+    category: "Web Development",
+    readTime: "32 min read",
+    publishedAt: "2026-03-16",
+    updatedAt: "2026-03-16",
+    author: "SideStackers Team"
+  },
+  {
     slug: "freelance-proposal-template",
     title: "Freelance Proposal Template (Win More Clients in 2026)",
     excerpt: "Download our free freelance proposal template and learn how to write proposals that close 60%+ of leads. Includes winning examples, pricing strategies, and objection-handling techniques for designers, writers, and developers.",
