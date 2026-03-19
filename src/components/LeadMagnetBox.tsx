@@ -28,11 +28,11 @@ export function LeadMagnetBox({
                     </div>
                     <h3 className="text-2xl md:text-3xl font-black text-white leading-tight tracking-tight mb-2">
                         {headline || (
-                            <>Free Income Tracker for Freelancers</>
+                            <>Free Guide: Make Your First $500 in 14 Days</>
                         )}
                     </h3>
                     <p className="text-white/90 text-base md:text-lg font-medium mb-6 max-w-lg">
-                        {subheadline || 'Drop your email — we\'ll send it straight to your inbox.'}
+                        {subheadline || 'The exact 3-step playbook to land your first paying freelance client. Yours free.'}
                     </p>
 
                     {/* Native Kit Form - Compact */}
@@ -86,14 +86,14 @@ export function LeadMagnetBox({
                                         className="formkit-submit h-12 px-6 rounded-xl bg-[#FF6B35] hover:bg-[#FF4500] text-white font-bold text-sm whitespace-nowrap shadow-lg hover:shadow-xl hover:-translate-y-0.5 active:translate-y-0 transition-all duration-200 cursor-pointer flex items-center justify-center gap-2"
                                     >
                                         <div className="formkit-spinner hidden"><div></div><div></div><div></div></div>
-                                        <span>Get Free Tracker →</span>
+                                        <span>Send Me the Free Guide →</span>
                                     </button>
                                 </div>
                             </div>
                         </form>
-                        <div className="mt-4 flex items-center justify-center gap-2 text-xs text-white/60 font-medium">
-                            <ShieldCheck className="w-3 h-3 text-emerald-300/50 flex-shrink-0" />
-                            <p>No spam. Unsubscribe anytime.</p>
+                        <div className="mt-4 flex items-center justify-center gap-2 text-xs text-white/80 font-medium">
+                            <ShieldCheck className="w-4 h-4 text-emerald-300 flex-shrink-0" />
+                            <p>Join 10,000+ freelancers. 100% free. Unsubscribe anytime.</p>
                         </div>
                     </div>
                 </div>
@@ -114,19 +114,18 @@ export function LeadMagnetBox({
                     </div>
                     <h2 className="text-3xl md:text-4xl font-black text-white leading-tight tracking-tight">
                         {headline || (
-                            <>You calculated your rate — now make sure you{' '}
-                                <span className="text-[#FF4444] drop-shadow-sm">GET PAID</span></>
+                            <>Your First $500 Starts Here — Get the <span className="text-amber-300 drop-shadow-sm">FREE</span> Guide</>
                         )}
                     </h2>
                     <p className="text-white/95 text-lg md:text-xl font-medium">
                         {subheadline || (
-                            <>Enter your email and we'll send the tracker straight to your inbox — plus an exclusive 50% off deal.</>
+                            <>3 steps. 14 days. Your first freelance paycheck. Enter your email and we'll send the playbook straight to your inbox.</>
                         )}
                     </p>
                 </div>
 
                 <div className="flex flex-wrap items-center justify-center gap-x-8 gap-y-4 py-4 border-y border-white/10 w-full max-w-3xl mb-10">
-                    {['Track clients', 'Never miss $', '100% free'].map((benefit, i) => (
+                    {['Find clients in 48 hrs', 'Land your first gig', '100% free'].map((benefit, i) => (
                         <div key={i} className="flex items-center gap-2.5 text-white font-semibold filter drop-shadow-sm">
                             <CheckCircle2 className="w-6 h-6 text-emerald-300 flex-shrink-0" />
                             <span>{benefit}</span>
@@ -184,14 +183,14 @@ export function LeadMagnetBox({
                                     className="formkit-submit h-14 px-8 rounded-2xl bg-[#FF6B35] hover:bg-[#FF4500] text-white font-bold text-base whitespace-nowrap shadow-lg hover:shadow-xl hover:-translate-y-0.5 active:translate-y-0 transition-all duration-200 cursor-pointer flex items-center justify-center gap-2"
                                 >
                                     <div className="formkit-spinner hidden"><div></div><div></div><div></div></div>
-                                    <span>Claim Free Tracker →</span>
+                                    <span>Get the Free Playbook →</span>
                                 </button>
                             </div>
                         </div>
                     </form>
-                    <div className="mt-6 flex items-center justify-center gap-2 text-xs text-white/70 font-medium">
-                        <ShieldCheck className="w-3.5 h-3.5 text-emerald-300/60 flex-shrink-0" />
-                        <p>🔒 Plus: Get 50% off our &quot;Get Paid&quot; Kit immediately after signup</p>
+                    <div className="mt-6 flex items-center justify-center gap-2 text-sm text-white/90 font-medium">
+                        <ShieldCheck className="w-4 h-4 text-emerald-300 flex-shrink-0" />
+                        <p>100% free. No spam. Unsubscribe anytime.</p>
                     </div>
                 </div>
             </div>
