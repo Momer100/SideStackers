@@ -4,6 +4,9 @@ export const metadata: Metadata = {
   title: "Freelance Rate Calculator (2026): Calculate Your Hourly Rate",
   description:
     "Calculate a realistic freelance hourly rate for 2026 based on income goals, expenses, platform fees, and taxes.",
+  alternates: {
+    canonical: "https://www.sidestackers.com/freelance-rate-calculator",
+  },
   openGraph: {
     title: "Freelance Rate Calculator (2026): Calculate Your Hourly Rate",
     description:

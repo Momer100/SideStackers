@@ -4,6 +4,9 @@ export const metadata: Metadata = {
   title: "Income Tracker Calculator",
   description:
     "Track multiple freelance income streams and see monthly and yearly totals in one place.",
+  alternates: {
+    canonical: "https://www.sidestackers.com/income-tracker-calculator",
+  },
   openGraph: {
     title: "Income Tracker Calculator",
     description:
