@@ -11,6 +11,7 @@ export interface RateData {
     tools: string[];
     faqs: { question: string; answer: string }[];
     relatedSlugs: string[];
+    blogPostSlug?: string;
     content: {
         market_outlook: string;
         factor_1: { title: string; text: string };
@@ -164,22 +165,27 @@ export const rates: RateData[] = [
     {
         slug: 'virtual-assistant',
         title: 'Virtual Assistant Rates (2026): Services & Pricing',
+        blogPostSlug: 'virtual-assistant-rates',
         metaDescription: 'How much do freelance Virtual Assistants earn? Breakdown of general admin vs. specialized VA rates for 2026.',
         profession: 'Virtual Assistant',
-        hourly_low: 20,
-        hourly_mid: 40,
-        hourly_high: 75,
+        hourly_low: 15,
+        hourly_mid: 35,
+        hourly_high: 85,
         description: 'General VAs handle email and scheduling. Specialized VAs (Tech VAs, Pinterest VAs) charge double or triple the general rate.',
         skills: ['Organization', 'Communication', 'Data Entry', 'Scheduling'],
         tools: ['Notion', 'Slack', 'Zoom', 'Google Workspace'],
         faqs: [
             {
                 question: 'How do I raise my VA rate?',
-                answer: 'Specialize. A "Pinterest VA" or "Honeybook Specialist" charges $50+/hr, whereas a "General Admin" is capped around $30/hr.'
+                answer: 'Specialize. Niche experts like Real Estate VAs or Tech VAs charge $50-85/hr, whereas General Admin is capped around $30/hr.'
             },
             {
                 question: 'What is a typical VA retainer?',
-                answer: 'Retainers usually sell blocks of hours: 10 hours for $300, 20 hours for $550, etc.'
+                answer: 'Retainers usually sell blocks of hours: 20 hours for $500-800 for intermediate VAs, and up to $1,500+ for specialized work.'
+            },
+            {
+                question: 'Should I charge hourly or on retainer?',
+                answer: 'Charge hourly for your first 3-5 clients while learning task durations, then switch to monthly retainers for stable income.'
             }
         ],
         relatedSlugs: ['social-media-manager', 'project-manager', 'data-analyst', 'bookkeeper'],
