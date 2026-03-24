@@ -98,8 +98,8 @@ export const rates: RateData[] = [
         metaDescription: 'Guide to freelance social media management pricing. Learn standard monthly retainers and hourly rates for Instagram, LinkedIn, and TikTok management.',
         profession: 'Social Media Manager',
         hourly_low: 25,
-        hourly_mid: 55,
-        hourly_high: 110,
+        hourly_mid: 50,
+        hourly_high: 75,
         description: 'Social media management is often priced on retainer. Specialists in growth (paid ads) or viral content (TikTok) charge significant premiums.',
         skills: ['Copywriting', 'Analytics', 'Community Management', 'Strategy'],
         tools: ['Buffer', 'Hootsuite', 'Canva', 'Sprout Social'],
@@ -113,6 +113,7 @@ export const rates: RateData[] = [
                 answer: 'Yes. Strategy and posting are one service; filming and editing original content (Reels/TikToks) is usually a separate line item or higher tier.'
             }
         ],
+        blogPostSlug: 'social-media-manager-rates',
         relatedSlugs: ['copywriter', 'graphic-designer', 'video-editor', 'marketing-consultant'],
         content: {
             market_outlook: "Social Media Management (SMM) has shifted from 'posting content' to 'community architecture'. The highest-paid freelancers in 2026 are those who manage private communities (Discord, Slack) or drive tangible revenue through social commerce. Generalists who just schedule posts are seeing rate compression, while specialists in short-form video strategy are naming their price.",

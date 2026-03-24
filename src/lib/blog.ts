@@ -184,6 +184,16 @@ export const blogPosts: BlogPost[] = [
     publishedAt: defaultPublishDate,
     updatedAt: defaultPublishDate,
     author: "Momer"
+  },
+  {
+    slug: "social-media-manager-rates",
+    title: "Freelance Social Media Manager Rates 2026: Hourly vs Retainer",
+    excerpt: "See current freelance social media manager rates for 2026. Compare hourly vs monthly retainers for Instagram, TikTok, and LinkedIn management. Includes precise rate matrices and real income examples.",
+    category: "Freelance Pricing",
+    readTime: "15 min read",
+    publishedAt: "2026-03-24",
+    updatedAt: "2026-03-24",
+    author: "SideStackers Team"
   }
 ];
 
