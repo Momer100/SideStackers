@@ -3,7 +3,7 @@ import { PostShell } from '@/components/blog/post-shell';
 import Link from 'next/link';
 import { GetPaidKitPromo } from '@/components/LeadMagnet/GetPaidKitPromo';
 import { ArrowRight, Twitter, Check, X, TrendingUp, DollarSign, Clock, Briefcase, Shield, Users, Calculator, FileText, Mail, Calendar, Target } from 'lucide-react';
-import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
+import Image from 'next/image';
 
 export const metadata: Metadata = {
     title: 'Virtual Assistant Rates 2026: What to Charge (Pricing Guide)',
@@ -14,18 +14,31 @@ export const metadata: Metadata = {
 export default function VirtualAssistantRatesPost() {
     return (
         <PostShell title="Virtual Assistant Rates 2026: What to Charge (Pricing Guide)" description="Virtual assistant rates range from $15-85/hour in 2026. Learn what to charge for admin, email management, and specialized VA services. Includes rate calculator and real pricing examples." category="Freelance Pricing" readTime="18 min read" updatedAt="2026-03-24">
-            <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "Article", "headline": "Virtual Assistant Rates 2026: What to Charge (Pricing Guide)", "datePublished": "2026-03-24", "author": { "@type": "Organization", "name": "SideStackers" } }) }} />
-            <script type="application/ld+json" dangerouslySetInnerHTML={{
-                __html: JSON.stringify({
-                    "@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
-                        { "@type": "Question", "name": "How much should I charge as a virtual assistant?", "acceptedAnswer": { "@type": "Answer", "text": "Charge $15-25/hour as a beginner, $25-40/hour with 2-5 years experience, $40-60/hour as an expert, and $60-85/hour as a specialist. Most VAs charge $25-35/hour on average." } },
-                        { "@type": "Question", "name": "How much do virtual assistants charge per hour?", "acceptedAnswer": { "@type": "Answer", "text": "Virtual assistants charge $15-85/hour depending on experience and specialization. Entry-level general admin VAs charge $15-25/hour, intermediate VAs charge $25-40/hour, expert VAs charge $40-60/hour, and specialist VAs charge $60-85/hour." } },
-                        { "@type": "Question", "name": "What are typical virtual assistant monthly retainers?", "acceptedAnswer": { "@type": "Answer", "text": "Typical VA monthly retainers range from $300-6,000. Common packages: $300-500/month for 10-20 hours entry-level, $800-1,500/month for 20-40 hours intermediate, $1,600-2,800/month for expert, and $3,500-6,000/month for full-time executive assistant." } },
-                        { "@type": "Question", "name": "Should I charge hourly or monthly retainer as a VA?", "acceptedAnswer": { "@type": "Answer", "text": "Charge hourly for your first 3-5 clients while learning task durations, then switch to monthly retainers for stable income. Retainers reward efficiency and ensure client commitment." } },
-                        { "@type": "Question", "name": "What VA specializations pay the most?", "acceptedAnswer": { "@type": "Answer", "text": "Highest-paying VA specializations: executive assistance ($50-85/hour), project management ($40-80/hour), bookkeeping ($35-75/hour), marketing automation ($55-85/hour), and niche specialists like real estate transaction coordinators ($45-65/hour)." } }
-                    ]
-                })
-            }} />
+            {/* Article Schema */}
+            <script type="application/ld+json">{`
+            {
+              "@context": "https://schema.org",
+              "@type": "Article",
+              "headline": "Virtual Assistant Rates 2026: What to Charge (Pricing Guide)",
+              "datePublished": "2026-03-24",
+              "author": { "@type": "Organization", "name": "SideStackers" }
+            }
+            `}</script>
+
+            {/* FAQ Schema */}
+            <script type="application/ld+json">{`
+            {
+              "@context": "https://schema.org",
+              "@type": "FAQPage",
+              "mainEntity": [
+                { "@type": "Question", "name": "How much should I charge as a virtual assistant?", "acceptedAnswer": { "@type": "Answer", "text": "Charge $15-25/hour as a beginner, $25-40/hour with 2-5 years experience, $40-60/hour as an expert, and $60-85/hour as a specialist. Most VAs charge $25-35/hour on average." } },
+                { "@type": "Question", "name": "How much do virtual assistants charge per hour?", "acceptedAnswer": { "@type": "Answer", "text": "Virtual assistants charge $15-85/hour depending on experience and specialization. Entry-level general admin VAs charge $15-25/hour, intermediate VAs charge $25-40/hour, expert VAs charge $40-60/hour, and specialist VAs charge $60-85/hour." } },
+                { "@type": "Question", "name": "What are typical virtual assistant monthly retainers?", "acceptedAnswer": { "@type": "Answer", "text": "Typical VA monthly retainers range from $300-6,000. Common packages: $300-500/month for 10-20 hours entry-level, $800-1,500/month for 20-40 hours intermediate, $1,600-2,800/month for expert, and $3,500-6,000/month for full-time executive assistant." } },
+                { "@type": "Question", "name": "Should I charge hourly or monthly retainer as a VA?", "acceptedAnswer": { "@type": "Answer", "text": "Charge hourly for your first 3-5 clients while learning task durations, then switch to monthly retainers for stable income. Retainers reward efficiency and ensure client commitment." } },
+                { "@type": "Question", "name": "What VA specializations pay the most?", "acceptedAnswer": { "@type": "Answer", "text": "Highest-paying VA specializations: executive assistance ($50-85/hour), project management ($40-80/hour), bookkeeping ($35-75/hour), marketing automation ($55-85/hour), and niche specialists like real estate transaction coordinators ($45-65/hour)." } }
+              ]
+            }
+            `}</script>
 
             <article className="prose prose-lg prose-slate max-w-none">
                 <p>Setting your virtual assistant rate is tricky. Charge too little and you&apos;ll work 60-hour weeks making barely minimum wage. Charge too much and clients will hire someone cheaper on Upwork. After analyzing thousands of VA job postings for this guide, I know exactly what rates work in 2026.</p>
@@ -53,6 +66,12 @@ export default function VirtualAssistantRatesPost() {
 
                 {/* Experience Rates Table */}
                 <h2>Virtual Assistant Rates by Experience Level</h2>
+
+                <figure className="my-8">
+                    <Image src="/images/va-rates-experience.png" alt="Virtual Assistant Rates by Experience Level" width={800} height={800} className="w-full h-auto rounded-2xl shadow-md border border-slate-200" priority />
+                    <figcaption className="text-sm text-center text-slate-500 mt-3">Virtual Assistant rates climb significantly as you move from general admin to specialized operations.</figcaption>
+                </figure>
+
                 <div className="overflow-x-auto my-8">
                     <table className="min-w-full border-collapse bg-white border border-slate-200 shadow-sm rounded-lg overflow-hidden">
                         <thead className="bg-slate-50">
@@ -157,9 +176,9 @@ export default function VirtualAssistantRatesPost() {
                 </div>
 
                 <hr className="my-10 border-slate-200 border-t-2" />
-
                 {/* Hourly vs Retainer */}
                 <h2>Hourly vs Retainer Pricing</h2>
+
                 <div className="grid md:grid-cols-2 gap-8 my-8">
                     <div className="bg-white p-8 rounded-2xl border-2 border-slate-200 shadow-sm">
                         <h3 className="!mt-0 text-slate-900 flex items-center gap-3 border-b border-slate-100 pb-4"><Clock className="w-6 h-6 text-slate-400" /> Hourly Pricing</h3>
@@ -336,19 +355,36 @@ export default function VirtualAssistantRatesPost() {
 
                 {/* FAQ */}
                 <h2 className="border-b border-slate-200 pb-4">Virtual Assistant Rate FAQ</h2>
-                <div className="my-8 max-w-3xl mx-auto">
-                    <Accordion type="single" collapsible className="w-full">
-                        <AccordionItem value="faq-1" className="border-slate-200"><AccordionTrigger className="text-left text-lg font-bold hover:text-emerald-600 transition-colors">How much should I charge as a virtual assistant?</AccordionTrigger><AccordionContent className="text-slate-600 text-base leading-relaxed">Charge $15-25/hour as a beginner, $25-40/hour with 2-5 years experience, $40-60/hour as an expert, and $60-85/hour as a specialist. Most VAs charge $25-35/hour on average. Your rate depends on experience, specialization, tasks performed, and pricing model.</AccordionContent></AccordionItem>
-                        <AccordionItem value="faq-2" className="border-slate-200"><AccordionTrigger className="text-left text-lg font-bold hover:text-emerald-600 transition-colors">How much do virtual assistants charge per hour?</AccordionTrigger><AccordionContent className="text-slate-600 text-base leading-relaxed">Virtual assistants charge $15-85/hour depending on experience and specialization. Entry-level general admin VAs charge $15-25/hour, intermediate VAs charge $25-40/hour, expert VAs charge $40-60/hour, and specialist VAs in niche industries charge $60-85/hour.</AccordionContent></AccordionItem>
-                        <AccordionItem value="faq-3" className="border-slate-200"><AccordionTrigger className="text-left text-lg font-bold hover:text-emerald-600 transition-colors">What are typical virtual assistant monthly retainers?</AccordionTrigger><AccordionContent className="text-slate-600 text-base leading-relaxed">Typical VA monthly retainers range from $300-6,000. Common packages: $300-500/month for 10-20 hours entry-level, $800-1,500/month for 20-40 hours intermediate, $1,600-2,800/month for expert, and $3,500-6,000/month for full-time executive assistant.</AccordionContent></AccordionItem>
-                        <AccordionItem value="faq-4" className="border-slate-200"><AccordionTrigger className="text-left text-lg font-bold hover:text-emerald-600 transition-colors">Should I charge hourly or monthly retainer?</AccordionTrigger><AccordionContent className="text-slate-600 text-base leading-relaxed">Charge hourly for your first 3-5 clients while learning task durations, then switch to monthly retainers for stable income. Retainers give income stability, reward efficiency, and ensure client commitment.</AccordionContent></AccordionItem>
-                        <AccordionItem value="faq-5" className="border-slate-200"><AccordionTrigger className="text-left text-lg font-bold hover:text-emerald-600 transition-colors">What VA specializations pay the most?</AccordionTrigger><AccordionContent className="text-slate-600 text-base leading-relaxed">Highest-paying: executive assistance ($50-85/hour), project management ($40-80/hour), bookkeeping ($35-75/hour), marketing automation ($55-85/hour), and niche specialists like real estate transaction coordinators ($45-65/hour). Specialization increases rates 50-200% vs general VA work.</AccordionContent></AccordionItem>
-                        <AccordionItem value="faq-6" className="border-slate-200"><AccordionTrigger className="text-left text-lg font-bold hover:text-emerald-600 transition-colors">How do I calculate my virtual assistant rate?</AccordionTrigger><AccordionContent className="text-slate-600 text-base leading-relaxed">Formula: (Income Goal + Expenses + Taxes) ÷ Billable Hours × 1.25 = Your Rate. Most VAs bill only 20-30 hours per week. <Link href="/rates/virtual-assistant" className="text-emerald-600 font-bold">Use our free calculator →</Link></AccordionContent></AccordionItem>
-                        <AccordionItem value="faq-7" className="border-slate-200"><AccordionTrigger className="text-left text-lg font-bold hover:text-emerald-600 transition-colors">How often should I raise my VA rates?</AccordionTrigger><AccordionContent className="text-slate-600 text-base leading-relaxed">Raise rates every 12 months minimum (5-10% increase). Also raise after adding new skills, niching into higher-paying industries, or switching to retainer pricing. Announce 60-90 days in advance for existing clients.</AccordionContent></AccordionItem>
-                        <AccordionItem value="faq-8" className="border-slate-200"><AccordionTrigger className="text-left text-lg font-bold hover:text-emerald-600 transition-colors">What percentage deposit should VAs require?</AccordionTrigger><AccordionContent className="text-slate-600 text-base leading-relaxed">Require 50% deposit before starting. For retainers: first month paid upfront. For projects: 50% deposit, 25% at midpoint, 25% before delivering final work. Never deliver finals before final payment.</AccordionContent></AccordionItem>
-                        <AccordionItem value="faq-9" className="border-slate-200"><AccordionTrigger className="text-left text-lg font-bold hover:text-emerald-600 transition-colors">Where do VAs find the best-paying clients?</AccordionTrigger><AccordionContent className="text-slate-600 text-base leading-relaxed">Best sources: <a href="https://on.contra.com/hwtMcj" target="_blank" rel="noopener noreferrer" className="text-emerald-600 font-bold">Contra</a> (0% fees), direct outreach (email + LinkedIn), referrals (10% finder&apos;s fee), and niche communities. Avoid Fiverr and generic job boards.</AccordionContent></AccordionItem>
-                        <AccordionItem value="faq-10" className="border-slate-200"><AccordionTrigger className="text-left text-lg font-bold hover:text-emerald-600 transition-colors">How much should I charge for email management?</AccordionTrigger><AccordionContent className="text-slate-600 text-base leading-relaxed">Charge $18-22/hour as a beginner, $25-32/hour with experience, and $35-50/hour as an expert. Package option: $400-800/month for daily inbox processing, responding to routine emails, flagging urgent items, and monthly email audits.</AccordionContent></AccordionItem>
-                    </Accordion>
+                <div className="my-8 max-w-3xl space-y-8">
+                    <div className="bg-slate-50 p-6 rounded-2xl border border-slate-100">
+                        <h3 className="text-xl font-bold text-slate-900 !mt-0 !mb-3">How much should I charge as a virtual assistant?</h3>
+                        <p className="text-slate-600 text-base leading-relaxed !m-0">Charge $15-25/hour as a beginner, $25-40/hour with 2-5 years experience, $40-60/hour as an expert, and $60-85/hour as a specialist. Most VAs charge $25-35/hour on average. Your rate depends on experience, specialization, tasks performed, and pricing model.</p>
+                    </div>
+
+                    <div className="bg-slate-50 p-6 rounded-2xl border border-slate-100">
+                        <h3 className="text-xl font-bold text-slate-900 !mt-0 !mb-3">How much do virtual assistants charge per hour?</h3>
+                        <p className="text-slate-600 text-base leading-relaxed !m-0">Virtual assistants charge $15-85/hour depending on experience and specialization. Entry-level general admin VAs charge $15-25/hour, intermediate VAs charge $25-40/hour, expert VAs charge $40-60/hour, and specialist VAs in niche industries charge $60-85/hour.</p>
+                    </div>
+
+                    <div className="bg-slate-50 p-6 rounded-2xl border border-slate-100">
+                        <h3 className="text-xl font-bold text-slate-900 !mt-0 !mb-3">What are typical virtual assistant monthly retainers?</h3>
+                        <p className="text-slate-600 text-base leading-relaxed !m-0">Typical VA monthly retainers range from $300-6,000. Common packages: $300-500/month for 10-20 hours entry-level, $800-1,500/month for 20-40 hours intermediate, $1,600-2,800/month for expert, and $3,500-6,000/month for full-time executive assistant.</p>
+                    </div>
+
+                    <div className="bg-slate-50 p-6 rounded-2xl border border-slate-100">
+                        <h3 className="text-xl font-bold text-slate-900 !mt-0 !mb-3">Should I charge hourly or monthly retainer?</h3>
+                        <p className="text-slate-600 text-base leading-relaxed !m-0">Charge hourly for your first 3-5 clients while learning task durations, then switch to monthly retainers for stable income. Retainers give income stability, reward efficiency, and ensure client commitment.</p>
+                    </div>
+
+                    <div className="bg-slate-50 p-6 rounded-2xl border border-slate-100">
+                        <h3 className="text-xl font-bold text-slate-900 !mt-0 !mb-3">What VA specializations pay the most?</h3>
+                        <p className="text-slate-600 text-base leading-relaxed !m-0">Highest-paying: executive assistance ($50-85/hour), project management ($40-80/hour), bookkeeping ($35-75/hour), marketing automation ($55-85/hour), and niche specialists like real estate transaction coordinators ($45-65/hour). Specialization increases rates 50-200% vs general VA work.</p>
+                    </div>
+
+                    <div className="bg-slate-50 p-6 rounded-2xl border border-slate-100">
+                        <h3 className="text-xl font-bold text-slate-900 !mt-0 !mb-3">Where do VAs find the best-paying clients?</h3>
+                        <p className="text-slate-600 text-base leading-relaxed !m-0">Best sources: <a href="https://on.contra.com/hwtMcj" target="_blank" rel="noopener noreferrer" className="text-emerald-600 font-bold hover:underline">Contra</a> (0% fees, high-quality clients), direct outreach to business owners via email and LinkedIn, and referrals (offer a 10% finder&apos;s fee). Avoid racing to the bottom on Fiverr or generic job boards.</p>
+                    </div>
                 </div>
 
                 {/* Closing */}
@@ -368,19 +404,52 @@ export default function VirtualAssistantRatesPost() {
 
                 {/* Related Resources */}
                 <div className="mt-16 pt-8 border-t border-slate-200">
-                    <h3 className="!mt-0 text-2xl font-bold mb-6">Related Resources</h3>
+                    <h2 className="!mt-0 text-3xl font-bold mb-8">Related Rate Guides</h2>
+                    <div className="grid md:grid-cols-3 gap-6">
+                        <Link href="/blog/social-media-manager-rates" className="group block bg-white rounded-2xl border border-slate-200 overflow-hidden hover:border-emerald-500 hover:shadow-lg transition-all duration-300 no-underline">
+                            <div className="h-32 bg-slate-100 flex items-center justify-center border-b border-slate-100">
+                                <Users className="w-10 h-10 text-emerald-600" />
+                            </div>
+                            <div className="p-6">
+                                <h3 className="!m-0 text-xl font-bold text-slate-900 group-hover:text-emerald-700 transition-colors flex items-center justify-between">SMM Rates <ArrowRight className="w-5 h-5 opacity-0 -translate-x-4 group-hover:opacity-100 group-hover:translate-x-0 transition-all duration-300" /></h3>
+                                <p className="text-slate-500 mt-2 mb-0 line-clamp-2">Complete pricing guide for freelance social media managers.</p>
+                            </div>
+                        </Link>
+
+                        <Link href="/blog/video-editing-rates" className="group block bg-white rounded-2xl border border-slate-200 overflow-hidden hover:border-emerald-500 hover:shadow-lg transition-all duration-300 no-underline">
+                            <div className="h-32 bg-slate-100 flex items-center justify-center border-b border-slate-100">
+                                <FileText className="w-10 h-10 text-emerald-600" />
+                            </div>
+                            <div className="p-6">
+                                <h3 className="!m-0 text-xl font-bold text-slate-900 group-hover:text-emerald-700 transition-colors flex items-center justify-between">Video Editor Rates <ArrowRight className="w-5 h-5 opacity-0 -translate-x-4 group-hover:opacity-100 group-hover:translate-x-0 transition-all duration-300" /></h3>
+                                <p className="text-slate-500 mt-2 mb-0 line-clamp-2">Pricing tiers and strategies for freelance video editors.</p>
+                            </div>
+                        </Link>
+
+                        <Link href="/blog/graphic-design-rates" className="group block bg-white rounded-2xl border border-slate-200 overflow-hidden hover:border-emerald-500 hover:shadow-lg transition-all duration-300 no-underline">
+                            <div className="h-32 bg-slate-100 flex items-center justify-center border-b border-slate-100">
+                                <Briefcase className="w-10 h-10 text-emerald-600" />
+                            </div>
+                            <div className="p-6">
+                                <h3 className="!m-0 text-xl font-bold text-slate-900 group-hover:text-emerald-700 transition-colors flex items-center justify-between">Graphic Design Rates <ArrowRight className="w-5 h-5 opacity-0 -translate-x-4 group-hover:opacity-100 group-hover:translate-x-0 transition-all duration-300" /></h3>
+                                <p className="text-slate-500 mt-2 mb-0 line-clamp-2">How much graphic designers charge for branding and UI/UX.</p>
+                            </div>
+                        </Link>
+                    </div>
+
+                    <h3 className="text-2xl font-bold mt-12 mb-6">Pricing Tools & Resources</h3>
                     <div className="grid md:grid-cols-3 gap-4">
                         <Link href="/rates/virtual-assistant" className="group p-5 rounded-2xl border border-slate-200 bg-white hover:border-emerald-500 hover:shadow-md transition-all duration-200 no-underline">
-                            <h4 className="!m-0 text-slate-900 font-bold group-hover:text-emerald-700 transition-colors">VA Rate Calculator</h4>
-                            <p className="text-sm text-slate-500 mt-2 mb-0 line-clamp-2">Calculate your exact hourly rate based on income goals and expenses.</p>
+                            <h4 className="!m-0 text-slate-900 font-bold group-hover:text-emerald-700 transition-colors flex items-center gap-2"><Calculator className="w-5 h-5" /> Rate Calculator</h4>
+                            <p className="text-sm text-slate-500 mt-2 mb-0 line-clamp-2">Calculate your exact hourly rate based on income goals.</p>
                         </Link>
                         <a href="https://momer8924.gumroad.com/l/uivyid/30DAYS" target="_blank" rel="noopener noreferrer" className="group p-5 rounded-2xl border border-slate-200 bg-white hover:border-emerald-500 hover:shadow-md transition-all duration-200 no-underline">
-                            <h4 className="!m-0 text-slate-900 font-bold group-hover:text-emerald-700 transition-colors flex items-center justify-between">$1K in 30 Days Kit <ArrowRight className="w-4 h-4 opacity-0 group-hover:opacity-100 -ml-4 group-hover:ml-0 transition-all" /></h4>
-                            <p className="text-sm text-slate-500 mt-2 mb-0 line-clamp-2">Complete system with templates, scripts, and step-by-step roadmap.</p>
+                            <h4 className="!m-0 text-slate-900 font-bold group-hover:text-emerald-700 transition-colors flex items-center justify-between">Get Paid Kit <ArrowRight className="w-4 h-4 opacity-0 group-hover:opacity-100 -ml-4 group-hover:ml-0 transition-all" /></h4>
+                            <p className="text-sm text-slate-500 mt-2 mb-0 line-clamp-2">$1K in 30 Days system with templates and scripts.</p>
                         </a>
                         <a href="https://on.contra.com/hwtMcj" target="_blank" rel="noopener noreferrer" className="group p-5 rounded-2xl border border-slate-200 bg-white hover:border-emerald-500 hover:shadow-md transition-all duration-200 no-underline">
-                            <h4 className="!m-0 text-slate-900 font-bold group-hover:text-emerald-700 transition-colors flex items-center justify-between">Find VA Clients <ArrowRight className="w-4 h-4 opacity-0 group-hover:opacity-100 -ml-4 group-hover:ml-0 transition-all" /></h4>
-                            <p className="text-sm text-slate-500 mt-2 mb-0 line-clamp-2">Commission-free freelance platform for virtual assistants.</p>
+                            <h4 className="!m-0 text-slate-900 font-bold group-hover:text-emerald-700 transition-colors flex items-center justify-between">Find High-Paying Clients <ArrowRight className="w-4 h-4 opacity-0 group-hover:opacity-100 -ml-4 group-hover:ml-0 transition-all" /></h4>
+                            <p className="text-sm text-slate-500 mt-2 mb-0 line-clamp-2">Commission-free platform for virtual assistants.</p>
                         </a>
                     </div>
                 </div>
