@@ -46,19 +46,44 @@ const post = {
 
 const faqs = [
   {
-    question: 'What is the best Substack alternative?',
+    question: 'What is the best Substack alternative for monetizing a newsletter?',
     answer:
-      'For many freelancers, Beehiiv is a strong Substack alternative because it supports growth and multiple monetization paths beyond paid subscriptions.',
+      'Beehiiv is currently the best Substack alternative for monetization because it offers native ad networks, paid subscriptions WITHOUT taking a 10% cut, and premium affiliate boosts all built directly into the platform.',
   },
   {
-    question: 'Are there free alternatives to Substack?',
+    question: 'Is Beehiiv actually better than Substack in 2026?',
     answer:
-      'Yes. Many platforms offer free tiers or low-cost entry plans. Check the official pricing pages for Beehiiv, MailerLite, Kit, Ghost, Mailchimp, and Buttondown.',
+      'Yes, for most creators treating their newsletter like a business. Substack is better for sheer simplicity and writer discovery, but Beehiiv gives you significantly better analytics, an integrated referral program, and zero platform fees on paid subscriber revenue.',
   },
   {
-    question: 'Does Substack take a fee?',
+    question: 'What is the best free alternative to Mailchimp?',
     answer:
-      'If you enable paid subscriptions, Substack charges 10% and Stripe fees also apply. See Substack’s official support documentation for details.',
+      'MailerLite and Beehiiv are the two best free alternatives to Mailchimp. MailerLite gives you excellent visual email builders and landing pages on their free tier, while Beehiiv allows you to scale up to 2,500 subscribers absolutely free.',
+  },
+  {
+    question: 'Are there any fully free alternatives to Substack?',
+    answer:
+      'Substack itself is free to use for publishing (they only take a cut if you charge for subscriptions). However, platforms like Beehiiv offer robust "Launch" plans that give you powerful growth tools entirely free up to 2,500 subscribers.',
+  },
+  {
+    question: 'How much does Substack cost compared to Ghost?',
+    answer:
+      'Substack charges a flat 10% on all paid subscription revenue (plus Stripe fees). Ghost charges a flat monthly hosting fee (around $25/month for Ghost Pro) but takes 0% of your actual membership revenue. Ghost becomes significantly cheaper once you pass ~$250/month in revenue.',
+  },
+  {
+    question: 'Which newsletter platform is best for SEO and organic traffic?',
+    answer:
+      'Ghost and WordPress are the absolute best platforms for SEO. Because they function as fully-featured Content Management Systems (CMS) with custom domain control, proper metadata, and deep site architecture, they rank much better on Google than Substack or Beehiiv subdomains.',
+  },
+  {
+    question: 'Should I use Kit (ConvertKit) or Beehiiv?',
+    answer:
+      'Use Kit if your newsletter is part of a larger sales funnel (for example, selling high-ticket coaching or digital courses) because their visual automation builder is unmatched. Use Beehiiv if the newsletter itself IS the business and you want to monetize via sponsorships and paid subs.',
+  },
+  {
+    question: 'Can you migrate subscribers from Substack to a new platform?',
+    answer:
+      'Yes. You own your email list on Substack. You can easily export your subscribers as a CSV file and import them directly into Beehiiv, Ghost, Kit, or MailerLite with zero downtime or subscriber loss.',
   },
 ];
 
