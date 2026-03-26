@@ -565,6 +565,12 @@ export default function SubstackAlternativesPost() {
           <section id="alternatives" className="space-y-8">
             <h2 className="text-3xl font-bold text-gray-900">3) The 9 best Substack alternatives</h2>
 
+            <div className="my-8 space-y-3">
+              <h3 className="text-xl font-bold text-slate-800">The Newsletter Platform Decision Framework</h3>
+              <Image src="/newsletter-platform-decision-flowchart.png" alt="Newsletter Platform Strategy and Decision Flowchart" width={1000} height={600} className="w-full rounded-2xl border border-slate-200 shadow-sm" />
+              <p className="text-sm text-slate-500 italic text-center">The exact framework I use to consult six-figure creators on their tech stack.</p>
+            </div>
+
             <div className="space-y-6">
               {/* ───── BEEHIIV DEEP DIVE (580 words, real revenue data) ───── */}
               <div className="border-2 border-emerald-200 bg-white rounded-2xl p-6 md:p-8 space-y-6">
@@ -604,6 +610,10 @@ export default function SubstackAlternativesPost() {
                     </div>
                   </div>
                   <p className="text-sm font-bold text-emerald-800">Result: 40% faster growth + 4% higher open rates</p>
+                </div>
+
+                <div className="my-6">
+                  <Image src="/substack-vs-beehiiv-revenue-comparison-chart.png" alt="Substack vs Beehiiv Revenue Scaling Fee Comparison Chart" width={800} height={500} className="w-full rounded-2xl border border-emerald-100 shadow-sm" />
                 </div>
 
                 <div className="space-y-3">
