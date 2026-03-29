@@ -1,0 +1,736 @@
+{
+  "meta": {
+    "last_updated": "2026-03-22",
+    "total_professions": 20,
+    "total_cities": 50,
+    "base_year": 2026
+  },
+  
+  "professions": {
+    "virtual-assistant": {
+      "name": "Virtual Assistant",
+      "name_plural": "Virtual Assistants",
+      "slug": "virtual-assistant",
+      "national_average": {
+        "hourly_low": 25,
+        "hourly_high": 35,
+        "retainer_hours": 20,
+        "retainer_low": 500,
+        "retainer_high": 700
+      },
+      "experience_levels": {
+        "beginner": {
+          "title": "Beginner",
+          "years": "0-2 years",
+          "multiplier_low": 0.6,
+          "multiplier_high": 0.7,
+          "services": ["Email management", "Calendar scheduling", "Data entry", "Basic research"]
+        },
+        "intermediate": {
+          "title": "Intermediate",
+          "years": "2-5 years",
+          "multiplier_low": 1.0,
+          "multiplier_high": 1.1,
+          "services": ["Executive assistance", "Project coordination", "CRM management", "Bookkeeping"]
+        },
+        "expert": {
+          "title": "Expert",
+          "years": "5-10 years",
+          "multiplier_low": 1.6,
+          "multiplier_high": 1.7,
+          "services": ["Operations management", "Team coordination", "Strategic planning", "Client onboarding"]
+        },
+        "specialist": {
+          "title": "Specialist",
+          "years": "10+ years",
+          "multiplier_low": 2.4,
+          "multiplier_high": 2.4,
+          "services": ["Chief of Staff", "Business management", "Niche expertise", "Strategic advisory"]
+        }
+      }
+    },
+    
+    "social-media-manager": {
+      "name": "Social Media Manager",
+      "name_plural": "Social Media Managers",
+      "slug": "social-media-manager",
+      "national_average": {
+        "hourly_low": 40,
+        "hourly_high": 55,
+        "retainer_hours": 30,
+        "retainer_low": 1200,
+        "retainer_high": 1650
+      },
+      "experience_levels": {
+        "beginner": {
+          "title": "Beginner",
+          "years": "0-2 years",
+          "multiplier_low": 0.625,
+          "multiplier_high": 0.73,
+          "services": ["Content scheduling", "Basic engagement", "Hashtag research", "Posting"]
+        },
+        "intermediate": {
+          "title": "Intermediate",
+          "years": "2-5 years",
+          "multiplier_low": 1.0,
+          "multiplier_high": 1.18,
+          "services": ["Content creation", "Community management", "Analytics", "Strategy calls"]
+        },
+        "expert": {
+          "title": "Expert",
+          "years": "5-10 years",
+          "multiplier_low": 1.625,
+          "multiplier_high": 1.64,
+          "services": ["Multi-platform strategy", "Paid ads", "Influencer campaigns", "Team management"]
+        },
+        "specialist": {
+          "title": "Specialist",
+          "years": "10+ years",
+          "multiplier_low": 2.25,
+          "multiplier_high": 2.73,
+          "services": ["Brand partnerships", "Crisis management", "Platform expertise", "Enterprise accounts"]
+        }
+      }
+    },
+    
+    "video-editor": {
+      "name": "Video Editor",
+      "name_plural": "Video Editors",
+      "slug": "video-editor",
+      "national_average": {
+        "hourly_low": 50,
+        "hourly_high": 75,
+        "retainer_hours": 20,
+        "retainer_low": 1000,
+        "retainer_high": 1500
+      },
+      "experience_levels": {
+        "beginner": {"title": "Beginner", "years": "0-2 years", "multiplier_low": 0.5, "multiplier_high": 0.6},
+        "intermediate": {"title": "Intermediate", "years": "2-5 years", "multiplier_low": 1.0, "multiplier_high": 1.13},
+        "expert": {"title": "Expert", "years": "5-10 years", "multiplier_low": 1.8, "multiplier_high": 1.8},
+        "specialist": {"title": "Specialist", "years": "10+ years", "multiplier_low": 3.0, "multiplier_high": 3.33}
+      }
+    },
+    
+    "graphic-designer": {
+      "name": "Graphic Designer",
+      "name_plural": "Graphic Designers",
+      "slug": "graphic-designer",
+      "national_average": {
+        "hourly_low": 45,
+        "hourly_high": 65,
+        "retainer_hours": 20,
+        "retainer_low": 900,
+        "retainer_high": 1300
+      },
+      "experience_levels": {
+        "beginner": {"title": "Beginner", "years": "0-2 years", "multiplier_low": 0.67, "multiplier_high": 0.62},
+        "intermediate": {"title": "Intermediate", "years": "2-5 years", "multiplier_low": 1.0, "multiplier_high": 1.08},
+        "expert": {"title": "Expert", "years": "5-10 years", "multiplier_low": 1.78, "multiplier_high": 1.69},
+        "specialist": {"title": "Specialist", "years": "10+ years", "multiplier_low": 2.67, "multiplier_high": 2.77}
+      }
+    },
+    
+    "copywriter": {
+      "name": "Copywriter",
+      "name_plural": "Copywriters",
+      "slug": "copywriter",
+      "national_average": {
+        "hourly_low": 50,
+        "hourly_high": 85,
+        "retainer_hours": 15,
+        "retainer_low": 750,
+        "retainer_high": 1275
+      },
+      "experience_levels": {
+        "beginner": {"title": "Beginner", "years": "0-2 years", "multiplier_low": 0.6, "multiplier_high": 0.59},
+        "intermediate": {"title": "Intermediate", "years": "2-5 years", "multiplier_low": 1.0, "multiplier_high": 1.06},
+        "expert": {"title": "Expert", "years": "5-10 years", "multiplier_low": 1.8, "multiplier_high": 1.76},
+        "specialist": {"title": "Specialist", "years": "10+ years", "multiplier_low": 3.0, "multiplier_high": 2.94}
+      }
+    },
+    
+    "seo-specialist": {
+      "name": "SEO Specialist",
+      "name_plural": "SEO Specialists",
+      "slug": "seo-specialist",
+      "national_average": {
+        "hourly_low": 60,
+        "hourly_high": 95,
+        "retainer_hours": 15,
+        "retainer_low": 900,
+        "retainer_high": 1425
+      },
+      "experience_levels": {
+        "beginner": {"title": "Beginner", "years": "0-2 years", "multiplier_low": 0.58, "multiplier_high": 0.63},
+        "intermediate": {"title": "Intermediate", "years": "2-5 years", "multiplier_low": 1.0, "multiplier_high": 1.05},
+        "expert": {"title": "Expert", "years": "5-10 years", "multiplier_low": 1.67, "multiplier_high": 1.68},
+        "specialist": {"title": "Specialist", "years": "10+ years", "multiplier_low": 2.5, "multiplier_high": 2.63}
+      }
+    },
+    
+    "web-developer": {
+      "name": "Web Developer",
+      "name_plural": "Web Developers",
+      "slug": "web-developer",
+      "national_average": {"hourly_low": 75, "hourly_high": 125, "retainer_hours": 20, "retainer_low": 1500, "retainer_high": 2500},
+      "experience_levels": {
+        "beginner": {"title": "Beginner", "years": "0-2 years", "multiplier_low": 0.53, "multiplier_high": 0.52},
+        "intermediate": {"title": "Intermediate", "years": "2-5 years", "multiplier_low": 1.0, "multiplier_high": 0.96},
+        "expert": {"title": "Expert", "years": "5-10 years", "multiplier_low": 1.73, "multiplier_high": 1.6},
+        "specialist": {"title": "Specialist", "years": "10+ years", "multiplier_low": 2.67, "multiplier_high": 2.4}
+      }
+    },
+    
+    "ux-designer": {
+      "name": "UX Designer",
+      "name_plural": "UX Designers",
+      "slug": "ux-designer",
+      "national_average": {"hourly_low": 65, "hourly_high": 105, "retainer_hours": 20, "retainer_low": 1300, "retainer_high": 2100},
+      "experience_levels": {
+        "beginner": {"title": "Beginner", "years": "0-2 years", "multiplier_low": 0.62, "multiplier_high": 0.57},
+        "intermediate": {"title": "Intermediate", "years": "2-5 years", "multiplier_low": 1.0, "multiplier_high": 0.95},
+        "expert": {"title": "Expert", "years": "5-10 years", "multiplier_low": 1.69, "multiplier_high": 1.52},
+        "specialist": {"title": "Specialist", "years": "10+ years", "multiplier_low": 2.46, "multiplier_high": 2.29}
+      }
+    },
+    
+    "mobile-app-developer": {
+      "name": "Mobile App Developer",
+      "name_plural": "Mobile App Developers",
+      "slug": "mobile-app-developer",
+      "national_average": {"hourly_low": 80, "hourly_high": 135, "retainer_hours": 20, "retainer_low": 1600, "retainer_high": 2700},
+      "experience_levels": {
+        "beginner": {"title": "Beginner", "years": "0-2 years", "multiplier_low": 0.5, "multiplier_high": 0.52},
+        "intermediate": {"title": "Intermediate", "years": "2-5 years", "multiplier_low": 1.0, "multiplier_high": 0.93},
+        "expert": {"title": "Expert", "years": "5-10 years", "multiplier_low": 1.75, "multiplier_high": 1.56},
+        "specialist": {"title": "Specialist", "years": "10+ years", "multiplier_low": 2.75, "multiplier_high": 2.22}
+      }
+    },
+    
+    "photographer": {
+      "name": "Photographer",
+      "name_plural": "Photographers",
+      "slug": "photographer",
+      "national_average": {"hourly_low": 60, "hourly_high": 150, "retainer_hours": 8, "retainer_low": 480, "retainer_high": 1200},
+      "experience_levels": {
+        "beginner": {"title": "Beginner", "years": "0-2 years", "multiplier_low": 0.58, "multiplier_high": 0.5},
+        "intermediate": {"title": "Intermediate", "years": "2-5 years", "multiplier_low": 1.0, "multiplier_high": 0.83},
+        "expert": {"title": "Expert", "years": "5-10 years", "multiplier_low": 1.67, "multiplier_high": 1.33},
+        "specialist": {"title": "Specialist", "years": "10+ years", "multiplier_low": 2.5, "multiplier_high": 2.0}
+      }
+    },
+    
+    "illustrator": {
+      "name": "Illustrator",
+      "name_plural": "Illustrators",
+      "slug": "illustrator",
+      "national_average": {"hourly_low": 50, "hourly_high": 90, "retainer_hours": 15, "retainer_low": 750, "retainer_high": 1350},
+      "experience_levels": {
+        "beginner": {"title": "Beginner", "years": "0-2 years", "multiplier_low": 0.6, "multiplier_high": 0.56},
+        "intermediate": {"title": "Intermediate", "years": "2-5 years", "multiplier_low": 1.0, "multiplier_high": 0.94},
+        "expert": {"title": "Expert", "years": "5-10 years", "multiplier_low": 1.8, "multiplier_high": 1.56},
+        "specialist": {"title": "Specialist", "years": "10+ years", "multiplier_low": 3.0, "multiplier_high": 2.44}
+      }
+    },
+    
+    "animator": {
+      "name": "Animator",
+      "name_plural": "Animators",
+      "slug": "animator",
+      "national_average": {"hourly_low": 55, "hourly_high": 100, "retainer_hours": 20, "retainer_low": 1100, "retainer_high": 2000},
+      "experience_levels": {
+        "beginner": {"title": "Beginner", "years": "0-2 years", "multiplier_low": 0.64, "multiplier_high": 0.6},
+        "intermediate": {"title": "Intermediate", "years": "2-5 years", "multiplier_low": 1.0, "multiplier_high": 1.0},
+        "expert": {"title": "Expert", "years": "5-10 years", "multiplier_low": 1.64, "multiplier_high": 1.6},
+        "specialist": {"title": "Specialist", "years": "10+ years", "multiplier_low": 2.55, "multiplier_high": 2.5}
+      }
+    },
+    
+    "project-manager": {
+      "name": "Project Manager",
+      "name_plural": "Project Managers",
+      "slug": "project-manager",
+      "national_average": {"hourly_low": 65, "hourly_high": 110, "retainer_hours": 20, "retainer_low": 1300, "retainer_high": 2200},
+      "experience_levels": {
+        "beginner": {"title": "Beginner", "years": "0-2 years", "multiplier_low": 0.62, "multiplier_high": 0.55},
+        "intermediate": {"title": "Intermediate", "years": "2-5 years", "multiplier_low": 1.0, "multiplier_high": 0.91},
+        "expert": {"title": "Expert", "years": "5-10 years", "multiplier_low": 1.69, "multiplier_high": 1.45},
+        "specialist": {"title": "Specialist", "years": "10+ years", "multiplier_low": 2.46, "multiplier_high": 2.18}
+      }
+    },
+    
+    "data-analyst": {
+      "name": "Data Analyst",
+      "name_plural": "Data Analysts",
+      "slug": "data-analyst",
+      "national_average": {"hourly_low": 60, "hourly_high": 105, "retainer_hours": 20, "retainer_low": 1200, "retainer_high": 2100},
+      "experience_levels": {
+        "beginner": {"title": "Beginner", "years": "0-2 years", "multiplier_low": 0.58, "multiplier_high": 0.57},
+        "intermediate": {"title": "Intermediate", "years": "2-5 years", "multiplier_low": 1.0, "multiplier_high": 0.95},
+        "expert": {"title": "Expert", "years": "5-10 years", "multiplier_low": 1.67, "multiplier_high": 1.52},
+        "specialist": {"title": "Specialist", "years": "10+ years", "multiplier_low": 2.5, "multiplier_high": 2.29}
+      }
+    },
+    
+    "translator": {
+      "name": "Translator",
+      "name_plural": "Translators",
+      "slug": "translator",
+      "national_average": {"hourly_low": 35, "hourly_high": 65, "retainer_hours": 20, "retainer_low": 700, "retainer_high": 1300},
+      "experience_levels": {
+        "beginner": {"title": "Beginner", "years": "0-2 years", "multiplier_low": 0.71, "multiplier_high": 0.62},
+        "intermediate": {"title": "Intermediate", "years": "2-5 years", "multiplier_low": 1.0, "multiplier_high": 1.08},
+        "expert": {"title": "Expert", "years": "5-10 years", "multiplier_low": 1.57, "multiplier_high": 1.69},
+        "specialist": {"title": "Specialist", "years": "10+ years", "multiplier_low": 2.29, "multiplier_high": 2.77}
+      }
+    },
+    
+    "marketing-consultant": {
+      "name": "Marketing Consultant",
+      "name_plural": "Marketing Consultants",
+      "slug": "marketing-consultant",
+      "national_average": {"hourly_low": 85, "hourly_high": 150, "retainer_hours": 10, "retainer_low": 850, "retainer_high": 1500},
+      "experience_levels": {
+        "beginner": {"title": "Beginner", "years": "0-2 years", "multiplier_low": 0.59, "multiplier_high": 0.53},
+        "intermediate": {"title": "Intermediate", "years": "2-5 years", "multiplier_low": 1.0, "multiplier_high": 0.87},
+        "expert": {"title": "Expert", "years": "5-10 years", "multiplier_low": 1.65, "multiplier_high": 1.33},
+        "specialist": {"title": "Specialist", "years": "10+ years", "multiplier_low": 2.35, "multiplier_high": 2.0}
+      }
+    },
+    
+    "sound-engineer": {
+      "name": "Sound Engineer",
+      "name_plural": "Sound Engineers",
+      "slug": "sound-engineer",
+      "national_average": {"hourly_low": 50, "hourly_high": 95, "retainer_hours": 20, "retainer_low": 1000, "retainer_high": 1900},
+      "experience_levels": {
+        "beginner": {"title": "Beginner", "years": "0-2 years", "multiplier_low": 0.6, "multiplier_high": 0.53},
+        "intermediate": {"title": "Intermediate", "years": "2-5 years", "multiplier_low": 1.0, "multiplier_high": 0.95},
+        "expert": {"title": "Expert", "years": "5-10 years", "multiplier_low": 1.8, "multiplier_high": 1.58},
+        "specialist": {"title": "Specialist", "years": "10+ years", "multiplier_low": 3.0, "multiplier_high": 2.42}
+      }
+    },
+    
+    "voice-over-artist": {
+      "name": "Voice Over Artist",
+      "name_plural": "Voice Over Artists",
+      "slug": "voice-over-artist",
+      "national_average": {"hourly_low": 60, "hourly_high": 150, "retainer_hours": 5, "retainer_low": 300, "retainer_high": 750},
+      "experience_levels": {
+        "beginner": {"title": "Beginner", "years": "0-2 years", "multiplier_low": 0.5, "multiplier_high": 0.47},
+        "intermediate": {"title": "Intermediate", "years": "2-5 years", "multiplier_low": 1.0, "multiplier_high": 0.8},
+        "expert": {"title": "Expert", "years": "5-10 years", "multiplier_low": 1.67, "multiplier_high": 1.27},
+        "specialist": {"title": "Specialist", "years": "10+ years", "multiplier_low": 2.5, "multiplier_high": 2.0}
+      }
+    },
+    
+    "software-engineer": {
+      "name": "Software Engineer",
+      "name_plural": "Software Engineers",
+      "slug": "software-engineer",
+      "national_average": {"hourly_low": 85, "hourly_high": 150, "retainer_hours": 20, "retainer_low": 1700, "retainer_high": 3000},
+      "experience_levels": {
+        "beginner": {"title": "Beginner", "years": "0-2 years", "multiplier_low": 0.53, "multiplier_high": 0.5},
+        "intermediate": {"title": "Intermediate", "years": "2-5 years", "multiplier_low": 1.0, "multiplier_high": 0.93},
+        "expert": {"title": "Expert", "years": "5-10 years", "multiplier_low": 1.76, "multiplier_high": 1.6},
+        "specialist": {"title": "Specialist", "years": "10+ years", "multiplier_low": 2.65, "multiplier_high": 2.33}
+      }
+    },
+    
+    "content-writer": {
+      "name": "Content Writer",
+      "name_plural": "Content Writers",
+      "slug": "content-writer",
+      "national_average": {"hourly_low": 40, "hourly_high": 75, "retainer_hours": 15, "retainer_low": 600, "retainer_high": 1125},
+      "experience_levels": {
+        "beginner": {"title": "Beginner", "years": "0-2 years", "multiplier_low": 0.625, "multiplier_high": 0.6},
+        "intermediate": {"title": "Intermediate", "years": "2-5 years", "multiplier_low": 1.0, "multiplier_high": 1.07},
+        "expert": {"title": "Expert", "years": "5-10 years", "multiplier_low": 1.75, "multiplier_high": 1.73},
+        "specialist": {"title": "Specialist", "years": "10+ years", "multiplier_low": 2.75, "multiplier_high": 2.67}
+      }
+    }
+  },
+  
+  "cities": {
+    "new-york": {
+      "name": "New York",
+      "state": "New York",
+      "state_slug": "new-york-state",
+      "col_index": 187,
+      "col_multiplier": 1.4,
+      "context": {
+        "col": "Housing costs are 180% above national average, making premium rates essential.",
+        "market": "Strong demand from startups, agencies, and high-net-worth individuals.",
+        "client_base": "NYC clients expect premium service and are willing to pay for expertise.",
+        "assessment": "Yes, an excellent market with abundant high-paying clients"
+      },
+      "nearby": [
+        {"name": "Newark", "slug": "newark", "distance": 9, "col_multiplier": 1.25},
+        {"name": "Jersey City", "slug": "jersey-city", "distance": 4, "col_multiplier": 1.3},
+        {"name": "White Plains", "slug": "white-plains", "distance": 25, "col_multiplier": 1.15}
+      ]
+    },
+    
+    "los-angeles": {
+      "name": "Los Angeles",
+      "state": "California",
+      "state_slug": "california",
+      "col_index": 173,
+      "col_multiplier": 1.3,
+      "context": {
+        "col": "Cost of living is 73% above national average, particularly housing.",
+        "market": "Entertainment industry, tech startups, and creative agencies drive demand.",
+        "client_base": "LA clients value creativity and flexibility alongside admin skills.",
+        "assessment": "Excellent market with diverse client base across entertainment and tech"
+      },
+      "nearby": [
+        {"name": "Long Beach", "slug": "long-beach", "distance": 22, "col_multiplier": 1.2},
+        {"name": "Pasadena", "slug": "pasadena", "distance": 10, "col_multiplier": 1.25},
+        {"name": "Santa Monica", "slug": "santa-monica", "distance": 8, "col_multiplier": 1.35}
+      ]
+    },
+    
+    "san-francisco": {
+      "name": "San Francisco",
+      "state": "California",
+      "state_slug": "california",
+      "col_index": 192,
+      "col_multiplier": 1.5,
+      "context": {
+        "col": "Highest cost of living in the US, with housing 3X national average.",
+        "market": "Tech industry hub with massive demand for specialized freelancers.",
+        "client_base": "Tech clients pay premium and expect cutting-edge skills.",
+        "assessment": "Top market for tech-savvy freelancers, highest rates in the country"
+      },
+      "nearby": [
+        {"name": "Oakland", "slug": "oakland", "distance": 8, "col_multiplier": 1.3},
+        {"name": "San Jose", "slug": "san-jose", "distance": 48, "col_multiplier": 1.4},
+        {"name": "Berkeley", "slug": "berkeley", "distance": 12, "col_multiplier": 1.35}
+      ]
+    },
+    
+    "chicago": {
+      "name": "Chicago",
+      "state": "Illinois",
+      "state_slug": "illinois",
+      "col_index": 118,
+      "col_multiplier": 1.1,
+      "context": {
+        "col": "18% above national average, concentrated in housing and transportation.",
+        "market": "Major business hub with corporate clients and agencies.",
+        "client_base": "Mix of corporate and startup clients with moderate budgets.",
+        "assessment": "Strong market with good opportunities, especially B2B"
+      },
+      "nearby": [
+        {"name": "Evanston", "slug": "evanston", "distance": 12, "col_multiplier": 1.15},
+        {"name": "Naperville", "slug": "naperville", "distance": 28, "col_multiplier": 1.05},
+        {"name": "Aurora", "slug": "aurora", "distance": 40, "col_multiplier": 0.95}
+      ]
+    },
+    
+    "austin": {
+      "name": "Austin",
+      "state": "Texas",
+      "state_slug": "texas",
+      "col_index": 119,
+      "col_multiplier": 1.1,
+      "context": {
+        "col": "19% above national average, rising rapidly due to tech migration.",
+        "market": "Fast-growing tech scene with startups and remote companies.",
+        "client_base": "Tech entrepreneurs and creative professionals.",
+        "assessment": "Hot market for remote work and tech freelancers"
+      },
+      "nearby": [
+        {"name": "Round Rock", "slug": "round-rock", "distance": 20, "col_multiplier": 1.0},
+        {"name": "San Marcos", "slug": "san-marcos", "distance": 30, "col_multiplier": 0.9},
+        {"name": "Georgetown", "slug": "georgetown", "distance": 28, "col_multiplier": 0.95}
+      ]
+    },
+    
+    "seattle": {
+      "name": "Seattle",
+      "state": "Washington",
+      "state_slug": "washington",
+      "col_index": 172,
+      "col_multiplier": 1.35,
+      "context": {
+        "col": "72% above national average, driven by tech boom.",
+        "market": "Amazon, Microsoft, and startup ecosystem.",
+        "client_base": "Tech-forward clients with substantial budgets.",
+        "assessment": "Excellent tech market with high-paying opportunities"
+      },
+      "nearby": [
+        {"name": "Bellevue", "slug": "bellevue", "distance": 8, "col_multiplier": 1.4},
+        {"name": "Tacoma", "slug": "tacoma", "distance": 32, "col_multiplier": 1.1},
+        {"name": "Redmond", "slug": "redmond", "distance": 15, "col_multiplier": 1.35}
+      ]
+    },
+    
+    "denver": {
+      "name": "Denver",
+      "state": "Colorado",
+      "state_slug": "colorado",
+      "col_index": 141,
+      "col_multiplier": 1.2,
+      "context": {
+        "col": "41% above national average, housing costs rising.",
+        "market": "Growing tech scene and outdoor industry businesses.",
+        "client_base": "Mix of startups, established companies, and lifestyle brands.",
+        "assessment": "Growing market with good work-life balance"
+      },
+      "nearby": [
+        {"name": "Boulder", "slug": "boulder", "distance": 28, "col_multiplier": 1.25},
+        {"name": "Aurora", "slug": "aurora-co", "distance": 10, "col_multiplier": 1.1},
+        {"name": "Fort Collins", "slug": "fort-collins", "distance": 65, "col_multiplier": 1.05}
+      ]
+    },
+    
+    "miami": {
+      "name": "Miami",
+      "state": "Florida",
+      "state_slug": "florida",
+      "col_index": 123,
+      "col_multiplier": 1.12,
+      "context": {
+        "col": "23% above national average, no state income tax offsets costs.",
+        "market": "Real estate, tourism, and Latin American business hub.",
+        "client_base": "Entrepreneurs, real estate professionals, international clients.",
+        "assessment": "Good market especially for bilingual freelancers"
+      },
+      "nearby": [
+        {"name": "Fort Lauderdale", "slug": "fort-lauderdale", "distance": 28, "col_multiplier": 1.08},
+        {"name": "West Palm Beach", "slug": "west-palm-beach", "distance": 67, "col_multiplier": 1.05},
+        {"name": "Coral Gables", "slug": "coral-gables", "distance": 7, "col_multiplier": 1.15}
+      ]
+    },
+    
+    "boston": {
+      "name": "Boston",
+      "state": "Massachusetts",
+      "state_slug": "massachusetts",
+      "col_index": 162,
+      "col_multiplier": 1.3,
+      "context": {
+        "col": "62% above national average, education and healthcare sectors strong.",
+        "market": "Universities, healthcare, biotech, and finance drive demand.",
+        "client_base": "Educated clients with established businesses.",
+        "assessment": "Strong market for specialized and professional services"
+      },
+      "nearby": [
+        {"name": "Cambridge", "slug": "cambridge", "distance": 3, "col_multiplier": 1.35},
+        {"name": "Worcester", "slug": "worcester", "distance": 45, "col_multiplier": 1.05},
+        {"name": "Quincy", "slug": "quincy", "distance": 8, "col_multiplier": 1.25}
+      ]
+    },
+    
+    "atlanta": {
+      "name": "Atlanta",
+      "state": "Georgia",
+      "state_slug": "georgia",
+      "col_index": 108,
+      "col_multiplier": 1.0,
+      "context": {
+        "col": "8% above national average, very affordable for a major metro.",
+        "market": "Growing tech scene, corporate headquarters, film industry.",
+        "client_base": "Mix of Fortune 500 and startups.",
+        "assessment": "Good market with low cost of living and growing opportunities"
+      },
+      "nearby": [
+        {"name": "Marietta", "slug": "marietta", "distance": 20, "col_multiplier": 0.95},
+        {"name": "Sandy Springs", "slug": "sandy-springs", "distance": 15, "col_multiplier": 1.05},
+        {"name": "Alpharetta", "slug": "alpharetta", "distance": 26, "col_multiplier": 1.0}
+      ]
+    },
+    
+    "philadelphia": {
+      "name": "Philadelphia",
+      "state": "Pennsylvania",
+      "state_slug": "pennsylvania",
+      "col_index": 115,
+      "col_multiplier": 1.08,
+      "context": {
+        "col": "15% above national average.",
+        "market": "Healthcare, education, and professional services.",
+        "client_base": "Established businesses and institutions.",
+        "assessment": "Steady market with moderate rates"
+      },
+      "nearby": [
+        {"name": "Camden", "slug": "camden", "distance": 5, "col_multiplier": 0.9},
+        {"name": "Wilmington", "slug": "wilmington", "distance": 30, "col_multiplier": 1.0},
+        {"name": "Chester", "slug": "chester", "distance": 15, "col_multiplier": 0.85}
+      ]
+    },
+    
+    "dallas": {
+      "name": "Dallas",
+      "state": "Texas",
+      "state_slug": "texas",
+      "col_index": 103,
+      "col_multiplier": 0.98,
+      "context": {
+        "col": "3% above national average, no state income tax.",
+        "market": "Corporate headquarters, tech companies, entrepreneurs.",
+        "client_base": "Business-focused clients with good budgets.",
+        "assessment": "Strong market with affordable living and good opportunities"
+      },
+      "nearby": [
+        {"name": "Fort Worth", "slug": "fort-worth", "distance": 32, "col_multiplier": 0.95},
+        {"name": "Plano", "slug": "plano", "distance": 20, "col_multiplier": 1.0},
+        {"name": "Irving", "slug": "irving", "distance": 15, "col_multiplier": 0.95}
+      ]
+    },
+    
+    "portland": {
+      "name": "Portland",
+      "state": "Oregon",
+      "state_slug": "oregon",
+      "col_index": 134,
+      "col_multiplier": 1.18,
+      "context": {
+        "col": "34% above national average, rising housing costs.",
+        "market": "Creative agencies, startups, outdoor brands.",
+        "client_base": "Values-driven clients focused on sustainability and creativity.",
+        "assessment": "Good market for creative freelancers"
+      },
+      "nearby": [
+        {"name": "Beaverton", "slug": "beaverton", "distance": 8, "col_multiplier": 1.15},
+        {"name": "Hillsboro", "slug": "hillsboro", "distance": 15, "col_multiplier": 1.1},
+        {"name": "Gresham", "slug": "gresham", "distance": 12, "col_multiplier": 1.05}
+      ]
+    },
+    
+    "phoenix": {
+      "name": "Phoenix",
+      "state": "Arizona",
+      "state_slug": "arizona",
+      "col_index": 107,
+      "col_multiplier": 1.0,
+      "context": {
+        "col": "7% above national average.",
+        "market": "Growing tech scene, real estate, and service businesses.",
+        "client_base": "Entrepreneurs and growing companies.",
+        "assessment": "Emerging market with affordable living"
+      },
+      "nearby": [
+        {"name": "Scottsdale", "slug": "scottsdale", "distance": 15, "col_multiplier": 1.1},
+        {"name": "Tempe", "slug": "tempe", "distance": 10, "col_multiplier": 1.0},
+        {"name": "Mesa", "slug": "mesa", "distance": 18, "col_multiplier": 0.95}
+      ]
+    },
+    
+    "san-diego": {
+      "name": "San Diego",
+      "state": "California",
+      "state_slug": "california",
+      "col_index": 160,
+      "col_multiplier": 1.28,
+      "context": {
+        "col": "60% above national average, lifestyle costs high.",
+        "market": "Biotech, military contractors, and tourism.",
+        "client_base": "Professional clients with specialized needs.",
+        "assessment": "Strong market with high quality of life"
+      },
+      "nearby": [
+        {"name": "Carlsbad", "slug": "carlsbad", "distance": 35, "col_multiplier": 1.3},
+        {"name": "Chula Vista", "slug": "chula-vista", "distance": 10, "col_multiplier": 1.15},
+        {"name": "La Jolla", "slug": "la-jolla", "distance": 12, "col_multiplier": 1.35}
+      ]
+    },
+    
+    "minneapolis": {
+      "name": "Minneapolis",
+      "state": "Minnesota",
+      "state_slug": "minnesota",
+      "col_index": 113,
+      "col_multiplier": 1.06,
+      "context": {
+        "col": "13% above national average.",
+        "market": "Fortune 500 companies and growing tech scene.",
+        "client_base": "Corporate and startup mix.",
+        "assessment": "Good market with strong corporate presence"
+      },
+      "nearby": [
+        {"name": "St. Paul", "slug": "st-paul", "distance": 10, "col_multiplier": 1.05},
+        {"name": "Bloomington", "slug": "bloomington-mn", "distance": 12, "col_multiplier": 1.0},
+        {"name": "Eden Prairie", "slug": "eden-prairie", "distance": 15, "col_multiplier": 1.05}
+      ]
+    },
+    
+    "nashville": {
+      "name": "Nashville",
+      "state": "Tennessee",
+      "state_slug": "tennessee",
+      "col_index": 110,
+      "col_multiplier": 1.03,
+      "context": {
+        "col": "10% above national average, rapidly growing.",
+        "market": "Music industry, healthcare, and tech startups.",
+        "client_base": "Creative and healthcare professionals.",
+        "assessment": "Hot market with affordable living and growing opportunities"
+      },
+      "nearby": [
+        {"name": "Franklin", "slug": "franklin-tn", "distance": 21, "col_multiplier": 1.08},
+        {"name": "Murfreesboro", "slug": "murfreesboro", "distance": 34, "col_multiplier": 0.95},
+        {"name": "Brentwood", "slug": "brentwood-tn", "distance": 12, "col_multiplier": 1.1}
+      ]
+    },
+    
+    "raleigh": {
+      "name": "Raleigh",
+      "state": "North Carolina",
+      "state_slug": "north-carolina",
+      "col_index": 105,
+      "col_multiplier": 0.99,
+      "context": {
+        "col": "5% above national average.",
+        "market": "Research Triangle tech hub.",
+        "client_base": "Tech companies and research institutions.",
+        "assessment": "Excellent market with low cost of living"
+      },
+      "nearby": [
+        {"name": "Durham", "slug": "durham", "distance": 25, "col_multiplier": 1.0},
+        {"name": "Cary", "slug": "cary", "distance": 12, "col_multiplier": 1.02},
+        {"name": "Chapel Hill", "slug": "chapel-hill", "distance": 28, "col_multiplier": 1.05}
+      ]
+    },
+    
+    "salt-lake-city": {
+      "name": "Salt Lake City",
+      "state": "Utah",
+      "state_slug": "utah",
+      "col_index": 112,
+      "col_multiplier": 1.05,
+      "context": {
+        "col": "12% above national average.",
+        "market": "Growing tech scene (Silicon Slopes).",
+        "client_base": "Startups and established tech companies.",
+        "assessment": "Emerging tech hub with good opportunities"
+      },
+      "nearby": [
+        {"name": "Provo", "slug": "provo", "distance": 45, "col_multiplier": 0.98},
+        {"name": "West Valley City", "slug": "west-valley-city", "distance": 10, "col_multiplier": 1.0},
+        {"name": "Sandy", "slug": "sandy-ut", "distance": 15, "col_multiplier": 1.03}
+      ]
+    },
+    
+    "sacramento": {
+      "name": "Sacramento",
+      "state": "California",
+      "state_slug": "california",
+      "col_index": 128,
+      "col_multiplier": 1.14,
+      "context": {
+        "col": "28% above national average.",
+        "market": "State government and growing private sector.",
+        "client_base": "Government contractors and businesses.",
+        "assessment": "Steady market with government presence"
+      },
+      "nearby": [
+        {"name": "Roseville", "slug": "roseville", "distance": 18, "col_multiplier": 1.12},
+        {"name": "Elk Grove", "slug": "elk-grove", "distance": 15, "col_multiplier": 1.1},
+        {"name": "Davis", "slug": "davis", "distance": 15, "col_multiplier": 1.15}
+      ]
+    }
+  }
+}

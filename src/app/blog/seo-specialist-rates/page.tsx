@@ -170,6 +170,9 @@ export default function SeoSpecialistRatesPost() {
                             </tbody>
                         </table>
                     </div>
+                    <div className="my-8 rounded-xl overflow-hidden border border-slate-200">
+                        <Image src="/images/blog/seo-specialist-rates/seo-rate-tiers-2026.png" alt="SEO Specialist Rate Tiers 2026 infographic showing hourly rates by experience level from $35 to $150 per hour" width={800} height={800} className="w-full h-auto" />
+                    </div>
                 </section>
 
                 {/* ─── BEGINNER BREAKDOWN ─── */}
@@ -323,6 +326,9 @@ export default function SeoSpecialistRatesPost() {
                             <p className="text-sm text-slate-300">60 hrs/month</p>
                             <p className="text-xs text-slate-400">Full ownership + team collaboration + strategy</p>
                         </div>
+                    </div>
+                    <div className="my-8 rounded-xl overflow-hidden border border-slate-200">
+                        <Image src="/images/blog/seo-specialist-rates/seo-retainer-packages.png" alt="SEO Retainer Package comparison infographic showing Starter $1500, Growth $3000, and Premium $6000 monthly tiers with ROI data" width={800} height={800} className="w-full h-auto" />
                     </div>
                 </section>
 
