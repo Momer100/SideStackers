@@ -16,6 +16,16 @@ const getTodayIsoDate = (): string => new Date().toISOString().split('T')[0];
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "seo-specialist-rates",
+    title: "SEO Specialist Rates 2026: What to Charge (Pricing Guide)",
+    excerpt: "SEO specialist rates range from $35-150/hour in 2026. Learn what to charge for technical audits, link building, and monthly SEO retainers. Includes rate calculator and real pricing examples.",
+    category: "Freelance Pricing",
+    readTime: "18 min read",
+    publishedAt: "2026-03-29",
+    updatedAt: "2026-03-29",
+    author: "SideStackers Team"
+  },
+  {
     slug: "virtual-assistant-rates",
     title: "Virtual Assistant Rates 2026: What to Charge (Pricing Guide)",
     excerpt: "VA rates range from $15-85/hour in 2026. Learn what to charge by experience, specialization, and pricing model. Includes retainer packages, rate calculation formula, and real examples.",
