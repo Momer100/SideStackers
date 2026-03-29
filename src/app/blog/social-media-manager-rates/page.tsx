@@ -255,13 +255,13 @@ export default function SMMRatesPost() {
                             </div>
                         </Link>
 
-                        <Link href="/blog/video-editing-rates" className="group block bg-white rounded-2xl border border-slate-200 overflow-hidden hover:border-emerald-500 hover:shadow-lg transition-all duration-300 no-underline">
+                        <Link href="/blog/seo-specialist-rates" className="group block bg-white rounded-2xl border border-slate-200 overflow-hidden hover:border-emerald-500 hover:shadow-lg transition-all duration-300 no-underline">
                             <div className="h-32 bg-slate-100 flex items-center justify-center border-b border-slate-100">
                                 <FileText className="w-10 h-10 text-emerald-600" />
                             </div>
                             <div className="p-6">
-                                <h3 className="!m-0 text-xl font-bold text-slate-900 group-hover:text-emerald-700 transition-colors flex items-center justify-between">Video Editor Rates <ArrowRight className="w-5 h-5 opacity-0 -translate-x-4 group-hover:opacity-100 group-hover:translate-x-0 transition-all duration-300" /></h3>
-                                <p className="text-slate-500 mt-2 mb-0 line-clamp-2">Pricing tiers and strategies for freelance video editors.</p>
+                                <h3 className="!m-0 text-xl font-bold text-slate-900 group-hover:text-emerald-700 transition-colors flex items-center justify-between">SEO Specialist Rates <ArrowRight className="w-5 h-5 opacity-0 -translate-x-4 group-hover:opacity-100 group-hover:translate-x-0 transition-all duration-300" /></h3>
+                                <p className="text-slate-500 mt-2 mb-0 line-clamp-2">What SEO consultants charge for audits, retainers, and link building.</p>
                             </div>
                         </Link>
 

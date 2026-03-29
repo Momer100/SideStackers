@@ -446,10 +446,10 @@ export default function GraphicDesignRatesPost() {
                             <h4 className="!m-0 text-slate-900 font-bold group-hover:text-emerald-700 transition-colors">Graphic Design Rate Calculator</h4>
                             <p className="text-sm text-slate-500 mt-2 mb-0 line-clamp-2">Calculate your exact hourly rate based on income goals and expenses.</p>
                         </Link>
-                        <a href="https://sidestackers.gumroad.com/l/get-paid-kit/WELCOME50" target="_blank" rel="noopener noreferrer" className="group p-5 rounded-2xl border border-slate-200 bg-white hover:border-emerald-500 hover:shadow-md transition-all duration-200 no-underline">
-                            <h4 className="!m-0 text-slate-900 font-bold group-hover:text-emerald-700 transition-colors flex items-center justify-between">Get Paid Kit <ArrowRight className="w-4 h-4 opacity-0 group-hover:opacity-100 -ml-4 group-hover:ml-0 transition-all" /></h4>
-                            <p className="text-sm text-slate-500 mt-2 mb-0 line-clamp-2">Contract templates, proposal templates, and rate increase emails.</p>
-                        </a>
+                        <Link href="/blog/seo-specialist-rates" className="group p-5 rounded-2xl border border-slate-200 bg-white hover:border-emerald-500 hover:shadow-md transition-all duration-200 no-underline">
+                            <h4 className="!m-0 text-slate-900 font-bold group-hover:text-emerald-700 transition-colors">SEO Specialist Rates 2026</h4>
+                            <p className="text-sm text-slate-500 mt-2 mb-0 line-clamp-2">What SEO consultants charge for audits, retainers, and link building.</p>
+                        </Link>
                         <a href="https://on.contra.com/hwtMcj" target="_blank" rel="noopener noreferrer" className="group p-5 rounded-2xl border border-slate-200 bg-white hover:border-emerald-500 hover:shadow-md transition-all duration-200 no-underline">
                             <h4 className="!m-0 text-slate-900 font-bold group-hover:text-emerald-700 transition-colors flex items-center justify-between">Find Better Clients <ArrowRight className="w-4 h-4 opacity-0 group-hover:opacity-100 -ml-4 group-hover:ml-0 transition-all" /></h4>
                             <p className="text-sm text-slate-500 mt-2 mb-0 line-clamp-2">Commission-free freelance marketplace for designers.</p>
