@@ -249,10 +249,10 @@ export default function WebsiteCopywritingExamplesPost() {
                 <div className="mt-16 pt-8 border-t border-slate-200">
                     <h3 className="!mt-0 text-2xl font-bold mb-6">Related Resources</h3>
                     <div className="grid md:grid-cols-3 gap-4">
-                        <a href="https://on.contra.com/hwtMcj" target="_blank" rel="noopener noreferrer" className="group p-5 rounded-2xl border border-slate-200 bg-white hover:border-violet-500 hover:shadow-md transition-all duration-200 no-underline">
-                            <h4 className="!m-0 text-slate-900 font-bold group-hover:text-violet-700 transition-colors flex items-center justify-between">Get Paid for Copywriting <ArrowRight className="w-4 h-4 opacity-0 group-hover:opacity-100 transition-opacity" /></h4>
-                            <p className="text-sm text-slate-500 mt-2 mb-0 line-clamp-2">Find freelance copywriting work on Contra.</p>
-                        </a>
+                        <Link href="/blog/copywriter-rates" className="group p-5 rounded-2xl border border-slate-200 bg-white hover:border-violet-500 hover:shadow-md transition-all duration-200 no-underline">
+                            <h4 className="!m-0 text-slate-900 font-bold group-hover:text-violet-700 transition-colors">Copywriter Rates 2026</h4>
+                            <p className="text-sm text-slate-500 mt-2 mb-0 line-clamp-2">Complete pricing guide for freelance copywriters.</p>
+                        </Link>
                         <Link href="/freelance-rate-calculator" className="group p-5 rounded-2xl border border-slate-200 bg-white hover:border-violet-500 hover:shadow-md transition-all duration-200 no-underline">
                             <h4 className="!m-0 text-slate-900 font-bold group-hover:text-violet-700 transition-colors">Rate Calculator</h4>
                             <p className="text-sm text-slate-500 mt-2 mb-0 line-clamp-2">Calculate your exact copywriting rate.</p>

@@ -272,9 +272,9 @@ export default function BestEmailMarketingExamplesPost() {
                             <h4 className="!m-0 text-slate-900 font-bold group-hover:text-emerald-700 transition-colors">Beehiiv Newsletter Guide</h4>
                             <p className="text-sm text-slate-500 mt-2 mb-0 line-clamp-2">Start, grow &amp; monetize your newsletter.</p>
                         </Link>
-                        <Link href="/blog/freelance-rate-calculator-post" className="group p-5 rounded-2xl border border-slate-200 bg-white hover:border-emerald-500 hover:shadow-md transition-all duration-200 no-underline">
-                            <h4 className="!m-0 text-slate-900 font-bold group-hover:text-emerald-700 transition-colors">Freelance Rate Calculator</h4>
-                            <p className="text-sm text-slate-500 mt-2 mb-0 line-clamp-2">Calculate your exact hourly or project-based rate.</p>
+                        <Link href="/blog/copywriter-rates" className="group p-5 rounded-2xl border border-slate-200 bg-white hover:border-emerald-500 hover:shadow-md transition-all duration-200 no-underline">
+                            <h4 className="!m-0 text-slate-900 font-bold group-hover:text-emerald-700 transition-colors">Copywriter Rates 2026</h4>
+                            <p className="text-sm text-slate-500 mt-2 mb-0 line-clamp-2">Complete pricing guide for freelance writers and copywriters.</p>
                         </Link>
                         <a href="https://www.beehiiv.com?via=M-Omer" target="_blank" rel="noopener noreferrer" className="group p-5 rounded-2xl border border-slate-200 bg-white hover:border-emerald-500 hover:shadow-md transition-all duration-200 no-underline">
                             <h4 className="!m-0 text-slate-900 font-bold group-hover:text-emerald-700 transition-colors flex items-center justify-between">Start Your Newsletter <ArrowRight className="w-4 h-4 opacity-0 group-hover:opacity-100 -ml-4 group-hover:ml-0 transition-all" /></h4>
