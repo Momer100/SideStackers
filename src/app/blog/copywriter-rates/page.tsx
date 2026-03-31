@@ -535,9 +535,9 @@ export default function CopywriterRatesPost() {
                             <div className="bg-sky-100 p-2 rounded-lg group-hover:bg-sky-500 group-hover:text-white transition-colors"><FileText className="w-5 h-5 text-sky-600 group-hover:text-white" /></div>
                             <span className="font-semibold text-slate-800 group-hover:text-sky-700">Study Email Copy Examples</span>
                         </Link>
-                        <Link href="/blog/freelance-portfolio-guide" className="flex items-center gap-3 bg-white p-4 rounded-xl border border-sky-200 hover:border-sky-400 transition-colors group no-underline">
+                        <Link href="/blog/web-developer-rates" className="flex items-center gap-3 bg-white p-4 rounded-xl border border-sky-200 hover:border-sky-400 transition-colors group no-underline">
                             <div className="bg-sky-100 p-2 rounded-lg group-hover:bg-sky-500 group-hover:text-white transition-colors"><Briefcase className="w-5 h-5 text-sky-600 group-hover:text-white" /></div>
-                            <span className="font-semibold text-slate-800 group-hover:text-sky-700">Build Your Portfolio</span>
+                            <span className="font-semibold text-slate-800 group-hover:text-sky-700">Web Developer Rates 2026</span>
                         </Link>
                         <Link href="/blog/freelance-contract-template" className="flex items-center gap-3 bg-white p-4 rounded-xl border border-sky-200 hover:border-sky-400 transition-colors group no-underline">
                             <div className="bg-sky-100 p-2 rounded-lg group-hover:bg-sky-500 group-hover:text-white transition-colors"><Shield className="w-5 h-5 text-sky-600 group-hover:text-white" /></div>

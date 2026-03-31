@@ -16,6 +16,16 @@ const getTodayIsoDate = (): string => new Date().toISOString().split('T')[0];
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "web-developer-rates",
+    title: "Web Developer Rates 2026: What to Charge (Complete Pricing Guide)",
+    excerpt: "Web developer rates range from $40-200/hour in 2026. Learn what to charge for React, WordPress, full-stack development, and custom web apps with real pricing examples.",
+    category: "Freelance Pricing",
+    readTime: "22 min read",
+    publishedAt: "2026-03-30",
+    updatedAt: "2026-03-30",
+    author: "SideStackers Team"
+  },
+  {
     slug: "copywriter-rates",
     title: "Copywriter Rates 2026: What to Charge (Complete Pricing Guide)",
     excerpt: "Copywriter rates range from $30-150/hour in 2026. Learn what to charge for website copy, landing pages, email sequences, and blog posts with real pricing examples.",

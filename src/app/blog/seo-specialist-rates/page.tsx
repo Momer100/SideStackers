@@ -567,7 +567,7 @@ export default function SeoSpecialistRatesPost() {
                             { title: 'Video Editing Rates 2026', desc: 'What video editors charge per hour, per project, and on retainer.', href: '/blog/video-editing-rates' },
                             { title: 'Freelance Proposal Template', desc: 'Win more clients with a proven proposal structure.', href: '/blog/freelance-proposal-template' },
                             { title: 'Freelance Contract Template', desc: 'Protect your SEO work with a proper freelance contract.', href: '/blog/freelance-contract-template' },
-                            { title: 'Social Media Manager Rates', desc: 'What SMMs charge for monthly retainers and content creation.', href: '/blog/social-media-manager-rates' },
+                            { title: 'Web Developer Rates 2026', desc: 'What web developers charge for React, WordPress, and full-stack projects.', href: '/blog/web-developer-rates' },
                         ].map(r => (
                             <Link key={r.href} href={r.href} className="group bg-white border border-slate-200 rounded-xl p-5 hover:border-emerald-300 hover:shadow-sm transition-all">
                                 <h3 className="font-bold text-slate-900 group-hover:text-emerald-700 transition-colors flex items-center gap-2">{r.title} <ArrowRight className="w-4 h-4 opacity-0 group-hover:opacity-100 transition-opacity" /></h3>

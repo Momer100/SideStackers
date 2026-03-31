@@ -345,10 +345,10 @@ CODE: [GitHub link]`}</pre>
                             <h4 className="!m-0 text-slate-900 font-bold group-hover:text-violet-700 transition-colors">Freelance Contract Template</h4>
                             <p className="text-sm text-slate-500 mt-2 mb-0 line-clamp-2">Protect yourself with a proven freelance contract.</p>
                         </Link>
-                        <a href="https://on.contra.com/hwtMcj" target="_blank" rel="noopener noreferrer" className="group p-5 rounded-2xl border border-slate-200 bg-white hover:border-violet-500 hover:shadow-md transition-all duration-200 no-underline">
-                            <h4 className="!m-0 text-slate-900 font-bold group-hover:text-violet-700 transition-colors">Find Web Dev Work on Contra</h4>
-                            <p className="text-sm text-slate-500 mt-2 mb-0 line-clamp-2">Commission-free freelance marketplace for developers.</p>
-                        </a>
+                        <Link href="/blog/web-developer-rates" className="group p-5 rounded-2xl border border-slate-200 bg-white hover:border-violet-500 hover:shadow-md transition-all duration-200 no-underline">
+                            <h4 className="!m-0 text-slate-900 font-bold group-hover:text-violet-700 transition-colors">Web Developer Rates 2026</h4>
+                            <p className="text-sm text-slate-500 mt-2 mb-0 line-clamp-2">Complete pricing guide for freelance web developers.</p>
+                        </Link>
                     </div>
                 </div>
             </article>
