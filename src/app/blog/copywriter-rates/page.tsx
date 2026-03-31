@@ -543,6 +543,10 @@ export default function CopywriterRatesPost() {
                             <div className="bg-sky-100 p-2 rounded-lg group-hover:bg-sky-500 group-hover:text-white transition-colors"><Shield className="w-5 h-5 text-sky-600 group-hover:text-white" /></div>
                             <span className="font-semibold text-slate-800 group-hover:text-sky-700">Download Contract Template</span>
                         </Link>
+                        <Link href="/blog/photographer-rates" className="flex items-center gap-3 bg-white p-4 rounded-xl border border-sky-200 hover:border-sky-400 transition-colors group no-underline">
+                            <div className="bg-sky-100 p-2 rounded-lg group-hover:bg-sky-500 group-hover:text-white transition-colors"><Camera className="w-5 h-5 text-sky-600 group-hover:text-white" /></div>
+                            <span className="font-semibold text-slate-800 group-hover:text-sky-700">Photographer Rates 2026</span>
+                        </Link>
                     </div>
                 </div>
 
