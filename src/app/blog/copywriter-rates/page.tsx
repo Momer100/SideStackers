@@ -3,7 +3,7 @@ import { PostShell } from '@/components/blog/post-shell';
 import Link from 'next/link';
 import Image from 'next/image';
 import { GetPaidKitPromo } from '@/components/LeadMagnet/GetPaidKitPromo';
-import { ArrowRight, Check, X, Shield, FileText, Briefcase, BarChart, PenTool, Target, Calculator } from 'lucide-react';
+import { ArrowRight, Check, X, Shield, FileText, Briefcase, BarChart, PenTool, Target, Calculator, Camera } from 'lucide-react';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { Button } from '@/components/ui/button';
 

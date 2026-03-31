@@ -269,7 +269,7 @@ export default function PhotographerRatesPost() {
                         <p className="text-sm text-slate-500 !m-0">1-hour shoot, includes 15-20 edited digital files</p>
                     </div>
                     <div className="bg-white border border-slate-200 rounded-xl p-5 shadow-sm">
-                        <h4 className="!mt-0 font-bold flex items-center gap-2"><Image className="w-5 h-5 text-slate-400" /> Basic Headshots</h4>
+                        <h4 className="!mt-0 font-bold flex items-center gap-2"><ImageIcon className="w-5 h-5 text-slate-400" /> Basic Headshots</h4>
                         <p className="font-mono text-lg font-bold text-sky-600 mb-1">$100-175 / session</p>
                         <p className="text-sm text-slate-500 !m-0">Includes 3-5 high-res edited images</p>
                     </div>
