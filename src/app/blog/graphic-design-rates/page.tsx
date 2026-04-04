@@ -446,9 +446,9 @@ export default function GraphicDesignRatesPost() {
                             <h4 className="!m-0 text-slate-900 font-bold group-hover:text-emerald-700 transition-colors">Graphic Design Rate Calculator</h4>
                             <p className="text-sm text-slate-500 mt-2 mb-0 line-clamp-2">Calculate your exact hourly rate based on income goals and expenses.</p>
                         </Link>
-                        <Link href="/blog/seo-specialist-rates" className="group p-5 rounded-2xl border border-slate-200 bg-white hover:border-emerald-500 hover:shadow-md transition-all duration-200 no-underline">
-                            <h4 className="!m-0 text-slate-900 font-bold group-hover:text-emerald-700 transition-colors">SEO Specialist Rates 2026</h4>
-                            <p className="text-sm text-slate-500 mt-2 mb-0 line-clamp-2">What SEO consultants charge for audits, retainers, and link building.</p>
+                        <Link href="/blog/ux-designer-rates" className="group p-5 rounded-2xl border border-slate-200 bg-white hover:border-emerald-500 hover:shadow-md transition-all duration-200 no-underline">
+                            <h4 className="!m-0 text-slate-900 font-bold group-hover:text-emerald-700 transition-colors">UX Designer Rates 2026</h4>
+                            <p className="text-sm text-slate-500 mt-2 mb-0 line-clamp-2">Complete pricing guide for user research and UX design.</p>
                         </Link>
                         <Link href="/blog/copywriter-rates" className="group p-5 rounded-2xl border border-slate-200 bg-white hover:border-emerald-500 hover:shadow-md transition-all duration-200 no-underline">
                             <h4 className="!m-0 text-slate-900 font-bold group-hover:text-emerald-700 transition-colors">Copywriter Rates 2026</h4>

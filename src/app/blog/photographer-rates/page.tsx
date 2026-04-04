@@ -9,7 +9,7 @@ import {
     Building2, ShoppingBag, Palmtree, ArrowRight, ShieldCheck,
     CheckCircle2, XCircle, TrendingUp, DollarSign, Calculator,
     BadgeCheck, MapPin, Search, Calendar, BarChart3, Clock,
-    FileText, Lightbulb
+    FileText, Lightbulb, Activity
 } from 'lucide-react';
 
 export const metadata: Metadata = {
@@ -566,6 +566,7 @@ export default function PhotographerRatesPost() {
                             { title: 'Freelance Rate Calculator', desc: 'Find your precise minimum hourly base.', href: '/freelance-rate-calculator', icon: Calculator },
                             { title: 'Freelance Contract Template', desc: 'Legally protect your image rights & deposits.', href: '/blog/freelance-contract-template', icon: FileText },
                             { title: 'Freelance Proposal Template', desc: 'Win $10K+ commercial projects with this doc.', href: '/blog/freelance-proposal-template', icon: Lightbulb },
+                            { title: 'UX Designer Rates 2026', desc: 'Pricing guide for research and strategy.', href: '/blog/ux-designer-rates', icon: Activity },
                             { title: 'Video Editing Rates 2026', desc: 'Expanding to video? Price your edits right.', href: '/blog/video-editing-rates', icon: Video },
                             { title: 'Web Developer Rates 2026', desc: 'Learn how much it costs to build a portfolio API.', href: '/blog/web-developer-rates', icon: MonitorPlay },
                             { title: 'Graphic Design Rates', desc: 'Pricing guides for associated creative work.', href: '/blog/graphic-design-rates', icon: ImageIcon },

@@ -462,6 +462,10 @@ export default function WebDeveloperRatesPost() {
                             <div className="bg-sky-100 p-2 rounded-lg group-hover:bg-sky-500 group-hover:text-white transition-colors"><FileText className="w-5 h-5 text-sky-600 group-hover:text-white" /></div>
                             <span className="font-semibold text-slate-800 group-hover:text-sky-700">Freelance Proposal Template</span>
                         </Link>
+                        <Link href="/blog/ux-designer-rates" className="flex items-center gap-3 bg-white p-4 rounded-xl border border-sky-200 hover:border-emerald-400 transition-colors group no-underline">
+                            <div className="bg-emerald-100 p-2 rounded-lg group-hover:bg-emerald-500 group-hover:text-white transition-colors"><Shield className="w-5 h-5 text-emerald-600 group-hover:text-white" /></div>
+                            <span className="font-semibold text-slate-800 group-hover:text-emerald-700">UX Designer Rates 2026</span>
+                        </Link>
                         <Link href="/blog/copywriter-rates" className="flex items-center gap-3 bg-white p-4 rounded-xl border border-sky-200 hover:border-sky-400 transition-colors group no-underline">
                             <div className="bg-sky-100 p-2 rounded-lg group-hover:bg-sky-500 group-hover:text-white transition-colors"><Briefcase className="w-5 h-5 text-sky-600 group-hover:text-white" /></div>
                             <span className="font-semibold text-slate-800 group-hover:text-sky-700">Compare: Copywriter Rates 2026</span>

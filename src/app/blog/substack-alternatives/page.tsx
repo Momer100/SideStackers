@@ -1050,6 +1050,11 @@ export default function SubstackAlternativesPost() {
                 </Link>
               </li>
               <li>
+                <Link className="text-emerald-700 hover:underline" href="/blog/mailchimp-alternatives">
+                  Best Mailchimp Alternatives 2026
+                </Link>
+              </li>
+              <li>
                 <Link className="text-emerald-700 hover:underline" href="/blog/beehiiv-newsletter">
                   Beehiiv Newsletter (2026)
                 </Link>

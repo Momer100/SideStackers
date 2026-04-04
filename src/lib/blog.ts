@@ -16,6 +16,26 @@ const getTodayIsoDate = (): string => new Date().toISOString().split('T')[0];
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "mailchimp-alternatives",
+    title: "Best Mailchimp Alternatives 2026: 9 Better Options (Beehiiv is #1)",
+    excerpt: "Looking for a Mailchimp alternative? Compare 9 better email platforms including Beehiiv, ConvertKit, and Brevo. Pricing, features, and migration guides.",
+    category: "Email Marketing",
+    readTime: "24 min read",
+    publishedAt: "2026-04-04",
+    updatedAt: "2026-04-04",
+    author: "SideStackers Team"
+  },
+  {
+    slug: "ux-designer-rates",
+    title: "UX Designer Rates 2026: What to Charge (Complete Pricing Guide)",
+    excerpt: "UX designer rates range from $60-200/hour in 2026. Learn what to charge for user research, wireframes, prototypes, and usability testing.",
+    category: "Freelance Pricing",
+    readTime: "26 min read",
+    publishedAt: "2026-03-31",
+    updatedAt: "2026-03-31",
+    author: "SideStackers Team"
+  },
+  {
     slug: "photographer-rates",
     title: "Photographer Rates 2026: What to Charge (Complete Pricing Guide)",
     excerpt: "Photographer rates range from $50-300/hour in 2026. Learn what to charge for wedding photography, commercial shoots, portraits, product photography, and event coverage.",
