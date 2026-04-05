@@ -16,6 +16,16 @@ const getTodayIsoDate = (): string => new Date().toISOString().split('T')[0];
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "copywriting-portfolio-examples",
+    title: "15 Copywriting Portfolio Examples That Actually Win Clients (2026)",
+    excerpt: "15 real copywriting portfolio examples from beginners to six-figure writers. Includes templates, pricing strategies, and how to build a portfolio with zero clients.",
+    category: "Copywriting",
+    readTime: "35 min read",
+    publishedAt: "2026-04-05",
+    updatedAt: "2026-04-05",
+    author: "SideStackers Team"
+  },
+  {
     slug: "mailchimp-alternatives",
     title: "Best Mailchimp Alternatives 2026: 9 Better Options (Beehiiv is #1)",
     excerpt: "Looking for a Mailchimp alternative? Compare 9 better email platforms including Beehiiv, ConvertKit, and Brevo. Pricing, features, and migration guides.",
