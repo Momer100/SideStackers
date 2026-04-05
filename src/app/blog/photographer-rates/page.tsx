@@ -27,7 +27,7 @@ export default function PhotographerRatesPost() {
             description="Photographer rates range from $50-300/hour in 2026. Learn what to charge for wedding photography, commercial shoots, portraits, product photography, and event coverage. Includes pricing calculator, licensing rights breakdown, and real photographer income examples."
             category="Freelance Pricing"
             readTime="28 min read"
-            updatedAt="2026-03-31"
+            updatedAt="2026-04-05"
         >
             {/* TRIPLE SCHEMA FOR 100/100 SEO */}
             <script type="application/ld+json" dangerouslySetInnerHTML={{
@@ -50,7 +50,7 @@ export default function PhotographerRatesPost() {
                         }
                     },
                     "datePublished": "2026-03-31",
-                    "dateModified": "2026-03-31"
+                    "dateModified": "2026-04-05"
                 })
             }} />
 
@@ -97,6 +97,30 @@ export default function PhotographerRatesPost() {
                             "acceptedAnswer": {
                                 "@type": "Answer",
                                 "text": "Real estate photographers charge $150-250 for small homes (under 2,000 sq ft), $250-400 for standard homes (2,000-4,000 sq ft), and $400-700 for luxury properties (4,000+ sq ft). Drone aerials add $100-200. Twilight shots add $100-150."
+                            }
+                        },
+                        {
+                            "@type": "Question",
+                            "name": "How much should I charge per image?",
+                            "acceptedAnswer": {
+                                "@type": "Answer",
+                                "text": "Product photographers charge $50-150 per final image. Commercial photographers charge $200-800 per image plus usage rights. Real estate photographers include 25-45 images in packages ($250-500)."
+                            }
+                        },
+                        {
+                            "@type": "Question",
+                            "name": "How often should photographers raise rates?",
+                            "acceptedAnswer": {
+                                "@type": "Answer",
+                                "text": "Raise rates every 6-12 months. Typical increase: 15-25% annually. If booked solid and turning away clients, raise 30-40%. Give existing clients 60-90 days notice."
+                            }
+                        },
+                        {
+                            "@type": "Question",
+                            "name": "Where do photographers find high-paying clients?",
+                            "acceptedAnswer": {
+                                "@type": "Answer",
+                                "text": "Wedding photographers through Instagram, Pinterest, wedding planner referrals. Commercial photographers through direct outreach, agency relationships. Portrait photographers through local marketing, Google My Business, and referrals."
                             }
                         }
                     ]
@@ -313,6 +337,22 @@ export default function PhotographerRatesPost() {
                     </div>
                 </div>
 
+                <h3>Expert Photographer Rates (5-10 Years)</h3>
+                <p><strong>Hourly rate:</strong> $175-250/hour | <strong>Session rate:</strong> $700-1,500 | <strong>Day rate:</strong> $1,500-3,000</p>
+                <p>Expert photographers command premium rates through mastery of advanced lighting, complex retouching, art direction, and consistent portfolio quality that brands trust.</p>
+                <ul>
+                    <li>Luxury wedding (full-day): <strong>$6,000-12,000</strong></li>
+                    <li>Commercial product campaign (2-day + usage rights): <strong>$8,000-18,000</strong></li>
+                    <li>Editorial fashion shoot: <strong>$2,000-5,000/day</strong></li>
+                    <li>Architectural photography: <strong>$2,000-6,000/property</strong></li>
+                    <li>Food photography (restaurant menu): <strong>$3,000-8,000</strong></li>
+                    <li>Corporate brand shoot: <strong>$4,000-10,000</strong></li>
+                </ul>
+                <div className="bg-purple-50 border-l-4 border-purple-500 p-4 rounded-r-lg my-6">
+                    <p className="text-sm text-purple-900 !mt-0 mb-2"><strong>Value-Based Pricing Example:</strong></p>
+                    <p className="text-sm text-purple-800 !m-0">Jessica charges $12,000 for a luxury hotel grand opening (2-day shoot, 100 images, 3-year usage rights). At $175/hour she&apos;d charge $9,450 for 54 hours—but the hotel uses her images across a $200K marketing campaign, booking 50 additional rooms/month ($180K/year new revenue). <strong>Her $12K fee returned 15X in the first year.</strong> When you solve $180K problems, $12K feels cheap.</p>
+                </div>
+
                 <h3>Specialist Photographer Rates (10+ Years)</h3>
                 <p>Specialists command premium rates through deep niche expertise and brand recognition: fashion photographers published in Vogue, architectural photographers featured in AD, commercial photographers shooting Super Bowl ads.</p>
                 <ul className="grid md:grid-cols-2 gap-3 !pl-0 list-none">
@@ -416,6 +456,135 @@ export default function PhotographerRatesPost() {
 
                 <hr className="my-12 border-slate-200" />
 
+                {/* PRICING MODELS */}
+                <h2>Pricing Models: Which One Works Best?</h2>
+                <div className="grid md:grid-cols-2 gap-6 my-8">
+                    <div className="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
+                        <h4 className="!mt-0 text-slate-900 flex items-center gap-2 border-b border-slate-100 pb-3"><Clock className="w-5 h-5 text-slate-400" /> Hourly Pricing (Least Common)</h4>
+                        <p className="text-sm text-slate-600 mb-2"><strong>Best for:</strong> Event coverage with unknown duration, assisting another photographer, editing-only work.</p>
+                        <ul className="text-sm text-slate-600 mb-0 space-y-1">
+                            <li>Beginner: $50-100/hour</li>
+                            <li>Intermediate: $100-175/hour</li>
+                            <li>Expert: $175-300/hour</li>
+                        </ul>
+                        <p className="text-xs text-red-600 font-bold mt-3 mb-0">⚠️ Doesn&apos;t account for post-processing (2-4 hours editing per 1 hour shooting), equipment costs, or creative vision.</p>
+                    </div>
+                    <div className="bg-white p-6 rounded-2xl border border-emerald-200 shadow-sm">
+                        <h4 className="!mt-0 text-slate-900 flex items-center gap-2 border-b border-emerald-100 pb-3"><Camera className="w-5 h-5 text-emerald-500" /> Session Fee Pricing (Most Common for Portraits)</h4>
+                        <p className="text-sm text-slate-600 mb-2"><strong>How it works:</strong> $350 session fee covers time, equipment, editing. Includes 1-hour shoot + 20-30 edited digital files.</p>
+                        <ul className="text-sm text-slate-600 mb-0 space-y-1">
+                            <li>Mini Session (30 min): $200 (10 files)</li>
+                            <li>Standard Session (1 hour): $400 (25 files)</li>
+                            <li>Extended Session (2 hours): $650 (40 files)</li>
+                        </ul>
+                        <p className="text-xs text-emerald-700 font-bold mt-3 mb-0">✅ Clear pricing clients understand. Allows upsells (albums, prints, extra images).</p>
+                    </div>
+                    <div className="bg-white p-6 rounded-2xl border border-sky-200 shadow-sm">
+                        <h4 className="!mt-0 text-slate-900 flex items-center gap-2 border-b border-sky-100 pb-3"><Briefcase className="w-5 h-5 text-sky-500" /> Day Rate Pricing (Commercial Standard)</h4>
+                        <p className="text-sm text-slate-600 mb-2"><strong>How it works:</strong> $1,500 day rate (8 hours shoot only). Post-production billed separately at $75/hour. Usage rights negotiated separately.</p>
+                        <ul className="text-sm text-slate-600 mb-0 space-y-1">
+                            <li>Half-Day (4 hours): $900</li>
+                            <li>Full-Day (8 hours): $1,500</li>
+                            <li>Multi-Day: Day 2+ at $1,200/day</li>
+                        </ul>
+                        <p className="text-xs text-sky-700 font-bold mt-3 mb-0">✅ Industry standard for commercial. Usage rights negotiated separately = fair for both parties.</p>
+                    </div>
+                    <div className="bg-white p-6 rounded-2xl border border-indigo-200 shadow-sm">
+                        <h4 className="!mt-0 text-slate-900 flex items-center gap-2 border-b border-indigo-100 pb-3"><BadgeCheck className="w-5 h-5 text-indigo-500" /> Project/Package Pricing (Best for Weddings)</h4>
+                        <p className="text-sm text-slate-600 mb-2"><strong>How it works:</strong> $4,500 all-inclusive wedding package. Includes 10 hours, 2 photographers, 600 images, engagement session, album.</p>
+                        <ul className="text-sm text-slate-600 mb-0 space-y-1">
+                            <li>Eliminates &quot;nickel-and-diming&quot; feeling</li>
+                            <li>Client knows total cost upfront</li>
+                            <li>Bundles high-margin items (albums, prints)</li>
+                        </ul>
+                        <p className="text-xs text-indigo-700 font-bold mt-3 mb-0">✅ Offer 3 tiers (good/better/best). Most choose middle = 30-40% higher avg booking value.</p>
+                    </div>
+                </div>
+
+                <hr className="my-12 border-slate-200" />
+
+                {/* GEOGRAPHIC RATES TABLE */}
+                <h2>Geographic Rate Differences</h2>
+                <div className="overflow-x-auto my-8">
+                    <table className="w-full text-left border-collapse min-w-[500px]">
+                        <thead>
+                            <tr className="bg-slate-100 text-slate-900 border-b-2 border-slate-300">
+                                <th className="p-3 font-semibold">Location</th>
+                                <th className="p-3 font-semibold text-center">Portrait Session</th>
+                                <th className="p-3 font-semibold text-center">Wedding Package</th>
+                                <th className="p-3 font-semibold text-center">Commercial Day Rate</th>
+                            </tr>
+                        </thead>
+                        <tbody className="text-sm">
+                            {[
+                                ['SF / LA / NYC', '$500-1,200', '$5,000-15,000', '$2,000-5,000'],
+                                ['Seattle / Austin / Denver', '$400-800', '$3,500-8,000', '$1,500-3,500'],
+                                ['Midwest / South', '$250-600', '$2,000-5,000', '$1,000-2,500'],
+                                ['Small Town / Rural', '$150-400', '$1,500-3,500', '$800-1,800'],
+                            ].map(([loc, portrait, wedding, commercial]) => (
+                                <tr key={loc} className="border-b border-slate-200 hover:bg-slate-50">
+                                    <td className="p-3 font-medium">{loc}</td>
+                                    <td className="p-3 text-center">{portrait}</td>
+                                    <td className="p-3 text-center">{wedding}</td>
+                                    <td className="p-3 text-center font-bold text-emerald-700">{commercial}</td>
+                                </tr>
+                            ))}
+                        </tbody>
+                    </table>
+                </div>
+
+                <hr className="my-12 border-slate-200" />
+
+                {/* COMMON MISTAKES */}
+                <h2>Common Photography Pricing Mistakes</h2>
+                <div className="space-y-4 my-8">
+                    {[
+                        { title: 'Undervaluing Editing Time', trap: 'You charge $300 for a 1-hour session, then spend 4 hours editing. Real rate: $300 ÷ 5 hours = $60/hour.', fix: 'Factor editing into session pricing. 1hr shoot + 3hrs editing = 4hrs total. At $125/hr = $500 session fee minimum.' },
+                        { title: 'Giving Away Digital Files Too Cheaply', trap: 'Client books $200 session, gets 40 images for $5 each, prints at Costco for $0.29. No additional sales.', fix: 'Session fee $400-700 includes 20-30 files. Additional files $25 each. Or keep session low ($150) and sell prints at higher margin.' },
+                        { title: 'Not Charging for Usage Rights', trap: 'You shoot product photos for $500. Client uses them on website, social media, AND billboards. Same images, massive exposure, no extra payment.', fix: 'Separate creative fee ($800) from usage rights. Web/social: included. Local print: +$300. Regional: +$800. National: +$2,500.' },
+                        { title: 'Competing on Price', trap: '$100 sessions attract price shoppers who will leave for $90, demanding clients, and no-shows who didn\'t value the session.', fix: 'Charge $450-600 and work with clients who value professional photography.' },
+                        { title: 'Not Requiring Deposits', trap: 'Sessions get cancelled, weddings postponed. Without deposits you\'ve blocked your calendar for zero income.', fix: 'Portraits: 50% deposit (non-refundable). Weddings: 30% at booking, 50% at 60 days, 20% on wedding day. Commercial: 50%/50%.' },
+                        { title: 'Including Unlimited Revisions', trap: '"I\'ll edit until you\'re happy" invites endless revision requests.', fix: '2 rounds of minor edits included. Major edits (removing objects, extensive retouching): $75/hour.' },
+                        { title: 'Working Without Contracts', trap: 'No written agreement on scope, usage rights, cancellation, payment, delivery timeline, or model releases.', fix: 'Every job needs a contract. Use our freelance contract template.' },
+                    ].map((m, i) => (
+                        <div key={i} className="bg-white border border-slate-200 rounded-xl p-5 shadow-sm">
+                            <h4 className="flex items-center gap-2 mt-0 mb-2 text-slate-900"><XCircle className="w-5 h-5 text-red-500 shrink-0" /> {m.title}</h4>
+                            <p className="text-sm text-red-700 mb-2"><strong>The trap:</strong> {m.trap}</p>
+                            <p className="text-sm text-emerald-700 mb-0"><strong>Fix:</strong> {m.fix}</p>
+                        </div>
+                    ))}
+                </div>
+                <p><Link href="/blog/freelance-contract-template" className="text-sky-700 font-bold">Get our freelance contract template →</Link></p>
+
+                <hr className="my-12 border-slate-200" />
+
+                {/* FINDING CLIENTS */}
+                <h2>Finding Photography Clients Who Pay Well</h2>
+                <div className="grid md:grid-cols-2 gap-6 my-8">
+                    <div className="bg-emerald-50 p-6 rounded-xl border border-emerald-200">
+                        <h4 className="mt-0 mb-3 text-emerald-900 flex items-center gap-2"><CheckCircle2 className="w-5 h-5 text-emerald-500" /> Best Client Sources</h4>
+                        <ul className="space-y-2 mb-0 text-sm text-emerald-800">
+                            <li><strong>Direct outreach:</strong> Email businesses with poor website photography, target brands launching new products</li>
+                            <li><strong>Wedding referrals:</strong> Partner with wedding planners and venues. Second-shoot for established photographers</li>
+                            <li><strong>Social media:</strong> Instagram portfolio (essential), Pinterest (huge for wedding discovery), TikTok behind-the-scenes</li>
+                            <li><strong><a href="https://on.contra.com/hwtMcj" target="_blank" rel="noopener noreferrer" className="text-emerald-700">Contra</a> (0% fees):</strong> Keep 100% of your rate</li>
+                            <li><strong>Referrals:</strong> Offer $200 referral credit to past clients</li>
+                        </ul>
+                    </div>
+                    <div className="bg-red-50 p-6 rounded-xl border border-red-200">
+                        <h4 className="mt-0 mb-3 text-red-900 flex items-center gap-2"><XCircle className="w-5 h-5 text-red-500" /> Client Types to Avoid</h4>
+                        <ul className="space-y-2 mb-0 text-sm text-red-800">
+                            <li><strong>&quot;Exposure&quot; offers:</strong> &quot;We can&apos;t pay but you&apos;ll get great exposure!&quot;</li>
+                            <li><strong>Endless revision requesters:</strong> Never happy, always want &quot;one more edit&quot;</li>
+                            <li><strong>Friends/family at deep discounts:</strong> They don&apos;t value the work, tell everyone your rate is $200</li>
+                            <li><strong>Clients wanting raw files:</strong> Unedited files undermine your brand</li>
+                            <li><strong>Budget hunters:</strong> &quot;My nephew has a nice camera too&quot;</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <hr className="my-12 border-slate-200" />
+
                 <h2>Real Photography Income Examples</h2>
 
                 <div className="grid md:grid-cols-2 gap-6 my-8">
@@ -470,6 +639,24 @@ export default function PhotographerRatesPost() {
                             <div className="flex justify-between"><span>Volume:</span> <span className="text-slate-400">3-4 shoots/day</span></div>
                             <div className="flex justify-between"><span>Hours:</span> <span className="text-slate-400">45 mins/house</span></div>
                             <p className="text-xs text-slate-500 mt-4 leading-relaxed font-sans">&quot;Real estate is a volume game. Agents book me because I deliver same-day. A $350 shoot takes 45 minutes on site plus 30 mins editing.&quot;</p>
+                        </div>
+                    </div>
+
+                    {/* DAVID - COMMERCIAL */}
+                    <div className="bg-slate-900 rounded-xl p-6 text-slate-300 shadow-xl border border-slate-700/50">
+                        <div className="flex items-center gap-4 border-b border-slate-800 pb-4 mb-4">
+                            <div className="w-12 h-12 bg-amber-500/20 text-amber-400 rounded-full flex items-center justify-center font-bold text-xl ring-1 ring-amber-500/50 shrink-0">D</div>
+                            <div>
+                                <h3 className="!m-0 text-white font-bold text-lg">David — Commercial/Food</h3>
+                                <p className="!m-0 text-amber-400 text-sm">12 Years Exp (Advertising)</p>
+                            </div>
+                        </div>
+                        <div className="space-y-3 font-mono text-sm">
+                            <div className="flex justify-between"><span>Revenue:</span> <span className="text-white font-bold">$360,000/yr</span></div>
+                            <div className="flex justify-between"><span>Day Rate:</span> <span className="text-slate-400">$4,500</span></div>
+                            <div className="flex justify-between"><span>Avg Project:</span> <span className="text-slate-400">$18K (3-day + rights)</span></div>
+                            <div className="flex justify-between"><span>Projects/yr:</span> <span className="text-slate-400">15-20</span></div>
+                            <p className="text-xs text-slate-500 mt-4 leading-relaxed font-sans">&quot;I charge separately for creative fees and usage rights. A $15K shoot might have $25K in usage fees for a national campaign. My work creates millions in sales&mdash;my fees are tiny compared to that value.&quot;</p>
                         </div>
                     </div>
 
@@ -540,13 +727,22 @@ export default function PhotographerRatesPost() {
                 <h2>FAQ: Photography Rates</h2>
                 <div className="my-8">
                     <Accordion type="single" collapsible className="w-full">
-                        <AccordionItem value="faq-1" className="border-slate-200"><AccordionTrigger className="text-left font-bold text-lg hover:text-sky-600">How much should I charge as a beginner photographer?</AccordionTrigger><AccordionContent className="text-slate-600">Beginner photographers charge $150-300 per portrait session or $50-100/hour. Don&apos;t shoot for free; equipment and editing time have inherent hard costs.</AccordionContent></AccordionItem>
-                        <AccordionItem value="faq-2" className="border-slate-200"><AccordionTrigger className="text-left font-bold text-lg hover:text-sky-600">What is the average photographer hourly rate?</AccordionTrigger><AccordionContent className="text-slate-600">The average freelance photographer charges $100-250/hour depending on photography type. However, professional photographers rarely charge hourly outside of generic event coverage—they use session pricing ($300-700), day rates ($1,000-5,000), or project pricing.</AccordionContent></AccordionItem>
-                        <AccordionItem value="faq-3" className="border-slate-200"><AccordionTrigger className="text-left font-bold text-lg hover:text-sky-600">How much should I charge for wedding photography?</AccordionTrigger><AccordionContent className="text-slate-600">Beginner wedding photographers charge $1,500-3,000. Intermediate photographers charge $3,000-6,000. Experienced wedding photographers charge $5,000-12,000. Luxury wedding photographers charge $10,000-25,000+. Pricing almost always includes 8-12 hours coverage, editing, digital files, and typically a second shooter.</AccordionContent></AccordionItem>
-                        <AccordionItem value="faq-4" className="border-slate-200"><AccordionTrigger className="text-left font-bold text-lg hover:text-sky-600">Should I charge per hour, per session, or day rate?</AccordionTrigger><AccordionContent className="text-slate-600">Use session pricing for portraits ($300-700 per session). Use day rates for commercial work ($1,000-5,000/day). Use project pricing for weddings ($2,500-12,000). Avoid hourly pricing entirely if you can, as it penalizes you for working efficiently in post-production.</AccordionContent></AccordionItem>
-                        <AccordionItem value="faq-5" className="border-slate-200"><AccordionTrigger className="text-left font-bold text-lg hover:text-sky-600">How do I price photography for friends and family?</AccordionTrigger><AccordionContent className="text-slate-600">Charge at least 50% of your normal rate. Free or heavily discounted work sets terrible expectations and severely undervalues your skills. Put it on the invoice: "Friends and family discount: $450 (Normal rate $750)" so they see the actual value.</AccordionContent></AccordionItem>
-                        <AccordionItem value="faq-6" className="border-slate-200"><AccordionTrigger className="text-left font-bold text-lg hover:text-sky-600">Do I need insurance as a photographer?</AccordionTrigger><AccordionContent className="text-slate-600">Yes. Get equipment insurance ($500-1,500/year to cover $10K+ of gear against theft/damage) and liability insurance ($400-800/year). Many commercial venues and wedding halls require proof of $1M+ liability insurance just to enter the property.</AccordionContent></AccordionItem>
-                        <AccordionItem value="faq-7" className="border-slate-200"><AccordionTrigger className="text-left font-bold text-lg hover:text-sky-600">Do photographers charge for editing time?</AccordionTrigger><AccordionContent className="text-slate-600">Yes. Editing takes 2-4 hours for every 1 hour of shooting. Session pricing and day rates include basic color-correction editing. Extensive retouching (removing objects, body modifications, composites) should be charged separately at $75-150/hour.</AccordionContent></AccordionItem>
+                        <AccordionItem value="faq-1" className="border-slate-200"><AccordionTrigger className="text-left font-bold text-lg hover:text-sky-600">How much should I charge as a photographer?</AccordionTrigger><AccordionContent className="text-slate-600">Beginner photographers charge $150-300 per portrait session or $50-100/hour. Intermediate photographers charge $300-700 per session or $100-175/hour. Expert photographers charge $700-1,500 per session or $175-300/hour. Wedding photographers charge $2,500-12,000 per wedding. Commercial photographers charge $500-5,000 per day plus usage rights.</AccordionContent></AccordionItem>
+                        <AccordionItem value="faq-2" className="border-slate-200"><AccordionTrigger className="text-left font-bold text-lg hover:text-sky-600">What is the average photographer hourly rate?</AccordionTrigger><AccordionContent className="text-slate-600">The average freelance photographer charges $100-250/hour depending on photography type. However, most photographers don&apos;t charge hourly—they use session pricing ($300-700), day rates ($1,000-5,000), or project pricing (weddings: $2,500-8,000).</AccordionContent></AccordionItem>
+                        <AccordionItem value="faq-3" className="border-slate-200"><AccordionTrigger className="text-left font-bold text-lg hover:text-sky-600">How much should I charge for wedding photography?</AccordionTrigger><AccordionContent className="text-slate-600">Beginner wedding photographers charge $1,500-3,000. Intermediate photographers charge $3,000-6,000. Experienced wedding photographers charge $5,000-12,000. Luxury wedding photographers charge $10,000-25,000+. Pricing includes 8-12 hours coverage, editing, digital files, and typically 2 photographers.</AccordionContent></AccordionItem>
+                        <AccordionItem value="faq-4" className="border-slate-200"><AccordionTrigger className="text-left font-bold text-lg hover:text-sky-600">Should I charge per hour, per session, or day rate?</AccordionTrigger><AccordionContent className="text-slate-600">Use session pricing for portraits ($300-700 per session). Use day rates for commercial work ($1,000-5,000/day). Use project pricing for weddings ($2,500-12,000). Avoid hourly pricing except for event photography ($150-300/hour). Most photographers prefer session/project pricing over hourly.</AccordionContent></AccordionItem>
+                        <AccordionItem value="faq-5" className="border-slate-200"><AccordionTrigger className="text-left font-bold text-lg hover:text-sky-600">How much should I charge per image?</AccordionTrigger><AccordionContent className="text-slate-600">Product photographers charge $50-150 per final image (e-commerce). Commercial photographers charge $200-800 per image plus usage rights. Real estate photographers include 25-45 images in property packages ($250-500). Fine art photographers sell prints for $800-4,500 depending on edition and size.</AccordionContent></AccordionItem>
+                        <AccordionItem value="faq-6" className="border-slate-200"><AccordionTrigger className="text-left font-bold text-lg hover:text-sky-600">What are usage rights and how do I price them?</AccordionTrigger><AccordionContent className="text-slate-600">Usage rights determine how clients can use your images. Personal use (portraits, weddings) is included in session fees. Commercial use requires separate licensing: web/social only ($2,000-5,000/year), regional print ($5,000-15,000/year), national campaigns ($15,000-50,000/year), buyout/unlimited ($50,000-150,000).</AccordionContent></AccordionItem>
+                        <AccordionItem value="faq-7" className="border-slate-200"><AccordionTrigger className="text-left font-bold text-lg hover:text-sky-600">How much should I charge for real estate photography?</AccordionTrigger><AccordionContent className="text-slate-600">Real estate photographers charge $150-250 for small homes (under 2,000 sq ft), $250-400 for standard homes (2,000-4,000 sq ft), and $400-700 for luxury properties (4,000+ sq ft). Drone aerials add $100-200. Twilight shots add $100-150. Most photographers shoot 3-5 properties daily.</AccordionContent></AccordionItem>
+                        <AccordionItem value="faq-8" className="border-slate-200"><AccordionTrigger className="text-left font-bold text-lg hover:text-sky-600">Do photographers charge for editing time?</AccordionTrigger><AccordionContent className="text-slate-600">Yes. Editing takes 2-4 hours for every 1 hour of shooting. Session pricing and day rates include basic editing. Extensive retouching (removing objects, body editing, composites) is charged separately at $75-150/hour.</AccordionContent></AccordionItem>
+                        <AccordionItem value="faq-9" className="border-slate-200"><AccordionTrigger className="text-left font-bold text-lg hover:text-sky-600">How often should photographers raise rates?</AccordionTrigger><AccordionContent className="text-slate-600">Raise rates every 6-12 months as your skills and portfolio improve. Typical increase: 15-25% annually. If you&apos;re booked solid and turning away clients, raise rates 30-40%. New clients always pay new rates. Give existing clients 60-90 days notice before rate increases.</AccordionContent></AccordionItem>
+                        <AccordionItem value="faq-10" className="border-slate-200"><AccordionTrigger className="text-left font-bold text-lg hover:text-sky-600">Should I require deposits for photography sessions?</AccordionTrigger><AccordionContent className="text-slate-600">Yes. Require 50% deposit for portrait sessions (non-refundable, can reschedule once). For weddings: 30% at booking, 50% at 60 days before, 20% on wedding day. For commercial shoots: 50% deposit, 50% on delivery. No deposit = no booking.</AccordionContent></AccordionItem>
+                        <AccordionItem value="faq-11" className="border-slate-200"><AccordionTrigger className="text-left font-bold text-lg hover:text-sky-600">Where do photographers find high-paying clients?</AccordionTrigger><AccordionContent className="text-slate-600">Wedding photographers find clients through Instagram, Pinterest, wedding planner referrals, and venue preferred vendor lists. Commercial photographers through direct outreach to brands, agency relationships, and portfolio websites. Portrait photographers through local marketing, Google My Business, and referrals.</AccordionContent></AccordionItem>
+                        <AccordionItem value="faq-12" className="border-slate-200"><AccordionTrigger className="text-left font-bold text-lg hover:text-sky-600">Can I charge the same rates with mirrorless vs DSLR?</AccordionTrigger><AccordionContent className="text-slate-600">Yes. Clients pay for your vision, experience, and final images—not your camera brand. A $1,500 camera in skilled hands produces better images than a $6,000 camera in amateur hands. Charge based on results, not gear.</AccordionContent></AccordionItem>
+                        <AccordionItem value="faq-13" className="border-slate-200"><AccordionTrigger className="text-left font-bold text-lg hover:text-sky-600">Should I sell digital files or only prints?</AccordionTrigger><AccordionContent className="text-slate-600">In 2026, most photographers sell digital files because clients expect them for social media. Include 20-30 digital files in session pricing ($400-700). Offer print add-ons (albums, wall art) but don&apos;t rely solely on print sales. Commercial/fine art photographers may withhold digitals and only sell licensed/print versions.</AccordionContent></AccordionItem>
+                        <AccordionItem value="faq-14" className="border-slate-200"><AccordionTrigger className="text-left font-bold text-lg hover:text-sky-600">How do I price photography for friends and family?</AccordionTrigger><AccordionContent className="text-slate-600">Charge at least 50% of your normal rate for friends/family. Free or heavily discounted work sets wrong expectations and undervalues your skills. Offer &quot;friends and family discount: $450 (normally $750)&quot; so they see the real value. Include this in contracts.</AccordionContent></AccordionItem>
+                        <AccordionItem value="faq-15" className="border-slate-200"><AccordionTrigger className="text-left font-bold text-lg hover:text-sky-600">Do I need insurance as a photographer?</AccordionTrigger><AccordionContent className="text-slate-600">Yes. Get equipment insurance ($500-1,500/year covers $10K-30K of gear against theft/damage) and liability insurance ($400-800/year covers $1M-2M in case you damage client property or someone gets injured at your shoot). Many venues require proof of liability insurance.</AccordionContent></AccordionItem>
+                        <AccordionItem value="faq-16" className="border-slate-200"><AccordionTrigger className="text-left font-bold text-lg hover:text-sky-600">How much should I charge for editing photos for someone else?</AccordionTrigger><AccordionContent className="text-slate-600">Photo editing/retouching only (no shooting): $50-100/hour for basic editing (color correction, cropping). $75-150/hour for advanced retouching (skin smoothing, object removal, composites). Minimum 2-hour charge. Some editors charge per image: $10-25 for basic edits, $30-100 for advanced retouching.</AccordionContent></AccordionItem>
                     </Accordion>
                 </div>
 
@@ -570,6 +766,7 @@ export default function PhotographerRatesPost() {
                             { title: 'Video Editing Rates 2026', desc: 'Expanding to video? Price your edits right.', href: '/blog/video-editing-rates', icon: Video },
                             { title: 'Web Developer Rates 2026', desc: 'Learn how much it costs to build a portfolio API.', href: '/blog/web-developer-rates', icon: MonitorPlay },
                             { title: 'Graphic Design Rates', desc: 'Pricing guides for associated creative work.', href: '/blog/graphic-design-rates', icon: ImageIcon },
+                            { title: 'Social Media Manager Rates', desc: 'Pricing guides for social management.', href: '/blog/social-media-manager-rates', icon: BarChart3 },
                         ].map((link) => (
                             <Link key={link.href} href={link.href} className="group p-5 border border-slate-200 rounded-xl bg-white hover:border-sky-300 hover:shadow-sm transition-all text-left">
                                 <link.icon className="w-5 h-5 text-slate-400 group-hover:text-sky-500 mb-3 transition-colors" />
