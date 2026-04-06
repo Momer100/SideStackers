@@ -98,9 +98,13 @@ export default function CanvaVsAdobePost() {
                             </ul>
                         </div>
                     </div>
-                    <div className="mt-4 p-3 bg-white/60 rounded-lg text-sm text-sky-900 font-medium border border-sky-100">
+                    <div className="mt-4 p-3 bg-white/60 rounded-lg text-sm text-sky-900 font-medium border border-sky-100 mb-2">
                         <strong>My recommendation:</strong> Use both. Canva for 80% of everyday designs (social posts, presentations). Adobe for 20% of professional work (logo design, photo editing, print).
                     </div>
+
+                    <a href="#pricing" className="inline-flex items-center gap-1 text-sm font-bold text-sky-600 hover:text-sky-700 transition-colors NO_HOVER_UNDERLINE">
+                        Jump to pricing comparison <ArrowRight className="w-4 h-4" />
+                    </a>
                 </div>
 
                 {/* ═══ E-E-A-T TRUST BLOCK ═══ */}
@@ -474,22 +478,22 @@ export default function CanvaVsAdobePost() {
                     <div>
                         <h3 className="!mt-0 text-xl font-bold border-l-4 border-sky-400 pl-4 py-1">Use Canva For</h3>
                         <ul className="space-y-4 mt-4 text-slate-700 list-none !pl-0">
-                            <li><strong className="text-slate-900 block mb-1">Social Media Graphics (Instagram, Facebook, TikTok)</strong> 
+                            <li><strong className="text-slate-900 block mb-1">Social Media Graphics (Instagram, Facebook, TikTok)</strong>
                                 <span className="text-sm block mb-1"><em>Time: 3-10 minutes per post</em></span>
                                 5-10X faster due to templates and Magic Resize.</li>
-                            <li><strong className="text-slate-900 block mb-1">Presentations (Pitch Decks, Internal Reports)</strong> 
+                            <li><strong className="text-slate-900 block mb-1">Presentations (Pitch Decks, Internal Reports)</strong>
                                 <span className="text-sm block mb-1"><em>Time: 20-60 minutes for full deck</em></span>
                                 Pitch decks are infinitely faster than InDesign with easy collaboration.</li>
-                            <li><strong className="text-slate-900 block mb-1">Marketing Materials (Flyers, Brochures)</strong> 
+                            <li><strong className="text-slate-900 block mb-1">Marketing Materials (Flyers, Brochures)</strong>
                                 <span className="text-sm block mb-1"><em>Time: 10-30 minutes</em></span>
                                 Quick one-pagers, flyers with built-in bleed.</li>
-                            <li><strong className="text-slate-900 block mb-1">Video Thumbnails (YouTube, Vimeo)</strong> 
+                            <li><strong className="text-slate-900 block mb-1">Video Thumbnails (YouTube, Vimeo)</strong>
                                 <span className="text-sm block mb-1"><em>Time: 5 minutes</em></span>
                                 Perfect dimensions built-in, faster than Photoshop.</li>
-                            <li><strong className="text-slate-900 block mb-1">Infographics (Blog Posts, Reports)</strong> 
+                            <li><strong className="text-slate-900 block mb-1">Infographics (Blog Posts, Reports)</strong>
                                 <span className="text-sm block mb-1"><em>Time: 15-45 minutes</em></span>
                                 Built-in charts and graphics.</li>
-                            <li><strong className="text-slate-900 block mb-1">Quick Client Mockups</strong> 
+                            <li><strong className="text-slate-900 block mb-1">Quick Client Mockups</strong>
                                 <span className="text-sm block mb-1"><em>Time: 10-20 minutes</em></span>
                                 Show ideas instantly via a shareable link.</li>
                         </ul>
@@ -497,22 +501,22 @@ export default function CanvaVsAdobePost() {
                     <div>
                         <h3 className="!mt-0 text-xl font-bold border-l-4 border-fuchsia-400 pl-4 py-1">Use Adobe For</h3>
                         <ul className="space-y-4 mt-4 text-slate-700 list-none !pl-0">
-                            <li><strong className="text-slate-900 block mb-1">Professional Photo Retouching</strong> 
+                            <li><strong className="text-slate-900 block mb-1">Professional Photo Retouching</strong>
                                 <span className="text-sm block mb-1"><em>Time: 30-90 minutes per photo</em></span>
                                 Client headshots, editorial (Photoshop).</li>
-                            <li><strong className="text-slate-900 block mb-1">Logo Design (Professional Brand Identity)</strong> 
+                            <li><strong className="text-slate-900 block mb-1">Logo Design (Professional Brand Identity)</strong>
                                 <span className="text-sm block mb-1"><em>Time: 2-8 hours</em></span>
                                 Scalable vector brand identity (Illustrator).</li>
-                            <li><strong className="text-slate-900 block mb-1">Print Production (Magazines, Packaging)</strong> 
+                            <li><strong className="text-slate-900 block mb-1">Print Production (Magazines, Packaging)</strong>
                                 <span className="text-sm block mb-1"><em>Time: Varies (hours to days)</em></span>
                                 Anything requiring CMYK and exact bleed (InDesign).</li>
-                            <li><strong className="text-slate-900 block mb-1">Complex Vector Illustrations</strong> 
+                            <li><strong className="text-slate-900 block mb-1">Complex Vector Illustrations</strong>
                                 <span className="text-sm block mb-1"><em>Time: 2-10 hours</em></span>
                                 Icons, maps, technical drawings (Illustrator).</li>
-                            <li><strong className="text-slate-900 block mb-1">RAW Photo Editing</strong> 
+                            <li><strong className="text-slate-900 block mb-1">RAW Photo Editing</strong>
                                 <span className="text-sm block mb-1"><em>Time: 10-30 min per photo</em></span>
                                 Color correction and batch processing (Lightroom).</li>
-                            <li><strong className="text-slate-900 block mb-1">Client Work Requiring Adobe Files</strong> 
+                            <li><strong className="text-slate-900 block mb-1">Client Work Requiring Adobe Files</strong>
                                 <span className="text-sm block mb-1"><em>Time: N/A</em></span>
                                 Agencies requiring PSD/AI deliverables.</li>
                         </ul>
