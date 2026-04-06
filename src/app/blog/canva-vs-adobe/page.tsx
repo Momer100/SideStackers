@@ -473,24 +473,48 @@ export default function CanvaVsAdobePost() {
                 <div className="grid md:grid-cols-2 gap-8 my-8">
                     <div>
                         <h3 className="!mt-0 text-xl font-bold border-l-4 border-sky-400 pl-4 py-1">Use Canva For</h3>
-                        <ul className="space-y-3 mt-4 text-slate-700 list-none !pl-0">
-                            <li><strong className="text-slate-900">Social Media Graphics:</strong> 5-10X faster due to templates and Magic Resize.</li>
-                            <li><strong className="text-slate-900">Presentations:</strong> Pitch decks are infinitely faster than InDesign with easy collaboration.</li>
-                            <li><strong className="text-slate-900">Marketing Materials:</strong> Quick one-pagers, flyers, brochures.</li>
-                            <li><strong className="text-slate-900">Video Thumbnails:</strong> Perfect dimensions built-in.</li>
-                            <li><strong className="text-slate-900">Infographics:</strong> Built-in charts and graphics.</li>
-                            <li><strong className="text-slate-900">Quick Client Mockups:</strong> Show ideas instantly via a shareable link.</li>
+                        <ul className="space-y-4 mt-4 text-slate-700 list-none !pl-0">
+                            <li><strong className="text-slate-900 block mb-1">Social Media Graphics (Instagram, Facebook, TikTok)</strong> 
+                                <span className="text-sm block mb-1"><em>Time: 3-10 minutes per post</em></span>
+                                5-10X faster due to templates and Magic Resize.</li>
+                            <li><strong className="text-slate-900 block mb-1">Presentations (Pitch Decks, Internal Reports)</strong> 
+                                <span className="text-sm block mb-1"><em>Time: 20-60 minutes for full deck</em></span>
+                                Pitch decks are infinitely faster than InDesign with easy collaboration.</li>
+                            <li><strong className="text-slate-900 block mb-1">Marketing Materials (Flyers, Brochures)</strong> 
+                                <span className="text-sm block mb-1"><em>Time: 10-30 minutes</em></span>
+                                Quick one-pagers, flyers with built-in bleed.</li>
+                            <li><strong className="text-slate-900 block mb-1">Video Thumbnails (YouTube, Vimeo)</strong> 
+                                <span className="text-sm block mb-1"><em>Time: 5 minutes</em></span>
+                                Perfect dimensions built-in, faster than Photoshop.</li>
+                            <li><strong className="text-slate-900 block mb-1">Infographics (Blog Posts, Reports)</strong> 
+                                <span className="text-sm block mb-1"><em>Time: 15-45 minutes</em></span>
+                                Built-in charts and graphics.</li>
+                            <li><strong className="text-slate-900 block mb-1">Quick Client Mockups</strong> 
+                                <span className="text-sm block mb-1"><em>Time: 10-20 minutes</em></span>
+                                Show ideas instantly via a shareable link.</li>
                         </ul>
                     </div>
                     <div>
                         <h3 className="!mt-0 text-xl font-bold border-l-4 border-fuchsia-400 pl-4 py-1">Use Adobe For</h3>
-                        <ul className="space-y-3 mt-4 text-slate-700 list-none !pl-0">
-                            <li><strong className="text-slate-900">Pro Photo Retouching:</strong> Client headshots, editorial (Photoshop).</li>
-                            <li><strong className="text-slate-900">Logo Design:</strong> Scalable vector brand identity (Illustrator).</li>
-                            <li><strong className="text-slate-900">Print Production:</strong> Anything requiring CMYK and exact bleed (InDesign).</li>
-                            <li><strong className="text-slate-900">Complex Vectors:</strong> Icons, technical drawings (Illustrator).</li>
-                            <li><strong className="text-slate-900">RAW Photography:</strong> Color correction (Lightroom).</li>
-                            <li><strong className="text-slate-900">Client Source Files:</strong> Agencies requiring PSD/AI deliverables.</li>
+                        <ul className="space-y-4 mt-4 text-slate-700 list-none !pl-0">
+                            <li><strong className="text-slate-900 block mb-1">Professional Photo Retouching</strong> 
+                                <span className="text-sm block mb-1"><em>Time: 30-90 minutes per photo</em></span>
+                                Client headshots, editorial (Photoshop).</li>
+                            <li><strong className="text-slate-900 block mb-1">Logo Design (Professional Brand Identity)</strong> 
+                                <span className="text-sm block mb-1"><em>Time: 2-8 hours</em></span>
+                                Scalable vector brand identity (Illustrator).</li>
+                            <li><strong className="text-slate-900 block mb-1">Print Production (Magazines, Packaging)</strong> 
+                                <span className="text-sm block mb-1"><em>Time: Varies (hours to days)</em></span>
+                                Anything requiring CMYK and exact bleed (InDesign).</li>
+                            <li><strong className="text-slate-900 block mb-1">Complex Vector Illustrations</strong> 
+                                <span className="text-sm block mb-1"><em>Time: 2-10 hours</em></span>
+                                Icons, maps, technical drawings (Illustrator).</li>
+                            <li><strong className="text-slate-900 block mb-1">RAW Photo Editing</strong> 
+                                <span className="text-sm block mb-1"><em>Time: 10-30 min per photo</em></span>
+                                Color correction and batch processing (Lightroom).</li>
+                            <li><strong className="text-slate-900 block mb-1">Client Work Requiring Adobe Files</strong> 
+                                <span className="text-sm block mb-1"><em>Time: N/A</em></span>
+                                Agencies requiring PSD/AI deliverables.</li>
                         </ul>
                     </div>
                 </div>
@@ -532,22 +556,43 @@ export default function CanvaVsAdobePost() {
                 </div>
 
                 <div className="grid md:grid-cols-2 gap-6 my-8 text-sm">
-                    <div>
+                    <div className="bg-white border text-sm border-slate-200 p-5 rounded-xl shadow-sm">
                         <h4 className="font-bold text-slate-900">What Canva Replaced For Me:</h4>
-                        <ul className="space-y-1 text-slate-600 !pl-4">
+                        <ul className="space-y-1 text-slate-600 !pl-4 border-b border-slate-100 pb-4 mb-4">
                             <li><span className="text-red-500 font-bold">❌ InDesign</span> → Canva (presentations, handouts)</li>
                             <li><span className="text-red-500 font-bold">❌ Adobe Spark</span> → Canva (social graphics)</li>
                             <li><span className="text-red-500 font-bold">❌ After Effects</span> → Canva (simple web animations)</li>
                             <li><span className="text-amber-500 font-bold">⚠️ Photoshop</span> → 50% replaced (moved basic edits to Canva)</li>
                         </ul>
-                    </div>
-                    <div>
-                        <h4 className="font-bold text-slate-900">Who Still Needs Adobe:</h4>
+                        <h4 className="font-bold text-slate-900 mt-4">Who Still Needs Adobe:</h4>
                         <ul className="space-y-1 text-slate-600 !pl-4">
                             <li><strong>Professional Photographers</strong> (Need Lightroom)</li>
                             <li><strong>Graphic Designers</strong> (Need Illustrator/InDesign)</li>
                             <li><strong>Video Editors</strong> (Need Premiere Pro)</li>
                             <li><strong>Print Specialists</strong> (Need CMYK/bleeds)</li>
+                        </ul>
+                    </div>
+
+                    <div className="bg-indigo-50 border text-sm border-indigo-100 p-5 rounded-xl shadow-sm">
+                        <h4 className="font-bold text-indigo-900 !mt-0">My Recommendation: The 4 Hybrid Options</h4>
+                        <p className="text-indigo-800 mb-4 mt-1">Instead of "Canva vs Adobe," think "Canva AND Adobe (strategically)."</p>
+                        <ul className="space-y-4 !pl-0 list-none">
+                            <li className="bg-white p-3 rounded-lg shadow-sm border border-indigo-100">
+                                <strong className="block text-slate-900">Budget Option ($15/month):</strong>
+                                <span className="text-slate-600">Canva Pro ($14.99). Use for 90% of design work, outsource occasional Adobe work.</span>
+                            </li>
+                            <li className="bg-white p-3 rounded-lg shadow-sm border border-indigo-100">
+                                <strong className="block text-slate-900">Photographer Option ($25/month):</strong>
+                                <span className="text-slate-600">Adobe Photo Plan ($9.99) + Canva Pro ($14.99). Best of both worlds.</span>
+                            </li>
+                            <li className="bg-white p-3 rounded-lg shadow-sm border border-indigo-100">
+                                <strong className="block text-slate-900">Designer Option ($55/month):</strong>
+                                <span className="text-slate-600">Adobe Creative Cloud ($54.99). Use Canva Free for quick social posts only.</span>
+                            </li>
+                            <li className="bg-white p-3 rounded-lg shadow-sm border border-indigo-100">
+                                <strong className="block text-slate-900">Team Option (Varies):</strong>
+                                <span className="text-slate-600">Canva for Teams ($29.99/mo). Adobe licenses ONLY for designers who need them. Saves $200+/mo vs giving everyone Adobe.</span>
+                            </li>
                         </ul>
                     </div>
                 </div>
@@ -806,6 +851,20 @@ export default function CanvaVsAdobePost() {
                             <div>
                                 <span className="font-bold text-slate-900 text-sm block group-hover:text-sky-700 transition-colors">Portfolio Examples</span>
                                 <span className="text-xs text-slate-500">15 examples showing your work.</span>
+                            </div>
+                        </Link>
+                        <Link href="/blog/virtual-assistant-rates" className="flex items-start gap-3 p-3 bg-white rounded-xl border border-slate-200 hover:border-sky-300 hover:shadow-sm transition-all NO_HOVER_UNDERLINE group">
+                            <div className="bg-sky-50 p-2 rounded-lg group-hover:bg-sky-100 transition-colors"><ShieldCheck className="w-5 h-5 text-sky-600" /></div>
+                            <div>
+                                <span className="font-bold text-slate-900 text-sm block group-hover:text-sky-700 transition-colors">Virtual Assistant Rates</span>
+                                <span className="text-xs text-slate-500">Rates for VAs doing graphic design.</span>
+                            </div>
+                        </Link>
+                        <Link href="/blog/social-media-manager-rates" className="flex items-start gap-3 p-3 bg-white rounded-xl border border-slate-200 hover:border-sky-300 hover:shadow-sm transition-all NO_HOVER_UNDERLINE group">
+                            <div className="bg-sky-50 p-2 rounded-lg group-hover:bg-sky-100 transition-colors"><Layout className="w-5 h-5 text-sky-600" /></div>
+                            <div>
+                                <span className="font-bold text-slate-900 text-sm block group-hover:text-sky-700 transition-colors">Social Media Manager Rates</span>
+                                <span className="text-xs text-slate-500">What to charge for social media graphics.</span>
                             </div>
                         </Link>
                     </div>
