@@ -1,10 +1,10 @@
 // Blog post utilities for consistent formatting and data management
 
 export interface BlogPost {
-  slug: string;
   title: string;
+  slug: string;
   excerpt: string;
-  category: string;
+  category: "Design Tools" | "Copywriting" | "Freelance Rates" | "Marketing Platforms" | "Freelance Platforms";
   readTime: string;
   publishedAt: string;
   updatedAt: string;
@@ -15,6 +15,16 @@ const defaultPublishDate = '2026-01-16';
 const getTodayIsoDate = (): string => new Date().toISOString().split('T')[0];
 
 export const blogPosts: BlogPost[] = [
+  {
+    title: "Canva vs Adobe: Which is Better for Freelancers? (2026 Comparison)",
+    slug: "canva-vs-adobe",
+    excerpt: "Complete Canva vs Adobe comparison covering pricing, features, learning curve, and use cases. Real testing data from 4+ years using both platforms.",
+    category: "Design Tools",
+    readTime: "30 min read",
+    publishedAt: "2026-04-06",
+    updatedAt: "2026-04-06",
+    author: "SideStackers"
+  },
   {
     slug: "copywriting-portfolio-examples",
     title: "15 Copywriting Portfolio Examples That Actually Win Clients (2026)",
