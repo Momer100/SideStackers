@@ -610,11 +610,39 @@ export default function BasecampAlternativesPost() {
                 <p>Asana is the absolute easiest PM tool for teams to adopt. When I transitioned marketing teams to Asana (before Basecamp), there was a 1-day learning curve compared to a 2-week struggle on Basecamp. If Notion or ClickUp seem too complex to build from scratch, Asana&apos;s ready-to-go lists and boards are pristine and bulletproof.</p>
 
                 <h4>Asana Core Features</h4>
-                <ul className="space-y-4 text-slate-700">
-                    <li><strong className="text-slate-900 block mb-1">1. Three Core Views</strong> Toggle instantly between List (traditional), Board (Kanban), and Timeline (Gantt chart).</li>
-                    <li><strong className="text-slate-900 block mb-1">2. Sections</strong> Break projects into stages like To Do, In Progress, Review, and Done.</li>
-                    <li><strong className="text-slate-900 block mb-1">3. My Tasks</strong> A personal dashboard showing all tasks assigned to you across all projects across out the whole company.</li>
-                    <li><strong className="text-slate-900 block mb-1">4. Forms</strong> Create intake forms (like design or bug requests) that auto-create an Asana task upon submission.</li>
+                <ul className="space-y-6 text-slate-700">
+                    <li>
+                        <strong className="text-slate-900 block mb-1">1. Three Core Views:</strong>
+                        <ul className="list-disc pl-5 mt-1 space-y-1">
+                            <li>List: Traditional task list</li>
+                            <li>Board: Kanban columns</li>
+                            <li>Timeline: Gantt chart</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong className="text-slate-900 block mb-1">2. Sections (Organize Tasks):</strong>
+                        <p className="mt-1 mb-1">Within projects, create sections:</p>
+                        <ul className="list-disc pl-5 space-y-1">
+                            <li>To Do</li>
+                            <li>In Progress</li>
+                            <li>Review</li>
+                            <li>Done</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong className="text-slate-900 block mb-1">3. My Tasks (Personal Dashboard):</strong>
+                        <p className="mt-1 mb-0">See all tasks assigned to you across all projects.</p>
+                    </li>
+                    <li>
+                        <strong className="text-slate-900 block mb-1">4. Forms (Intake Requests):</strong>
+                        <p className="mt-1 mb-1">Create forms for requests:</p>
+                        <ul className="list-disc pl-5 space-y-1 mb-2">
+                            <li>Design request form</li>
+                            <li>Bug report form</li>
+                            <li>Content request form</li>
+                        </ul>
+                        <p className="mb-0">Submissions auto-create tasks.</p>
+                    </li>
                 </ul>
 
                 <h4>When Asana Beats Basecamp</h4>
@@ -673,7 +701,15 @@ export default function BasecampAlternativesPost() {
                     </ul>
                 </div>
                 <h3>Why Developers Prefer Linear</h3>
-                <p>Basecamp feels like project management for <em>everyone</em>, which means for developers, it&apos;s optimized for <em>no one</em>. Linear is built specifically for engineers. You can navigate the entire platform via lightning-fast keyboard shortcuts, auto-close issues with GitHub PRs, and run native agile cycles with zero bloat.</p>
+                <p>Linear is built specifically for engineering workflows:</p>
+                <ul className="space-y-2 mt-4 mb-6 text-slate-700 list-none pl-0">
+                    <li className="flex items-center gap-2"><CheckCircle2 className="w-5 h-5 text-emerald-500" /> Keyboard shortcuts (everything without mouse)</li>
+                    <li className="flex items-center gap-2"><CheckCircle2 className="w-5 h-5 text-emerald-500" /> Fast, minimal interface</li>
+                    <li className="flex items-center gap-2"><CheckCircle2 className="w-5 h-5 text-emerald-500" /> GitHub integration (commits auto-close issues)</li>
+                    <li className="flex items-center gap-2"><CheckCircle2 className="w-5 h-5 text-emerald-500" /> Cycles/Sprints (agile workflows)</li>
+                    <li className="flex items-center gap-2"><CheckCircle2 className="w-5 h-5 text-emerald-500" /> Linear-first design (not trying to be everything)</li>
+                </ul>
+                <p><strong>Developer feedback:</strong></p>
 
                 <blockquote className="border-l-4 border-slate-300 pl-4 italic text-slate-600 bg-slate-50 p-4 rounded-r-lg my-6">
                     &quot;Linear feels like it was built by engineers for engineers. Basecamp feels like project management for everyone, which means it&apos;s optimized for no one.&quot;
@@ -701,13 +737,25 @@ export default function BasecampAlternativesPost() {
                     </ul>
                 </div>
                 <h3>Why Trello is Perfect for Visual Workflows</h3>
-                <p>Trello is pure Kanban. Cards move across columns, giving you a visual progress tracker that anyone can understand in exactly 30 seconds. I use Trello extensively for content calendars and editorial planning. Seeing a visual content pipeline at a glance is significantly more powerful than Basecamp&apos;s to-do lists.</p>
+                <p>Trello is pure Kanban:</p>
+                <ul className="list-disc pl-5 mt-2 mb-4 text-slate-700">
+                    <li>Cards move across columns</li>
+                    <li>Visual progress tracking</li>
+                    <li>Drag-and-drop simplicity</li>
+                    <li>Anyone can understand in 30 seconds</li>
+                </ul>
 
-                <div className="bg-white border text-sm border-slate-200 p-5 rounded-xl shadow-sm my-6">
-                    <h4 className="font-bold text-slate-900 !my-0 text-base">My Trello Editorial Workflow:</h4>
-                    <p className="text-slate-600 mt-2 mb-2"><strong>Columns:</strong> Ideas → Research → Drafting → Editing → Published</p>
-                    <p className="text-slate-600 mt-0 mb-0"><strong>Each card:</strong> Represents an article holding a checklist, deadline, and color-coded labels. The visual board shows the entire pipeline at a glance.</p>
-                </div>
+                <p><strong>My Trello use:</strong><br />
+                    I use Trello for content calendars and editorial planning.</p>
+
+                <p className="mt-4"><strong>Workflow:</strong></p>
+                <ul className="list-disc pl-5 mt-2 mb-4 text-slate-700">
+                    <li>Columns: Ideas → Research → Drafting → Editing → Published</li>
+                    <li>Each card: Article with checklist, deadline, labels</li>
+                </ul>
+
+                <p><strong>Why it works:</strong><br />
+                    Visual board shows content pipeline at a glance. Basecamp&apos;s to-do lists don&apos;t show this as clearly.</p>
 
                 <h4>When Trello Beats Basecamp</h4>
                 <div className="bg-emerald-50 border border-emerald-200 p-5 rounded-lg text-sm mb-8 mt-6">
@@ -730,17 +778,33 @@ export default function BasecampAlternativesPost() {
                     </ul>
                 </div>
                 <h3>Why Airtable is Unique</h3>
-                <p>Airtable is a spreadsheet, a relational database, and a project management tool combined into one. Need a content calendar with custom client fields, linked to an inventory management system? Basecamp breaks immediately. Airtable handles this effortlessly.</p>
+                <p>Airtable = Spreadsheet + Database + PM Tool</p>
 
-                <div className="bg-slate-50 border border-slate-200 p-5 rounded-xl my-6">
-                    <h4 className="!mt-0 text-slate-900 mb-3 text-base">Example Airtable CRM Setup:</h4>
-                    <ul className="text-sm text-slate-600 space-y-2 !pl-4 list-disc !mb-0">
-                        <li><strong>Table 1:</strong> Clients (contact info, revenue, status)</li>
-                        <li><strong>Table 2:</strong> Projects (linked to Table 1, deadlines, budget)</li>
-                        <li><strong>Table 3:</strong> Tasks (linked to Table 2, list of assignees)</li>
-                    </ul>
-                    <p className="text-sm mt-3 mb-0 text-slate-600">You can view this data as a Kanban board (projects by status), Calendar (deadlines), or Gallery (visual cards).</p>
-                </div>
+                <p className="mt-4 mb-2 font-bold">Use cases:</p>
+                <ul className="list-disc pl-5 mb-6 text-slate-700">
+                    <li>Content calendar with custom fields</li>
+                    <li>Client database linked to projects</li>
+                    <li>Inventory management + project tracking</li>
+                    <li>CRM with project pipeline</li>
+                </ul>
+
+                <p className="font-bold">My Airtable setup:</p>
+                <ul className="list-disc pl-5 mb-6 text-slate-700">
+                    <li>Base: Client Projects</li>
+                    <li>Table 1: Clients (contact info, revenue, status)</li>
+                    <li>Table 2: Projects (linked to clients, deadlines, budget)</li>
+                    <li>Table 3: Tasks (linked to projects, assignees)</li>
+                </ul>
+
+                <p className="font-bold">Views:</p>
+                <ul className="list-disc pl-5 mb-6 text-slate-700">
+                    <li>Kanban (projects by status)</li>
+                    <li>Calendar (projects by deadline)</li>
+                    <li>Gallery (visual project cards)</li>
+                </ul>
+
+                <p><strong>Why it beats Basecamp:</strong><br />
+                    Database power. Can create complex relationships Basecamp can&apos;t handle.</p>
 
                 <h4>When Airtable Beats Basecamp</h4>
                 <div className="bg-emerald-50 border border-emerald-200 p-5 rounded-lg text-sm mb-8 mt-6">
