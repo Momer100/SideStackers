@@ -4,7 +4,7 @@ export interface BlogPost {
   title: string;
   slug: string;
   excerpt: string;
-  category: "Design Tools" | "Copywriting" | "Freelance Rates" | "Marketing Platforms" | "Freelance Platforms";
+  category: "Design Tools" | "Copywriting" | "Freelance Rates" | "Marketing Platforms" | "Freelance Platforms" | "Email Marketing" | "Freelance Pricing" | "Web Development" | "Freelance Guides" | "Tools" | "SaaS" | "Design" | "Finance" | string;
   readTime: string;
   publishedAt: string;
   updatedAt: string;
@@ -173,6 +173,16 @@ export const blogPosts: BlogPost[] = [
     readTime: "28 min read",
     publishedAt: "2026-02-25",
     updatedAt: "2026-02-25",
+    author: "SideStackers Team"
+  },
+  {
+    slug: "basecamp-alternatives",
+    title: "Best Basecamp Alternatives 2026: 7 Better Options (Notion is #1)",
+    excerpt: "7 Basecamp alternatives compared: Notion, ClickUp, Asana, Monday.com, Linear, Trello, Airtable. Includes pricing, features, migration guides, and real testing data.",
+    category: "Tools",
+    readTime: "25 min read",
+    publishedAt: "2026-04-08",
+    updatedAt: "2026-04-08",
     author: "SideStackers Team"
   },
   {
