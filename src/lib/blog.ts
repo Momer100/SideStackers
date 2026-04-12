@@ -17,7 +17,7 @@ const getTodayIsoDate = (): string => new Date().toISOString().split('T')[0];
 export const blogPosts: BlogPost[] = [
   {
     slug: "beehiiv-review",
-    title: "Beehiiv Review 2026: Is It Worth It? (After 8 Months Using It)",
+    title: "Beehiiv Review 2026: Is It Worth It? (Real Creator Data After 8 Months)",
     excerpt: "Honest Beehiiv review after 8 months. Grew from 3,200 to 8,400 subscribers, earned $6,652 through monetization. Includes pricing, features, and Beehiiv vs Substack comparison.",
     category: "Email Marketing",
     readTime: "32 min read",

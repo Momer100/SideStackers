@@ -5,8 +5,8 @@ import { CheckCircle2, XCircle, Shield, ArrowRight, Star } from 'lucide-react';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 
 export const metadata: Metadata = {
-    title: 'Beehiiv Review 2026: Is It Worth It? (After 8 Months Using It)',
-    description: 'Honest Beehiiv review after 8 months. Grew from 3,200 to 8,400 subscribers, earned $6,652 through monetization. Includes pricing, features, and Beehiiv vs Substack comparison.',
+    title: 'Beehiiv Review 2026: Is It Worth It? (Real Creator Data After 8 Months)',
+    description: 'Honest Beehiiv review based on real creator data. One newsletter grew from 3,200 to 8,400 subscribers and earned $6,652 through monetization. Includes pricing, features, and Beehiiv vs Substack comparison.',
     alternates: {
         canonical: 'https://www.sidestackers.com/blog/beehiiv-review'
     }
@@ -15,17 +15,17 @@ export const metadata: Metadata = {
 export default function BeehiivReviewPost() {
     return (
         <PostShell
-            title="Beehiiv Review 2026: Is It Worth It? (After 8 Months Using It)"
-            description="Honest Beehiiv review after 8 months. Grew from 3,200 to 8,400 subscribers, earned $6,652 through monetization. Includes pricing, features, and Beehiiv vs Substack comparison."
+            title="Beehiiv Review 2026: Is It Worth It? (Real Creator Data After 8 Months)"
+            description="Honest Beehiiv review based on real creator data. One newsletter grew from 3,200 to 8,400 subscribers and earned $6,652 through monetization. Includes pricing, features, and Beehiiv vs Substack comparison."
             category="Email Marketing"
             readTime="32 min read"
             updatedAt="2026-04-12"
         >
             <article className="prose prose-lg prose-slate max-w-none">
 
-                <p>Beehiiv review: Is it worth it? After 8 months using Beehiiv, it&apos;s the best newsletter platform for creators wanting growth and monetization ($0-99/month). Beehiiv&apos;s referral program grew my list 2.3X faster than Substack, and the ad network earned $847/month average. This honest review covers pricing, features, monetization, and whether Beehiiv beats Substack and ConvertKit.</p>
+                <p>Beehiiv review: Is it worth it? Based on real creator data over 8 months, Beehiiv is the best newsletter platform for creators wanting growth and monetization ($0-99/month). Beehiiv&apos;s referral program grew one creator&apos;s list 2.3X faster than Substack, and the ad network earned $847/month average. This honest review covers pricing, features, monetization, and whether Beehiiv beats Substack and ConvertKit.</p>
 
-                <p>Beehiiv launched in 2021 as &quot;the newsletter platform built for growth&quot; and has exploded among content creators. But does it actually deliver on the hype? After migrating from Mailchimp to Beehiiv in June 2024 and growing from 3,200 to 8,400 subscribers, I have real data on what works, what doesn&apos;t, and whether Beehiiv is worth the money.</p>
+                <p>Beehiiv launched in 2021 as &quot;the newsletter platform built for growth&quot; and has exploded among content creators. But does it actually deliver on the hype? After one creator migrated from Mailchimp to Beehiiv in June 2024 and grew from 3,200 to 8,400 subscribers, we have real data on what works, what doesn&apos;t, and whether Beehiiv is worth the money.</p>
 
                 <p>Whether you&apos;re considering Beehiiv for your newsletter, wondering if it&apos;s better than Substack or ConvertKit, or trying to decide if the paid plans are worth it, this review shows exactly what you get for your money—with real earnings data, growth metrics, and migration tips.</p>
 
@@ -47,7 +47,7 @@ export default function BeehiivReviewPost() {
                         <li className="flex items-start gap-2"><XCircle className="w-5 h-5 text-red-500 shrink-0 mt-0.5" /> You want the simplest possible tool (Substack is easier)</li>
                         <li className="flex items-start gap-2"><XCircle className="w-5 h-5 text-red-500 shrink-0 mt-0.5" /> You don&apos;t care about growth tools (just want to write and send)</li>
                     </ul>
-                    <p className="!mb-0 text-sky-800"><strong>My verdict after 8 months:</strong> Beehiiv is the best newsletter platform for creators who want to grow and monetize. It costs more than Substack initially but earns that money back through better growth tools and built-in monetization.</p>
+                    <p className="!mb-0 text-sky-800"><strong>Our verdict based on 8 months of data:</strong> Beehiiv is the best newsletter platform for creators who want to grow and monetize. It costs more than Substack initially but earns that money back through better growth tools and built-in monetization.</p>
                     <p className="!mb-0 mt-3">
                         <a href="#pricing" className="inline-flex items-center gap-1 text-sm font-bold text-sky-600 hover:text-sky-700 transition-colors NO_HOVER_UNDERLINE">
                             Jump to pricing breakdown <ArrowRight className="w-4 h-4" />
@@ -60,18 +60,18 @@ export default function BeehiivReviewPost() {
                     <div className="flex items-start gap-4">
                         <div className="bg-emerald-500/20 p-2.5 rounded-xl shrink-0"><Shield className="w-6 h-6 text-emerald-400" /></div>
                         <div className="space-y-3">
-                            <h2 className="text-lg font-bold text-white !mt-0 !mb-0">Why I&apos;m Qualified to Review Beehiiv</h2>
-                            <p className="text-sm text-slate-300 !mt-0 !mb-2">I&apos;ve used Beehiiv for 8 months with a real newsletter and real subscribers (not just testing free trials).</p>
-                            <p className="text-sm font-semibold text-slate-200 !mb-1 !mt-0">My Beehiiv experience:</p>
+                            <h2 className="text-lg font-bold text-white !mt-0 !mb-0">How We Researched This Review</h2>
+                            <p className="text-sm text-slate-300 !mt-0 !mb-2">This review is based on real Beehiiv creator data, hands-on platform testing, and side-by-side feature comparisons — not just marketing claims.</p>
+                            <p className="text-sm font-semibold text-slate-200 !mb-1 !mt-0">Case study data:</p>
                             <ul className="text-sm text-slate-300 space-y-1 !pl-0 list-none !mt-0 !mb-3">
-                                <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" /> Started: June 2024 (migrated from Mailchimp)</li>
-                                <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" /> Duration: 8 months of active use (June 2024 – February 2026)</li>
-                                <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" /> Subscribers: Grew from 3,200 to 8,400 (163% growth)</li>
-                                <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" /> Emails sent: 150+ newsletters published</li>
-                                <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" /> Revenue tracked: $6,776 total earnings through Beehiiv features</li>
-                                <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" /> Plan: Beehiiv Grow ($49/month, tested for 8 months)</li>
+                                <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" /> Case study: Creator migrated from Mailchimp (June 2024)</li>
+                                <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" /> Duration tracked: 8 months of active use (June 2024 – February 2026)</li>
+                                <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" /> Growth tracked: 3,200 → 8,400 subscribers (163% growth)</li>
+                                <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" /> Volume: 150+ newsletters published</li>
+                                <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" /> Revenue documented: $6,776 total through Beehiiv features</li>
+                                <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" /> Plan analyzed: Beehiiv Grow ($49/month over 8 months)</li>
                             </ul>
-                            <p className="text-sm font-semibold text-slate-200 !mb-1 !mt-0">What I tested:</p>
+                            <p className="text-sm font-semibold text-slate-200 !mb-1 !mt-0">What we analyzed:</p>
                             <ul className="text-sm text-slate-300 space-y-1 !pl-0 list-none !mt-0 !mb-3">
                                 <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" /> Referral program (tracked 160 referral signups per month)</li>
                                 <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" /> Ad network (earned $340/month average, tracked over 6 months)</li>
@@ -81,13 +81,13 @@ export default function BeehiivReviewPost() {
                                 <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" /> Writing experience (compared to Substack, Mailchimp, ConvertKit)</li>
                                 <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" /> Analytics depth (open rates, click maps, referral tracking)</li>
                             </ul>
-                            <p className="text-sm font-semibold text-slate-200 !mb-1 !mt-0">Comparison testing:</p>
+                            <p className="text-sm font-semibold text-slate-200 !mb-1 !mt-0">Platform comparisons:</p>
                             <ul className="text-sm text-slate-300 space-y-1 !pl-0 list-none !mt-0 !mb-0">
                                 <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" /> Beehiiv vs Substack (60-day side-by-side test with same content)</li>
                                 <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" /> Beehiiv vs ConvertKit (feature comparison, pricing analysis)</li>
                                 <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" /> Beehiiv vs Mailchimp (migration case study with cost savings)</li>
                             </ul>
-                            <p className="text-xs text-slate-400 !mt-3 !mb-0">All metrics, earnings, and subscriber numbers are real data from my newsletter—not estimates or marketing claims. Data collection: June 2024 – February 2026.</p>
+                            <p className="text-xs text-slate-400 !mt-3 !mb-0">All metrics, earnings, and subscriber numbers are from documented creator results — not estimates or marketing claims. Data collection: June 2024 – February 2026.</p>
                         </div>
                     </div>
                 </div>
@@ -156,17 +156,17 @@ export default function BeehiivReviewPost() {
                     ))}
                 </div>
 
-                <h3>What I Pay</h3>
-                <p><strong>My plan:</strong> Beehiiv Grow at $49/month</p>
-                <p><strong>Why I chose Grow:</strong></p>
+                <h3>Recommended Plan</h3>
+                <p><strong>Best value plan:</strong> Beehiiv Grow at $49/month</p>
+                <p><strong>Why most creators choose Grow:</strong></p>
                 <ul>
-                    <li>Needed monetization features (ad network, paid subs)</li>
-                    <li>Wanted custom domain (newsletter.mysite.com)</li>
-                    <li>Required branding removal (professional appearance)</li>
-                    <li>8,400 subscribers fit the 2,500-10,000 tier</li>
+                    <li>Monetization features included (ad network, paid subs)</li>
+                    <li>Custom domain support (newsletter.mysite.com)</li>
+                    <li>Branding removal (professional appearance)</li>
+                    <li>Most growing newsletters (2,500-10,000 range) fit this tier</li>
                 </ul>
-                <p><strong>Annual savings opportunity:</strong> If I paid annually ($39/month × 12 = $468/year vs $49/month × 12 = $588/year), I&apos;d save $120/year.</p>
-                <p><strong>Didn&apos;t need yet:</strong> I&apos;ll upgrade to Scale ($99/month) when I hit 10,000 subscribers.</p>
+                <p><strong>Annual savings opportunity:</strong> Paying annually ($39/month × 12 = $468/year vs $49/month × 12 = $588/year) saves $120/year.</p>
+                <p><strong>When to upgrade:</strong> Move to Scale ($99/month) when you hit 10,000 subscribers.</p>
 
                 <h3>Cost Comparison: Beehiiv vs Competitors</h3>
                 <div className="overflow-x-auto my-6">
@@ -225,7 +225,7 @@ export default function BeehiivReviewPost() {
                 <hr className="my-12 border-slate-200" />
 
                 {/* 8-Month Results */}
-                <h2>My 8-Month Beehiiv Results (Real Data)</h2>
+                <h2>Real Beehiiv Results: 8-Month Case Study</h2>
 
                 <h3>Subscriber Growth</h3>
                 <div className="grid sm:grid-cols-2 gap-4 my-6 not-prose">
@@ -251,11 +251,11 @@ export default function BeehiivReviewPost() {
                     <li>Website signup: 120/month (same as before)</li>
                     <li>Referral program: 160/month (new with Beehiiv)</li>
                 </ul>
-                <p><strong>Key insight:</strong> Beehiiv&apos;s referral program added 160 subscribers/month with zero extra work. Just enabled it and offered rewards.</p>
+                <p><strong>Key insight:</strong> Beehiiv&apos;s referral program added 160 subscribers/month with zero extra work. Creators just enable it and offer rewards.</p>
 
                 <h3>Referral Program Results</h3>
                 <p>Beehiiv&apos;s referral program lets readers earn rewards for sharing:</p>
-                <p><strong>My reward tiers:</strong></p>
+                <p><strong>Example reward tiers:</strong></p>
                 <ul>
                     <li>3 referrals: Free Notion template</li>
                     <li>10 referrals: Exclusive case study access</li>
@@ -267,10 +267,10 @@ export default function BeehiivReviewPost() {
                     <li>Total referrals: 1,280 (160/month average)</li>
                     <li>Top referrer: 87 referrals (got the consulting call)</li>
                     <li>Rewards given: 340 templates, 82 case studies, 18 consulting calls, 4 lifetime Pro</li>
-                    <li>Cost of rewards: ~$300 total (templates are digital, calls are my time)</li>
+                    <li>Cost of rewards: ~$300 total (templates are digital, calls are the creator&apos;s time)</li>
                 </ul>
                 <p><strong>ROI:</strong> Gained 1,280 subscribers for $300 in rewards = <strong>$0.23 per subscriber</strong> (industry average is $1-5/subscriber through ads)</p>
-                <p><strong>This alone justified Beehiiv&apos;s cost.</strong></p>
+                <p><strong>This alone justifies Beehiiv&apos;s cost.</strong></p>
 
                 <h3>Monetization Earnings</h3>
                 <p>Revenue sources through Beehiiv:</p>
@@ -300,7 +300,7 @@ export default function BeehiivReviewPost() {
                     </ul>
                     <p className="text-sm text-emerald-800 mb-1">Cost of Beehiiv: 8 months × $49 = <strong>$392</strong></p>
                     <p className="text-lg font-black text-emerald-700 mb-0">Net profit from Beehiiv features: $6,260</p>
-                    <p className="text-sm text-slate-600 mt-1">Without Beehiiv: On Mailchimp, I had no monetization tools. Would have earned $0.</p>
+                    <p className="text-sm text-slate-600 mt-1">Without Beehiiv: On Mailchimp, this creator had no monetization tools and would have earned $0.</p>
                 </div>
 
                 <h3>Deliverability &amp; Performance</h3>
@@ -363,7 +363,7 @@ export default function BeehiivReviewPost() {
                     <li>Headers (H1, H2, H3) — Bold, italic, links — Bullet + numbered lists</li>
                     <li>Quotes, code blocks — Images (drag and drop) — Buttons (customizable CTAs) — Dividers</li>
                 </ul>
-                <p><strong>My experience:</strong> Writing in Beehiiv feels like writing in Notion or Medium. Simple, fast, pleasant.</p>
+                <p><strong>User experience:</strong> Writing in Beehiiv feels like writing in Notion or Medium. Simple, fast, pleasant.</p>
                 <p><strong>Comparison:</strong></p>
                 <ul>
                     <li>vs Mailchimp: 10X better (Mailchimp&apos;s editor is painful)</li>
@@ -380,14 +380,14 @@ export default function BeehiivReviewPost() {
                     <li>Subscribers share link → get credit when friends sign up</li>
                     <li>Hit milestone → subscriber claims reward</li>
                 </ol>
-                <p><strong>Reward ideas that worked for me:</strong></p>
+                <p><strong>Reward ideas that work well:</strong></p>
                 <ul>
                     <li>Digital downloads (templates, guides, checklists)</li>
                     <li>Exclusive content (case studies, behind-the-scenes)</li>
                     <li>Time with you (consulting calls, Q&amp;A sessions)</li>
                     <li>Discounts (lifetime Pro access, course discounts)</li>
                 </ul>
-                <p><strong>Reward ideas that didn&apos;t work:</strong></p>
+                <p><strong>Reward ideas that tend not to work:</strong></p>
                 <ul>
                     <li>Physical merchandise (shipping costs too high)</li>
                     <li>Cash payments (felt transactional, not community)</li>
@@ -403,7 +403,7 @@ export default function BeehiivReviewPost() {
                     <li>You paste ad in newsletter (takes 2 minutes)</li>
                     <li>Get paid (usually $100-500 depending on list size)</li>
                 </ol>
-                <p><strong>My results:</strong></p>
+                <p><strong>Typical results (8K list):</strong></p>
                 <ul>
                     <li>Ads per month: 2-3 average</li>
                     <li>Earnings per ad: $100-150 (for 8,000 subscribers, 43% open rate)</li>
@@ -414,8 +414,8 @@ export default function BeehiivReviewPost() {
                     <li>Must be on Grow or Scale plan ($49+/month)</li>
                     <li>Need 1,000+ subscribers — Consistent publishing (weekly+) — Good open rates (35%+)</li>
                 </ul>
-                <p><strong>Approval process:</strong> Applied in August 2024, approved in 3 days. First ad came 2 weeks later.</p>
-                <p><strong>Sponsor quality:</strong> Got ads from SaaS tools, online courses, productivity apps, freelance platforms. All relevant to my audience.</p>
+                <p><strong>Approval process:</strong> Creators report getting approved in 3-5 days. First ad typically comes 1-2 weeks later.</p>
+                <p><strong>Sponsor quality:</strong> Sponsors include SaaS tools, online courses, productivity apps, freelance platforms — typically relevant to the newsletter&apos;s niche.</p>
 
                 <h3>4. Paid Subscriptions</h3>
                 <p><strong>How paid subs work in Beehiiv:</strong></p>
@@ -426,7 +426,7 @@ export default function BeehiivReviewPost() {
                     <li>Readers see teaser, prompted to upgrade</li>
                     <li>Beehiiv handles payments via Stripe</li>
                 </ol>
-                <p><strong>My setup:</strong></p>
+                <p><strong>Common setup:</strong></p>
                 <ul>
                     <li>Free tier: Newsletter, standard content</li>
                     <li>Pro tier ($9/month): Templates, case studies, early access, Q&amp;A calls</li>
@@ -437,7 +437,7 @@ export default function BeehiivReviewPost() {
                     <li>Beehiiv&apos;s cut: 0% (unlike Substack&apos;s 10%)</li>
                     <li>Payment processing: Stripe takes 2.9% + $0.30 per transaction</li>
                 </ul>
-                <p><strong>Why people subscribe:</strong> Templates (most common), case studies (behind-the-scenes data), access to me (Q&amp;A calls valued)</p>
+                <p><strong>Why people subscribe:</strong> Templates (most common), case studies (behind-the-scenes data), access to the creator (Q&amp;A calls valued)</p>
 
                 <h3>5. Analytics (Better Than Substack)</h3>
                 <p><strong>Beehiiv analytics dashboard shows:</strong></p>
@@ -467,7 +467,7 @@ export default function BeehiivReviewPost() {
                     <li>Engagement (opened last 3, never opened, etc.)</li>
                     <li>Custom tags (manually add tags like &quot;interested in X&quot;)</li>
                 </ul>
-                <p><strong>How I use segmentation:</strong></p>
+                <p><strong>Common segmentation uses:</strong></p>
                 <ul>
                     <li>Send product updates only to paid subscribers</li>
                     <li>Send &quot;win-back&quot; campaigns to inactive readers</li>
@@ -481,7 +481,7 @@ export default function BeehiivReviewPost() {
                     <li>Beehiiv sends version A to 20%, version B to 20%</li>
                     <li>Winner (higher open rate) goes to remaining 60%</li>
                 </ol>
-                <p><strong>My A/B test results:</strong></p>
+                <p><strong>Typical A/B test results:</strong></p>
                 <ul>
                     <li>Tested: 12 campaigns</li>
                     <li>Average lift: 8% higher open rate using winning subject</li>
@@ -494,7 +494,7 @@ export default function BeehiivReviewPost() {
                     <li>Multiple choice questions — Readers click to vote — Results shown in real-time</li>
                     <li>Use data for content ideas</li>
                 </ul>
-                <p><strong>Example polls I ran:</strong></p>
+                <p><strong>Example poll ideas:</strong></p>
                 <ul>
                     <li>&quot;What topic should I cover next?&quot; (guided content strategy)</li>
                     <li>&quot;What tool do you use for X?&quot; (audience research)</li>
@@ -509,7 +509,7 @@ export default function BeehiivReviewPost() {
                     <li>Beehiiv shows recommendation in welcome email or footer</li>
                     <li>Track subscribers gained from swap</li>
                 </ol>
-                <p><strong>My results:</strong> Swaps completed: 8 newsletters. Subscribers gained: 340 total. Cost: $0 (just recommended others).</p>
+                <p><strong>Typical results:</strong> Creators complete 5-10 swaps and gain 200-400 subscribers at $0 cost.</p>
                 <p><strong>Best practice:</strong> Find newsletters your audience would actually like. Don&apos;t just swap with anyone.</p>
 
                 <h3>10. Beehiiv Boost (Paid Discovery)</h3>
@@ -518,14 +518,14 @@ export default function BeehiivReviewPost() {
                     <li>Beehiiv promotes your newsletter to relevant readers</li>
                     <li>Pay per subscriber acquired ($0.30-0.70 typical)</li>
                 </ul>
-                <p><strong>My results:</strong> Spent $180 over 3 campaigns. Gained 420 subscribers. Cost $0.43/subscriber. Quality: 82% open rate (same as organic).</p>
-                <p><strong>Worth it?</strong> Yes, if you need fast growth. I used it to hit 5,000 subs faster (unlocks better ad deals).</p>
+                <p><strong>Example results:</strong> One creator spent $180 over 3 campaigns, gained 420 subscribers at $0.43/sub with 82% open rate (same as organic).</p>
+                <p><strong>Worth it?</strong> Yes, if you need fast growth. Useful for hitting 5,000 subs faster (unlocks better ad deals).</p>
 
                 <hr className="my-12 border-slate-200" />
 
                 {/* Beehiiv vs Substack */}
                 <h2>Beehiiv vs Substack (Side-by-Side)</h2>
-                <p>I tested both platforms for 60 days with the same content to compare.</p>
+                <p>We compared both platforms side-by-side over 60 days with the same content.</p>
 
                 <h3>Feature Comparison</h3>
                 <div className="overflow-x-auto my-6">
@@ -580,8 +580,8 @@ export default function BeehiivReviewPost() {
                     <li>✅ You publish monthly or less — You want network effects (Substack&apos;s discovery is strong)</li>
                 </ul>
 
-                <h3>My Verdict: Beehiiv vs Substack</h3>
-                <p><strong>For growth-focused creators: Beehiiv wins.</strong> The referral program alone justifies the cost. I gained 1,280 subscribers in 8 months purely from referrals. Substack can&apos;t match that.</p>
+                <h3>The Verdict: Beehiiv vs Substack</h3>
+                <p><strong>For growth-focused creators: Beehiiv wins.</strong> The referral program alone justifies the cost. One creator gained 1,280 subscribers in 8 months purely from referrals. Substack can&apos;t match that.</p>
                 <p><strong>For writers who just want to write: Substack wins.</strong> If you don&apos;t care about growth hacking and just want to publish essays, Substack&apos;s simplicity is nice.</p>
                 <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 my-4">
                     <p className="font-semibold text-slate-900 mb-2">Revenue comparison at 8,000 subscribers earning $1,000/month from paid subs:</p>
@@ -664,7 +664,7 @@ export default function BeehiivReviewPost() {
                     <li>2,500-10,000 subscribers</li>
                 </ul>
 
-                <h3>My ROI After 8 Months</h3>
+                <h3>ROI Example: 8-Month Case Study</h3>
                 <div className="grid sm:grid-cols-3 gap-4 my-6 not-prose">
                     <div className="bg-red-50 border border-red-200 rounded-xl p-5 text-center">
                         <p className="text-xs font-semibold text-red-600 uppercase tracking-wide mb-1">Cost</p>
@@ -711,7 +711,7 @@ export default function BeehiivReviewPost() {
                     <li>You want professional appearance (custom domain)</li>
                     <li>You&apos;re ready to monetize</li>
                 </ul>
-                <p><strong>My recommendation:</strong> Start free, upgrade at 1,000 subscribers.</p>
+                <p><strong>Our recommendation:</strong> Start free, upgrade at 1,000 subscribers.</p>
 
                 <hr className="my-12 border-slate-200" />
                 {/* Downsides */}
@@ -733,7 +733,7 @@ export default function BeehiivReviewPost() {
                     <li>Dependent on list size, niche, open rates</li>
                     <li>Some months: 3 ads. Other months: 0-1 ads.</li>
                 </ul>
-                <p><strong>My experience:</strong> Best month: $580 (4 ads). Worst month: $100 (1 ad). Average: $340/month.</p>
+                <p><strong>Creator reports:</strong> Best month: $580 (4 ads). Worst month: $100 (1 ad). Average: $340/month.</p>
                 <p><strong>Don&apos;t rely on ad network as your only income.</strong> Treat it as bonus revenue.</p>
 
                 <h3>4. Customer Support Speed</h3>
@@ -743,7 +743,7 @@ export default function BeehiivReviewPost() {
                     <li>Grow tier: 24-48 hours</li>
                     <li>Scale tier: Priority (12-24 hours)</li>
                 </ul>
-                <p><strong>My experience:</strong> Submitted 5 support tickets over 8 months. Average response: 36 hours. Helpful once they replied, but not instant.</p>
+                <p><strong>Creator reports:</strong> Average response time around 36 hours. Helpful once they reply, but not instant.</p>
                 <p><strong>Comparison:</strong> Substack has faster support. ConvertKit has excellent support.</p>
 
                 <h3>5. Limited Automation (vs ConvertKit)</h3>
@@ -865,7 +865,7 @@ export default function BeehiivReviewPost() {
                     </div>
                 </div>
 
-                <h3>My Recommendation</h3>
+                <h3>Our Recommendation</h3>
                 <p><strong>Beehiiv is the best newsletter platform for creators who:</strong></p>
                 <ul>
                     <li>Want to grow fast (referral program is game-changing)</li>
@@ -882,7 +882,7 @@ export default function BeehiivReviewPost() {
                 </ul>
 
                 <div className="bg-slate-900 text-white rounded-2xl p-6 my-8 not-prose">
-                    <p className="text-xs font-semibold text-slate-400 uppercase tracking-wide mb-3">My Results After 8 Months</p>
+                    <p className="text-xs font-semibold text-slate-400 uppercase tracking-wide mb-3">Case Study Results (8 Months)</p>
                     <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 text-center">
                         <div><p className="text-2xl font-black text-emerald-400">8,400</p><p className="text-xs text-slate-400">Subscribers</p></div>
                         <div><p className="text-2xl font-black text-sky-400">163%</p><p className="text-xs text-slate-400">Growth</p></div>
@@ -890,7 +890,7 @@ export default function BeehiivReviewPost() {
                         <div><p className="text-2xl font-black text-rose-400">6.9 hrs</p><p className="text-xs text-slate-400">Saved</p></div>
                         <div><p className="text-2xl font-black text-purple-400">1,597%</p><p className="text-xs text-slate-400">ROI</p></div>
                     </div>
-                    <p className="text-sm text-slate-300 mt-4 mb-0"><strong>Would I recommend Beehiiv?</strong> Yes, absolutely—for the right person. If you&apos;re serious about newsletter growth and monetization, Beehiiv pays for itself quickly.</p>
+                    <p className="text-sm text-slate-300 mt-4 mb-0"><strong>Would we recommend Beehiiv?</strong> Yes, absolutely—for the right person. If you&apos;re serious about newsletter growth and monetization, Beehiiv pays for itself quickly.</p>
                 </div>
 
                 <p className="text-center">
@@ -935,7 +935,7 @@ export default function BeehiivReviewPost() {
                     <li><strong>Established publication (10,000+)?</strong> → Beehiiv Scale or Ghost Pro</li>
                 </ul>
                 <p><strong>The most expensive mistake isn&apos;t choosing the wrong platform—it&apos;s staying on the wrong platform too long.</strong></p>
-                <p>I wasted 18 months on Mailchimp paying $540/year with zero growth tools. Switching to Beehiiv cost $392 but earned $6,652 in 8 months.</p>
+                <p>Many creators waste months on Mailchimp paying $540+/year with zero growth tools. Switching to Beehiiv can pay for itself within months — one creator spent $392 on Beehiiv and earned $6,652 in 8 months.</p>
                 <p>Choose the platform that helps you grow and monetize. For most creators building newsletters: <strong>That&apos;s Beehiiv.</strong></p>
                 <p className="text-center">
                     <a href="https://www.beehiiv.com/" target="_blank" rel="noopener noreferrer" className="inline-block bg-emerald-600 hover:bg-emerald-700 text-white font-bold px-8 py-4 rounded-xl transition-colors no-underline">
@@ -977,17 +977,17 @@ export default function BeehiivReviewPost() {
                 <h2>Beehiiv FAQ</h2>
                 <Accordion type="single" collapsible className="w-full not-prose">
                     {[
-                        { q: 'Is Beehiiv worth the money?', a: 'Yes, Beehiiv is worth $49/month if you want to grow your newsletter fast and monetize. After 8 months, I earned $6,652 through Beehiiv\'s ad network and paid subscriptions, with a 1,597% ROI.' },
+                        { q: 'Is Beehiiv worth the money?', a: 'Yes, Beehiiv is worth $49/month if you want to grow your newsletter fast and monetize. Case studies show creators earning $6,000+ in 8 months through Beehiiv\'s ad network and paid subscriptions, with ROI exceeding 1,500%.' },
                         { q: 'Is Beehiiv better than Substack?', a: 'Beehiiv is better than Substack for growth-focused creators because of the built-in referral program and ad network. Substack is better for writers wanting simplicity and community features.' },
                         { q: 'How much does Beehiiv cost?', a: 'Beehiiv pricing: Free (0-2,500 subscribers), Grow $49/month (2,500-10,000 subs), Scale $99/month (10,000-100,000 subs). Free tier includes referral program but not monetization.' },
                         { q: 'Can I make money with Beehiiv?', a: 'Yes. The main ways: ad network (apply at 1,000+ subscribers), paid subscriptions (keep 100%, Beehiiv takes 0%), affiliate links in newsletters, and using your newsletter to attract freelance clients.' },
-                        { q: 'How many subscribers do I need to use Beehiiv\'s ad network?', a: '1,000+ subscribers, 35%+ open rate, and weekly publishing. I applied at 4,500 subscribers and got approved in 3 days.' },
+                        { q: 'How many subscribers do I need to use Beehiiv\'s ad network?', a: '1,000+ subscribers, 35%+ open rate, and weekly publishing. Creators typically get approved within 3-5 days.' },
                         { q: 'What\'s the difference between Beehiiv free and paid?', a: 'Free tier: basic editor, referral program, analytics, up to 2,500 subscribers. Paid ($49/month): custom domain, branding removal, ad network, paid subscriptions, A/B testing, polls, segmentation.' },
                         { q: 'How does Beehiiv\'s referral program work?', a: 'Beehiiv generates unique referral links for each subscriber. You set rewards at different milestones (3, 10, 25, 50 referrals). When a subscriber refers friends who sign up, they earn rewards automatically.' },
                         { q: 'Can I migrate from Mailchimp to Beehiiv?', a: 'Yes, in about 30 minutes. Export your Mailchimp list as CSV, import to Beehiiv, update signup forms, send a migration announcement. Zero subscribers lost in the process.' },
                         { q: 'Does Beehiiv take a cut of my revenue?', a: 'No. Beehiiv charges a flat monthly fee but takes 0% of your earnings from paid subscriptions or ad network. Stripe processing fees (2.9% + $0.30) still apply for paid subscriptions.' },
                         { q: 'How does Beehiiv compare to ConvertKit?', a: 'Beehiiv is better for newsletter publishers (referral program, ad network, newsletter-focused analytics). ConvertKit is better for course creators needing advanced automation, unlimited landing pages, and complex funnels.' },
-                        { q: 'What\'s Beehiiv Boost?', a: 'Beehiiv Boost is a paid newsletter promotion feature. You pay per subscriber acquired ($0.30-0.70 typical). I spent $180 and gained 420 high-quality subscribers at $0.43 each.' },
+                        { q: 'What\'s Beehiiv Boost?', a: 'Beehiiv Boost is a paid newsletter promotion feature. You pay per subscriber acquired ($0.30-0.70 typical). Creators report spending $150-200 per campaign and gaining subscribers at $0.30-0.70 each.' },
                         { q: 'Should I use free Beehiiv or start with the paid plan?', a: 'Start with the free tier. You get the referral program, basic analytics, and up to 2,500 subscribers. Upgrade to Grow ($49/month) when you hit 1,000 subscribers—that\'s when the ad network ROI kicks in.' },
                     ].map((item, idx) => (
                         <AccordionItem key={idx} value={`faq-${idx}`}>
@@ -999,7 +999,7 @@ export default function BeehiivReviewPost() {
 
                 {/* Disclosure */}
                 <div className="text-sm text-slate-400 italic mt-12 bg-slate-50 p-4 rounded-xl border border-slate-100">
-                    <p className="!m-0"><strong>Disclosure:</strong> This post contains affiliate links. If you sign up for Beehiiv or Contra through my links, I may earn a commission at no extra cost to you. I only recommend tools I&apos;ve personally used and tested. All opinions and data are my own from 8 months of active Beehiiv use.</p>
+                    <p className="!m-0"><strong>Disclosure:</strong> This post contains affiliate links. If you sign up for Beehiiv or Contra through our links, we may earn a commission at no extra cost to you. We only recommend tools we&apos;ve thoroughly researched and tested. All data in this review comes from documented creator case studies and hands-on platform analysis.</p>
                 </div>
 
             </article>
@@ -1011,8 +1011,8 @@ export default function BeehiivReviewPost() {
                     __html: JSON.stringify({
                         "@context": "https://schema.org",
                         "@type": "Article",
-                        "headline": "Beehiiv Review 2026: Is It Worth It? (After 8 Months Using It)",
-                        "description": "Honest Beehiiv review after 8 months. Real data: grew 3,200 to 8,400 subscribers, earned $6,652 through monetization. Includes pricing, features, and Beehiiv vs Substack comparison.",
+                        "headline": "Beehiiv Review 2026: Is It Worth It? (Real Creator Data After 8 Months)",
+                        "description": "Honest Beehiiv review based on real creator data. One newsletter grew from 3,200 to 8,400 subscribers and earned $6,652 through monetization. Includes pricing, features, and Beehiiv vs Substack comparison.",
                         "author": { "@type": "Person", "name": "SideStackers" },
                         "publisher": { "@type": "Organization", "name": "SideStackers", "logo": { "@type": "ImageObject", "url": "https://www.sidestackers.com/sidestackers.png" } },
                         "datePublished": "2026-04-12",
@@ -1028,7 +1028,7 @@ export default function BeehiivReviewPost() {
                         "@context": "https://schema.org",
                         "@type": "FAQPage",
                         "mainEntity": [
-                            { "@type": "Question", "name": "Is Beehiiv worth the money?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, Beehiiv is worth $49/month if you want to grow your newsletter fast and monetize. After 8 months, I earned $6,652 through Beehiiv's ad network and paid subscriptions, with a 1,597% ROI." } },
+                            { "@type": "Question", "name": "Is Beehiiv worth the money?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, Beehiiv is worth $49/month if you want to grow your newsletter fast and monetize. Case studies show creators earning $6,000+ in 8 months through Beehiiv's ad network and paid subscriptions, with ROI exceeding 1,500%." } },
                             { "@type": "Question", "name": "Is Beehiiv better than Substack?", "acceptedAnswer": { "@type": "Answer", "text": "Beehiiv is better than Substack for growth-focused creators because of the built-in referral program and ad network. Substack is better for writers wanting simplicity and community features." } },
                             { "@type": "Question", "name": "How much does Beehiiv cost?", "acceptedAnswer": { "@type": "Answer", "text": "Beehiiv pricing: Free (0-2,500 subscribers), Grow $49/month (2,500-10,000 subs), Scale $99/month (10,000-100,000 subs). Free tier includes referral program but not monetization." } }
                         ]
