@@ -16,6 +16,16 @@ const getTodayIsoDate = (): string => new Date().toISOString().split('T')[0];
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "beehiiv-review",
+    title: "Beehiiv Review 2026: Is It Worth It? (After 8 Months Using It)",
+    excerpt: "Honest Beehiiv review after 8 months. Grew from 3,200 to 8,400 subscribers, earned $6,652 through monetization. Includes pricing, features, and Beehiiv vs Substack comparison.",
+    category: "Email Marketing",
+    readTime: "32 min read",
+    publishedAt: "2026-04-12",
+    updatedAt: "2026-04-12",
+    author: "SideStackers Team"
+  },
+  {
     title: "Canva vs Adobe: Which is Better for Freelancers? (2026 Comparison)",
     slug: "canva-vs-adobe",
     excerpt: "Complete Canva vs Adobe comparison covering pricing, features, learning curve, and use cases. Real testing data from 4+ years using both platforms.",
