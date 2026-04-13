@@ -153,7 +153,7 @@ export default function FreeCanvaAlternativesPost() {
             <article className="prose prose-lg prose-slate max-w-none">
                 <p>Canva Pro costs $14.99/month ($179.88/year). For freelance designers, side hustlers, and small business owners, that&apos;s a significant expense—especially when free alternatives can deliver 80-90% of Canva&apos;s functionality without the price tag.</p>
 
-                <p>I&apos;ve spent the last year testing every major free design tool on the market. After creating hundreds of graphics across 12+ platforms, I&apos;ve identified the 7 best free Canva alternatives that actually work for professional projects.</p>
+                <p>After testing the major free design tools on the market across hundreds of design tasks, we&apos;ve identified the 7 best free Canva alternatives that actually work for professional projects.</p>
 
                 <p>Whether you&apos;re designing social media graphics, presentations, or marketing materials, these tools will save you $180/year while delivering professional results. No credit card required, no hidden fees, no watermarks on your designs.</p>
 
@@ -327,8 +327,7 @@ export default function FreeCanvaAlternativesPost() {
                 </div>
 
                 <div className="bg-slate-50 border-l-4 border-slate-300 p-6 my-6 rounded-r-lg">
-                    <h4 className="!mt-0 !mb-2 text-slate-800">My Experience:</h4>
-                    <p className="!mb-0 text-slate-600">I use Visme&apos;s free plan for client presentations. The data visualization tools are better than Canva Pro, and the free plan lets me create unlimited projects without watermarks. For freelance work where presentation quality matters, Visme beats Canva Free easily.</p>
+                    <p className="!mb-0 text-slate-600">Visme&apos;s free plan works well for client presentations. The data visualization tools are better than Canva Pro, and the free plan allows unlimited projects without watermarks. For freelance work where presentation quality matters, Visme beats Canva Free easily.</p>
                 </div>
 
                 <hr className="my-10 border-slate-200" />
@@ -376,7 +375,6 @@ export default function FreeCanvaAlternativesPost() {
                 </ul>
 
                 <div className="bg-slate-50 border-l-4 border-slate-300 p-6 my-6 rounded-r-lg">
-                    <h4 className="!mt-0 !mb-2 text-slate-800">My Experience:</h4>
                     <p className="!mb-0 text-slate-600">For logo work and icon sets, Inkscape delivers professional results that rival $700 Adobe Illustrator. The learning curve is real, but YouTube tutorials make it manageable. If you&apos;re serious about design and broke, Inkscape is your answer.</p>
                 </div>
 
@@ -392,7 +390,7 @@ export default function FreeCanvaAlternativesPost() {
 
                 <h3>What Is Figma?</h3>
                 <p>Figma is technically a UI/UX design tool, but its vector editing capabilities make it an excellent Canva alternative—especially for digital designers. The free plan includes unlimited files and viewers, with real-time collaboration that Canva charges $10/month for.</p>
-                <p>As a freelance web designer, I&apos;ve completely replaced Canva with Figma for landing pages, social media graphics, and client presentations. The collaborative features mean clients can comment directly on designs without paying anything.</p>
+                <p>Freelance web designers commonly use Figma for landing pages, social media graphics, and client presentations. The collaborative features mean clients can comment directly on designs without paying anything.</p>
 
                 <h3>Free Plan Features:</h3>
                 <ul>
@@ -480,8 +478,8 @@ export default function FreeCanvaAlternativesPost() {
                 </div>
 
                 <div className="bg-emerald-50 border border-emerald-200 p-8 rounded-2xl my-10 shadow-sm text-center">
-                    <h3 className="!mt-0 text-emerald-900">My Complete Free Design Toolkit</h3>
-                    <p className="text-emerald-800">Here&apos;s what I actually use to run my freelance design business without paying for Canva Pro:</p>
+                    <h3 className="!mt-0 text-emerald-900">A Recommended Free Design Toolkit</h3>
+                    <p className="text-emerald-800">Here&apos;s a combination of free tools that can run a full freelance design workflow without paying for Canva Pro:</p>
                     <ul className="text-left text-emerald-800 max-w-md mx-auto list-disc pl-5">
                         <li><strong>Visme</strong> for client presentations</li>
                         <li><strong>Figma</strong> for web/social graphics</li>
@@ -584,7 +582,7 @@ export default function FreeCanvaAlternativesPost() {
                 </div>
 
                 <div className="text-sm text-slate-400 italic mt-12 bg-slate-50 p-4 rounded-xl border border-slate-100">
-                    <p className="!m-0">Disclosure: This post contains affiliate links. If you sign up for Visme or Notion through my links, I may earn a commission at no extra cost to you. I only recommend tools I&apos;ve personally used and believe will help you as a designer. All opinions are my own, and all tools listed are genuinely free to use.</p>
+                    <p className="!m-0">Disclosure: This post contains affiliate links. If you sign up for Visme or Notion through our links, we may earn a commission at no extra cost to you. We only recommend tools we&apos;ve thoroughly researched. All tools listed are genuinely free to use.</p>
                 </div>
             </article>
         </PostShell >

@@ -778,7 +778,7 @@ export default function PhotographerRatesPost() {
                 </section>
 
                 <p className="text-xs text-slate-400 mt-12 text-center max-w-2xl mx-auto">
-                    <strong>Disclosure:</strong> This post contains affiliate links. If you sign up for <a href="https://on.contra.com/hwtMcj" className="text-slate-500 underline">Contra</a> through my link, I may earn a commission. I exclusively recommend tools I strictly use in my business.
+                    <strong>Disclosure:</strong> This post contains affiliate links. If you sign up for <a href="https://on.contra.com/hwtMcj" className="text-slate-500 underline">Contra</a> through our link, we may earn a commission. We only recommend tools we&apos;ve thoroughly researched.
                 </p>
 
             </article>
