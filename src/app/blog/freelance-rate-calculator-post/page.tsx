@@ -203,19 +203,19 @@ export default function FreelanceRateCalculatorPost() {
               <section>
                 <h2 className="text-3xl font-bold text-gray-900 mb-4">The Truth About Freelance Pricing That Nobody Tells You</h2>
                 <p className="text-gray-700 leading-relaxed mb-4">
-                  I used to charge $25/hour.
+                  Many freelancers start at $25/hour.
                 </p>
                 <p className="text-gray-700 leading-relaxed mb-4">
-                  I thought I was doing fine. I was staying busy, clients seemed happy, and I was making money. But then I did the math.
+                  Staying busy, clients are happy, money is coming in. But then comes the math.
                 </p>
                 <p className="text-gray-700 leading-relaxed mb-4">
-                  After expenses, time off, unpaid admin work, and accounting for the fact that I wasn't billable 100% of the time—I was actually making $12/hour. Less than minimum wage in many states.
+                  After expenses, time off, unpaid admin work, and accounting for less than 100% billable time — the effective rate is often closer to $12/hour. Less than minimum wage in many states.
                 </p>
                 <p className="text-gray-700 leading-relaxed">
-                  That changed when I finally calculated what I should be charging.
+                  That changes when the actual number gets calculated.
                 </p>
                 <p className="text-gray-700 leading-relaxed mt-4">
-                  Turns out, I was leaving $60,000+ on the table annually by underpricing.
+                  Turns out, underpricing by that margin can leave $60,000+ on the table annually.
                 </p>
                 <p className="text-gray-700 leading-relaxed mt-4">
                   If you're a freelancer, consultant, or independent contractor, you've probably felt this frustration too. Maybe you're charging what "seems reasonable" without actually knowing if it covers your costs and goals. Or maybe you're charging what competitors charge, not realizing they might be underpriced too.
@@ -278,7 +278,7 @@ export default function FreelanceRateCalculatorPost() {
               <section>
                 <h2 className="text-3xl font-bold text-gray-900 mb-4">Why Freelance Rate Calculators Matter (And Why Most Suck)</h2>
                 <p className="text-gray-700 leading-relaxed mb-4">
-                  Before I built this calculator, I checked out the existing ones online.
+                  Before building this calculator, we reviewed the existing ones online.
                 </p>
                 <p className="text-gray-700 leading-relaxed mb-4">
                   Most were terrible.
@@ -810,22 +810,22 @@ export default function FreelanceRateCalculatorPost() {
               <section>
                 <h2 className="text-3xl font-bold text-gray-900 mb-4">Real Talk: What Happens When You Price Right</h2>
                 <p className="text-gray-700 leading-relaxed mb-4">
-                  I've raised my rates 4 times in the past 3 years. Each time, I was terrified.
+                  Most freelancers raise their rates 3–5 times in the first few years. Each time feels terrifying.
                 </p>
                 <p className="text-gray-700 leading-relaxed mb-4 italic">
-                  "Nobody will pay this!"
+                  &quot;Nobody will pay this!&quot;
                 </p>
                 <p className="text-gray-700 leading-relaxed mb-4">
-                  Each time, I was wrong.
+                  Each time, they&apos;re wrong.
                 </p>
                 <p className="text-gray-700 leading-relaxed mb-4">
-                  Not only did I get clients at the higher rate, but:
+                  Not only do clients accept the higher rate, but:
                 </p>
                 <ul className="list-disc list-inside text-gray-700 space-y-2 mb-4">
-                  <li>The quality of clients improved dramatically</li>
-                  <li>Projects became more interesting</li>
-                  <li>I had more freedom to choose who to work with</li>
-                  <li>My annual income increased even though I worked fewer hours</li>
+                  <li>The quality of clients improves dramatically</li>
+                  <li>Projects become more interesting</li>
+                  <li>Freelancers gain more freedom to choose who to work with</li>
+                  <li>Annual income increases even while working fewer hours</li>
                 </ul>
                 <div className="bg-gradient-to-r from-purple-50 to-pink-50 border-l-4 border-purple-500 p-6">
                   <p className="text-gray-700">

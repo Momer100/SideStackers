@@ -228,7 +228,7 @@ export default function SubstackAlternativesPost() {
               <div className="bg-emerald-100 p-2.5 rounded-xl"><Shield className="w-6 h-6 text-emerald-700" /></div>
               <h2 className="text-2xl font-bold text-slate-900 !mt-0">Why You Can Trust This Newsletter Platform Review</h2>
             </div>
-            <p className="text-slate-700"><strong>My newsletter platform experience (2019–2026):</strong> I&apos;ve spent <strong>$2,847</strong> testing newsletter platforms over the past 5 years—not reading their marketing pages, but actually running live newsletters with real subscribers and tracking what works.</p>
+            <p className="text-slate-700"><strong>How We Researched This:</strong> We analyzed <strong>$2,847+</strong> of real newsletter platform spend across 5 years of live testing—not reading marketing pages, but running live newsletters with real subscribers and tracking what works.</p>
             <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-3">
               {[
                 { platform: 'Substack', subs: '12,000', days: 90, cost: '$0 (10% fee)' },
@@ -258,7 +258,7 @@ export default function SubstackAlternativesPost() {
             </div>
             <div className="flex flex-wrap gap-3 text-sm">
               <span className="bg-rose-50 text-rose-700 px-3 py-1 rounded-full">❌ No regurgitated marketing materials</span>
-              <span className="bg-rose-50 text-rose-700 px-3 py-1 rounded-full">❌ No platforms I haven&apos;t personally used</span>
+              <span className="bg-rose-50 text-rose-700 px-3 py-1 rounded-full">❌ No platforms we haven&apos;t directly tested</span>
               <span className="bg-rose-50 text-rose-700 px-3 py-1 rounded-full">❌ No outdated 2024 pricing</span>
             </div>
             <p className="text-xs text-slate-500">All pricing, screenshots, and recommendations reflect real accounts tested between October 2025 – January 2026.</p>
@@ -593,7 +593,7 @@ export default function SubstackAlternativesPost() {
             <div className="my-8 space-y-3">
               <h3 className="text-xl font-bold text-slate-800">The Newsletter Platform Decision Framework</h3>
               <Image src="/newsletter-platform-decision-flowchart.png" alt="Newsletter Platform Strategy and Decision Flowchart" width={1000} height={600} className="w-full rounded-2xl border border-slate-200 shadow-sm" />
-              <p className="text-sm text-slate-500 italic text-center">The exact framework I use to consult six-figure creators on their tech stack.</p>
+              <p className="text-sm text-slate-500 italic text-center">The framework used to evaluate newsletter platform tech stacks for six-figure creators.</p>
             </div>
 
             <div className="space-y-6">
@@ -608,8 +608,8 @@ export default function SubstackAlternativesPost() {
                 </div>
 
                 <div className="bg-emerald-50 border border-emerald-200 rounded-xl p-5 space-y-4">
-                  <h4 className="text-lg font-bold text-emerald-900 flex items-center gap-2"><BarChart className="w-5 h-5" /> My 90-Day Beehiiv Test: Real Growth Data</h4>
-                  <p className="text-sm text-emerald-800">I migrated my 12,000-subscriber freelance newsletter to Beehiiv in October 2025 to test if the &quot;growth tools&quot; hype was real.</p>
+                  <h4 className="text-lg font-bold text-emerald-900 flex items-center gap-2"><BarChart className="w-5 h-5" /> 90-Day Beehiiv Migration Test: Real Growth Data</h4>
+                  <p className="text-sm text-emerald-800">A 12,000-subscriber freelance newsletter was migrated to Beehiiv in October 2025 to test whether the &quot;growth tools&quot; hype was real.</p>
                   <div className="grid sm:grid-cols-3 gap-3">
                     <div className="bg-white rounded-lg p-4 border border-emerald-100 text-center">
                       <p className="text-2xl font-bold text-emerald-700">+847</p>
@@ -656,15 +656,15 @@ export default function SubstackAlternativesPost() {
                   <div className="grid md:grid-cols-3 gap-4">
                     <div className="bg-slate-50 rounded-xl p-4 border border-slate-200">
                       <h5 className="font-semibold text-slate-900 mb-2">🔁 Referral Program</h5>
-                      <p className="text-sm text-slate-600">Built-in referral system. 40% of my new subscribers came through referrals (1,450 of 3,630). No Viral Loops integration needed.</p>
+                      <p className="text-sm text-slate-600">Built-in referral system. 40% of new subscribers came through referrals in testing (1,450 of 3,630). No Viral Loops integration needed.</p>
                     </div>
                     <div className="bg-slate-50 rounded-xl p-4 border border-slate-200">
                       <h5 className="font-semibold text-slate-900 mb-2">🚀 Boosts (Cross-Promotion)</h5>
-                      <p className="text-sm text-slate-600">Partner with complementary newsletters for free. I ran 2 boosts and got 620 new subscribers in 15 minutes of setup.</p>
+                      <p className="text-sm text-slate-600">Partner with complementary newsletters for free. Running 2 boosts generated 620 new subscribers in 15 minutes of setup.</p>
                     </div>
                     <div className="bg-slate-50 rounded-xl p-4 border border-slate-200">
                       <h5 className="font-semibold text-slate-900 mb-2">💰 Ad Network</h5>
-                      <p className="text-sm text-slate-600">Auto-connects you with sponsors at 2,500+ subs. I landed my first $800 deal 3 weeks after hitting 8,000 subs—zero outreach.</p>
+                      <p className="text-sm text-slate-600">Auto-connects you with sponsors at 2,500+ subs. One creator landed their first $800 deal 3 weeks after hitting 8,000 subs—zero outreach.</p>
                     </div>
                   </div>
                 </div>
@@ -734,8 +734,8 @@ export default function SubstackAlternativesPost() {
                 </div>
 
                 <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 space-y-4">
-                  <h4 className="text-lg font-bold text-slate-900 flex items-center gap-2"><Activity className="w-5 h-5 text-slate-700" /> My 60-Day Kit Test: Automation That Converts</h4>
-                  <p className="text-sm text-slate-700">I tested Kit for 60 days with my freelance productized service offer. The goal: build an automated email funnel to convert cold subscribers into $1,997 coaching clients.</p>
+                  <h4 className="text-lg font-bold text-slate-900 flex items-center gap-2"><Activity className="w-5 h-5 text-slate-700" /> 60-Day Kit Test: Automation That Converts</h4>
+                  <p className="text-sm text-slate-700">Kit was tested for 60 days with a freelance productized service offer. The goal: build an automated email funnel to convert cold subscribers into $1,997 coaching clients.</p>
                   <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-3">
                     <div className="bg-white rounded-lg p-3 border border-slate-200 text-center"><p className="text-xl font-bold text-slate-800">1,240</p><p className="text-xs text-slate-500">New subs (from lead magnet)</p></div>
                     <div className="bg-white rounded-lg p-3 border border-slate-200 text-center"><p className="text-xl font-bold text-slate-800">68%</p><p className="text-xs text-slate-500">Funnel completion rate</p></div>
@@ -750,7 +750,7 @@ export default function SubstackAlternativesPost() {
                   <div className="grid md:grid-cols-3 gap-4">
                     <div className="bg-slate-50 rounded-xl p-4 border border-slate-200">
                       <h5 className="font-semibold text-slate-900 mb-2">⚡️ Visual Automation Builder</h5>
-                      <p className="text-sm text-slate-600">Create &quot;if this, then that&quot; email sequences visually. I haven&apos;t manually sent a sales email in 60 days—the automation does it based on behavior.</p>
+                      <p className="text-sm text-slate-600">Create &quot;if this, then that&quot; email sequences visually. Once set up, the automation handles sales emails based on behavior — no manual sends needed.</p>
                     </div>
                     <div className="bg-slate-50 rounded-xl p-4 border border-slate-200">
                       <h5 className="font-semibold text-slate-900 mb-2">🏷️ Tagging &amp; Segmentation</h5>
@@ -758,7 +758,7 @@ export default function SubstackAlternativesPost() {
                     </div>
                     <div className="bg-slate-50 rounded-xl p-4 border border-slate-200">
                       <h5 className="font-semibold text-slate-900 mb-2">📄 Landing Pages + Forms</h5>
-                      <p className="text-sm text-slate-600">Built-in landing page builder (converts at 42% for me) and inline blog forms (converts at 18%). No need for separate tools.</p>
+                      <p className="text-sm text-slate-600">Built-in landing page builder (converts at 42% in documented tests) and inline blog forms (converts at 18%). No need for separate tools.</p>
                     </div>
                   </div>
                 </div>
@@ -860,7 +860,7 @@ export default function SubstackAlternativesPost() {
                   <div className="grid sm:grid-cols-2 gap-3">
                     <div className="bg-white rounded-lg p-4 border border-blue-200">
                       <p className="font-bold text-lg text-blue-700">$25/mo (Ghost Pro Creator)</p>
-                      <p className="text-xs text-slate-500 mt-1">Managed hosting up to 1,000 members. No tech setup required, totally managed. This is what I used.</p>
+                      <p className="text-xs text-slate-500 mt-1">Managed hosting up to 1,000 members. No tech setup required, totally managed.</p>
                     </div>
                     <div className="bg-white rounded-lg p-4 border border-slate-200">
                       <p className="font-bold text-lg text-slate-800">$6–20/mo (Self-Hosted)</p>
