@@ -16,6 +16,16 @@ const getTodayIsoDate = (): string => new Date().toISOString().split('T')[0];
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'jira-alternatives',
+    title: 'Best Jira Alternatives 2026: 9 Better Options (Linear is #1)',
+    excerpt: 'Jira is too complex for most small teams. We compared 9 top alternatives including Linear, ClickUp, Asana, and Action to find the actual best project management tools for 2026.',
+    category: 'Project Management',
+    readTime: '18 min read',
+    publishedAt: '2026-04-16',
+    updatedAt: '2026-04-16',
+    author: 'SideStackers Editorial Team'
+  },
+  {
     slug: "beehiiv-review",
     title: "Beehiiv Review 2026: Is It Worth It? (Real Creator Data After 8 Months)",
     excerpt: "Honest Beehiiv review after 8 months. Grew from 3,200 to 8,400 subscribers, earned $6,652 through monetization. Includes pricing, features, and Beehiiv vs Substack comparison.",
