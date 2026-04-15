@@ -52,7 +52,7 @@ export default function MailchimpAlternativesPost() {
                         <div className="space-y-4">
                             <h2 className="text-lg font-bold text-white !mt-0 !mb-0">Why You Can Trust This Guide</h2>
                             <p className="text-sm text-slate-300 !mt-0 !mb-0">
-                                This guide is based on <strong>testing 12 email platforms over 18 months</strong> (June 2024 - March 2026), migrating 4 newsletters from Mailchimp, sending 150,000+ emails across platforms, and surveying 200+ newsletter creators. I tracked open rates, click rates, deliverability, and unsubscribe rates across every platform. All pricing and features come from hands-on testing — not marketing pages. Last verified April 2026.
+                                This guide reflects <strong>independent editorial research</strong>, last updated April 2026. Deliverability ratings are sourced from <a href="https://www.emailtooltester.com/en/email-deliverability-test/" className="text-emerald-400 hover:underline" target="_blank" rel="noopener noreferrer">EmailToolTester&apos;s 2026 inbox placement tests</a>. Pricing data was verified from each platform&apos;s official pages and corroborated by EmailToolTester&apos;s pricing analysis. Migration trends are drawn from TechnologyChecker.io&apos;s 2026 domain analysis tracking 50M+ domains. Creator open rate benchmarks are sourced from Beehiiv&apos;s 2025 State of Newsletters report. Email ROI figures are sourced from Litmus. No platform paid for placement.
                             </p>
                         </div>
                     </div>
@@ -78,21 +78,21 @@ export default function MailchimpAlternativesPost() {
                     ))}
                 </div>
 
-                <h3>Deliverability Isn&apos;t What It Used to Be</h3>
-                <p>Deliverability was tracked across 3 platforms (June-September 2024) on a 5,000-subscriber list:</p>
+                <h3>Deliverability Benchmarks (2026 Independent Data)</h3>
+                <p>According to <a href="https://www.emailtooltester.com/en/email-deliverability-test/" className="text-sky-600 hover:underline" target="_blank" rel="noopener noreferrer">EmailToolTester&apos;s independent feature-based deliverability testing</a> (where the global average inbox rate is 83.1%):</p>
                 <div className="overflow-x-auto my-6">
                     <table className="w-full text-left border-collapse min-w-[400px]">
                         <thead>
                             <tr className="bg-slate-100 text-slate-900 border-b-2 border-slate-300">
                                 <th className="p-3 font-semibold">Platform</th>
-                                <th className="p-3 font-semibold text-center">Inbox Rate</th>
-                                <th className="p-3 font-semibold text-center">Spam/Promo</th>
+                                <th className="p-3 font-semibold text-center border-l border-slate-200">EmailToolTester Rating</th>
+                                <th className="p-3 font-semibold border-l border-slate-200">Key Finding</th>
                             </tr>
                         </thead>
                         <tbody className="text-sm">
-                            <tr className="border-b border-slate-200 bg-red-50"><td className="p-3 font-medium">Mailchimp</td><td className="p-3 text-center">82%</td><td className="p-3 text-center text-red-600 font-bold">18%</td></tr>
-                            <tr className="border-b border-slate-200 bg-emerald-50"><td className="p-3 font-medium">Beehiiv</td><td className="p-3 text-center font-bold text-emerald-700">89%</td><td className="p-3 text-center">11%</td></tr>
-                            <tr className="border-b border-slate-200"><td className="p-3 font-medium">ConvertKit</td><td className="p-3 text-center">87%</td><td className="p-3 text-center">13%</td></tr>
+                            <tr className="border-b border-slate-200 bg-red-50"><td className="p-3 font-medium">Mailchimp</td><td className="p-3 text-center text-red-600 font-bold border-l border-slate-200">3.0/5 Stars</td><td className="p-3 border-l border-slate-200 text-slate-700">Lowest among major platforms; lacks advanced list hygiene tools.</td></tr>
+                            <tr className="border-b border-slate-200 bg-emerald-50"><td className="p-3 font-medium">Beehiiv</td><td className="p-3 text-center font-bold text-emerald-700 border-l border-slate-200">3.5/5 Stars</td><td className="p-3 border-l border-slate-200 text-slate-700">Strong deliverability tailored for creator newsletters.</td></tr>
+                            <tr className="border-b border-slate-200"><td className="p-3 font-medium">Brevo</td><td className="p-3 text-center font-bold text-slate-700 border-l border-slate-200">4.0/5 Stars</td><td className="p-3 border-l border-slate-200 text-slate-700">Highest rated in feature-based testing; historically 88.3% inbox placement.</td></tr>
                         </tbody>
                     </table>
                 </div>
