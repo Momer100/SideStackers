@@ -154,12 +154,14 @@ export default function JiraAlternativesPost() {
                 <h2>Why Switch from Jira? (The Problems)</h2>
                 <p>Jira remains the default choice for massive enterprise organizations, but for startups, agencies, and small software teams, it rapidly becomes a workflow bottleneck. Here is why modern teams are migrating away:</p>
 
-                <div className="grid md:grid-cols-2 gap-4 my-8">
+                <div className="grid md:grid-cols-2 gap-5 my-8">
                     {[
                         { title: 'Overwhelming Complexity', desc: 'Jira was designed for 500+ person enterprises. With 50+ configuration options per project, custom schemes, and complex JQL querying requirements, it is massive overkill for small squads.' },
-                        { title: 'Heavy, Dated UX', desc: 'Jira\'s interface is notoriously slow and cluttered. Opening issues requires multiple clicks through modal popups, whereas modern tools like Linear are lightning-fast and keyboard-first.' },
+                        { title: 'Heavy, Dated UX', desc: 'Jira\'s fundamental interface feels cluttered. Opening issues requires multiple clicks through nested modal popups, frustrating developers who expect modern, stripped-down designs.' },
+                        { title: 'Expensive for Small Teams', desc: 'Jira pricing scales aggressively. While the $8.15 base rate sounds innocent, adding essential marketplace plugins for basic functionality like resource management pushes the true cost per user incredibly high.' },
                         { title: 'Requires a Dedicated Admin', desc: 'Configuring workflows, permission schemes, and automations in Jira practically requires a full-time administrator. Small teams end up wasting precious developer hours managing the PM tool.' },
                         { title: 'Non-Developers Reject It', desc: 'Because Jira is heavily developer-centric (using terms like Epic, Sprint, and Story Points), cross-functional adoption drops. Marketing and design teams typically abandon it for spreadsheets.' },
+                        { title: 'Slow Performance', desc: 'Jira\'s heavy architecture requires loading states for basic actions. Industry benchmarks show that navigating 50 issues takes over four minutes in Jira compared to under 45 seconds in native apps.' },
                     ].map((m) => (
                         <div key={m.title} className="bg-white border border-slate-200 rounded-xl p-6 shadow-sm">
                             <h4 className="flex items-center gap-2 mt-0 text-slate-900 border-b pb-2"><X className="w-5 h-5 text-red-500 shrink-0" /> {m.title}</h4>
