@@ -173,6 +173,35 @@ export default function ClientOnboardingChecklistPost() {
                 <h4 className="font-bold text-slate-900 mt-8 mb-2">Step 2: Send Proposal (Within 24 Hours)</h4>
                 <p><strong>Goal:</strong> Document scope, deliverables, pricing, and timeline in writing.</p>
                 <p>A well-structured proposal must include: project overview (restating client goals), specific scope of work, what&apos;s <strong>NOT</strong> included (prevents scope creep), timeline with milestones, pricing with payment schedule, your process, and clear next steps.</p>
+
+                <div className="grid md:grid-cols-2 gap-4 my-4">
+                    <div className="bg-emerald-50 border border-emerald-200 rounded-xl p-5">
+                        <h5 className="font-bold text-emerald-900 mt-0 mb-2">✅ Included (Example: Web Design)</h5>
+                        <ul className="space-y-1 text-sm text-emerald-800 mb-0">
+                            <li>Homepage design (desktop + mobile)</li>
+                            <li>3 inner pages (About, Services, Contact)</li>
+                            <li>2 rounds of revisions</li>
+                            <li>Final files (Figma + exported PNGs)</li>
+                            <li>2-week timeline</li>
+                        </ul>
+                    </div>
+                    <div className="bg-red-50 border border-red-200 rounded-xl p-5">
+                        <h5 className="font-bold text-red-900 mt-0 mb-2">❌ NOT Included</h5>
+                        <ul className="space-y-1 text-sm text-red-800 mb-0">
+                            <li>Logo design (existing logo will be used)</li>
+                            <li>Copywriting (client provides all text)</li>
+                            <li>Development/coding (design only)</li>
+                            <li>Additional pages beyond 4 listed</li>
+                            <li>Revisions beyond 2 rounds ($150/hour for additional)</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div className="bg-slate-50 border border-slate-200 rounded-xl p-4 my-4">
+                    <h5 className="font-bold text-slate-900 mt-0 mb-2 text-sm">Proposal Tools</h5>
+                    <p className="text-sm text-slate-600 mb-0">Notion (free, professional appearance) · Google Docs (simple, shareable) · Proposify ($19/month) · PandaDoc ($19/month, includes e-signature) · Better Proposals ($19/month)</p>
+                </div>
+
                 <p className="text-sm text-slate-600"><strong>Time:</strong> 45-90 minutes first time, 15 minutes with template. <Link href="/blog/freelance-proposal-template" className="text-sky-600 hover:underline">Read: Freelance Proposal Template &rarr;</Link></p>
 
                 <h4 className="font-bold text-slate-900 mt-8 mb-2">Step 3: Contract Signing (E-Signature)</h4>
@@ -192,6 +221,22 @@ export default function ClientOnboardingChecklistPost() {
                         <div>✅ Signatures (both parties, dated)</div>
                     </div>
                 </div>
+
+                <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 my-4">
+                    <h5 className="font-bold text-slate-900 mt-0 mb-3">Key Contract Clause Examples</h5>
+                    <div className="space-y-3 text-sm text-slate-700 mb-0">
+                        <div><strong>Payment terms:</strong> &quot;50% deposit ($1,750) due upon signing. Final 50% ($1,750) due upon project completion before file delivery. Late payments incur 5% fee per week.&quot;</div>
+                        <div><strong>Scope changes:</strong> &quot;Any work beyond defined scope will be billed at $150/hour, invoiced monthly, due within 15 days.&quot;</div>
+                        <div><strong>Intellectual property:</strong> &quot;Client owns final deliverables upon full payment. Contractor retains right to display work in portfolio.&quot;</div>
+                        <div><strong>Termination:</strong> &quot;Either party may terminate with 7 days written notice. Client pays for work completed to date at hourly rate ($150/hour).&quot;</div>
+                    </div>
+                </div>
+
+                <div className="bg-slate-50 border border-slate-200 rounded-xl p-4 my-4">
+                    <h5 className="font-bold text-slate-900 mt-0 mb-2 text-sm">E-Signature Tools</h5>
+                    <p className="text-sm text-slate-600 mb-0">DocuSign ($10/month) · HelloSign ($15/month) · PandaDoc ($19/month) · Adobe Sign ($12.99/month) · Notion signature blocks (free — client types name + date)</p>
+                </div>
+
                 <p className="text-sm text-slate-600"><strong>Recommendation:</strong> Get contract reviewed by lawyer once ($300-500), then reuse template. <Link href="/blog/freelance-contract-template" className="text-sky-600 hover:underline">Read: Freelance Contract Template &rarr;</Link></p>
 
                 <h4 className="font-bold text-slate-900 mt-8 mb-2">Step 4: Invoice + Collect Deposit</h4>
@@ -201,6 +246,21 @@ export default function ClientOnboardingChecklistPost() {
                     <li><strong>100% upfront</strong> &mdash; Projects under $1,000, new clients with red flags</li>
                     <li><strong>33% in 3 payments</strong> &mdash; Large projects over $10K (start, midpoint, completion)</li>
                 </ul>
+
+                <div className="bg-white border border-slate-200 rounded-xl p-5 my-4 shadow-sm">
+                    <h5 className="font-bold text-slate-900 mt-0 mb-3">Invoice Must Include</h5>
+                    <div className="grid md:grid-cols-2 gap-x-6 gap-y-1 text-sm text-slate-700 mb-3">
+                        <div>✅ Invoice number (#2024-001, etc.)</div>
+                        <div>✅ Date issued + due date</div>
+                        <div>✅ Your business info (name, address, email)</div>
+                        <div>✅ Client info (name, business, email)</div>
+                        <div>✅ Line items (&quot;Website Design - Deposit 1 of 2: $1,750&quot;)</div>
+                        <div>✅ Total amount due + payment methods</div>
+                    </div>
+                    <h5 className="font-bold text-slate-900 mt-3 mb-2 text-sm">Invoicing Tools</h5>
+                    <p className="text-sm text-slate-600 mb-0">Contra (free, 0% fees) · Wave (free) · FreshBooks ($15/month) · QuickBooks ($15/month) · PayPal (3% fee) · Stripe (2.9% + $0.30 fee)</p>
+                </div>
+
                 <p className="text-sm text-slate-600 bg-amber-50 border border-amber-200 rounded-lg p-3"><strong>Important:</strong> Never start work until the deposit has cleared. Professional clients expect this. Clients who refuse deposits are a major red flag — walk away.</p>
 
                 <hr className="my-12 border-slate-200" />
@@ -220,6 +280,33 @@ export default function ClientOnboardingChecklistPost() {
                         <li><strong>Review timeline</strong> (10 min) &mdash; Milestone dates, client review dates, final delivery date</li>
                         <li><strong>Questions</strong> (10 min) &mdash; Address any concerns, clarify scope if needed</li>
                     </ol>
+                </div>
+
+                <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 my-4">
+                    <h5 className="font-bold text-slate-900 mt-0 mb-2">Kickoff Summary Email Template</h5>
+                    <pre className="text-xs text-slate-600 mb-0 bg-white p-4 rounded-lg border border-slate-200 overflow-x-auto whitespace-pre-wrap">{`Subject: [Project Name] Kickoff Summary
+
+Hi [Client Name],
+
+Great kickoff call today! Here's a quick recap:
+
+✅ Timeline:
+- Week 1 (Feb 10-16): Initial concepts
+- Week 2 (Feb 17-23): Revisions
+- Delivery: Feb 24
+
+✅ Next steps:
+- You: Send logo files + brand colors by Feb 8
+- Me: Share initial concepts by Feb 10
+- Both: Weekly check-in Mondays at 2pm
+
+✅ Communication:
+- Email: [your email] (24-48 hour response)
+- Progress updates: [Notion link]
+
+Let me know if I missed anything!
+
+[Your Name]`}</pre>
                 </div>
 
                 <h4 className="font-bold text-slate-900 mt-8 mb-2">Step 6: Project Setup (Tools, Access, Organization)</h4>
@@ -264,9 +351,65 @@ export default function ClientOnboardingChecklistPost() {
                 <p><strong>Goal:</strong> Share progress, address questions, stay aligned.</p>
                 <p>Each 30-minute check-in should cover: progress update (10 min), client feedback (10 min), next steps (5 min), and quick wins/celebrations (5 min). Between meetings, send async updates via email or project dashboard to keep clients informed without scheduling additional calls.</p>
 
+                <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 my-4">
+                    <h5 className="font-bold text-slate-900 mt-0 mb-2">Async Update Email Template</h5>
+                    <pre className="text-xs text-slate-600 mb-0 bg-white p-4 rounded-lg border border-slate-200 overflow-x-auto whitespace-pre-wrap">{`Subject: [Project Name] Update - Week 1
+
+Hi [Client],
+
+Quick update on progress:
+
+✅ Completed:
+- Homepage initial concept (3 directions)
+- Mobile layouts for option A
+
+🚧 In progress:
+- Inner page designs
+- Responsive breakpoints
+
+📅 Next:
+- Your feedback on homepage (by Thursday)
+- Weekly check-in Monday 2pm
+
+View progress: [Notion link]
+
+Questions? Reply here or we'll discuss Monday.
+
+[Your Name]`}</pre>
+                </div>
+
                 <h4 className="font-bold text-slate-900 mt-8 mb-2">Step 9: Milestone Delivery &amp; Approval</h4>
                 <p><strong>Goal:</strong> Get explicit approval at each milestone, prevent endless revisions.</p>
                 <p>For each milestone: complete the work, do a quality check, share with the client with specific questions (&quot;Which direction do you prefer?&quot;), request feedback by a deadline, make revisions, then request <strong>written approval</strong> before proceeding to the next milestone. Written approvals prevent &quot;I didn&apos;t approve that&quot; disputes later.</p>
+
+                <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 my-4">
+                    <h5 className="font-bold text-slate-900 mt-0 mb-2">Milestone Delivery Email Template</h5>
+                    <pre className="text-xs text-slate-600 mb-0 bg-white p-4 rounded-lg border border-slate-200 overflow-x-auto whitespace-pre-wrap">{`Subject: [Project Name] - Milestone 1 Ready for Review
+
+Hi [Client],
+
+Homepage initial concepts are ready! 🎨
+
+🎨 What you're seeing:
+- 3 design directions (A, B, C)
+- Desktop and mobile layouts
+- Note: this is initial concept (colors, fonts, layout)
+  — details come in next round
+
+👀 Please review:
+- Which direction resonates most (A, B, or C)?
+- Any immediate concerns or must-change items?
+- Deadline: Feedback by Thursday Feb 14 to stay on track
+
+📝 How to give feedback:
+- Click into Figma: [link]
+- Use comment feature (click anywhere and type)
+- Or reply to this email with thoughts
+
+Next: I'll incorporate feedback and move to final revisions.
+
+[Your Name]`}</pre>
+                </div>
 
                 <hr className="my-12 border-slate-200" />
 
@@ -282,6 +425,54 @@ export default function ClientOnboardingChecklistPost() {
                     <li><strong>Deliver final files</strong> &mdash; Upload to Google Drive or Dropbox with download access</li>
                     <li><strong>Send handoff documentation</strong> &mdash; How to use files, any notes, support info</li>
                 </ol>
+
+                <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 my-4">
+                    <h5 className="font-bold text-slate-900 mt-0 mb-2">Final Delivery Email Template</h5>
+                    <pre className="text-xs text-slate-600 mb-0 bg-white p-4 rounded-lg border border-slate-200 overflow-x-auto whitespace-pre-wrap">{`Subject: [Project Name] - Final Delivery
+
+Hi [Client],
+
+Project complete! 🎉
+
+📁 Files:
+Download link: [Google Drive link]
+
+What's included:
+- Homepage design (Figma file)
+- 3 inner pages (Figma file)
+- Exported PNG files (desktop + mobile)
+- Brand colors + fonts doc
+
+📝 Notes:
+- Figma files are editable (you have editor access)
+- PNG files ready to hand to developer
+- Brand guide has hex codes, font names
+
+💬 Next:
+- Review files, let me know if any issues
+- Available for questions next 7 days (included)
+- After that, support is $150/hour if needed
+
+Thanks for being great to work with!
+
+[Your Name]`}</pre>
+                </div>
+
+                <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 my-4">
+                    <h5 className="font-bold text-slate-900 mt-0 mb-2">File Organization Best Practice</h5>
+                    <pre className="text-xs text-slate-600 mb-0 bg-white p-4 rounded-lg border border-slate-200 overflow-x-auto whitespace-pre-wrap">{`📂 [Client Name] - Final Deliverables
+  ├── 📂 Editable Files
+  │     └── design.fig (Figma source file)
+  ├── 📂 Export - Desktop
+  │     ├── homepage-desktop.png
+  │     ├── about-desktop.png
+  │     └── contact-desktop.png
+  ├── 📂 Export - Mobile
+  │     ├── homepage-mobile.png
+  │     └── about-mobile.png
+  ├── 📄 Brand Guide.pdf
+  └── 📄 README.txt (how to use files)`}</pre>
+                </div>
 
                 <h4 className="font-bold text-slate-900 mt-8 mb-2">Step 11: Post-Project Follow-Up</h4>
                 <p><strong>Goal:</strong> Request testimonial, stay top-of-mind, open the door for future work.</p>
