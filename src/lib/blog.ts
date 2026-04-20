@@ -9,12 +9,27 @@ export interface BlogPost {
   publishedAt: string;
   updatedAt: string;
   author: string;
+  status?: 'draft' | 'published';
 }
+
+/** Returns only published posts (drafts filtered out). Use this for all public-facing listings. */
+export const getPublishedPosts = (): BlogPost[] =>
+  blogPosts.filter(post => post.status !== 'draft');
 
 const defaultPublishDate = '2026-01-16';
 const getTodayIsoDate = (): string => new Date().toISOString().split('T')[0];
 
 export const blogPosts: BlogPost[] = [
+  {
+    slug: 'client-onboarding-checklist',
+    title: 'Client Onboarding Checklist: Free Template + Process (2026)',
+    excerpt: 'Complete client onboarding checklist with free Notion template. Step-by-step process: discovery, proposal, contract, kickoff, delivery. Prevents scope creep and payment disputes.',
+    category: 'Freelance Guides',
+    readTime: '22 min read',
+    publishedAt: '2026-04-20',
+    updatedAt: '2026-04-20',
+    author: 'SideStackers Editorial Team'
+  },
   {
     slug: 'jira-alternatives',
     title: 'Best Jira Alternatives 2026: 9 Better Options (Linear is #1)',

@@ -5,7 +5,7 @@ import { Button } from '@/components/ui/button';
 import { TrendingUp, Check, Calculator, Briefcase } from 'lucide-react';
 import Link from 'next/link';
 import { tools } from '@/lib/tools';
-import { blogPosts } from '@/lib/blog';
+import { getPublishedPosts } from '@/lib/blog';
 import { LeadMagnetBox } from '@/components/LeadMagnetBox';
 
 const ogImage = 'https://www.sidestackers.com/opengraph-image';
@@ -47,7 +47,7 @@ export default function SideStackers() {
   } as const;
 
 
-  const latestPosts = [...blogPosts]
+  const latestPosts = [...getPublishedPosts()]
     .sort((a, b) => new Date(b.publishedAt).getTime() - new Date(a.publishedAt).getTime())
     .slice(0, 4)
     .map(post => ({

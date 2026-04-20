@@ -4,7 +4,7 @@ import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Clock, ArrowRight } from 'lucide-react';
 import Link from 'next/link';
-import { blogPosts } from '@/lib/blog';
+import { getPublishedPosts } from '@/lib/blog';
 
 const ogImage = 'https://www.sidestackers.com/blog/opengraph-image';
 
@@ -39,7 +39,7 @@ export const metadata: Metadata = {
 };
 
 export default function BlogPage() {
-  const sortedPosts = [...blogPosts].sort((a, b) => new Date(b.publishedAt).getTime() - new Date(a.publishedAt).getTime());
+  const sortedPosts = [...getPublishedPosts()].sort((a, b) => new Date(b.publishedAt).getTime() - new Date(a.publishedAt).getTime());
   const [featured] = sortedPosts;
   const categories = Array.from(new Set(sortedPosts.map((post) => post.category)));
 

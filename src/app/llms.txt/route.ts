@@ -1,4 +1,4 @@
-import { blogPosts } from '@/lib/blog';
+import { getPublishedPosts } from '@/lib/blog';
 
 export const dynamic = 'force-static';
 
@@ -29,7 +29,7 @@ Description: SideStackers provides free tools and practical guides to help freel
 - ${baseUrl}/income-tracker-calculator
 
 ## Blog Posts
-${blogPosts.map(post => `- [${post.title}](${baseUrl}/blog/${post.slug})`).join('\n')}
+${getPublishedPosts().map(post => `- [${post.title}](${baseUrl}/blog/${post.slug})`).join('\n')}
 
 ## Sitemaps
 - ${baseUrl}/sitemap.xml
