@@ -18,7 +18,7 @@ export default function ConvertKitAlternativesPost() {
         { question: "Does MailerLite have automation like ConvertKit?", answer: "Yes, MailerLite has automation but it's simpler than ConvertKit's visual builder. MailerLite supports basic automations (welcome emails, triggered sequences) but lacks ConvertKit's advanced conditional logic and tag-based workflows. Good for basic needs, not complex funnels." },
         { question: "Is ActiveCampaign better than ConvertKit?", answer: "ActiveCampaign is better than ConvertKit for businesses needing CRM + email combined, lead scoring, and advanced automation. ConvertKit is better for creators wanting simplicity, unlimited landing pages, and creator-focused features. ActiveCampaign costs 93% more ($79 vs $41 at 5K subs)." },
         { question: "How much does ConvertKit cost compared to alternatives?", answer: "ConvertKit costs $9-79/month (1K-10K subscribers). MailerLite is 56% cheaper ($18 vs $41 at 5K). Beehiiv costs similar ($49 vs $41) but includes referral program + ad network. ActiveCampaign costs 93% more ($79 vs $41). Drip costs 275% more ($154 vs $41)." },
-        { question: "Can I use Beehiiv and ConvertKit together?", answer: "Yes, many creators use Beehiiv for newsletter growth and ConvertKit for course sales sequences. This hybrid approach combines Beehiiv's referral program + ad network with ConvertKit's advanced automation for product launches." },
+        { question: "Can I use Beehiiv and ConvertKit together?", answer: "Yes, many creators use Beehiiv for newsletter growth and ConvertKit for course sales sequences. This hybrid approach costs approximately $90/month total (Beehiiv Grow $49 + ConvertKit Creator $41) but optimizes for both use cases — combining Beehiiv's referral program + ad network with ConvertKit's advanced automation for product launches." },
         { question: "What is the easiest email platform to use?", answer: "AWeber is the easiest email platform with simple interface and no-frills features. MailerLite is also very easy. ConvertKit balances ease-of-use with powerful features. Beehiiv is easiest for newsletter-specific tasks." },
         { question: "Should I switch from ConvertKit to Beehiiv?", answer: "Switch from ConvertKit to Beehiiv if you publish newsletters (not selling courses) and want growth features (referral program, ad network). Stay with ConvertKit if you sell courses and need advanced automation + unlimited landing pages." },
         { question: "Does ConvertKit have a referral program?", answer: "No, ConvertKit does not have a built-in referral program. To run referrals on ConvertKit, you'd need third-party tools like GrowSurf ($50+/month) or manual tracking. Beehiiv has a referral program built-in on all plans." },
@@ -211,6 +211,20 @@ export default function ConvertKitAlternativesPost() {
                             <li>⚠️ Email sequences drive your revenue</li>
                         </ul>
                     </div>
+                </div>
+                <div className="bg-white border border-slate-200 rounded-xl p-5 my-4 shadow-sm">
+                    <h4 className="font-bold text-slate-900 mt-0 mb-3">What Changes When Newsletter Creators Switch from ConvertKit to Beehiiv</h4>
+                    <div className="grid md:grid-cols-2 gap-4 text-sm">
+                        <div className="bg-slate-50 rounded-lg p-3">
+                            <p className="font-semibold text-slate-700 mb-1">On ConvertKit (newsletter use)</p>
+                            <ul className="text-slate-600 space-y-1 mb-0"><li>Growth: organic-only acquisition</li><li>Monetization: paid subscriptions only</li><li>Features used: ~30% (most automation unused for newsletters)</li><li>Cost: $41/month at 5,000 subs</li></ul>
+                        </div>
+                        <div className="bg-emerald-50 rounded-lg p-3">
+                            <p className="font-semibold text-emerald-800 mb-1">After switching to Beehiiv</p>
+                            <ul className="text-emerald-700 space-y-1 mb-0"><li>Growth: organic + referral program (100-200 extra subs/month)</li><li>Monetization: paid subs + ad network ($200-500/month)</li><li>Features used: ~80% (purpose-built for newsletters)</li><li>Cost: $49/month at 5,000 subs (+$8)</li></ul>
+                        </div>
+                    </div>
+                    <p className="text-xs text-slate-500 mt-3 mb-0">Based on documented creator migration reports. Individual results vary by niche, list engagement, and publishing frequency.</p>
                 </div>
                 <p className="text-sm text-slate-600 bg-slate-50 border border-slate-200 rounded-lg p-3"><strong>Value comparison at 5,000 subscribers:</strong> ConvertKit ($41/mo) gives you automation + landing pages. Beehiiv ($49/mo) gives you referral program + ad network ($200-500/mo earnings). For newsletter creators, Beehiiv provides significantly more ROI despite costing $8 more.</p>
                 <p><a href="https://www.beehiiv.com/" target="_blank" rel="noopener noreferrer" className="text-emerald-600 hover:underline font-medium">Try Beehiiv Free (2,500 subs) &rarr;</a> &middot; <Link href="/blog/beehiiv-review" className="text-sky-600 hover:underline">Read full Beehiiv Review &rarr;</Link></p>
@@ -616,6 +630,8 @@ export default function ConvertKitAlternativesPost() {
                     <li><Link href="/blog/virtual-assistant-rates" className="text-sky-600 hover:underline">Virtual Assistant Rates 2026</Link></li>
                     <li><Link href="/freelance-rate-calculator" className="text-sky-600 hover:underline">Freelance Rate Calculator</Link></li>
                 </ul>
+
+                <p className="text-center text-sm text-slate-700 font-medium mt-8 mb-4">Don&apos;t pay for features you won&apos;t use. Don&apos;t skip features that drive revenue.</p>
 
                 <p className="text-xs text-slate-500 italic mt-12 bg-slate-50 p-4 border border-slate-200 rounded-lg"><strong>Editorial Disclosure:</strong> This post contains affiliate links. If you sign up for Beehiiv, Contra, or other platforms through our links, we may earn a commission at no extra cost to you. Platform data, pricing, and creator revenue ranges are drawn from published creator reports and verified platform pricing pages. No platform paid for placement in this comparison.</p>
             </PostShell>
