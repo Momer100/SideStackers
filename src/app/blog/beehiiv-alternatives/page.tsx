@@ -355,6 +355,29 @@ export default function BeehiivAlternativesPost() {
 
                 <p>MailerLite&apos;s primary advantage is price: $9-18/month vs. Beehiiv Grow&apos;s $49/month — saving $31-40/month ($372-480/year). What you give up: Beehiiv&apos;s referral program, ad network, and advanced analytics. The ROI question becomes critical here.</p>
 
+                <div className="grid md:grid-cols-2 gap-4 my-4">
+                    <div className="bg-emerald-50 border border-emerald-200 rounded-xl p-5">
+                        <h5 className="font-bold text-emerald-900 mt-0 mb-2">What you get ($9-18/month)</h5>
+                        <ul className="space-y-1 text-sm text-emerald-800 mb-0">
+                            <li>✅ Newsletter editor</li>
+                            <li>✅ Landing pages</li>
+                            <li>✅ Pop-ups</li>
+                            <li>✅ Basic automation</li>
+                            <li>✅ A/B testing</li>
+                            <li>✅ Analytics dashboard</li>
+                        </ul>
+                    </div>
+                    <div className="bg-red-50 border border-red-200 rounded-xl p-5">
+                        <h5 className="font-bold text-red-900 mt-0 mb-2">What you don&apos;t get</h5>
+                        <ul className="space-y-1 text-sm text-red-800 mb-0">
+                            <li>❌ No referral program (like Beehiiv)</li>
+                            <li>❌ No ad network</li>
+                            <li>❌ Limited email template depth</li>
+                            <li>❌ Basic analytics (no click maps, referral attribution)</li>
+                        </ul>
+                    </div>
+                </div>
+
                 <div className="bg-white border border-slate-200 rounded-xl p-5 my-4 shadow-sm">
                     <h4 className="font-bold text-slate-900 mt-0 mb-3">ROI Comparison at 5,000 Subscribers</h4>
                     <div className="overflow-x-auto">
@@ -407,6 +430,17 @@ export default function BeehiivAlternativesPost() {
                 </div>
 
                 <p>Buttondown is minimal by design: Markdown-based writing, a clean API, no visual templates, and privacy-focused (no tracking by default). It&apos;s not for growth — it&apos;s for developers who want complete control over the stack without marketing-platform overhead.</p>
+
+                <div className="bg-white border border-slate-200 rounded-xl p-5 my-4 shadow-sm">
+                    <h4 className="font-bold text-slate-900 mt-0 mb-3">Buttondown Features</h4>
+                    <div className="space-y-2 text-sm text-slate-700">
+                        <div><strong>Markdown-based writing:</strong> Write in plain Markdown instead of a visual editor. Ideal for developers who prefer text-first workflows and want clean HTML output.</div>
+                        <div><strong>REST API access:</strong> Automate subscriber management, sending, and analytics via API. Useful for developers integrating newsletters into existing apps or workflows.</div>
+                        <div><strong>Privacy-first:</strong> No open tracking pixels by default. Readers aren&apos;t tracked without consent — a differentiator for privacy-conscious audiences (particularly in tech niches).</div>
+                        <div><strong>No templates (bring your own design):</strong> No visual template library. You write the HTML/CSS or use plain Markdown. Full control, but no hand-holding for design.</div>
+                        <div><strong>Paid newsletters:</strong> Charge readers via Stripe integration. Simpler than Beehiiv&apos;s paid subscription flow but functional for developers who want to monetize without platform overhead.</div>
+                    </div>
+                </div>
 
                 <div className="grid md:grid-cols-2 gap-4 my-6">
                     <div className="bg-emerald-50 border border-emerald-200 rounded-xl p-5">
@@ -588,12 +622,42 @@ export default function BeehiivAlternativesPost() {
                 {/* FINAL RECOMMENDATION */}
                 <h2>Final Recommendation</h2>
                 <p>For most newsletter creators, <strong>Beehiiv remains the best platform</strong> — the referral program, ad network, and analytics provide 4-10X ROI on the subscription cost at 5,000+ subscribers.</p>
-                <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 my-4">
-                    <div className="grid md:grid-cols-2 gap-4 text-sm text-slate-700">
-                        <div><strong>Choose Beehiiv for:</strong> Growth as a primary goal, ad network monetization, data-driven optimization, weekly publishing cadence</div>
-                        <div><strong>Choose alternatives for:</strong> Substack (simplicity + community) · ConvertKit (selling courses) · Ghost (SEO + full CMS) · MailerLite (tight budget) · Buttondown (developer control)</div>
+
+                <div className="space-y-3 my-6">
+                    <div className="bg-blue-50 border border-blue-200 rounded-xl p-5">
+                        <h4 className="font-bold text-blue-900 mt-0 mb-2">For most creators: Beehiiv</h4>
+                        <ul className="space-y-1 text-sm text-blue-800 mb-0">
+                            <li>Free tier: 0-2,500 subscribers (start here, no commitment)</li>
+                            <li>Grow plan: $49/month when you hit 2,500 subs</li>
+                            <li>ROI: Ad network earns $200-500/month — covers platform cost 4-10X</li>
+                            <li>Growth: Referral program adds 100-200 subscribers/month at $0 cost</li>
+                        </ul>
+                    </div>
+                    <div className="bg-slate-50 border border-slate-200 rounded-xl p-5">
+                        <h4 className="font-bold text-slate-900 mt-0 mb-2">For pure writers: Substack</h4>
+                        <ul className="space-y-1 text-sm text-slate-700 mb-0">
+                            <li>Best if you just want to write — no configuration, no dashboards</li>
+                            <li>10% revenue share feels like $0 cost until you hit paid subscribers</li>
+                            <li>At $1,000+/month in paid subs, you lose $100+/month in fees — Beehiiv becomes cheaper</li>
+                        </ul>
+                    </div>
+                    <div className="bg-slate-50 border border-slate-200 rounded-xl p-5">
+                        <h4 className="font-bold text-slate-900 mt-0 mb-2">For course creators: ConvertKit</h4>
+                        <ul className="space-y-1 text-sm text-slate-700 mb-0">
+                            <li>Advanced automation Beehiiv lacks (if/then sequences, behavior triggers)</li>
+                            <li>Pairs well with Beehiiv: use Beehiiv for newsletter growth, ConvertKit for course sales sequences</li>
+                        </ul>
+                    </div>
+                    <div className="bg-slate-50 border border-slate-200 rounded-xl p-5">
+                        <h4 className="font-bold text-slate-900 mt-0 mb-2">For budget-conscious: MailerLite</h4>
+                        <ul className="space-y-1 text-sm text-slate-700 mb-0">
+                            <li>$9-18/month for basic newsletters — $31-40/month cheaper than Beehiiv</li>
+                            <li>No growth features: you manually acquire every subscriber without referral help</li>
+                        </ul>
                     </div>
                 </div>
+
+                <p className="text-sm text-slate-600 bg-amber-50 border border-amber-200 rounded-lg p-3"><strong>The bottom line:</strong> Choose the platform that helps you grow, not just the cheapest option. Beehiiv&apos;s growth tools (referral program + ad network) consistently pay for the platform several times over for creators who publish regularly and monetize.</p>
 
                 <hr className="my-12 border-slate-200" />
 
