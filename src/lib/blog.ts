@@ -21,6 +21,17 @@ const getTodayIsoDate = (): string => new Date().toISOString().split('T')[0];
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'beehiiv-alternatives',
+    title: 'Beehiiv Alternatives 2026: 7 Options Compared (With Pricing & ROI)',
+    excerpt: '7 Beehiiv alternatives compared: Substack, ConvertKit, Ghost, MailerLite, Buttondown. Pricing tables, migration guides, and ROI calculations for newsletter creators.',
+    category: 'Email Marketing',
+    readTime: '26 min read',
+    publishedAt: '2026-04-20',
+    updatedAt: '2026-04-20',
+    author: 'SideStackers Editorial Team',
+    status: 'draft',
+  },
+  {
     slug: 'client-onboarding-checklist',
     title: 'Client Onboarding Checklist: Free Template + Process (2026)',
     excerpt: 'Complete client onboarding checklist with free Notion template. Step-by-step process: discovery, proposal, contract, kickoff, delivery. Prevents scope creep and payment disputes.',
@@ -30,6 +41,7 @@ export const blogPosts: BlogPost[] = [
     updatedAt: '2026-04-20',
     author: 'SideStackers Editorial Team'
   },
+
   {
     slug: 'jira-alternatives',
     title: 'Best Jira Alternatives 2026: 9 Better Options (Linear is #1)',
