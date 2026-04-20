@@ -21,6 +21,17 @@ const getTodayIsoDate = (): string => new Date().toISOString().split('T')[0];
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'convertkit-alternatives',
+    title: 'ConvertKit Alternatives 2026: 8 Better Options for Email Marketing',
+    excerpt: '8 ConvertKit alternatives compared: Beehiiv, MailerLite, ActiveCampaign, Mailchimp, Drip, AWeber, GetResponse, Brevo. Pricing, migration guides, and ROI data.',
+    category: 'Email Marketing',
+    readTime: '28 min read',
+    publishedAt: '2026-04-21',
+    updatedAt: '2026-04-21',
+    author: 'SideStackers Editorial Team',
+    status: 'draft',
+  },
+  {
     slug: 'beehiiv-alternatives',
     title: 'Beehiiv Alternatives 2026: 7 Options Compared (With Pricing & ROI)',
     excerpt: '7 Beehiiv alternatives compared: Substack, ConvertKit, Ghost, MailerLite, Buttondown. Pricing tables, migration guides, and ROI calculations for newsletter creators.',
