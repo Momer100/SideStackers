@@ -29,6 +29,7 @@ export default function GraphicDesignPortfolioExamplesPost() {
         "@context": "https://schema.org", "@type": "Article",
         "headline": "Graphic Design Portfolio Examples 2026: 15 Portfolios That Land Clients",
         "description": "15 graphic design portfolio examples with case study breakdowns, platform comparisons, and portfolio building guide.",
+        "image": ["https://www.sidestackers.com/blog/graphic-design-portfolio-examples/opengraph-image"],
         "author": { "@type": "Organization", "name": "SideStackers" },
         "publisher": { "@type": "Organization", "name": "SideStackers", "logo": { "@type": "ImageObject", "url": "https://www.sidestackers.com/sidestackers.png" } },
         "datePublished": "2026-04-21", "dateModified": "2026-04-21"
@@ -96,6 +97,8 @@ export default function GraphicDesignPortfolioExamplesPost() {
                 </div>
 
                 <hr className="my-12 border-slate-200" />
+
+                <p className="font-bold text-slate-900 border-l-4 border-emerald-500 pl-4 py-1 my-8 bg-slate-50 text-sm">Related: <Link href="/blog/graphic-design-rates" className="text-emerald-600 hover:underline">Graphic Design Rates &rarr;</Link> &middot; <Link href="/blog/copywriting-portfolio-examples" className="text-emerald-600 hover:underline">Copywriting Portfolio Examples &rarr;</Link></p>
 
                 {/* 15 EXAMPLES */}
                 <h2 id="examples">15 Graphic Design Portfolio Examples</h2>
@@ -394,7 +397,8 @@ export default function GraphicDesignPortfolioExamplesPost() {
                     <div className="bg-emerald-50 border border-emerald-200 rounded-xl p-5">
                         <h4 className="font-bold text-emerald-900 mt-0 mb-2">1. Contra — Best for Client Discovery</h4>
                         <ul className="space-y-1 text-sm text-emerald-800 mb-2"><li>✅ Portfolio + client marketplace in one</li><li>✅ 0% commission fees (keep 100% of earnings)</li><li>✅ Built-in invoicing, contracts, payments</li><li>✅ Clients discover you organically</li></ul>
-                        <p className="text-sm text-emerald-700 mb-0"><strong>Best for:</strong> Freelancers wanting clients to find them. <strong>Pricing:</strong> Free (0% fees).</p>
+                        <p className="text-sm text-emerald-700 mb-3"><strong>Best for:</strong> Freelancers wanting clients to find them. <strong>Pricing:</strong> Free (0% fees).</p>
+                        <a href="https://on.contra.com/hwtMcj" className="inline-block text-sm font-bold text-emerald-700 hover:text-emerald-600 underline underline-offset-4" target="_blank" rel="noopener noreferrer">Create Contra Portfolio &rarr;</a>
                     </div>
                     <div className="bg-white border border-slate-200 rounded-xl p-5 shadow-sm">
                         <h4 className="font-bold text-slate-900 mt-0 mb-2">2. Behance — Best for Visibility</h4>
