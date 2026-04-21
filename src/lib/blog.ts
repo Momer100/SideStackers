@@ -21,6 +21,17 @@ const getTodayIsoDate = (): string => new Date().toISOString().split('T')[0];
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'graphic-design-portfolio-examples',
+    title: 'Graphic Design Portfolio Examples 2026: 15 Portfolios That Land Clients',
+    excerpt: '15 graphic design portfolio examples from designers earning $3K-30K/month. Case study breakdowns, platform comparisons, and step-by-step portfolio building guide.',
+    category: 'Design',
+    readTime: '30 min read',
+    publishedAt: '2026-04-21',
+    updatedAt: '2026-04-21',
+    author: 'SideStackers Editorial Team',
+    status: 'draft',
+  },
+  {
     slug: 'convertkit-alternatives',
     title: 'ConvertKit Alternatives 2026: 8 Better Options for Email Marketing',
     excerpt: '8 ConvertKit alternatives compared: Beehiiv, MailerLite, ActiveCampaign, Mailchimp, Drip, AWeber, GetResponse, Brevo. Pricing, migration guides, and ROI data.',
