@@ -51,7 +51,6 @@ export const blogPosts: BlogPost[] = [
     publishedAt: '2026-04-20',
     updatedAt: '2026-04-20',
     author: 'SideStackers Editorial Team',
-    status: 'draft',
   },
   {
     slug: 'client-onboarding-checklist',
