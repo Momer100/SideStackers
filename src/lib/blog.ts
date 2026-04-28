@@ -37,10 +37,9 @@ export const blogPosts: BlogPost[] = [
     excerpt: '8 ConvertKit alternatives compared: Beehiiv, MailerLite, ActiveCampaign, Mailchimp, Drip, AWeber, GetResponse, Brevo. Pricing, migration guides, and ROI data.',
     category: 'Email Marketing',
     readTime: '28 min read',
-    publishedAt: '2026-04-21',
+    publishedAt: '2026-04-2',
     updatedAt: '2026-04-21',
     author: 'SideStackers Editorial Team',
-    status: 'draft',
   },
   {
     slug: 'beehiiv-alternatives',
