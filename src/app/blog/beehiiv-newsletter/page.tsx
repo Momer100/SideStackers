@@ -48,24 +48,45 @@ const faqs = [
   {
     question: 'Is Beehiiv good for beginners?',
     answer:
-      'Yes. Beehiiv is beginner-friendly and lets you embed forms on your website without extra tooling.',
+      'Yes. Beehiiv is beginner-friendly and lets you embed subscribe forms on your website without extra tooling. The dashboard is clean and intuitive — most users publish their first issue within an hour of signing up.',
   },
   {
     question: 'How often should I send my newsletter?',
     answer:
-      'Weekly is the simplest schedule to stay consistent with and build habit-based growth.',
+      'Weekly is the simplest schedule to stay consistent with and build habit-based growth. Bi-weekly works if you produce longer, higher-effort content. Anything less frequent than once a month risks subscribers forgetting who you are.',
   },
   {
     question: 'Can I use Beehiiv with my website?',
     answer:
-      'Yes. Beehiiv provides embedded subscribe forms you can place on your homepage and blog posts.',
+      'Yes. Beehiiv provides embedded subscribe forms you can place on your homepage and blog posts. You can also use a custom domain for your newsletter web portal, so everything stays on your brand.',
   },
   {
     question: 'How long until I make money?',
     answer:
-      'It depends on traffic and consistency. Most freelancers monetize first with clients or small products, then affiliate and sponsorship revenue grows later.',
+      'It depends on traffic and consistency. Most freelancers monetize first with clients (newsletter → lead gen), then affiliate and sponsorship revenue grows later. Beehiiv\'s own ad network becomes viable once you consistently hit 1,000+ engaged subscribers.',
+  },
+  {
+    question: 'Is Beehiiv free to use?',
+    answer:
+      'Yes. Beehiiv\'s Launch plan is free for up to 2,500 subscribers and includes unlimited sends, a web portal, and subscribe forms. Paid plans (Scale: $39/mo, Max: $99/mo) unlock features like custom domains, referral programs, and ad monetization.',
+  },
+  {
+    question: 'How does Beehiiv compare to Mailchimp for newsletters?',
+    answer:
+      'Beehiiv is built specifically for newsletters and media brands, while Mailchimp is a broad email marketing platform. Beehiiv includes a built-in web portal, referral programs, and native monetization tools that Mailchimp lacks. For newsletters specifically, Beehiiv is the stronger choice.',
+  },
+  {
+    question: 'What open rate should I expect on Beehiiv?',
+    answer:
+      'The average email open rate across industries is 21-24%. Beehiiv newsletters typically outperform this benchmark because the subscriber base is opted-in and engaged. Niche freelancer newsletters commonly achieve 35-50% open rates in early months.',
+  },
+  {
+    question: 'Can I migrate my Substack subscribers to Beehiiv?',
+    answer:
+      'Yes. You can export your subscriber CSV from Substack and import it directly into Beehiiv. The migration process takes about 30 minutes and preserves subscriber data. Many creators have migrated lists of 10,000+ subscribers without meaningful churn.',
   },
 ];
+
 
 export const metadata: Metadata = {
   title: {
@@ -103,6 +124,15 @@ export default function BeehiivNewsletterPost() {
   const blogSchema = {
     '@context': 'https://schema.org',
     '@type': ['BlogPosting', 'Article'],
+    'image': ['https://www.sidestackers.com/blog/beehiiv-newsletter/opengraph-image'],
+    'publisher': {
+      '@type': 'Organization',
+      'name': 'SideStackers',
+      'logo': {
+        '@type': 'ImageObject',
+        'url': 'https://www.sidestackers.com/sidestackers.png'
+      }
+    },
     headline: post.title,
     description: post.description,
     datePublished: post.publishedAt,
@@ -111,16 +141,6 @@ export default function BeehiivNewsletterPost() {
       '@type': 'Person',
       name: post.author,
     },
-    publisher: {
-      '@type': 'Organization',
-      name: 'SideStackers',
-      url: 'https://www.sidestackers.com',
-      logo: {
-        '@type': 'ImageObject',
-        url: 'https://www.sidestackers.com/sidestackers.png',
-      },
-    },
-    image: [ogImage, 'https://www.sidestackers.com/beehiiv2.png'],
     keywords: post.keywords?.join(', ') || '',
     url: `https://www.sidestackers.com/blog/${post.slug}`,
     mainEntityOfPage: {

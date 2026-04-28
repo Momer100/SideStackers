@@ -44,7 +44,7 @@ export default function CanvaVsAdobePost() {
                         "name": "SideStackers",
                         "logo": { "@type": "ImageObject", "url": "https://www.sidestackers.com/sidestackers.png" }
                     },
-                    "datePublished": "2026-04-06",
+                    "image": ["https://www.sidestackers.com/blog/canva-vs-adobe/opengraph-image"], "datePublished": "2026-04-06",
                     "dateModified": "2026-04-06"
                 })
             }} />
@@ -54,8 +54,12 @@ export default function CanvaVsAdobePost() {
                     "@type": "FAQPage",
                     "mainEntity": [
                         { "@type": "Question", "name": "Can Canva replace Photoshop?", "acceptedAnswer": { "@type": "Answer", "text": "Canva can replace Photoshop for basic photo editing and graphic design. Canva cannot replace Photoshop for professional photo retouching, complex masking, RAW editing, or advanced compositing." } },
-                        { "@type": "Question", "name": "How much does Canva cost compared to Adobe?", "acceptedAnswer": { "@type": "Answer", "text": "Canva Pro costs $14.99/month ($180/year). Adobe Creative Cloud costs $54.99/month ($660/year). Canva is 73% cheaper." } },
-                        { "@type": "Question", "name": "Is Canva better than Adobe for beginners?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Canva is dramatically easier for beginners with drag-and-drop interface, templates, and 10-minute learning curve vs weeks for Adobe." } }
+                        { "@type": "Question", "name": "How much does Canva cost compared to Adobe?", "acceptedAnswer": { "@type": "Answer", "text": "Canva Pro costs $14.99/month ($180/year). Adobe Creative Cloud costs $54.99/month ($660/year). Canva is 73% cheaper. Adobe Photoshop alone costs $22.99/month ($275.88/year)." } },
+                        { "@type": "Question", "name": "Is Canva better than Adobe for beginners?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Canva is dramatically easier for beginners with drag-and-drop interface, templates, and a 10-minute learning curve vs weeks for Adobe. For non-designers creating marketing materials or social content, Canva is the clear winner." } },
+                        { "@type": "Question", "name": "Can Canva replace Adobe Illustrator for vector design?", "acceptedAnswer": { "@type": "Answer", "text": "No. Canva has very limited vector editing capabilities. For professional vector work, logos, or scalable graphics, Adobe Illustrator or Affinity Designer are the correct tools. Canva is a template-first design tool, not a vector editor." } },
+                        { "@type": "Question", "name": "Is Canva or Adobe better for print design?", "acceptedAnswer": { "@type": "Answer", "text": "Adobe is significantly better for print design. InDesign handles multi-page professional layouts, Illustrator manages vector assets, and Photoshop handles image retouching. Canva supports basic print exports (PDF) but lacks bleed/crop marks and CMYK color mode for professional print production." } },
+                        { "@type": "Question", "name": "Should I learn Canva or Adobe first?", "acceptedAnswer": { "@type": "Answer", "text": "Learn Canva first if you need to create designs immediately and are not a trained designer. Learn Adobe first if you are pursuing a career as a professional designer, photographer, or creative. Adobe proficiency commands significantly higher freelance rates and client budgets." } },
+                        { "@type": "Question", "name": "Can you use Canva and Adobe together?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, and many professional freelancers do. A common workflow is using Adobe for complex original assets (photo editing, vector logos, brand identity), then importing those assets into Canva for fast, template-based collateral like social media posts, pitch decks, and email headers." } }
                     ]
                 })
             }} />

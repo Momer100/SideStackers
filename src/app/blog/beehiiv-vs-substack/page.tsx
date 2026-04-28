@@ -69,6 +69,15 @@ export default function BeehiivVsSubstackPost() {
   const blogSchema = {
     '@context': 'https://schema.org',
     '@type': ['BlogPosting', 'Article'],
+    'image': ['https://www.sidestackers.com/blog/beehiiv-vs-substack/opengraph-image'],
+    'publisher': {
+      '@type': 'Organization',
+      'name': 'SideStackers',
+      'logo': {
+        '@type': 'ImageObject',
+        'url': 'https://www.sidestackers.com/sidestackers.png'
+      }
+    },
     headline: post.title,
     description: post.description,
     datePublished: post.publishedAt,
@@ -77,16 +86,8 @@ export default function BeehiivVsSubstackPost() {
       '@type': 'Person', // Fixed Organization to Person
       name: post.author,
     },
-    publisher: {
-      '@type': 'Organization',
-      name: 'SideStackers',
-      url: 'https://www.sidestackers.com',
-      logo: {
-        '@type': 'ImageObject',
-        url: 'https://www.sidestackers.com/sidestackers.png',
-      },
-    },
-    image: [ogImage, 'https://www.sidestackers.com/beehiiv.png'],
+
+
     keywords: post.keywords?.join(', ') || '',
     url: `https://www.sidestackers.com/blog/${post.slug}`,
     mainEntityOfPage: {
@@ -104,7 +105,7 @@ export default function BeehiivVsSubstackPost() {
         name: 'Is Beehiiv better than Substack?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: 'For many freelancers, Beehiiv is better if you want growth tools and multiple monetization paths beyond paid subscriptions. Substack can be better if you want a writer-first subscription model.',
+          text: 'For many freelancers, Beehiiv is better if you want growth tools and multiple monetization paths beyond paid subscriptions. Substack can be better if you want a writer-first subscription model with a built-in discovery network.',
         },
       },
       {
@@ -112,7 +113,7 @@ export default function BeehiivVsSubstackPost() {
         name: 'Does Substack take a cut?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: 'Yes. Substack takes 10% of each paid transaction, and Stripe fees also apply.',
+          text: 'Yes. Substack takes 10% of each paid subscription transaction, plus Stripe payment processing fees apply on top. Beehiiv charges a flat monthly platform fee but takes 0% of your subscription or ad revenue.',
         },
       },
       {
@@ -120,7 +121,47 @@ export default function BeehiivVsSubstackPost() {
         name: 'Can I move from one platform to the other later?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: 'Yes. Many creators start on one platform and migrate later if their needs change.',
+          text: 'Yes. Substack and Beehiiv both allow you to export your full subscriber list as a CSV. Many creators have migrated lists of 5,000-50,000 subscribers with minimal churn. The process takes about 30-60 minutes.',
+        },
+      },
+      {
+        '@type': 'Question',
+        name: 'Is Beehiiv free?',
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: 'Yes. Beehiiv\'s Launch plan is free for up to 2,500 subscribers with unlimited sends. Paid plans start at $39/month (Scale) and unlock custom domains, referral programs, and ad network access.',
+        },
+      },
+      {
+        '@type': 'Question',
+        name: 'Is Substack free?',
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: 'Substack is free to publish to an unlimited number of free subscribers. They only charge when you enable paid subscriptions, taking a 10% cut of your subscription revenue.',
+        },
+      },
+      {
+        '@type': 'Question',
+        name: 'Which is better for monetization — Beehiiv or Substack?',
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: 'Beehiiv offers more monetization paths: paid subscriptions, ad network, referral program boosts, and premium upgrades. Substack focuses on paid subscriptions and tips. For total revenue potential, Beehiiv has the edge. For simplest setup, Substack is easier.',
+        },
+      },
+      {
+        '@type': 'Question',
+        name: 'Which platform has better email deliverability?',
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: 'Both Beehiiv and Substack have strong deliverability. Beehiiv uses premium sending infrastructure with detailed analytics. Substack leverages its platform reputation. Neither consistently outperforms the other — list hygiene and subscriber engagement matter more.',
+        },
+      },
+      {
+        '@type': 'Question',
+        name: 'What type of creator should use Substack vs Beehiiv?',
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: 'Choose Substack if you are a writer, journalist, or essayist who primarily wants paid reading subscriptions and benefits from the Substack discover network. Choose Beehiiv if you are a marketer, consultant, freelancer, or creator who wants to use email as a growth and lead generation engine with multiple revenue streams.',
         },
       },
     ],

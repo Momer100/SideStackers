@@ -52,6 +52,16 @@ export default function SaasMarketingStrategies2026GrowthPost() {
   const blogSchema = {
     '@context': 'https://schema.org',
     '@type': ['BlogPosting', 'Article'],
+    'image': ['https://www.sidestackers.com/blog/saas-marketing-strategies-2026-growth/opengraph-image'],
+    'publisher': {
+      '@type': 'Organization',
+      'name': 'SideStackers',
+      'logo': {
+        '@type': 'ImageObject',
+        'url': 'https://www.sidestackers.com/sidestackers.png'
+      }
+    },
+
     headline: post.title,
     description: post.description,
     datePublished: post.publishedAt,
@@ -60,16 +70,8 @@ export default function SaasMarketingStrategies2026GrowthPost() {
       '@type': 'Person',
       name: post.author,
     },
-    publisher: {
-      '@type': 'Organization',
-      name: 'SideStackers',
-      url: 'https://www.sidestackers.com/',
-      logo: {
-        '@type': 'ImageObject',
-        url: 'https://www.sidestackers.com/sidestackers.png',
-      },
-    },
-    image: 'https://www.sidestackers.com/blog/saas-marketing-strategies-2026-growth/opengraph-image',
+
+
     keywords: post.keywords?.join(', ') || "",
     url: `https://www.sidestackers.com/blog/${post.slug}`,
     mainEntityOfPage: {
@@ -111,7 +113,31 @@ export default function SaasMarketingStrategies2026GrowthPost() {
         "name": "Should my SaaS offer a Freemium model or a Free Trial?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "A Free Trial (7-14 days) is usually better for B2B SaaS. Freemium only works if you have viral growth mechanics (like Notion or Loom) and a massive total addressable market."
+          "text": "A Free Trial (7-14 days) is usually better for B2B SaaS. It forces users to discover value quickly and is simpler to manage. Freemium only works if you have viral growth mechanics (like Notion or Loom) and a massive total addressable market."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How much should I spend on paid ads for my SaaS?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Don't spend more than 30% of your marketing budget on ads until organic channels work. Pre-$50K MRR: $0-$500/month to test only. Only scale ad spend when your CAC is less than one-third of your LTV."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What is the best marketing channel for B2B SaaS?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "It depends on your ACV. High ACV ($10k+): LinkedIn ads, ABM, outbound. Mid ACV ($1k-$10k): SEO, content marketing, partnerships. Low ACV ($100-$1k): SEO is essential, product-led growth, and affiliate programs."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What SaaS marketing metrics actually matter?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Focus on 6 metrics: MRR (target $50K by month 12), CAC (keep under one-third of LTV), Payback Period (target under 6 months), Trial-to-Paid conversion (target over 15%), Activation Rate (target over 40%), and Churn Rate (target under 3% monthly)."
         }
       }
     ]
