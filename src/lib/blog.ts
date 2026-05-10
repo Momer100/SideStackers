@@ -26,11 +26,11 @@ export const blogPosts: BlogPost[] = [
     excerpt: '15 graphic design portfolio examples from designers earning $3K-30K/month. Case study breakdowns, platform comparisons, and step-by-step portfolio building guide.',
     category: 'Design',
     readTime: '30 min read',
-    publishedAt: '2026-04-21',
-    updatedAt: '2026-04-21',
+    publishedAt: '2026-05-10',
+    updatedAt: '2026-05-10',
     author: 'SideStackers Editorial Team',
-    status: 'draft',
   },
+
   {
     slug: 'convertkit-alternatives',
     title: 'ConvertKit Alternatives 2026: 8 Better Options for Email Marketing',
@@ -38,7 +38,7 @@ export const blogPosts: BlogPost[] = [
     category: 'Email Marketing',
     readTime: '28 min read',
     publishedAt: '2026-04-2',
-    updatedAt: '2026-04-21',
+    updatedAt: '2026-04-28',
     author: 'SideStackers Editorial Team',
   },
   {
@@ -47,8 +47,8 @@ export const blogPosts: BlogPost[] = [
     excerpt: '7 Beehiiv alternatives compared: Substack, ConvertKit, Ghost, MailerLite, Buttondown. Pricing tables, migration guides, and ROI calculations for newsletter creators.',
     category: 'Email Marketing',
     readTime: '26 min read',
-    publishedAt: '2026-04-20',
-    updatedAt: '2026-04-20',
+    publishedAt: '2026-04-22',
+    updatedAt: '2026-04-22',
     author: 'SideStackers Editorial Team',
   },
   {
