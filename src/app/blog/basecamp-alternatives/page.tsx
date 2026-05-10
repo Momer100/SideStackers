@@ -43,7 +43,7 @@ export default function BasecampAlternativesPost() {
                         "name": "SideStackers",
                         "logo": { "@type": "ImageObject", "url": "https://www.sidestackers.com/sidestackers.png" }
                     },
-                    "datePublished": "2026-04-03",
+                    "image": ["https://www.sidestackers.com/blog/basecamp-alternatives/opengraph-image"], "datePublished": "2026-04-03",
                     "dateModified": "2026-04-08"
                 })
             }} />

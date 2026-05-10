@@ -31,7 +31,7 @@ export default function CopywriterRatesPost() {
                     "@type": "Article",
                     "headline": "Copywriter Rates 2026: What to Charge (Complete Pricing Guide)",
                     "description": "Copywriter rates range from $30-150/hour in 2026. Learn what to charge for website copy, landing pages, email sequences, and blog posts with real pricing examples.",
-                    "datePublished": "2026-03-30",
+                    "image": ["https://www.sidestackers.com/blog/copywriter-rates/opengraph-image"], "datePublished": "2026-03-30",
                     "dateModified": "2026-03-30",
                     "author": { "@type": "Organization", "name": "SideStackers", "url": "https://www.sidestackers.com" },
                     "publisher": { "@type": "Organization", "name": "SideStackers", "url": "https://www.sidestackers.com" },

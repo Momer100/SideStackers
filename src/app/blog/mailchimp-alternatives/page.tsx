@@ -694,7 +694,7 @@ export default function MailchimpAlternativesPost() {
                         "description": "Looking for a Mailchimp alternative? Compare 9 better email platforms including Beehiiv, ConvertKit, and Brevo. Includes pricing, features, and migration guides.",
                         "author": { "@type": "Person", "name": "SideStackers" },
                         "publisher": { "@type": "Organization", "name": "SideStackers", "logo": { "@type": "ImageObject", "url": "https://www.sidestackers.com/sidestackers.png" } },
-                        "datePublished": "2026-04-04",
+                        "image": ["https://www.sidestackers.com/blog/mailchimp-alternatives/opengraph-image"], "datePublished": "2026-04-04",
                         "dateModified": "2026-04-04"
                     })
                 }}

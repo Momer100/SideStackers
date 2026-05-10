@@ -32,7 +32,7 @@ export default function GraphicDesignRatesPost() {
                     "@context": "https://schema.org", "@type": "Article",
                     "headline": "Graphic Design Rates 2026: What to Charge (+ Pricing Calculator)",
                     "datePublished": "2026-02-25",
-                    "author": { "@type": "Organization", "name": "SideStackers" }
+                    "author": { "@type": "Organization", "name": "SideStackers" }, "publisher": { "@type": "Organization", "name": "SideStackers", "logo": { "@type": "ImageObject", "url": "https://www.sidestackers.com/sidestackers.png" } }, "image": ["https://www.sidestackers.com/blog/graphic-design-rates/opengraph-image"]
                 })
             }} />
             <script type="application/ld+json" dangerouslySetInnerHTML={{

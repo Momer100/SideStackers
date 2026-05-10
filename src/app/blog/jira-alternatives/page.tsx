@@ -82,7 +82,7 @@ export default function JiraAlternativesPost() {
                 "url": "https://www.sidestackers.com/sidestackers.png"
             }
         },
-        "datePublished": "2026-04-03",
+        "image": ["https://www.sidestackers.com/blog/jira-alternatives/opengraph-image"], "datePublished": "2026-04-03",
         "dateModified": "2026-04-16"
     };
 

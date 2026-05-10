@@ -1015,7 +1015,7 @@ export default function BeehiivReviewPost() {
                         "description": "Honest Beehiiv review based on real creator data. One newsletter grew from 3,200 to 8,400 subscribers and earned $6,652 through monetization. Includes pricing, features, and Beehiiv vs Substack comparison.",
                         "author": { "@type": "Person", "name": "SideStackers" },
                         "publisher": { "@type": "Organization", "name": "SideStackers", "logo": { "@type": "ImageObject", "url": "https://www.sidestackers.com/sidestackers.png" } },
-                        "datePublished": "2026-04-12",
+                        "image": ["https://www.sidestackers.com/blog/beehiiv-review/opengraph-image"], "datePublished": "2026-04-12",
                         "dateModified": "2026-04-12",
                         "reviewRating": { "@type": "Rating", "ratingValue": "4.5", "bestRating": "5", "worstRating": "1" }
                     })

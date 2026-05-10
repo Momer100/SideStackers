@@ -14,7 +14,7 @@ export const metadata: Metadata = {
 export default function VideoEditingRatesPost() {
     return (
         <PostShell title="Video Editing Rates 2026: What to Charge (Pricing Guide)" description="Freelance video editing rates range from $25-150/hour in 2026. Learn what to charge for YouTube videos, social media, weddings, and corporate work. Includes pricing calculator and real examples." category="Freelance Pricing" readTime="29 min read" updatedAt="2026-02-27">
-            <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "Article", "headline": "Video Editing Rates 2026: What to Charge (Pricing Guide)", "datePublished": "2026-02-27", "author": { "@type": "Organization", "name": "SideStackers" } }) }} />
+            <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "Article", "headline": "Video Editing Rates 2026: What to Charge (Pricing Guide)", "datePublished": "2026-02-27", "author": { "@type": "Organization", "name": "SideStackers" }, "publisher": { "@type": "Organization", "name": "SideStackers", "logo": { "@type": "ImageObject", "url": "https://www.sidestackers.com/sidestackers.png" } }, "image": ["https://www.sidestackers.com/blog/video-editing-rates/opengraph-image"] }) }} />
             <script type="application/ld+json" dangerouslySetInnerHTML={{
                 __html: JSON.stringify({
                     "@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [

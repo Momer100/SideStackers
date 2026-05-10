@@ -97,7 +97,7 @@ const proposalStats = [
 export default function FreelanceProposalTemplatePost() {
     return (
         <PostShell title="Freelance Proposal Template (Win More Clients in 2026)" description="Download our free freelance proposal template and learn how to write proposals that close 60%+ of leads. Includes winning examples, pricing strategies, and objection-handling techniques." category="Freelance Guides" readTime="30 min read" updatedAt="2026-03-15">
-            <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "Article", "headline": "Freelance Proposal Template (Win More Clients in 2026)", "datePublished": "2026-03-15", "dateModified": "2026-03-15", "author": { "@type": "Organization", "name": "SideStackers" } }) }} />
+            <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "Article", "headline": "Freelance Proposal Template (Win More Clients in 2026)", "datePublished": "2026-03-15", "dateModified": "2026-03-15", "author": { "@type": "Organization", "name": "SideStackers" }, "publisher": { "@type": "Organization", "name": "SideStackers", "logo": { "@type": "ImageObject", "url": "https://www.sidestackers.com/sidestackers.png" } }, "image": ["https://www.sidestackers.com/blog/freelance-proposal-template/opengraph-image"] }) }} />
             <script type="application/ld+json" dangerouslySetInnerHTML={{
                 __html: JSON.stringify({
                     "@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [

@@ -32,7 +32,7 @@ export default function BeehiivAlternativesPost() {
         "@type": "Article",
         "headline": "Beehiiv Alternatives 2026: 7 Options Compared (With Pricing & ROI)",
         "description": "7 Beehiiv alternatives compared: Substack, ConvertKit, Ghost, MailerLite, Buttondown. Includes pricing, features, migration guides, and ROI calculations.",
-        "author": { "@type": "Organization", "name": "SideStackers" },
+        "author": { "@type": "Organization", "name": "SideStackers" }, "image": ["https://www.sidestackers.com/blog/beehiiv-alternatives/opengraph-image"],
         "publisher": { "@type": "Organization", "name": "SideStackers", "logo": { "@type": "ImageObject", "url": "https://www.sidestackers.com/sidestackers.png" } },
         "datePublished": "2026-04-20",
         "dateModified": "2026-04-20"

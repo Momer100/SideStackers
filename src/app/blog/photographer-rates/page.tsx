@@ -49,7 +49,7 @@ export default function PhotographerRatesPost() {
                             "url": "https://www.sidestackers.com/sidestackers.png"
                         }
                     },
-                    "datePublished": "2026-03-31",
+                    "image": ["https://www.sidestackers.com/blog/photographer-rates/opengraph-image"], "datePublished": "2026-03-31",
                     "dateModified": "2026-04-05"
                 })
             }} />

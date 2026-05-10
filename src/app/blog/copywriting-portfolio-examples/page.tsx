@@ -46,7 +46,7 @@ export default function CopywritingPortfolioExamplesPost() {
                         "name": "SideStackers",
                         "logo": { "@type": "ImageObject", "url": "https://www.sidestackers.com/sidestackers.png" }
                     },
-                    "datePublished": "2026-04-05",
+                    "image": ["https://www.sidestackers.com/blog/copywriting-portfolio-examples/opengraph-image"], "datePublished": "2026-04-05",
                     "dateModified": "2026-04-05"
                 })
             }} />
@@ -440,7 +440,7 @@ export default function CopywritingPortfolioExamplesPost() {
                             { title: 'Freelance Proposal Template', desc: 'Win more clients with proven proposals.', href: '/blog/freelance-proposal-template', icon: FileText },
                             { title: 'Freelance Contract Template', desc: 'Protect yourself from scope creep.', href: '/blog/freelance-contract-template', icon: Lightbulb },
                             { title: 'Virtual Assistant Rates 2026', desc: 'Rates for VAs managing content tasks.', href: '/blog/virtual-assistant-rates', icon: Users },
-                            { title: 'Freelance Rate Calculator', desc: 'Calculate your rates for copywriting.', href: '/freelance-rate-calculator', icon: Target },
+                            { title: 'How to Make Money Fast', desc: '12 realistic ways to build income quickly.', href: '/blog/how-to-make-money-fast', icon: TrendingUp },
                         ].map((link) => (
                             <Link key={link.href} href={link.href} className="group p-5 border border-slate-200 rounded-xl bg-white hover:border-sky-300 hover:shadow-sm transition-all text-left">
                                 <link.icon className="w-5 h-5 text-slate-400 group-hover:text-sky-500 mb-3 transition-colors" />

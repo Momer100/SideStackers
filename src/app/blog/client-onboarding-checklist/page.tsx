@@ -34,7 +34,7 @@ export default function ClientOnboardingChecklistPost() {
         "description": "Complete client onboarding checklist with free Notion template. Step-by-step process for onboarding freelance clients: discovery, proposal, contract, kickoff, delivery.",
         "author": { "@type": "Person", "name": "SideStackers" },
         "publisher": { "@type": "Organization", "name": "SideStackers", "logo": { "@type": "ImageObject", "url": "https://www.sidestackers.com/sidestackers.png" } },
-        "datePublished": "2026-04-20",
+        "image": ["https://www.sidestackers.com/blog/client-onboarding-checklist/opengraph-image"], "datePublished": "2026-04-20",
         "dateModified": "2026-04-20"
     };
 
@@ -638,6 +638,7 @@ POST-PROJECT:
                     <li><Link href="/blog/virtual-assistant-rates" className="text-sky-600 hover:underline">Virtual Assistant Rates 2026</Link></li>
                     <li><Link href="/blog/copywriting-portfolio-examples" className="text-sky-600 hover:underline">Copywriting Portfolio Examples</Link></li>
                     <li><Link href="/blog/graphic-design-rates" className="text-sky-600 hover:underline">Graphic Design Rates 2026</Link></li>
+                    <li><Link href="/blog/how-to-make-money-fast" className="text-sky-600 hover:underline">How to Make Money Fast (A Freelancer&apos;s Guide)</Link></li>
                     <li><Link href="/freelance-rate-calculator" className="text-sky-600 hover:underline">Freelance Rate Calculator</Link></li>
                 </ul>
 

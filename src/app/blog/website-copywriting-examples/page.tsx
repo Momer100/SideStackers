@@ -47,7 +47,7 @@ const formulas = [
 export default function WebsiteCopywritingExamplesPost() {
     return (
         <PostShell title="Website Copywriting Examples: 15 Pages That Convert (2026)" description="Discover 15 website copywriting examples from high-converting homepages, landing pages, and product pages. Learn what makes them work, plus steal-worthy formulas for headlines, CTAs, and body copy." category="Copywriting" readTime="33 min read" updatedAt="2026-03-08">
-            <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "Article", "headline": "Website Copywriting Examples: 15 Pages That Convert (2026)", "datePublished": "2026-03-08", "author": { "@type": "Organization", "name": "SideStackers" } }) }} />
+            <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "Article", "headline": "Website Copywriting Examples: 15 Pages That Convert (2026)", "datePublished": "2026-03-08", "author": { "@type": "Organization", "name": "SideStackers" }, "publisher": { "@type": "Organization", "name": "SideStackers", "logo": { "@type": "ImageObject", "url": "https://www.sidestackers.com/sidestackers.png" } }, "image": ["https://www.sidestackers.com/blog/website-copywriting-examples/opengraph-image"] }) }} />
             <script type="application/ld+json" dangerouslySetInnerHTML={{
                 __html: JSON.stringify({
                     "@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [

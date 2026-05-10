@@ -539,7 +539,7 @@ export default function UXDesignerRatesPost() {
                                 "url": "https://www.sidestackers.com/sidestackers.png"
                             }
                         },
-                        "datePublished": "2026-03-31",
+                        "image": ["https://www.sidestackers.com/blog/ux-designer-rates/opengraph-image"], "datePublished": "2026-03-31",
                         "dateModified": "2026-03-31"
                     })
                 }}

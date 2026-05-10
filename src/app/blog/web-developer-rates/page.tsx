@@ -29,7 +29,7 @@ export default function WebDeveloperRatesPost() {
                     "@context": "https://schema.org", "@type": "Article",
                     "headline": "Web Developer Rates 2026: What to Charge (Complete Pricing Guide)",
                     "description": "Web developer rates range from $40-200/hour in 2026. Learn what to charge for React, WordPress, full-stack development, and custom web apps.",
-                    "datePublished": "2026-03-30", "dateModified": "2026-03-30",
+                    "image": ["https://www.sidestackers.com/blog/web-developer-rates/opengraph-image"], "datePublished": "2026-03-30", "dateModified": "2026-03-30",
                     "author": { "@type": "Organization", "name": "SideStackers", "url": "https://www.sidestackers.com" },
                     "publisher": { "@type": "Organization", "name": "SideStackers", "url": "https://www.sidestackers.com" },
                     "mainEntityOfPage": { "@type": "WebPage", "@id": "https://www.sidestackers.com/blog/web-developer-rates" }

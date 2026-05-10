@@ -38,7 +38,7 @@ export default function FreeCanvaAlternativesPost() {
                         "author": {
                             "@type": "Organization",
                             "name": "SideStackers"
-                        }
+                        }, "publisher": { "@type": "Organization", "name": "SideStackers", "logo": { "@type": "ImageObject", "url": "https://www.sidestackers.com/sidestackers.png" } }, "image": ["https://www.sidestackers.com/blog/free-canva-alternatives/opengraph-image"]
                     })
                 }}
             />

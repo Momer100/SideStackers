@@ -541,7 +541,7 @@ export default function SMMRatesPost() {
                         "@type": "Article",
                         "headline": "Social Media Manager Rates 2026: What to Charge (Pricing Guide)",
                         "description": "Social media manager rates range from $25-150/hour in 2026. Learn monthly retainer pricing for Instagram, TikTok, and LinkedIn management.",
-                        "author": { "@type": "Organization", "name": "SideStackers" },
+                        "author": { "@type": "Organization", "name": "SideStackers" }, "image": ["https://www.sidestackers.com/blog/social-media-manager-rates/opengraph-image"],
                         "publisher": { "@type": "Organization", "name": "SideStackers", "logo": { "@type": "ImageObject", "url": "https://www.sidestackers.com/sidestackers.png" } },
                         "datePublished": "2026-03-26",
                         "dateModified": "2026-04-05"

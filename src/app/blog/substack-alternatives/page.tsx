@@ -121,6 +121,16 @@ export default function SubstackAlternativesPost() {
   const blogSchema = {
     '@context': 'https://schema.org',
     '@type': ['BlogPosting', 'Article'],
+    'image': ['https://www.sidestackers.com/blog/substack-alternatives/opengraph-image'],
+    'publisher': {
+      '@type': 'Organization',
+      'name': 'SideStackers',
+      'logo': {
+        '@type': 'ImageObject',
+        'url': 'https://www.sidestackers.com/sidestackers.png'
+      }
+    },
+
     headline: post.title,
     description: post.description,
     datePublished: post.publishedAt,
@@ -129,16 +139,8 @@ export default function SubstackAlternativesPost() {
       '@type': 'Person',
       name: post.author,
     },
-    publisher: {
-      '@type': 'Organization',
-      name: 'SideStackers',
-      url: 'https://www.sidestackers.com/',
-      logo: {
-        '@type': 'ImageObject',
-        url: 'https://www.sidestackers.com/sidestackers.png',
-      },
-    },
-    image: ogImage,
+
+
     keywords: post.keywords?.join(', ') || '',
     url: `https://www.sidestackers.com/blog/${post.slug}`,
     mainEntityOfPage: {

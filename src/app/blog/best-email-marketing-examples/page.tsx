@@ -37,7 +37,7 @@ const examples = [
 export default function BestEmailMarketingExamplesPost() {
     return (
         <PostShell title="Best Email Marketing Examples: 20 Campaigns That Convert (2026)" description="Discover 20 best email marketing examples from top brands and marketers. Learn what makes them convert, plus steal-worthy templates for welcome emails, promotions, newsletters, and abandoned carts." category="Email Marketing" readTime="32 min read" updatedAt="2026-03-06">
-            <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "Article", "headline": "Best Email Marketing Examples: 20 Campaigns That Convert (2026)", "datePublished": "2026-03-06", "author": { "@type": "Organization", "name": "SideStackers" } }) }} />
+            <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "Article", "headline": "Best Email Marketing Examples: 20 Campaigns That Convert (2026)", "datePublished": "2026-03-06", "author": { "@type": "Organization", "name": "SideStackers" }, "publisher": { "@type": "Organization", "name": "SideStackers", "logo": { "@type": "ImageObject", "url": "https://www.sidestackers.com/sidestackers.png" } }, "image": ["https://www.sidestackers.com/blog/best-email-marketing-examples/opengraph-image"] }) }} />
             <script type="application/ld+json" dangerouslySetInnerHTML={{
                 __html: JSON.stringify({
                     "@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [

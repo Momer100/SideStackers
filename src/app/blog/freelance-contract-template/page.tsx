@@ -43,7 +43,7 @@ const scenarios = [
 export default function FreelanceContractTemplatePost() {
     return (
         <PostShell title="Freelance Contract Template (Free Download + Legal Guide 2026)" description="Download our free freelance contract template (Word + PDF) and learn how to protect yourself from non-payment, scope creep, and nightmare clients." category="Freelance Guides" readTime="28 min read" updatedAt="2026-03-08">
-            <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "Article", "headline": "Freelance Contract Template (Free Download + Legal Guide 2026)", "datePublished": "2026-03-08", "author": { "@type": "Organization", "name": "SideStackers" } }) }} />
+            <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "Article", "headline": "Freelance Contract Template (Free Download + Legal Guide 2026)", "datePublished": "2026-03-08", "author": { "@type": "Organization", "name": "SideStackers" }, "publisher": { "@type": "Organization", "name": "SideStackers", "logo": { "@type": "ImageObject", "url": "https://www.sidestackers.com/sidestackers.png" } }, "image": ["https://www.sidestackers.com/blog/freelance-contract-template/opengraph-image"] }) }} />
             <script type="application/ld+json" dangerouslySetInnerHTML={{
                 __html: JSON.stringify({
                     "@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [

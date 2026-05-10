@@ -610,7 +610,7 @@ export default function BestFreelanceWritingPlatforms() {
                   the reality of freelance writing income.
                 </p>
                 <p className="text-gray-700 leading-relaxed mb-4">
-                  Most freelance writers earn between $20-$100/hour.
+                  Most freelance writers earn between $20-$100/hour. If you're looking to supplement your income immediately while building your portfolio, see our guide on <Link href="/blog/how-to-make-money-fast" className="font-semibold text-purple-600 hover:text-purple-800 underline">how to make money fast</Link>.
                 </p>
                 <p className="text-sm text-gray-500 italic mb-4">
                   Results vary. No guarantee of earnings.

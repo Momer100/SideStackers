@@ -29,7 +29,7 @@ export default function ConvertKitAlternativesPost() {
         "@context": "https://schema.org", "@type": "Article",
         "headline": "ConvertKit Alternatives 2026: 8 Better Options for Email Marketing",
         "description": "8 ConvertKit alternatives compared with pricing, features, migration guides, and ROI data.",
-        "author": { "@type": "Organization", "name": "SideStackers" },
+        "author": { "@type": "Organization", "name": "SideStackers" }, "image": ["https://www.sidestackers.com/blog/convertkit-alternatives/opengraph-image"],
         "publisher": { "@type": "Organization", "name": "SideStackers", "logo": { "@type": "ImageObject", "url": "https://www.sidestackers.com/sidestackers.png" } },
         "datePublished": "2026-04-21", "dateModified": "2026-04-21"
     };
