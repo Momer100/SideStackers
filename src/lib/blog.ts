@@ -21,6 +21,16 @@ const getTodayIsoDate = (): string => new Date().toISOString().split('T')[0];
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'how-to-make-money-fast',
+    title: 'How to Make Money Fast in 2026: 12 Proven Methods (Online & Offline)',
+    excerpt: '12 legitimate ways to make money fast — freelancing, rideshare, dog walking, surveys, affiliate marketing, and more. Realistic earnings data and step-by-step guides.',
+    category: 'Finance',
+    readTime: '18 min read',
+    publishedAt: '2026-05-10',
+    updatedAt: '2026-05-10',
+    author: 'SideStackers Editorial Team',
+  },
+  {
     slug: 'graphic-design-portfolio-examples',
     title: 'Graphic Design Portfolio Examples 2026: 15 Portfolios That Land Clients',
     excerpt: '15 graphic design portfolio examples from designers earning $3K-30K/month. Case study breakdowns, platform comparisons, and step-by-step portfolio building guide.',
