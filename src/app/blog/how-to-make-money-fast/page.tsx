@@ -11,7 +11,7 @@ import {
     AccordionTrigger,
 } from '@/components/ui/accordion';
 import {
-    DollarSign, Wifi, MapPin, ShieldAlert, TrendingUp, Clock, AlertTriangle,
+    DollarSign, Wifi, MapPin, ShieldAlert, TrendingUp, Clock, AlertTriangle, CheckCircle2, ListOrdered,
 } from 'lucide-react';
 
 const post = {
@@ -285,12 +285,37 @@ export default function HowToMakeMoneyFastPost() {
             >
                 <article className="space-y-10">
 
+                    {/* Quick Answer Box */}
+                    <div className="bg-sky-50 border-l-4 border-sky-500 p-5 rounded-r-xl">
+                        <p className="text-sm font-semibold text-sky-700 uppercase tracking-wide mb-1">Quick Answer</p>
+                        <p className="text-sky-900 font-medium">
+                            The fastest ways to make money fast right now are <strong>food delivery and rideshare driving</strong> (same-day pay), <strong>dog walking and odd jobs</strong> (first client within days), and <strong>freelancing on Upwork or Fiverr</strong> (first payment within 1–2 weeks). For longer-term income, affiliate marketing and virtual assistant work offer the highest scalability.
+                        </p>
+                    </div>
+
                     {/* Badges */}
                     <div className="flex flex-wrap items-center gap-3">
                         <Badge className="bg-emerald-100 text-emerald-800">12 proven methods</Badge>
                         <Badge className="bg-blue-100 text-blue-800">Online &amp; offline</Badge>
                         <Badge className="bg-orange-100 text-orange-800">Realistic earnings data</Badge>
                     </div>
+
+                    {/* Table of Contents */}
+                    <Card className="border-slate-200/70 bg-slate-50/80 p-5">
+                        <h2 className="text-base font-bold text-gray-900 mb-3 flex items-center gap-2">
+                            <ListOrdered className="w-4 h-4 text-slate-600" /> Table of Contents
+                        </h2>
+                        <ol className="space-y-1 text-sm text-emerald-700 list-decimal list-inside">
+                            <li><a href="#how-it-works" className="hover:underline">What Does &#39;Making Money Fast&#39; Really Mean?</a></li>
+                            <li><a href="#online-methods" className="hover:underline">Quick Ways to Make Money Online (6 methods)</a></li>
+                            <li><a href="#offline-methods" className="hover:underline">Fast Ways to Make Cash Offline (6 methods)</a></li>
+                            <li><a href="#comparison-table" className="hover:underline">All 12 Methods Compared</a></li>
+                            <li><a href="#how-to-start" className="hover:underline">How to Get Started: 5-Step Guide</a></li>
+                            <li><a href="#maximise" className="hover:underline">Maximising Your Earnings</a></li>
+                            <li><a href="#safety" className="hover:underline">Staying Safe</a></li>
+                            <li><a href="#faq" className="hover:underline">FAQ</a></li>
+                        </ol>
+                    </Card>
 
                     {/* Key Takeaways */}
                     <Card className="border-emerald-200/70 bg-emerald-50/80 p-6">
@@ -309,7 +334,7 @@ export default function HowToMakeMoneyFastPost() {
                     </Card>
 
                     {/* Intro */}
-                    <section className="space-y-4">
+                    <section id="how-it-works" className="space-y-4">
                         <h2 className="text-2xl md:text-3xl font-bold text-gray-900">
                             What Does &#39;Making Money Fast&#39; Really Mean?
                         </h2>
@@ -356,8 +381,33 @@ export default function HowToMakeMoneyFastPost() {
 
                     <GetPaidKitPromo />
 
+                    {/* How To Get Started: 5 Steps */}
+                    <section id="how-to-start" className="space-y-5">
+                        <div className="flex items-center gap-3">
+                            <CheckCircle2 className="w-6 h-6 text-emerald-500" />
+                            <h2 className="text-2xl md:text-3xl font-bold text-gray-900">How to Get Started: 5 Steps</h2>
+                        </div>
+                        <div className="space-y-3">
+                            {[
+                                { step: '1', title: 'Pick the right method for your skills', body: 'Choose one method that matches your current skills and available time — freelancing if you have a marketable skill, delivery apps if you have a vehicle, pet sitting if you love animals. Starting broad leads to zero progress.' },
+                                { step: '2', title: 'Set up your profile or account', body: 'Create accounts on 1–2 relevant platforms, complete your profile fully, and add any portfolio samples or photos that build credibility. A half-finished profile loses jobs to a complete one every time.' },
+                                { step: '3', title: 'Complete your first 5 jobs or sales', body: 'Focus on reviews and ratings before maximising your rate. Volume early on builds the social proof that unlocks better clients and higher pay. Accept slightly lower rates for the first few weeks.' },
+                                { step: '4', title: 'Track your earnings and expenses from day one', body: 'Use a simple spreadsheet to separate business income from personal spending. Organised records save self-employed workers $3,000–$8,000 annually in taxes by preserving deductible expenses.' },
+                                { step: '5', title: 'Add a second income stream after 3 months', body: 'Once your primary method generates consistent weekly income, layer in a complementary stream. Dog walkers add yard sales; freelancers add affiliate marketing. Stacking protects against slow periods.' },
+                            ].map((s) => (
+                                <div key={s.step} className="flex gap-4 items-start bg-white border border-slate-200/70 rounded-xl p-4">
+                                    <div className="w-8 h-8 rounded-full bg-emerald-500 text-white text-sm font-bold flex items-center justify-center shrink-0">{s.step}</div>
+                                    <div>
+                                        <p className="font-semibold text-gray-900 mb-1">{s.title}</p>
+                                        <p className="text-sm text-gray-700">{s.body}</p>
+                                    </div>
+                                </div>
+                            ))}
+                        </div>
+                    </section>
+
                     {/* Online Methods */}
-                    <section className="space-y-6">
+                    <section id="online-methods" className="space-y-6">
                         <div className="flex items-center gap-3">
                             <Wifi className="w-6 h-6 text-blue-600" />
                             <h2 className="text-2xl md:text-3xl font-bold text-gray-900">Quick Ways to Make Money Online</h2>
@@ -392,7 +442,7 @@ export default function HowToMakeMoneyFastPost() {
                     </section>
 
                     {/* Offline Methods */}
-                    <section className="space-y-6">
+                    <section id="offline-methods" className="space-y-6">
                         <div className="flex items-center gap-3">
                             <MapPin className="w-6 h-6 text-orange-500" />
                             <h2 className="text-2xl md:text-3xl font-bold text-gray-900">Fast Ways to Make Cash Offline</h2>
@@ -422,8 +472,56 @@ export default function HowToMakeMoneyFastPost() {
                         </div>
                     </section>
 
+                    {/* Comparison Table */}
+                    <section id="comparison-table" className="space-y-4">
+                        <h2 className="text-2xl md:text-3xl font-bold text-gray-900">All 12 Methods Compared</h2>
+                        <p className="text-gray-600 text-sm">Use this table to quickly find the method that fits your skills, timeline, and earnings goal.</p>
+                        <div className="overflow-x-auto rounded-xl border border-slate-200/70">
+                            <table className="w-full text-sm">
+                                <thead className="bg-slate-50 border-b border-slate-200/70">
+                                    <tr>
+                                        <th className="text-left p-3 font-semibold text-gray-900">Method</th>
+                                        <th className="text-left p-3 font-semibold text-gray-900">Earnings</th>
+                                        <th className="text-left p-3 font-semibold text-gray-900">Time to First $</th>
+                                        <th className="text-left p-3 font-semibold text-gray-900">Type</th>
+                                        <th className="text-left p-3 font-semibold text-gray-900">Difficulty</th>
+                                    </tr>
+                                </thead>
+                                <tbody className="divide-y divide-slate-100">
+                                    {[
+                                        { method: 'Food / Grocery Delivery', earnings: '$16–$27+/hr', speed: 'Same day', type: 'Offline', diff: 'Very Easy' },
+                                        { method: 'Rideshare Driving', earnings: '$15–$25/hr', speed: '2–5 days', type: 'Offline', diff: 'Very Easy' },
+                                        { method: 'Dog Walking / Pet Sitting', earnings: '$16–$60/visit', speed: '1 week', type: 'Offline', diff: 'Easy' },
+                                        { method: 'Local Odd Jobs / TaskRabbit', earnings: '$17–$45/hr', speed: '1–3 days', type: 'Offline', diff: 'Easy' },
+                                        { method: 'Selling at Yard Sales', earnings: '$154–$1,000+', speed: '1 weekend', type: 'Offline', diff: 'Easy' },
+                                        { method: 'Babysitting / Childcare', earnings: '$13–$36/hr', speed: '1–2 weeks', type: 'Offline', diff: 'Easy' },
+                                        { method: 'Freelancing (Upwork/Fiverr)', earnings: '$20–$150+/hr', speed: '1–2 weeks', type: 'Online', diff: 'Medium' },
+                                        { method: 'Virtual Assistant', earnings: '$26/hr avg', speed: '1–3 weeks', type: 'Online', diff: 'Medium' },
+                                        { method: 'Selling Unused Items Online', earnings: '10–92% of value', speed: '1–7 days', type: 'Online', diff: 'Easy' },
+                                        { method: 'Website / App Testing', earnings: '$3–$30/test', speed: '1 week', type: 'Online', diff: 'Very Easy' },
+                                        { method: 'Online Surveys / Videos', earnings: '~$40/month', speed: 'Same day', type: 'Online', diff: 'Very Easy' },
+                                        { method: 'Affiliate Marketing', earnings: '$56K avg/yr', speed: '3–12 months', type: 'Online', diff: 'Hard' },
+                                    ].map((row, i) => (
+                                        <tr key={i} className={i % 2 === 0 ? 'bg-white' : 'bg-slate-50/50'}>
+                                            <td className="p-3 font-medium text-gray-900">{row.method}</td>
+                                            <td className="p-3 text-emerald-700 font-medium">{row.earnings}</td>
+                                            <td className="p-3 text-gray-700">{row.speed}</td>
+                                            <td className="p-3">
+                                                <span className={`px-2 py-0.5 rounded-full text-xs font-semibold ${row.type === 'Online'
+                                                        ? 'bg-blue-100 text-blue-800'
+                                                        : 'bg-orange-100 text-orange-800'
+                                                    }`}>{row.type}</span>
+                                            </td>
+                                            <td className="p-3 text-gray-600 text-xs">{row.diff}</td>
+                                        </tr>
+                                    ))}
+                                </tbody>
+                            </table>
+                        </div>
+                    </section>
+
                     {/* Maximising Earnings */}
-                    <section className="space-y-5">
+                    <section id="maximise" className="space-y-5">
                         <div className="flex items-center gap-3">
                             <DollarSign className="w-6 h-6 text-emerald-600" />
                             <h2 className="text-2xl md:text-3xl font-bold text-gray-900">Maximising Your Fast Money Earnings</h2>
@@ -469,7 +567,7 @@ export default function HowToMakeMoneyFastPost() {
                     </section>
 
                     {/* Staying Safe */}
-                    <section className="space-y-5">
+                    <section id="safety" className="space-y-5">
                         <div className="flex items-center gap-3">
                             <ShieldAlert className="w-6 h-6 text-red-500" />
                             <h2 className="text-2xl md:text-3xl font-bold text-gray-900">Staying Safe While Making Quick Cash</h2>
