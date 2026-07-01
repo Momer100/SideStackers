@@ -93,7 +93,7 @@ export function LeadMagnetBox({
                         </form>
                         <div className="mt-4 flex items-center justify-center gap-2 text-xs text-white/80 font-medium">
                             <ShieldCheck className="w-4 h-4 text-emerald-300 flex-shrink-0" />
-                            <p>Join 10,000+ freelancers. 100% free. Unsubscribe anytime.</p>
+                            <p>100% free. No spam. Unsubscribe anytime.</p>
                         </div>
                     </div>
                 </div>
