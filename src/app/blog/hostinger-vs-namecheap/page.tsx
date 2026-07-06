@@ -806,6 +806,8 @@ export default function HostingerVsNamecheapPost() {
 
                 <p><strong>For domains: Namecheap wins</strong> — cheaper .com prices, free WHOIS privacy forever, and the best domain dashboard available.</p>
 
+                <p>Want the complete picture on Hostinger — plans, WordPress hosting, website builder, email, VPS, and where it falls short? Read the full <Link href="/blog/hostinger-review" className="text-sky-600 hover:underline">Hostinger review with real test data</Link>.</p>
+
                 <div className="not-prose my-16 bg-slate-900 rounded-3xl p-8 lg:p-12 text-white shadow-2xl relative overflow-hidden">
                     <div className="absolute -top-24 -right-24 hidden md:block opacity-50 mix-blend-overlay">
                         <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" className="w-[400px] h-[400px]">

@@ -21,6 +21,16 @@ const getTodayIsoDate = (): string => new Date().toISOString().split('T')[0];
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'hostinger-review',
+    title: 'Hostinger Review 2026: Is Hostinger Good? (Real Test Data)',
+    excerpt: 'Hostinger review with real test data: 99.99% uptime, 223ms global TTFB, $2.99 pricing, renewal warnings, and who should (and should not) use it in 2026.',
+    category: 'Tools & Tech',
+    readTime: '17 min read',
+    publishedAt: '2026-07-06',
+    updatedAt: '2026-07-06',
+    author: 'SideStackers Editorial Team',
+  },
+  {
     slug: 'hostinger-vs-namecheap',
     title: 'Hostinger vs Namecheap 2026: Which Is Better? (Data From Real Tests)',
     excerpt: 'Hostinger vs Namecheap compared with real speed data, 4-year pricing breakdowns, domain transfer costs, and the hybrid setup recommended by Reddit. USA audience.',
