@@ -310,7 +310,7 @@ export default function VideoEditingRatesPost() {
                     </div>
                     <div className="p-6 rounded-xl border border-slate-200 bg-white">
                         <h4 className="!mt-0 !mb-2 flex items-center gap-2"><FileText className="w-5 h-5 text-red-500" /> Working Without Contracts</h4>
-                        <p className="!mb-0 text-slate-600">ALWAYS use a contract, even for $100 projects. Include scope, revisions, payment terms, and cancellation policy. <a href="https://sidestackers.gumroad.com/l/get-paid-kit/WELCOME50" target="_blank" rel="noopener noreferrer" className="text-emerald-600 font-semibold hover:underline">Get our contract template →</a></p>
+                        <p className="!mb-0 text-slate-600">ALWAYS use a contract, even for $100 projects. Include scope, revisions, payment terms, and cancellation policy. <Link href="/blog/freelance-contract-template" className="text-emerald-600 font-semibold hover:underline">Get our contract template →</Link></p>
                     </div>
                     <div className="p-6 rounded-xl border border-slate-200 bg-white">
                         <h4 className="!mt-0 !mb-2 flex items-center gap-2"><Shield className="w-5 h-5 text-red-500" /> Not Requiring Deposits</h4>

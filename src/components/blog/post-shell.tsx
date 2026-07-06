@@ -1,6 +1,7 @@
 import type { ReactNode } from 'react';
 import { Badge } from '@/components/ui/badge';
 import { LeadMagnetBox } from '@/components/LeadMagnetBox';
+import { PostSidebar } from '@/components/blog/PostSidebar';
 import { Newsreader, Roboto } from 'next/font/google';
 
 const newsreader = Newsreader({
@@ -46,7 +47,7 @@ export function PostShell({
 }: PostShellProps) {
   return (
     <div className={`min-h-screen bg-gradient-to-br from-slate-50 via-white to-slate-100 ${newsreader.variable} ${roboto.variable} font-blogsans`}>
-      <div className="container mx-auto px-4 py-10 max-w-5xl space-y-12">
+      <div className="container mx-auto px-4 py-10 max-w-5xl xl:max-w-7xl space-y-12">
         <section className="relative overflow-hidden rounded-3xl border border-slate-200/70 bg-white/80 p-8 md:p-12 shadow-sm">
           <div className="absolute -top-24 right-0 h-48 w-48 rounded-full bg-emerald-200/40 blur-3xl" />
           <div className="absolute -bottom-24 left-0 h-48 w-48 rounded-full bg-sky-200/40 blur-3xl" />
@@ -65,10 +66,17 @@ export function PostShell({
           </div>
         </section>
 
-        <div className="space-y-10 prose prose-slate max-w-none prose-headings:font-serif prose-headings:font-bold prose-h2:text-4xl prose-h3:text-2xl prose-h4:text-xl font-blogsans text-gray-800 leading-relaxed">{children}</div>
+        <div className="xl:grid xl:grid-cols-[minmax(0,1fr)_300px] xl:gap-10 xl:items-start">
+          <div className="space-y-10 prose prose-slate max-w-none prose-headings:font-serif prose-headings:font-bold prose-h2:text-4xl prose-h3:text-2xl prose-h4:text-xl font-blogsans text-gray-800 leading-relaxed">{children}</div>
+
+          {/* Promoted products rail — desktop only, config in src/lib/promos.ts */}
+          <aside className="hidden xl:block sticky top-24 font-blogsans">
+            <PostSidebar />
+          </aside>
+        </div>
 
         {/* Lead Magnet CTA — auto-injected on all blog posts */}
-        <div className="font-blogsans">
+        <div id="free-guide" className="font-blogsans scroll-mt-24">
           <LeadMagnetBox variant="compact" />
         </div>
       </div>

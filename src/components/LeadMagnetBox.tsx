@@ -1,9 +1,11 @@
 'use client';
 
 import Script from 'next/script';
+import { usePathname } from 'next/navigation';
 import { Gift, CheckCircle2, ShieldCheck } from 'lucide-react';
 
 import { type ReactNode } from 'react';
+import { GUMROAD_PRODUCTS, gumroadUrl } from '@/lib/promos';
 
 interface LeadMagnetBoxProps {
     variant?: 'full' | 'compact';
@@ -16,6 +18,20 @@ export function LeadMagnetBox({
     headline,
     subheadline,
 }: LeadMagnetBoxProps) {
+    const pathname = usePathname();
+    // UTM-tagged Gumroad redirect so email-driven visits are attributable in Gumroad analytics
+    const redirectUrl = gumroadUrl(GUMROAD_PRODUCTS.freeGuide.baseUrl, {
+        medium: 'email-redirect',
+        campaign: pathname,
+    });
+    const trackSubmit = () => {
+        if (typeof window !== 'undefined' && (window as any).gtag) {
+            (window as any).gtag('event', 'lead_magnet_submit', {
+                event_category: 'Monetization',
+                event_label: pathname,
+            });
+        }
+    };
     if (variant === 'compact') {
         return (
             <div className="lead-magnet-box max-w-5xl w-full mx-auto my-10 rounded-[2rem] border-[3px] border-white bg-[linear-gradient(135deg,#667eea_0%,#764ba2_100%)] shadow-[0_20px_60px_rgba(102,126,234,0.3)] relative overflow-hidden group">
@@ -45,6 +61,7 @@ export function LeadMagnetBox({
                             action="https://app.kit.com/forms/9112811/subscriptions"
                             className="seva-form formkit-form"
                             method="post"
+                            onSubmit={trackSubmit}
                             data-sv-form="9112811"
                             data-uid="9a6c875227"
                             data-format="inline"
@@ -54,7 +71,7 @@ export function LeadMagnetBox({
                                     after_subscribe: {
                                         action: 'redirect',
                                         success_message: 'Success!',
-                                        redirect_url: 'https://momer8924.gumroad.com/l/yzvwn/WELCOME50',
+                                        redirect_url: redirectUrl,
                                     },
                                     analytics: { google: null, fathom: null, facebook: null, segment: null, pinterest: null, sparkloop: null, googletagmanager: null },
                                     powered_by: { show: false, url: '' },
@@ -142,6 +159,7 @@ export function LeadMagnetBox({
                         action="https://app.kit.com/forms/9112811/subscriptions"
                         className="seva-form formkit-form"
                         method="post"
+                        onSubmit={trackSubmit}
                         data-sv-form="9112811"
                         data-uid="9a6c875227"
                         data-format="inline"
@@ -151,7 +169,7 @@ export function LeadMagnetBox({
                                 after_subscribe: {
                                     action: 'redirect',
                                     success_message: 'Success!',
-                                    redirect_url: 'https://momer8924.gumroad.com/l/yzvwn/WELCOME50',
+                                    redirect_url: redirectUrl,
                                 },
                                 analytics: { google: null, fathom: null, facebook: null, segment: null, pinterest: null, sparkloop: null, googletagmanager: null },
                                 powered_by: { show: false, url: '' },

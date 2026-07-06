@@ -445,7 +445,7 @@ export default function VirtualAssistantRatesPost() {
                             <h4 className="!m-0 text-slate-900 font-bold group-hover:text-emerald-700 transition-colors flex items-center gap-2"><Calculator className="w-5 h-5" /> Rate Calculator</h4>
                             <p className="text-sm text-slate-500 mt-2 mb-0 line-clamp-2">Calculate your exact hourly rate based on income goals.</p>
                         </Link>
-                        <a href="https://momer8924.gumroad.com/l/uivyid/30DAYS" target="_blank" rel="noopener noreferrer" className="group p-5 rounded-2xl border border-slate-200 bg-white hover:border-emerald-500 hover:shadow-md transition-all duration-200 no-underline">
+                        <a href="https://momer8924.gumroad.com/l/uivyid/30DAYS?utm_source=sidestackers&utm_medium=blog&utm_campaign=blog-virtual-assistant-rates" target="_blank" rel="noopener noreferrer" className="group p-5 rounded-2xl border border-slate-200 bg-white hover:border-emerald-500 hover:shadow-md transition-all duration-200 no-underline">
                             <h4 className="!m-0 text-slate-900 font-bold group-hover:text-emerald-700 transition-colors flex items-center justify-between">Get Paid Kit <ArrowRight className="w-4 h-4 opacity-0 group-hover:opacity-100 -ml-4 group-hover:ml-0 transition-all" /></h4>
                             <p className="text-sm text-slate-500 mt-2 mb-0 line-clamp-2">$1K in 30 Days system with templates and scripts.</p>
                         </a>
