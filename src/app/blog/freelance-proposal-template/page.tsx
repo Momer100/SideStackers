@@ -1,15 +1,11 @@
-import { Metadata } from 'next';
+import { postMetadata } from '@/lib/blog';
 import { PostShell } from '@/components/blog/post-shell';
 import Link from 'next/link';
 import { GetPaidKitPromo } from '@/components/LeadMagnet/GetPaidKitPromo';
 import { ArrowRight, Check, X, Target, MessageSquare, ListChecks, Clock, DollarSign, Award, ShieldCheck, ArrowRightCircle, Palette, Code, Pen, Video, BarChart3, Users, HelpCircle } from 'lucide-react';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 
-export const metadata: Metadata = {
-    title: 'Freelance Proposal Template (Win More Clients in 2026)',
-    description: 'Download our free freelance proposal template and learn how to write proposals that close 60%+ of leads. Includes winning examples, pricing strategies, and objection-handling techniques for designers, writers, and developers.',
-    alternates: { canonical: 'https://www.sidestackers.com/blog/freelance-proposal-template' }
-};
+export const metadata = postMetadata('freelance-proposal-template');
 
 const proposalSections = [
     {

@@ -1,4 +1,4 @@
-import { Metadata } from 'next';
+import { postMetadata } from '@/lib/blog';
 import { PostShell } from '@/components/blog/post-shell';
 import Link from 'next/link';
 import Image from 'next/image';
@@ -12,13 +12,7 @@ import {
     FileText, Lightbulb, Activity
 } from 'lucide-react';
 
-export const metadata: Metadata = {
-    title: 'Photographer Rates 2026: What to Charge (Pricing Guide)',
-    description: 'Photographer rates range from $50-300/hour in 2026. Learn what to charge for wedding photography, commercial shoots, portraits, product photography, and event coverage.',
-    alternates: {
-        canonical: 'https://www.sidestackers.com/blog/photographer-rates'
-    }
-};
+export const metadata = postMetadata('photographer-rates');
 
 export default function PhotographerRatesPost() {
     return (

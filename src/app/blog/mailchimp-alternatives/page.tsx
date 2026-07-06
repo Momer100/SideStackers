@@ -1,4 +1,4 @@
-import { Metadata } from 'next';
+import { postMetadata } from '@/lib/blog';
 import { PostShell } from '@/components/blog/post-shell';
 import Link from 'next/link';
 import Image from 'next/image';
@@ -10,13 +10,7 @@ import {
 } from 'lucide-react';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 
-export const metadata: Metadata = {
-    title: 'Best Mailchimp Alternatives 2026: 9 Better Options (Beehiiv is #1)',
-    description: 'Looking for a Mailchimp alternative? Compare 9 better email platforms including Beehiiv, ConvertKit, and Brevo. Pricing, features, and migration guides.',
-    alternates: {
-        canonical: 'https://www.sidestackers.com/blog/mailchimp-alternatives'
-    }
-};
+export const metadata = postMetadata('mailchimp-alternatives');
 
 export default function MailchimpAlternativesPost() {
     return (

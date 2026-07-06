@@ -1,15 +1,9 @@
-import { Metadata } from 'next';
+import { postMetadata } from '@/lib/blog';
 import Link from 'next/link';
 import { PostShell } from '@/components/blog/post-shell';
 import { Shield, CheckCircle2, X, ArrowRight } from 'lucide-react';
 
-export const metadata: Metadata = {
-    title: 'Beehiiv Alternatives 2026: 7 Options Compared (With Pricing & ROI)',
-    description: '7 Beehiiv alternatives compared: Substack, ConvertKit, Ghost, MailerLite, Buttondown. Includes pricing tables, migration guides, and ROI calculations for newsletter creators.',
-    alternates: {
-        canonical: 'https://www.sidestackers.com/blog/beehiiv-alternatives',
-    }
-};
+export const metadata = postMetadata('beehiiv-alternatives');
 
 export default function BeehiivAlternativesPost() {
     const faqs = [

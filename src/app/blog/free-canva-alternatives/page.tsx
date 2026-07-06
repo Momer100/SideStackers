@@ -1,4 +1,4 @@
-import { Metadata } from 'next';
+import { postMetadata } from '@/lib/blog';
 import { PostShell } from '@/components/blog/post-shell';
 import Link from 'next/link';
 import { GetPaidKitPromo } from '@/components/LeadMagnet/GetPaidKitPromo';
@@ -10,13 +10,7 @@ import {
     AccordionTrigger,
 } from "@/components/ui/accordion";
 
-export const metadata: Metadata = {
-    title: 'Free Canva Alternatives: 7 Best Tools (2026)',
-    description: 'Looking for free Canva alternatives? Discover 7 powerful design tools (100% free) that rival Canva. Includes comparison table, pros/cons, and expert recommendations for freelancers.',
-    alternates: {
-        canonical: 'https://www.sidestackers.com/blog/free-canva-alternatives'
-    }
-};
+export const metadata = postMetadata('free-canva-alternatives');
 
 export default function FreeCanvaAlternativesPost() {
     return (

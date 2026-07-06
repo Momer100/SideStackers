@@ -1,4 +1,4 @@
-import { Metadata } from 'next';
+import { postMetadata } from '@/lib/blog';
 import { PostShell } from '@/components/blog/post-shell';
 import Link from 'next/link';
 import Image from 'next/image';
@@ -9,13 +9,7 @@ import {
     Layout, Users, Zap, Clock, DollarSign, PenTool, GitPullRequest, Database, LayoutDashboard, BrainCircuit, Columns, PlayCircle, Settings, Box
 } from 'lucide-react';
 
-export const metadata: Metadata = {
-    title: 'Best Basecamp Alternatives 2026: 7 Better Options (Notion is #1)',
-    description: '7 Basecamp alternatives compared: Notion, ClickUp, Asana, Monday.com, Linear, Trello, Airtable. Includes pricing, features, migration guides, and real testing data.',
-    alternates: {
-        canonical: 'https://www.sidestackers.com/blog/basecamp-alternatives'
-    }
-};
+export const metadata = postMetadata('basecamp-alternatives');
 
 export default function BasecampAlternativesPost() {
     return (

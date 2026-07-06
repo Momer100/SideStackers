@@ -1,15 +1,11 @@
-import { Metadata } from 'next';
+import { postMetadata } from '@/lib/blog';
 import { PostShell } from '@/components/blog/post-shell';
 import Link from 'next/link';
 import { GetPaidKitPromo } from '@/components/LeadMagnet/GetPaidKitPromo';
 import { ArrowRight, Twitter, Check, X, TrendingUp, DollarSign, Clock, Briefcase, Shield, Users, Calculator, FileText, Mail, Calendar, Target } from 'lucide-react';
 import Image from 'next/image';
 
-export const metadata: Metadata = {
-    title: 'Virtual Assistant Rates 2026: What to Charge (Pricing Guide)',
-    description: 'Virtual assistant rates range from $15-85/hour in 2026. Learn what to charge for admin, email management, and specialized VA services. Includes rate calculator and real pricing examples.',
-    alternates: { canonical: 'https://www.sidestackers.com/blog/virtual-assistant-rates' }
-};
+export const metadata = postMetadata('virtual-assistant-rates');
 
 export default function VirtualAssistantRatesPost() {
     return (

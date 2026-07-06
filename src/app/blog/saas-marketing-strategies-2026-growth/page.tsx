@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { postMetadata } from '@/lib/blog';
 import { Card } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
 import { PostShell } from '@/components/blog/post-shell';
@@ -27,26 +28,7 @@ const post = {
   ],
 };
 
-export const metadata: Metadata = {
-  title: post.title,
-  description: post.description,
-  keywords: post.keywords,
-  alternates: {
-    canonical: `https://www.sidestackers.com/blog/${post.slug}`,
-  },
-  openGraph: {
-    title: post.title,
-    description: post.description,
-    url: `https://www.sidestackers.com/blog/${post.slug}`,
-    siteName: 'SideStackers',
-    type: 'article',
-  },
-  twitter: {
-    card: 'summary_large_image',
-    title: post.title,
-    description: post.description,
-  },
-};
+export const metadata = postMetadata('saas-marketing-strategies-2026-growth');
 
 export default function SaasMarketingStrategies2026GrowthPost() {
   const blogSchema = {

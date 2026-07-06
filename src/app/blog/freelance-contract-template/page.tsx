@@ -1,15 +1,11 @@
-import { Metadata } from 'next';
+import { postMetadata } from '@/lib/blog';
 import { PostShell } from '@/components/blog/post-shell';
 import Link from 'next/link';
 import { GetPaidKitPromo } from '@/components/LeadMagnet/GetPaidKitPromo';
 import { ArrowRight, Twitter, Check, X, ShieldAlert, AlertTriangle, Scale, Key, Clock, DollarSign, FileSignature, Edit, Undo2, XCircle, Search, ThumbsUp, HelpCircle } from 'lucide-react';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 
-export const metadata: Metadata = {
-    title: 'Freelance Contract Template (Free Download + Legal Guide 2026)',
-    description: 'Download our free freelance contract template (Word + PDF) and learn how to protect yourself from non-payment, scope creep, and nightmare clients. Clause breakdown included.',
-    alternates: { canonical: 'https://www.sidestackers.com/blog/freelance-contract-template' }
-};
+export const metadata = postMetadata('freelance-contract-template');
 
 const contractSections = [
     { num: 1, title: "Parties & Date", icon: FileSignature, content: "Identifies who is legally bound, establishes when the agreement begins, and provides contact information. If the client is a company, use their legal name, not just a DBA.", snippet: "Between:\nCLIENT:\n[Client Full Name or Company Name]\n[Address]\n[Email]\n\nFREELANCER:\n[Your Full Name or Business Name]\n[Address]\n[Email]" },

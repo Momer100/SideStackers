@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { postMetadata } from '@/lib/blog';
 import Link from 'next/link';
 import { PostShell } from '@/components/blog/post-shell';
 import { GetPaidKitPromo } from '@/components/LeadMagnet/GetPaidKitPromo';
@@ -37,26 +38,7 @@ const post = {
 
 const ogImage = 'https://www.sidestackers.com/blog/how-to-make-money-fast/opengraph-image';
 
-export const metadata: Metadata = {
-    title: { absolute: post.title },
-    description: post.description,
-    keywords: post.keywords,
-    alternates: { canonical: `https://www.sidestackers.com/blog/${post.slug}` },
-    openGraph: {
-        title: post.title,
-        description: post.description,
-        url: `https://www.sidestackers.com/blog/${post.slug}`,
-        siteName: 'SideStackers',
-        type: 'article',
-        images: [{ url: ogImage, width: 1200, height: 630, alt: post.title }],
-    },
-    twitter: {
-        card: 'summary_large_image',
-        title: post.title,
-        description: post.description,
-        images: [ogImage],
-    },
-};
+export const metadata = postMetadata('how-to-make-money-fast');
 
 const faqs = [
     {

@@ -1,15 +1,9 @@
-import { Metadata } from 'next';
+import { postMetadata } from '@/lib/blog';
 import Link from 'next/link';
 import { PostShell } from '@/components/blog/post-shell';
 import { Shield, CheckCircle2, X, ArrowRight } from 'lucide-react';
 
-export const metadata: Metadata = {
-    title: 'Client Onboarding Checklist: Free Template + Process (2026)',
-    description: 'Complete client onboarding checklist with free Notion template. Step-by-step process: discovery, proposal, contract, kickoff, delivery. Prevents scope creep and payment disputes.',
-    alternates: {
-        canonical: 'https://www.sidestackers.com/blog/client-onboarding-checklist',
-    }
-};
+export const metadata = postMetadata('client-onboarding-checklist');
 
 export default function ClientOnboardingChecklistPost() {
     const faqs = [

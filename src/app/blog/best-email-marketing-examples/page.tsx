@@ -1,15 +1,11 @@
-import { Metadata } from 'next';
+import { postMetadata } from '@/lib/blog';
 import { PostShell } from '@/components/blog/post-shell';
 import Link from 'next/link';
 import { GetPaidKitPromo } from '@/components/LeadMagnet/GetPaidKitPromo';
 import { ArrowRight, Twitter, Check, X, TrendingUp, Mail, Send, BarChart3, Target, Zap, Users, Clock, Smartphone, MousePointer, Heart, Gift, Star, Sparkles, Trophy, MessageCircle, ShoppingCart, Bell, Eye, Repeat, Palette, Globe, Megaphone } from 'lucide-react';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 
-export const metadata: Metadata = {
-    title: 'Best Email Marketing Examples: 20 Campaigns That Convert (2026)',
-    description: 'Discover 20 best email marketing examples from top brands and marketers. Learn what makes them convert, plus steal-worthy templates for welcome emails, promotions, newsletters, and abandoned carts.',
-    alternates: { canonical: 'https://www.sidestackers.com/blog/best-email-marketing-examples' }
-};
+export const metadata = postMetadata('best-email-marketing-examples');
 
 const examples = [
     { num: 1, brand: "Morning Brew", type: "Welcome Email Series", icon: Mail, result: "4M+ subscribers, 40%+ open rate", subject: "☕ Welcome to Morning Brew", why: ["Sets expectations (daily email at 6am)", "Explains value (5-minute business news)", "Social proof (\"Join 4M+ professionals\")", "ONE clear ask (whitelist their email)", "Conversational tone (reads like a friend)"], steal: ["Deliver promised lead magnet immediately", "Set expectations for future emails", "Ask to whitelist (improves deliverability)", "Include personality/story", "Have ONE clear next step"] },

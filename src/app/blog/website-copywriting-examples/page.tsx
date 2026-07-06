@@ -1,15 +1,11 @@
-import { Metadata } from 'next';
+import { postMetadata } from '@/lib/blog';
 import { PostShell } from '@/components/blog/post-shell';
 import Link from 'next/link';
 import { GetPaidKitPromo } from '@/components/LeadMagnet/GetPaidKitPromo';
 import { ArrowRight, Twitter, Check, X, TrendingUp, FileText, Pen, Layout, Zap, Users, Target, MousePointer, Eye, Globe, Sparkles, Palette, Clock, BarChart3, Shield, MessageCircle, Star, Layers, Code, Smartphone, Trophy } from 'lucide-react';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 
-export const metadata: Metadata = {
-    title: 'Website Copywriting Examples: 15 Pages That Convert (2026)',
-    description: 'Discover 15 website copywriting examples from high-converting homepages, landing pages, and product pages. Learn what makes them work, plus steal-worthy formulas for headlines, CTAs, and body copy.',
-    alternates: { canonical: 'https://www.sidestackers.com/blog/website-copywriting-examples' }
-};
+export const metadata = postMetadata('website-copywriting-examples');
 
 const examples = [
     { num: 1, brand: "Basecamp", type: "Clear Value Prop", icon: Layout, headline: "Basecamp is the All-In-One Toolkit for Working Remotely.", cta: "Try Basecamp For Free", framework: "Before/After", why: ["Immediately answers 'What is this?'", "Before/After framework shows transformation", "Speaks to current reality (remote work)", "Clear, low-risk CTA (free trial)"], formula: "Headline: [Product] is the [Superlative] [Category] for [Target Audience]\nSubhead: Before [Product]: [Paint painful reality] → After: [Show transformation]\nCTA: [Action Verb] [Product] [Free/Today/Now]" },

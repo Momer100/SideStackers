@@ -1,4 +1,4 @@
-import { Metadata } from 'next';
+import { postMetadata } from '@/lib/blog';
 import { PostShell } from '@/components/blog/post-shell';
 import Link from 'next/link';
 import { GetPaidKitPromo } from '@/components/LeadMagnet/GetPaidKitPromo';
@@ -10,13 +10,7 @@ import {
     AccordionTrigger,
 } from "@/components/ui/accordion";
 
-export const metadata: Metadata = {
-    title: 'Graphic Design Rates 2026: What to Charge (+ Pricing Calculator)',
-    description: 'Freelance graphic design rates range from $25-150/hour in 2026. Learn exactly what to charge based on experience, project type, and location. Includes free rate calculator and real pricing examples.',
-    alternates: {
-        canonical: 'https://www.sidestackers.com/blog/graphic-design-rates'
-    }
-};
+export const metadata = postMetadata('graphic-design-rates');
 
 export default function GraphicDesignRatesPost() {
     return (

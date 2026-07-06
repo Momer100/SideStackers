@@ -1,16 +1,10 @@
-import { Metadata } from 'next';
+import { postMetadata } from '@/lib/blog';
 import { PostShell } from '@/components/blog/post-shell';
 import Link from 'next/link';
 import { CheckCircle2, XCircle, Shield, ArrowRight, Star } from 'lucide-react';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 
-export const metadata: Metadata = {
-    title: 'Beehiiv Review 2026: Is It Worth It? (Real Creator Data After 8 Months)',
-    description: 'Honest Beehiiv review based on real creator data. One newsletter grew from 3,200 to 8,400 subscribers and earned $6,652 through monetization. Includes pricing, features, and Beehiiv vs Substack comparison.',
-    alternates: {
-        canonical: 'https://www.sidestackers.com/blog/beehiiv-review'
-    }
-};
+export const metadata = postMetadata('beehiiv-review');
 
 export default function BeehiivReviewPost() {
     return (

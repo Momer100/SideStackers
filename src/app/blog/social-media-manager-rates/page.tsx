@@ -1,4 +1,4 @@
-import { Metadata } from 'next';
+import { postMetadata } from '@/lib/blog';
 import { PostShell } from '@/components/blog/post-shell';
 import Link from 'next/link';
 import Image from 'next/image';
@@ -6,11 +6,7 @@ import { GetPaidKitPromo } from '@/components/LeadMagnet/GetPaidKitPromo';
 import { ArrowRight, Check, X, TrendingUp, DollarSign, Clock, Users, Calculator, FileText, Briefcase, BarChart, Smartphone, Shield, AlertTriangle, Star, ExternalLink, Target, Zap } from 'lucide-react';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 
-export const metadata: Metadata = {
-    title: 'Social Media Manager Rates 2026: What to Charge (Pricing Guide)',
-    description: 'Social media manager rates range from $25-150/hour in 2026. Learn monthly retainer pricing for Instagram, TikTok, and LinkedIn management. Includes package pricing examples and rate calculator.',
-    alternates: { canonical: 'https://www.sidestackers.com/blog/social-media-manager-rates' }
-};
+export const metadata = postMetadata('social-media-manager-rates');
 
 export default function SMMRatesPost() {
     return (

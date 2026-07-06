@@ -1,4 +1,4 @@
-import { Metadata } from 'next';
+import { postMetadata } from '@/lib/blog';
 import { PostShell } from '@/components/blog/post-shell';
 import Link from 'next/link';
 import Image from 'next/image';
@@ -12,13 +12,7 @@ import {
     MessageSquare, Video, BookOpen
 } from 'lucide-react';
 
-export const metadata: Metadata = {
-    title: '15 Copywriting Portfolio Examples That Actually Win Clients (2026)',
-    description: '15 real copywriting portfolio examples from beginners to six-figure writers. Includes templates, pricing strategies, and how to build a portfolio with zero clients.',
-    alternates: {
-        canonical: 'https://www.sidestackers.com/blog/copywriting-portfolio-examples'
-    }
-};
+export const metadata = postMetadata('copywriting-portfolio-examples');
 
 export default function CopywritingPortfolioExamplesPost() {
     return (

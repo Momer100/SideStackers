@@ -1,4 +1,4 @@
-import { Metadata } from 'next';
+import { postMetadata } from '@/lib/blog';
 import { PostShell } from '@/components/blog/post-shell';
 import Link from 'next/link';
 import Image from 'next/image';
@@ -6,13 +6,7 @@ import { GetPaidKitPromo } from '@/components/LeadMagnet/GetPaidKitPromo';
 import { ArrowRight, Check, X, Shield, FileText, Briefcase, BarChart, Code, Target, Calculator, Globe, Layers, Zap, Server } from 'lucide-react';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 
-export const metadata: Metadata = {
-    title: 'Web Developer Rates 2026: What to Charge (Complete Pricing Guide)',
-    description: 'Web developer rates range from $40-200/hour in 2026. Learn what to charge for React, WordPress, full-stack development, and custom web apps with real pricing examples.',
-    alternates: {
-        canonical: 'https://www.sidestackers.com/blog/web-developer-rates'
-    }
-};
+export const metadata = postMetadata('web-developer-rates');
 
 export default function WebDeveloperRatesPost() {
     return (

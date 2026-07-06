@@ -1,15 +1,11 @@
-import { Metadata } from 'next';
+import { postMetadata } from '@/lib/blog';
 import { PostShell } from '@/components/blog/post-shell';
 import Link from 'next/link';
 import { GetPaidKitPromo } from '@/components/LeadMagnet/GetPaidKitPromo';
 import { ArrowRight, Twitter, Check, X, TrendingUp, DollarSign, Clock, Briefcase, Shield, Video, Film, Play, Monitor, Users, Calculator, FileText } from 'lucide-react';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 
-export const metadata: Metadata = {
-    title: 'Video Editing Rates 2026: What to Charge (Pricing Guide)',
-    description: 'Freelance video editing rates range from $25-150/hour in 2026. Learn what to charge for YouTube videos, social media, weddings, and corporate work. Includes pricing calculator and real examples.',
-    alternates: { canonical: 'https://www.sidestackers.com/blog/video-editing-rates' }
-};
+export const metadata = postMetadata('video-editing-rates');
 
 export default function VideoEditingRatesPost() {
     return (

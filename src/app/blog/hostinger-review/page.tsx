@@ -1,4 +1,4 @@
-import { Metadata } from 'next';
+import { postMetadata } from '@/lib/blog';
 import { PostShell } from '@/components/blog/post-shell';
 import Link from 'next/link';
 import { GetPaidKitPromo } from '@/components/LeadMagnet/GetPaidKitPromo';
@@ -17,13 +17,7 @@ import { CheckCircle2, XCircle, ArrowRight, ShieldCheck, Zap, Globe, Server, Mai
 
 const AFFILIATE_URL = 'https://www.hostinger.com/?REFERRALCODE=O2GMOMER86HE';
 
-export const metadata: Metadata = {
-    title: 'Hostinger Review 2026: Is Hostinger Good? (Real Test Data)',
-    description: 'Hostinger review with real test data: 99.99% uptime, 223ms global TTFB, $2.99 pricing, renewal warnings, and who should (and should not) use it in 2026.',
-    alternates: {
-        canonical: 'https://www.sidestackers.com/blog/hostinger-review'
-    }
-};
+export const metadata = postMetadata('hostinger-review');
 
 const faqs = [
     {

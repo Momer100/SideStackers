@@ -1,16 +1,10 @@
-import { Metadata } from 'next';
+import { postMetadata } from '@/lib/blog';
 import Link from 'next/link';
 import { PostShell } from '@/components/blog/post-shell';
 import { Shield, CheckCircle2, X } from 'lucide-react';
 import Image from 'next/image';
 
-export const metadata: Metadata = {
-    title: 'Best Jira Alternatives 2026: 9 Better Options (Linear is #1)',
-    description: '9 Jira alternatives compared: Linear, ClickUp, Asana, Notion, Trello, Monday.com, GitHub Projects. Includes pricing, features, and migration guides.',
-    alternates: {
-        canonical: 'https://www.sidestackers.com/blog/jira-alternatives',
-    }
-};
+export const metadata = postMetadata('jira-alternatives');
 
 export default function JiraAlternativesPost() {
     // FAQ Schema data setup at the top to keep it organized

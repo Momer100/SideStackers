@@ -1,4 +1,4 @@
-import { Metadata } from 'next';
+import { postMetadata } from '@/lib/blog';
 import { PostShell } from '@/components/blog/post-shell';
 import Link from 'next/link';
 import { GetPaidKitPromo } from '@/components/LeadMagnet/GetPaidKitPromo';
@@ -15,13 +15,7 @@ import { Card } from "@/components/ui/card";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { CheckCircle2, XCircle, ArrowRight, Star, ShieldCheck, Clock, Zap, Search, Globe } from "lucide-react";
 
-export const metadata: Metadata = {
-    title: 'Hostinger vs Namecheap 2026: Which Is Better? (Data From Real Tests)',
-    description: 'Hostinger vs Namecheap compared with real speed data, 4-year pricing breakdowns, domain transfer costs, and the hybrid setup recommended by Reddit. USA audience.',
-    alternates: {
-        canonical: 'https://www.sidestackers.com/blog/hostinger-vs-namecheap'
-    }
-};
+export const metadata = postMetadata('hostinger-vs-namecheap');
 
 export default function HostingerVsNamecheapPost() {
     return (
