@@ -24,6 +24,7 @@ export const rates: RateData[] = [
     // TIER 1: CREATIVES & MARKETING
     {
         slug: 'video-editor',
+        blogPostSlug: 'video-editing-rates',
         title: 'Freelance Video Editor Rates (2026): Hourly & Day Rate Guide',
         metaDescription: 'See current freelance video editor rates for 2026. Calculate your rate based on experience, software costs (Premiere/After Effects), and project type.',
         profession: 'Video Editor',
@@ -59,6 +60,7 @@ export const rates: RateData[] = [
     },
     {
         slug: 'graphic-designer',
+        blogPostSlug: 'graphic-design-rates',
         title: 'Freelance Graphic Designer Rates (2026): Global Averages',
         metaDescription: 'Updated graphic design rates for 2026. Find out what to charge for logos, branding, and social media design based on your experience level.',
         profession: 'Graphic Designer',
@@ -130,6 +132,7 @@ export const rates: RateData[] = [
     },
     {
         slug: 'copywriter',
+        blogPostSlug: 'copywriter-rates',
         title: 'Freelance Copywriter Rates (2026): Per Word vs Project',
         metaDescription: 'Complete guide to freelance copywriting rates. Compare per-word, per-project, and hourly pricing for blogs, landing pages, and email sequences.',
         profession: 'Copywriter',
@@ -207,6 +210,7 @@ export const rates: RateData[] = [
     // TIER 2: TECH & DEV
     {
         slug: 'web-developer',
+        blogPostSlug: 'web-developer-rates',
         title: 'Freelance Web Developer Rates 2026 (Frontend/Backend)',
         metaDescription: 'Current hourly rates for freelance web developers. Compare React, WordPress, and Full Stack pricing for 2026.',
         profession: 'Web Developer',
@@ -242,6 +246,7 @@ export const rates: RateData[] = [
     },
     {
         slug: 'ux-designer',
+        blogPostSlug: 'ux-designer-rates',
         title: 'Freelance UX/UI Designer Rates (2026)',
         metaDescription: 'Benchmark your UX design rates. See what client research, wireframing, and prototyping command in the 2026 freelance market.',
         profession: 'UX Designer',
@@ -312,6 +317,7 @@ export const rates: RateData[] = [
     },
     {
         slug: 'seo-specialist',
+        blogPostSlug: 'seo-specialist-rates',
         title: 'Freelance SEO Specialist Rates (2026): Audits & Retainers',
         metaDescription: 'Pricing guide for freelance SEOs. What to charge for technical audits, link building, and monthly SEO management.',
         profession: 'SEO Specialist',
@@ -349,6 +355,7 @@ export const rates: RateData[] = [
     // TIER 3: MEDIA & AUDIO
     {
         slug: 'photographer',
+        blogPostSlug: 'photographer-rates',
         title: 'Freelance Photographer Rates (2026): Event & Commercial',
         metaDescription: 'Photography pricing guide for 2026. Rates for events, portraits, product photography, and commercial usage rights.',
         profession: 'Photographer',

@@ -274,6 +274,7 @@ export default function YourSlugPost() {
                 category="CATEGORY FROM BRIEF"
                 readTime="X min read"
                 updatedAt="YYYY-MM-DD"
+                slug="YOUR-SLUG"
             >
                 {/* ALL CONTENT GOES HERE — SEE STRUCTURE IN PART 4 */}
             </PostShell>

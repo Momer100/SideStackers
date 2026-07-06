@@ -6,6 +6,7 @@ import { SpeedInsights } from "@vercel/speed-insights/next";
 import "./globals.css";
 import { Toaster } from "@/components/ui/toaster";
 import { Navigation } from "@/components/navigation";
+import { Footer } from "@/components/Footer";
 import { CookieBanner } from "@/components/CookieBanner";
 import Link from "next/link";
 
@@ -88,6 +89,7 @@ export default function RootLayout({
         <main>
           {children}
         </main>
+        <Footer />
         <Toaster />
         <Analytics />
         <SpeedInsights />
