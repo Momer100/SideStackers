@@ -376,6 +376,10 @@ CODE: [GitHub link]`}</pre>
                             <h4 className="!m-0 text-slate-900 font-bold group-hover:text-violet-700 transition-colors">How to Make Money Fast</h4>
                             <p className="text-sm text-slate-500 mt-2 mb-0 line-clamp-2">12 realistic ways to build income quickly.</p>
                         </Link>
+                        <Link href="/blog/hostinger-vs-namecheap" className="group p-5 rounded-2xl border border-slate-200 bg-white hover:border-violet-500 hover:shadow-md transition-all duration-200 no-underline">
+                            <h4 className="!m-0 text-slate-900 font-bold group-hover:text-violet-700 transition-colors">Hostinger vs Namecheap 2026</h4>
+                            <p className="text-sm text-slate-500 mt-2 mb-0 line-clamp-2">Which one is better for web developers? Speed tests and data.</p>
+                        </Link>
                     </div>
                 </div>
             </article>

@@ -21,6 +21,16 @@ const getTodayIsoDate = (): string => new Date().toISOString().split('T')[0];
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'hostinger-vs-namecheap',
+    title: 'Hostinger vs Namecheap 2026: Which Is Better? (Data From Real Tests)',
+    excerpt: 'Hostinger vs Namecheap compared with real speed data, 4-year pricing breakdowns, domain transfer costs, and the hybrid setup recommended by Reddit. USA audience.',
+    category: 'Tools & Tech',
+    readTime: '15 min read',
+    publishedAt: '2026-07-06',
+    updatedAt: '2026-07-06',
+    author: 'SideStackers',
+  },
+  {
     slug: 'how-to-make-money-fast',
     title: 'How to Make Money Fast in 2026: 12 Proven Methods (Online & Offline)',
     excerpt: '12 legitimate ways to make money fast — freelancing, rideshare, dog walking, surveys, affiliate marketing, and more. Realistic earnings data and step-by-step guides.',
