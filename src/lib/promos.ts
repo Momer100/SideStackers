@@ -86,14 +86,13 @@ export const promotedItems: PromotedItem[] = [
     href: '/freelance-rate-calculator',
     kind: 'internal',
   },
-  // Enabled when the /invoice-generator tool page ships:
-  // {
-  //   id: 'invoice-generator',
-  //   badge: 'Free Tool',
-  //   title: 'Invoice Generator',
-  //   description: 'Professional invoices in seconds. No signup, no watermark.',
-  //   cta: 'Create an invoice',
-  //   href: '/invoice-generator',
-  //   kind: 'internal',
-  // },
+  {
+    id: 'invoice-generator',
+    badge: 'Free Tool',
+    title: 'Invoice Generator',
+    description: 'Professional invoices in seconds. No signup, no watermark.',
+    cta: 'Create an invoice',
+    href: '/invoice-generator',
+    kind: 'internal',
+  },
 ];

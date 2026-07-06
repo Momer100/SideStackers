@@ -9,7 +9,7 @@ export interface ToolDefinition {
   ctaHome: string;
   ctaTools: string;
   accent: string;
-  icon: 'calculator' | 'trending-up' | 'briefcase';
+  icon: 'calculator' | 'trending-up' | 'briefcase' | 'file-text';
   iconBg: string;
   meta?: string;
   size?: 'large' | 'small';
@@ -66,6 +66,27 @@ export const tools: ToolDefinition[] = [
     accent: 'from-sky-50 via-white to-blue-50',
     icon: 'trending-up',
     iconBg: 'bg-sky-100 text-sky-600',
+    size: 'small',
+    showOnToolsPage: true,
+  },
+  {
+    id: 'invoice-generator',
+    title: 'Invoice Generator',
+    description: 'Create a professional PDF invoice in 60 seconds. No signup, no watermark.',
+    href: '/invoice-generator',
+    category: 'Generator',
+    badge: 'Free tool',
+    bullets: [
+      'Instant PDF download',
+      'Live invoice preview',
+      'Tax, discounts, 6 currencies',
+    ],
+    ctaHome: 'Create an invoice',
+    ctaTools: 'Open generator',
+    meta: 'No signup',
+    accent: 'from-violet-50 via-white to-purple-50',
+    icon: 'file-text',
+    iconBg: 'bg-violet-100 text-violet-600',
     size: 'small',
     showOnToolsPage: true,
   },

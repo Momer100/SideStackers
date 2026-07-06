@@ -10,6 +10,7 @@ const staticRoutes = [
   { path: '/tools', changeFrequency: 'monthly', priority: 0.6 },
   { path: '/freelance-rate-calculator', changeFrequency: 'monthly', priority: 0.7 },
   { path: '/income-tracker-calculator', changeFrequency: 'monthly', priority: 0.7 },
+  { path: '/invoice-generator', changeFrequency: 'monthly', priority: 0.7 },
   { path: '/privacy-policy', changeFrequency: 'yearly', priority: 0.3 },
   { path: '/terms-of-service', changeFrequency: 'yearly', priority: 0.3 },
 ];

@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import Script from 'next/script';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
-import { TrendingUp, Check, Calculator, Briefcase } from 'lucide-react';
+import { TrendingUp, Check, Calculator, Briefcase, FileText } from 'lucide-react';
 import Link from 'next/link';
 import { tools } from '@/lib/tools';
 import { getPublishedPosts } from '@/lib/blog';
@@ -44,6 +44,7 @@ export default function SideStackers() {
     calculator: <Calculator className="w-5 h-5" />,
     'trending-up': <TrendingUp className="w-5 h-5" />,
     briefcase: <Briefcase className="w-5 h-5" />,
+    'file-text': <FileText className="w-5 h-5" />,
   } as const;
 
 

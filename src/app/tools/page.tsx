@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
-import { Calculator, TrendingUp, Briefcase, Check } from 'lucide-react';
+import { Calculator, TrendingUp, Briefcase, Check, FileText } from 'lucide-react';
 import Link from 'next/link';
 import { tools } from '@/lib/tools';
 
@@ -42,6 +42,7 @@ export default function ToolsPage() {
     calculator: <Calculator className="w-6 h-6" />,
     'trending-up': <TrendingUp className="w-6 h-6" />,
     briefcase: <Briefcase className="w-6 h-6" />,
+    'file-text': <FileText className="w-6 h-6" />,
   } as const;
 
   return (
