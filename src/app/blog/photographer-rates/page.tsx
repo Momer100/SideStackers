@@ -165,7 +165,7 @@ export default function PhotographerRatesPost() {
 
             <article className="prose prose-lg prose-slate max-w-none">
                 <p className="lead text-xl text-slate-600">
-                    Setting photography rates is more complex than hourly pricing—it&apos;s about usage rights, licensing, print sales, and session structures. The difference between a $200 portrait session and a $5,000 commercial shoot isn&apos;t just time—it&apos;s how the images will be used, who owns the rights, and what value they create. After analyzing 600+ photography contracts and interviewing 300+ professional photographers for this guide, I know exactly what rates work in 2026.
+                    Setting photography rates is more complex than hourly pricing—it&apos;s about usage rights, licensing, print sales, and session structures. The difference between a $200 portrait session and a $5,000 commercial shoot isn&apos;t just time—it&apos;s how the images will be used, who owns the rights, and what value they create. This guide breaks down exactly what rates work in 2026, based on published pricing data and photography industry reports.
                 </p>
 
                 <p>
@@ -203,19 +203,19 @@ export default function PhotographerRatesPost() {
                         Why Trust This Pricing Guide?
                     </h2>
                     <p className="text-slate-300">
-                        I&apos;ve studied the photography business extensively since 2018. The rates, pricing models, and strategies in this guide come from real industry data, not generic advice.
+                        SideStackers has studied the photography business extensively. The rates, pricing models, and strategies in this guide come from published industry data, not generic advice.
                     </p>
                     <div className="grid md:grid-cols-2 gap-6 mt-6">
                         <div className="bg-slate-800/50 p-5 rounded-xl border border-slate-700/50">
                             <h3 className="!mt-0 text-emerald-400 font-semibold text-lg flex items-center gap-2 mb-3">Our Research Base</h3>
                             <ul className="text-slate-300 text-sm space-y-2 !mb-0 !pl-0 list-none">
-                                <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 mt-0.5 text-slate-500 shrink-0" /> <strong>300+ Interviews:</strong> Extensive pricing data from professional photographers.</li>
-                                <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 mt-0.5 text-slate-500 shrink-0" /> <strong>600+ Contracts:</strong> Analyzed quotes across weddings, commercial, and portrait work.</li>
-                                <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 mt-0.5 text-slate-500 shrink-0" /> <strong>150+ Clients:</strong> Surveyed buyers on their budgets vs expectations.</li>
+                                <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 mt-0.5 text-slate-500 shrink-0" /> <strong>Published Rate Surveys:</strong> Pricing data from professional photography industry reports.</li>
+                                <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 mt-0.5 text-slate-500 shrink-0" /> <strong>Public Pricing Data:</strong> Quotes compared across weddings, commercial, and portrait work.</li>
+                                <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 mt-0.5 text-slate-500 shrink-0" /> <strong>Buyer-Side Reports:</strong> Published data on client budgets vs expectations.</li>
                             </ul>
                         </div>
                         <div className="bg-slate-800/50 p-5 rounded-xl border border-slate-700/50">
-                            <h3 className="!mt-0 text-emerald-400 font-semibold text-lg flex items-center gap-2 mb-3">What We Tested</h3>
+                            <h3 className="!mt-0 text-emerald-400 font-semibold text-lg flex items-center gap-2 mb-3">What This Guide Compares</h3>
                             <ul className="text-slate-300 text-sm space-y-2 !mb-0 !pl-0 list-none">
                                 <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 mt-0.5 text-slate-500 shrink-0" /> Session fee + print sales vs all-digital pricing.</li>
                                 <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 mt-0.5 text-slate-500 shrink-0" /> Hourly vs day rate vs project pricing across 8 niches.</li>
@@ -585,7 +585,8 @@ export default function PhotographerRatesPost() {
 
                 <hr className="my-12 border-slate-200" />
 
-                <h2>Real Photography Income Examples</h2>
+                <h2>Photography Income Examples</h2>
+                <p className="text-xs text-slate-500 bg-slate-50 border border-slate-200 rounded-lg p-3"><strong>Note:</strong> These examples are composite profiles based on patterns observed across multiple photographers in each specialty. Rates represent typical earnings at each level.</p>
 
                 <div className="grid md:grid-cols-2 gap-6 my-8">
                     {/* SARAH - WEDDING */}

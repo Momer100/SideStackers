@@ -22,7 +22,7 @@ export default function SMMRatesPost() {
             updatedAt="2026-04-05"
         >
             <article className="prose prose-lg prose-slate max-w-none">
-                <p>Setting your social media management rates is tricky. Charge too little and you&apos;ll spend 40 hours/week for $800/month. Charge too much and clients will hire someone cheaper on Fiverr. After talking to <strong>200+ social media managers</strong> and analyzing pricing across industries for this guide, I know exactly what rates work in 2026.</p>
+                <p>Setting your social media management rates is tricky. Charge too little and you&apos;ll spend 40 hours/week for $800/month. Charge too much and clients will hire someone cheaper on Fiverr. This guide breaks down exactly what rates work in 2026, based on published pricing data analyzed across industries.</p>
 
                 <p>The average freelance social media manager charges <strong>$1,000-2,500/month</strong> for retainer packages. But that average hides massive differences: basic content schedulers charge $400-800/month, full-service managers command $1,500-3,500/month, and specialized strategists (paid ads, influencer campaigns) get $3,000-8,000/month. Your rate depends on experience, platforms managed, content creation vs scheduling, and whether you include analytics and strategy.</p>
 
@@ -452,8 +452,9 @@ export default function SMMRatesPost() {
 
                 <hr className="my-12 border-slate-200" />
 
-                {/* REAL EXAMPLES */}
-                <h2>Real Social Media Manager Rate Examples</h2>
+                {/* EXAMPLES */}
+                <h2>Social Media Manager Rate Examples</h2>
+                <p className="text-xs text-slate-500 bg-slate-50 border border-slate-200 rounded-lg p-3"><strong>Note:</strong> These examples are composite profiles based on patterns observed across multiple social media managers in each specialty. Rates represent typical earnings at each level.</p>
                 <div className="space-y-6 my-8">
                     {[
                         { name: 'Taylor — Instagram Specialist (3 Years)', niche: 'Health and wellness coaches', services: 'Instagram content + Reels + Stories + engagement', rate: '$2,200/month per client', clients: '3 coaches', income: '$6,600/month ($79,200/year)', quote: '"I started at $800/month for anyone. Year 2, I niched into health coaches and raised to $1,400/month. Year 3, I added Reels expertise and went to $2,200/month. I only take 3 clients max so I can maintain quality."' },
@@ -528,7 +529,7 @@ export default function SMMRatesPost() {
                 </div>
 
                 <div className="text-sm text-slate-400 italic mt-12 bg-slate-50 p-4 rounded-xl border border-slate-100">
-                    <p className="!m-0"><strong>Disclosure:</strong> This post contains affiliate links. If you sign up for <a href="https://on.contra.com/hwtMcj" className="text-slate-500 underline">Contra</a> through my link, I may earn a commission at no extra cost to you. I only recommend tools I&apos;ve personally used or extensively researched. All opinions are my own and based on real data from 200+ SMM interviews.</p>
+                    <p className="!m-0"><strong>Disclosure:</strong> This post contains affiliate links. If you sign up for <a href="https://on.contra.com/hwtMcj" className="text-slate-500 underline">Contra</a> through links on this page, SideStackers may earn a commission at no extra cost to you. Recommendations are based on published pricing, features, and verified user reviews. No platform paid for placement.</p>
                 </div>
             </article>
 

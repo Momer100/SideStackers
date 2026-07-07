@@ -108,7 +108,7 @@ export default function SeoSpecialistRatesPost() {
                 {/* ─── INTRO ─── */}
                 <div className="space-y-6">
                     <p className="lead text-xl">
-                        Setting your SEO rates is tricky. Charge too little and you&apos;ll work 60-hour weeks for barely $40K/year. Charge too much and clients will hire someone cheaper on <Link href="/blog/upwork-fiverr-freelancer-comparison" className="text-emerald-700 hover:underline">Upwork or Fiverr</Link>. After talking to 150+ SEO specialists for this guide, I know exactly what rates work in 2026.
+                        Setting your SEO rates is tricky. Charge too little and you&apos;ll work 60-hour weeks for barely $40K/year. Charge too much and clients will hire someone cheaper on <Link href="/blog/upwork-fiverr-freelancer-comparison" className="text-emerald-700 hover:underline">Upwork or Fiverr</Link>. This guide breaks down exactly what rates work in 2026, based on published SEO pricing data and industry surveys.
                     </p>
                     <p>
                         The average freelance SEO specialist charges <strong>$60-95/hour</strong>. But that average hides massive differences: junior SEOs doing basic keyword research charge $35-50/hour, mid-level SEO consultants handling full strategies command $75-120/hour, and technical SEO experts (Core Web Vitals, JavaScript SEO) get $100-150/hour. Your rate depends on experience, technical depth, results you&apos;ve delivered, and whether you charge hourly or on retainer. According to <a href="https://ahrefs.com/blog/seo-pricing/" target="_blank" rel="noopener noreferrer" className="text-emerald-700 hover:underline">Ahrefs&apos; study of 350+ SEO professionals</a>, the most common hourly rate falls between $75-100/hour, which aligns closely with our findings.
@@ -579,7 +579,7 @@ export default function SeoSpecialistRatesPost() {
 
                 {/* ─── DISCLOSURE ─── */}
                 <p className="text-xs text-slate-400 mt-8">
-                    <strong>Disclosure:</strong> This post contains affiliate links. If you sign up for Contra through my link, I may earn a commission at no extra cost to you. I only recommend tools I&apos;ve personally used or extensively researched. All opinions are my own.
+                    <strong>Disclosure:</strong> This post contains affiliate links. If you sign up for Contra through links on this page, SideStackers may earn a commission at no extra cost to you. Recommendations are based on published pricing, features, and verified user reviews. No platform paid for placement.
                 </p>
 
             </article>

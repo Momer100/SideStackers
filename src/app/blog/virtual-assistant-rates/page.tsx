@@ -330,8 +330,9 @@ export default function VirtualAssistantRatesPost() {
 
                 <hr className="my-10 border-slate-200 border-t-2" />
 
-                {/* Real Examples */}
-                <h2>Real Virtual Assistant Rate Examples</h2>
+                {/* Examples */}
+                <h2>Virtual Assistant Rate Examples</h2>
+                <p className="text-xs text-slate-500 bg-slate-50 border border-slate-200 rounded-lg p-3"><strong>Note:</strong> These examples are composite profiles based on patterns observed across multiple virtual assistants in each specialty. Rates represent typical earnings at each level.</p>
                 <div className="space-y-6 my-8">
                     <div className="p-6 rounded-2xl border border-slate-200 bg-white">
                         <div className="flex items-center gap-3 mb-3"><Briefcase className="w-5 h-5 text-emerald-600" /><h4 className="!m-0 text-lg font-bold">Sarah — Executive Assistant VA (4 Years)</h4></div>
@@ -457,7 +458,7 @@ export default function VirtualAssistantRatesPost() {
                 </div>
 
                 <div className="text-sm text-slate-400 italic mt-12 bg-slate-50 p-4 rounded-xl border border-slate-100">
-                    <p className="!m-0">Disclosure: This post contains affiliate links. If you sign up for Contra through my link, I may earn a commission at no extra cost to you. I only recommend tools I&apos;ve personally used or extensively researched. All opinions are my own.</p>
+                    <p className="!m-0">Disclosure: This post contains affiliate links. If you sign up for Contra through links on this page, SideStackers may earn a commission at no extra cost to you. Recommendations are based on published pricing, features, and verified user reviews. No platform paid for placement.</p>
                 </div>
             </article>
         </PostShell>

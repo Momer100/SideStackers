@@ -223,7 +223,7 @@ export default function BeehiivNewsletterPost() {
                 Affiliate disclosure
               </div>
               <p>
-                If you sign up using my Beehiiv link, I may earn a commission at no extra cost to you.
+                If you sign up using our Beehiiv link, SideStackers may earn a commission at no extra cost to you.
               </p>
               <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
                 <div>

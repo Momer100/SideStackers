@@ -345,7 +345,7 @@ export default function HowToMakeMoneyFastPost() {
                             </div>
                         </div>
                         <p className="mb-6 leading-relaxed">
-                            With over 8 years of experience building freelance portfolios and analysing creator economies, we've seen firsthand which income methods are legitimate and which are glorified scams. Our work focuses on separating genuine earning opportunities from predatory "get rich quick" schemes.
+                            SideStackers researches freelance income methods and creator economies to identify which are legitimate and which are glorified scams. Our work focuses on separating genuine earning opportunities from predatory "get rich quick" schemes.
                         </p>
 
                         <div className="bg-slate-800/50 p-5 rounded-xl border border-slate-700/50">

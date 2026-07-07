@@ -32,7 +32,7 @@ export default function UXDesignerRatesPost() {
 
             <article className="prose prose-lg prose-slate max-w-none">
                 <p className="lead text-xl text-slate-600">
-                    Setting UX design rates is challenging because clients often confuse UX with UI (visual design) or don&apos;t understand the research and testing process. A UX designer charging $3,000 for wireframes delivers fundamentally different value than a UI designer charging $3,000 for visual mockups—yet clients lump both into &quot;design work.&quot; After interviewing 200+ UX designers and analyzing 400+ UX job posts for this guide, I know exactly what rates work in 2026.
+                    Setting UX design rates is challenging because clients often confuse UX with UI (visual design) or don&apos;t understand the research and testing process. A UX designer charging $3,000 for wireframes delivers fundamentally different value than a UI designer charging $3,000 for visual mockups—yet clients lump both into &quot;design work.&quot; This guide breaks down exactly what rates work in 2026, based on published UX job-post data and industry rate surveys.
                 </p>
 
                 <p>
@@ -76,21 +76,21 @@ export default function UXDesignerRatesPost() {
                         Why Trust This Pricing Guide?
                     </h2>
                     <p className="text-slate-300">
-                        I&apos;ve been researching UX design pricing since 2019—not just as a researcher, but by hiring and collaborating with UX professionals across SaaS, e-commerce, and enterprise applications.
+                        SideStackers researches UX design pricing using published data covering UX professionals across SaaS, e-commerce, and enterprise applications.
                     </p>
                     <div className="grid md:grid-cols-2 gap-6 mt-6">
                         <div className="bg-slate-800/50 p-5 rounded-xl border border-slate-700/50">
                             <h3 className="!mt-0 text-emerald-400 font-semibold text-lg flex items-center gap-2 mb-3">Our Research Base</h3>
                             <ul className="text-slate-300 text-sm space-y-2 !mb-0 !pl-0 list-none">
-                                <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 mt-0.5 text-slate-500 shrink-0" /> <strong>200+ Interviews:</strong> UX designers across 8 specialized niches.</li>
-                                <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 mt-0.5 text-slate-500 shrink-0" /> <strong>400+ Job Posts:</strong> Analyzed rates on Toptal, Contra, Upwork.</li>
-                                <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 mt-0.5 text-slate-500 shrink-0" /> <strong>150+ Proposals:</strong> Reviewed exact deliverable structures and pricing.</li>
+                                <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 mt-0.5 text-slate-500 shrink-0" /> <strong>Published Rate Surveys:</strong> UX designers across 8 specialized niches.</li>
+                                <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 mt-0.5 text-slate-500 shrink-0" /> <strong>Public Job Posts:</strong> Rates analyzed across Toptal, Contra, Upwork.</li>
+                                <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 mt-0.5 text-slate-500 shrink-0" /> <strong>Published Proposals:</strong> Deliverable structures and pricing reviewed across public sources.</li>
                             </ul>
                         </div>
                         <div className="bg-slate-800/50 p-5 rounded-xl border border-slate-700/50">
-                            <h3 className="!mt-0 text-emerald-400 font-semibold text-lg flex items-center gap-2 mb-3">What We Tested</h3>
+                            <h3 className="!mt-0 text-emerald-400 font-semibold text-lg flex items-center gap-2 mb-3">What This Guide Compares</h3>
                             <ul className="text-slate-300 text-sm space-y-2 !mb-0 !pl-0 list-none">
-                                <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 mt-0.5 text-slate-500 shrink-0" /> Research-heavy vs UI-heavy pricing (50 project split).</li>
+                                <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 mt-0.5 text-slate-500 shrink-0" /> Research-heavy vs UI-heavy pricing structures.</li>
                                 <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 mt-0.5 text-slate-500 shrink-0" /> Value-based vs hourly billing outcomes.</li>
                                 <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 mt-0.5 text-slate-500 shrink-0" /> How AI tools (Figma AI/ChatGPT) affected rates in 2026.</li>
                             </ul>
@@ -352,7 +352,8 @@ export default function UXDesignerRatesPost() {
 
             {/* ─── REAL UX DESIGNER EXPERIENCES ─── */}
             <div className="my-16">
-                <h2 className="text-2xl font-bold text-slate-900 mb-8">Real UX Designer Rate Examples</h2>
+                <h2 className="text-2xl font-bold text-slate-900 mb-8">UX Designer Rate Examples</h2>
+                <p className="text-xs text-slate-500 bg-slate-50 border border-slate-200 rounded-lg p-3 mb-8"><strong>Note:</strong> These examples are composite profiles based on patterns observed across multiple UX designers in each specialty. Rates represent typical earnings at each level.</p>
                 <div className="grid md:grid-cols-2 gap-6">
                     {/* Sarah */}
                     <div className="bg-white border text-base border-slate-200 rounded-2xl p-6 shadow-sm flex flex-col h-full">

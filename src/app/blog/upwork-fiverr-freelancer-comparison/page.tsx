@@ -276,7 +276,7 @@ export default function PlatformComparisonPost() {
                   Choosing the right freelance platform is a make-or-break decision for your income this year. Whether you're a new freelancer or scaling up, understanding which site offers the best rates, easiest clients, and the lowest platform fees is critical.
                 </p>
                 <p className="text-gray-700 leading-relaxed mt-4">
-                  For the past four years, I've split-tested my freelance business across all three. The reality? They serve completely different stages of your career, and picking the wrong one is the #1 reason freelancers burn out.
+                  Freelancers who run their business across all three platforms consistently find the same thing: they serve completely different stages of your career, and picking the wrong one is the #1 reason freelancers burn out.
                 </p>
                 <div className="bg-emerald-50 border-l-4 border-emerald-500 p-6 mt-6 rounded-r-lg">
                   <p className="text-emerald-800 font-semibold mb-2">Editor's Note: The 2026 Shift</p>

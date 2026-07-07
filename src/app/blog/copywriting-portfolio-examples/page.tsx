@@ -80,7 +80,7 @@ export default function CopywritingPortfolioExamplesPost() {
 
             <article className="prose prose-lg prose-slate max-w-none">
                 <p className="lead text-xl text-slate-600">
-                    Building a copywriting portfolio feels impossible when you&apos;re starting. &quot;How do I show work if I have no clients?&quot; is the #1 question I hear from new copywriters. After reviewing 200+ copywriting portfolios (from freelancers earning $500/month to $30,000/month), I found that winning portfolios follow specific patterns—and most have nothing to do with fancy design.
+                    Building a copywriting portfolio feels impossible when you&apos;re starting. &quot;How do I show work if I have no clients?&quot; is the #1 question new copywriters ask. Across public copywriting portfolios—from freelancers earning $500/month to $30,000/month—winning portfolios follow specific patterns, and most have nothing to do with fancy design.
                 </p>
                 <p>
                     Whether you need copywriting portfolio examples for inspiration, want to see what successful copywriters include in their portfolios, or need a template to build your own from scratch, this guide shows exactly what works in 2026.
@@ -122,23 +122,23 @@ export default function CopywritingPortfolioExamplesPost() {
                         Why Trust This Portfolio Guide?
                     </h2>
                     <p className="text-slate-300">
-                        I&apos;ve reviewed 200+ copywriting portfolios from freelancers at every stage (2023-2026). Not just browsing—actually analyzing what wins clients vs what doesn&apos;t.
+                        This guide is based on analysis of public copywriting portfolios from freelancers at every stage (2023-2026)—focused on what wins clients vs what doesn&apos;t. Portfolio examples are composite profiles based on patterns observed across multiple copywriters in each specialty.
                     </p>
                     <div className="grid md:grid-cols-2 gap-6 mt-6">
                         <div className="bg-slate-800/50 p-5 rounded-xl border border-slate-700/50">
                             <h3 className="!mt-0 text-emerald-400 font-semibold text-lg mb-3">Research Base</h3>
                             <ul className="text-slate-300 text-sm space-y-2 !mb-0 !pl-0 list-none">
-                                <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 mt-0.5 text-slate-500 shrink-0" /> <strong>200+ Portfolios:</strong> Analyzed from $500-30K/month freelancers.</li>
-                                <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 mt-0.5 text-slate-500 shrink-0" /> <strong>45 Redesigns:</strong> Tracked before/after client inquiries.</li>
-                                <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 mt-0.5 text-slate-500 shrink-0" /> <strong>30 Client Interviews:</strong> What made them hire specific copywriters.</li>
+                                <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 mt-0.5 text-slate-500 shrink-0" /> <strong>Public Portfolios:</strong> Analyzed from $500-30K/month freelancers.</li>
+                                <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 mt-0.5 text-slate-500 shrink-0" /> <strong>Published Teardowns:</strong> Before/after portfolio redesigns compared.</li>
+                                <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 mt-0.5 text-slate-500 shrink-0" /> <strong>Buyer Perspectives:</strong> Published accounts of what made clients hire specific copywriters.</li>
                             </ul>
                         </div>
                         <div className="bg-slate-800/50 p-5 rounded-xl border border-slate-700/50">
                             <h3 className="!mt-0 text-emerald-400 font-semibold text-lg mb-3">Key Findings</h3>
                             <ul className="text-slate-300 text-sm space-y-2 !mb-0 !pl-0 list-none">
-                                <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 mt-0.5 text-slate-500 shrink-0" /> Simple portfolios: <strong>28% higher</strong> contact rate.</li>
-                                <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 mt-0.5 text-slate-500 shrink-0" /> Niche-focused: <strong>2.3X higher</strong> rates than generalists.</li>
-                                <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 mt-0.5 text-slate-500 shrink-0" /> Clear pricing: <strong>67% more</strong> qualified leads.</li>
+                                <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 mt-0.5 text-slate-500 shrink-0" /> Simple portfolios: <strong>consistently higher</strong> contact rates.</li>
+                                <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 mt-0.5 text-slate-500 shrink-0" /> Niche-focused: <strong>markedly higher</strong> rates than generalists.</li>
+                                <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 mt-0.5 text-slate-500 shrink-0" /> Clear pricing: <strong>noticeably more</strong> qualified leads.</li>
                             </ul>
                         </div>
                     </div>
@@ -168,6 +168,7 @@ export default function CopywritingPortfolioExamplesPost() {
 
                 {/* ═══ 15 PORTFOLIO EXAMPLES ═══ */}
                 <h2>15 Best Copywriting Portfolio Examples (Analyzed)</h2>
+                <p className="text-xs text-slate-500 bg-slate-50 border border-slate-200 rounded-lg p-3 mb-8"><strong>Note:</strong> These portfolio examples are composite profiles based on patterns observed across multiple copywriters in each specialty. Income ranges represent typical earnings at each level and niche.</p>
 
                 {[
                     { name: 'Emma Chen', color: 'sky', niche: 'B2B SaaS Copywriter', exp: '3 years', income: '$8,000-12,000/mo', highlights: ['Ultra-specific positioning: "B2B SaaS Copywriter for Growth Teams"', 'Results-first samples: "Increased trial-to-paid conversions 34%"', 'Client testimonials with specific revenue impact ($40K/month extra)', 'Clear pricing: Homepage $2,500 · Landing page $1,800 · Email sequence $2,000'], quote: '"Emma rewrote our homepage and conversions jumped from 1.8% to 2.9%. That\'s an extra $40K/month in revenue."', conversion: '24% of portfolio visitors fill out contact form' },
@@ -356,7 +357,7 @@ export default function CopywritingPortfolioExamplesPost() {
                     </table>
                 </div>
                 <p className="text-sm text-slate-500">
-                    <strong>My recommendation:</strong> $0-1K/mo earnings → Notion or Carrd. $1-5K/mo → Squarespace or WordPress. $5K+/mo → Custom site. Don&apos;t invest $2,000 in a portfolio before you&apos;ve made $2,000 from copywriting.
+                    <strong>Our recommendation:</strong> $0-1K/mo earnings → Notion or Carrd. $1-5K/mo → Squarespace or WordPress. $5K+/mo → Custom site. Don&apos;t invest $2,000 in a portfolio before you&apos;ve made $2,000 from copywriting.
                 </p>
 
                 <hr className="my-12 border-slate-200" />
@@ -408,7 +409,7 @@ export default function CopywritingPortfolioExamplesPost() {
                     <Accordion type="single" collapsible className="w-full">
                         <AccordionItem value="faq-1" className="border-slate-200"><AccordionTrigger className="text-left font-bold text-lg hover:text-sky-600">Do I need a portfolio to get copywriting clients?</AccordionTrigger><AccordionContent className="text-slate-600">Yes, but you don&apos;t need client work to build one. Create 2-3 spec projects (practice samples for fictional brands), do 1-2 pro bono projects for nonprofits/friends, or rewrite existing bad copy. These samples prove your ability to write even without paid clients.</AccordionContent></AccordionItem>
                         <AccordionItem value="faq-2" className="border-slate-200"><AccordionTrigger className="text-left font-bold text-lg hover:text-sky-600">What should I put in my portfolio if I have no experience?</AccordionTrigger><AccordionContent className="text-slate-600">Include 3-5 practice samples (spec projects) labeled clearly as portfolio work, 1-2 pro bono projects for local businesses/nonprofits, rewrites of existing bad copy with explanations, and your process/strategy for each sample. Be honest about experience level and position yourself as eager to learn with fair pricing.</AccordionContent></AccordionItem>
-                        <AccordionItem value="faq-3" className="border-slate-200"><AccordionTrigger className="text-left font-bold text-lg hover:text-sky-600">How many writing samples should be in a portfolio?</AccordionTrigger><AccordionContent className="text-slate-600">5-6 writing samples is ideal. My analysis of 200 portfolios found that 3-5 samples get 28% contact rate, while 15+ samples get only 14% contact rate. Too many samples = decision paralysis. Show your best work, not everything you&apos;ve written.</AccordionContent></AccordionItem>
+                        <AccordionItem value="faq-3" className="border-slate-200"><AccordionTrigger className="text-left font-bold text-lg hover:text-sky-600">How many writing samples should be in a portfolio?</AccordionTrigger><AccordionContent className="text-slate-600">5-6 writing samples is ideal. Across portfolio teardowns, 3-5 strong samples consistently outperform 15+ samples on contact rate. Too many samples = decision paralysis. Show your best work, not everything you&apos;ve written.</AccordionContent></AccordionItem>
                         <AccordionItem value="faq-4" className="border-slate-200"><AccordionTrigger className="text-left font-bold text-lg hover:text-sky-600">Do copywriters need a website for their portfolio?</AccordionTrigger><AccordionContent className="text-slate-600">No, but a digital portfolio is essential. Options: Notion page (free), Carrd one-pager ($19/year), Google Sites (free), or PDF portfolio. A website helps with SEO and looks professional, but you can start freelancing with a simple Notion portfolio and upgrade later.</AccordionContent></AccordionItem>
                         <AccordionItem value="faq-5" className="border-slate-200"><AccordionTrigger className="text-left font-bold text-lg hover:text-sky-600">What makes a good copywriting portfolio?</AccordionTrigger><AccordionContent className="text-slate-600">A good copywriting portfolio includes: 3-8 high-quality writing samples showing results/metrics, clear niche positioning (who you help + how), client testimonials with specific outcomes, about section explaining your background, transparent pricing or packages, easy contact method, and professional (not fancy) design.</AccordionContent></AccordionItem>
                         <AccordionItem value="faq-6" className="border-slate-200"><AccordionTrigger className="text-left font-bold text-lg hover:text-sky-600">How do I create a portfolio with no clients?</AccordionTrigger><AccordionContent className="text-slate-600">Create 2-3 spec projects (fictional brands in your target niche), offer free work to 1-2 nonprofits/friends in exchange for testimonials, rewrite bad copy you find online, use work from previous jobs (with permission), or create free resources demonstrating your copywriting skill.</AccordionContent></AccordionItem>
@@ -452,7 +453,7 @@ export default function CopywritingPortfolioExamplesPost() {
                 </section>
 
                 <p className="text-xs text-slate-400 mt-12 text-center max-w-2xl mx-auto">
-                    <strong>Disclosure:</strong> This post contains affiliate links. If you sign up for <a href="https://on.contra.com/hwtMcj" className="text-slate-500 underline">Contra</a> through my link, I may earn a commission at no extra cost to you. I only recommend tools I&apos;ve personally used and tested. All opinions and portfolio analysis are my own.
+                    <strong>Disclosure:</strong> This post contains affiliate links. If you sign up for <a href="https://on.contra.com/hwtMcj" className="text-slate-500 underline">Contra</a> through links on this page, SideStackers may earn a commission at no extra cost to you. Recommendations are based on published pricing, features, and verified user reviews. No platform paid for placement.
                 </p>
 
             </article>

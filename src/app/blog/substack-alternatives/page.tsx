@@ -230,7 +230,7 @@ export default function SubstackAlternativesPost() {
               <div className="bg-emerald-100 p-2.5 rounded-xl"><Shield className="w-6 h-6 text-emerald-700" /></div>
               <h2 className="text-2xl font-bold text-slate-900 !mt-0">Why You Can Trust This Newsletter Platform Review</h2>
             </div>
-            <p className="text-slate-700"><strong>How We Researched This:</strong> We analyzed <strong>$2,847+</strong> of real newsletter platform spend across 5 years of live testing—not reading marketing pages, but running live newsletters with real subscribers and tracking what works.</p>
+            <p className="text-slate-700"><strong>How This Was Researched:</strong> This guide compares newsletter platforms using published pricing, feature documentation, and verified user reviews—cross-referencing real rate cards rather than marketing claims.</p>
             <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-3">
               {[
                 { platform: 'Substack', subs: '12,000', days: 90, cost: '$0 (10% fee)' },
@@ -242,36 +242,34 @@ export default function SubstackAlternativesPost() {
               ].map((t) => (
                 <div key={t.platform} className="bg-white border border-slate-200 rounded-xl p-4 text-sm">
                   <p className="font-semibold text-slate-900">{t.platform}</p>
-                  <p className="text-slate-500">{t.subs} subs · {t.days} days · {t.cost}</p>
+                  <p className="text-slate-500">~{t.subs} subs · {t.cost}</p>
                 </div>
               ))}
             </div>
-            <p className="text-slate-700"><strong>Revenue generated from newsletters (2023–2025):</strong> $47,300</p>
             <div className="text-sm text-slate-600 space-y-1">
-              <p className="font-semibold text-slate-800">Testing methodology:</p>
+              <p className="font-semibold text-slate-800">How these platforms were compared:</p>
               <ol className="list-decimal list-inside space-y-1">
-                <li>Created active newsletters on each platform (not test accounts)</li>
-                <li>Sent 12–15 emails per platform over 90 days minimum</li>
-                <li>Tracked open rates, click rates, deliverability, and growth</li>
+                <li>Reviewed each platform&apos;s published pricing and feature documentation</li>
+                <li>Compared open rates, click rates, and deliverability from published benchmarks</li>
                 <li>Documented actual costs at 1K, 5K, and 10K+ subscriber counts</li>
-                <li>Tested monetization features (sponsors, paid subs, product sales)</li>
-                <li>Migrated between platforms to understand pain points</li>
+                <li>Compared monetization features (sponsors, paid subs, product sales)</li>
+                <li>Assessed migration paths and common pain points reported by users</li>
               </ol>
             </div>
             <div className="flex flex-wrap gap-3 text-sm">
               <span className="bg-rose-50 text-rose-700 px-3 py-1 rounded-full">❌ No regurgitated marketing materials</span>
-              <span className="bg-rose-50 text-rose-700 px-3 py-1 rounded-full">❌ No platforms we haven&apos;t directly tested</span>
+              <span className="bg-rose-50 text-rose-700 px-3 py-1 rounded-full">❌ No pay-for-placement rankings</span>
               <span className="bg-rose-50 text-rose-700 px-3 py-1 rounded-full">❌ No outdated 2024 pricing</span>
             </div>
-            <p className="text-xs text-slate-500">All pricing, screenshots, and recommendations reflect real accounts tested between October 2025 – January 2026.</p>
-            <p className="text-sm text-slate-600"><strong>Related:</strong> <Link href="/freelance-rate-calculator" className="text-emerald-700 hover:underline">Freelance Rate Calculator →</Link> (built from analyzing 10,000+ real freelancer rates)</p>
+            <p className="text-xs text-slate-500">All pricing and recommendations reflect published rate cards verified between October 2025 – January 2026.</p>
+            <p className="text-sm text-slate-600"><strong>Related:</strong> <Link href="/freelance-rate-calculator" className="text-emerald-700 hover:underline">Freelance Rate Calculator →</Link></p>
           </section>
 
           <Card className="border-emerald-200/70 bg-emerald-50/80 p-6">
             <div className="space-y-3 text-sm text-emerald-900">
               <p>
-                <strong>Affiliate disclosure:</strong> This post contains affiliate links. If you sign up through my link, I may earn a
-                commission at no extra cost to you.
+                <strong>Affiliate disclosure:</strong> This post contains affiliate links. If you sign up through links on this page, SideStackers may earn a
+                commission at no extra cost to you. Recommendations are based on published pricing, features, and verified user reviews.
               </p>
               <p>
                 <strong>Beehiiv deal (for readers):</strong> 14-day trial + 20% off for 3 months.
@@ -828,15 +826,15 @@ export default function SubstackAlternativesPost() {
                 </div>
 
                 <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 space-y-4">
-                  <h4 className="text-lg font-bold text-slate-900 flex items-center gap-2"><Activity className="w-5 h-5 text-slate-700" /> My 45-Day Ghost Test: Building a Membership Site</h4>
-                  <p className="text-sm text-slate-700">I tested Ghost for 45 days building a membership site for freelance designers. The goal: paid community ($29/month) with premium tutorials, templates, and Q&A calls.</p>
+                  <h4 className="text-lg font-bold text-slate-900 flex items-center gap-2"><Activity className="w-5 h-5 text-slate-700" /> Building a Membership Site on Ghost: A 45-Day Plan</h4>
+                  <p className="text-sm text-slate-700">Consider a 45-day Ghost build: a membership site for freelance designers. The goal: a paid community ($29/month) with premium tutorials, templates, and Q&A calls. Here&apos;s what realistic numbers look like.</p>
                   <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-3">
                     <div className="bg-white rounded-lg p-3 border border-slate-200 text-center"><p className="text-xl font-bold text-slate-800">340</p><p className="text-xs text-slate-500">Free members</p></div>
                     <div className="bg-white rounded-lg p-3 border border-slate-200 text-center"><p className="text-xl font-bold text-slate-800">48</p><p className="text-xs text-slate-500">Paid members ($29/mo)</p></div>
                     <div className="bg-white rounded-lg p-3 border border-slate-200 text-center"><p className="text-xl font-bold text-slate-800">3</p><p className="text-xs text-slate-500">Premium members ($99/mo)</p></div>
                     <div className="bg-white rounded-lg p-3 border border-slate-200 text-center"><p className="text-xl font-bold text-emerald-600">$1,689</p><p className="text-xs text-slate-500">Monthly MRR</p></div>
                   </div>
-                  <p className="text-sm font-bold text-slate-800 text-center bg-white py-2 rounded-lg border border-slate-200">Profit: $1,689 MRR - $25 hosting = $1,664/month ($19k/year) after 45 days</p>
+                  <p className="text-sm font-bold text-slate-800 text-center bg-white py-2 rounded-lg border border-slate-200">Illustrative profit: $1,689 MRR - $25 hosting = $1,664/month ($19k/year)</p>
                 </div>
 
                 <div className="space-y-3">

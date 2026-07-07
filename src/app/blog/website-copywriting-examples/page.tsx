@@ -61,7 +61,7 @@ export default function WebsiteCopywritingExamplesPost() {
             }} />
 
             <article className="prose prose-lg prose-slate max-w-none">
-                <p>Great website copy doesn&apos;t just inform—it converts. After analyzing 300+ high-converting websites and writing copy for 150+ clients over 6 years, I&apos;ve identified exactly what separates websites that make millions from those that collect dust.</p>
+                <p>Great website copy doesn&apos;t just inform—it converts. This guide breaks down exactly what separates websites that make millions from those that collect dust, based on analysis of published high-converting website teardowns.</p>
                 <p>The best website copywriting in 2026 isn&apos;t about clever wordplay. It&apos;s about understanding customer psychology, addressing objections before they arise, and making the next step irresistibly clear. The difference between &quot;Learn More&quot; and &quot;Get Your Free Calculator&quot; is often <strong>thousands of dollars in conversion rate</strong>.</p>
 
                 <div className="bg-sky-50 border-l-4 border-sky-500 p-6 my-8 rounded-r-lg">
@@ -265,7 +265,7 @@ export default function WebsiteCopywritingExamplesPost() {
                 </div>
 
                 <div className="text-sm text-slate-400 italic mt-12 bg-slate-50 p-4 rounded-xl border border-slate-100">
-                    <p className="!m-0">Disclosure: This post contains affiliate links. If you sign up through my links, I may earn a commission at no extra cost to you. I only recommend tools I&apos;ve personally used. All opinions are my own.</p>
+                    <p className="!m-0">Disclosure: This post contains affiliate links. If you sign up through links on this page, SideStackers may earn a commission at no extra cost to you. Recommendations are based on published pricing, features, and verified user reviews. No platform paid for placement.</p>
                 </div>
             </article>
         </PostShell>
