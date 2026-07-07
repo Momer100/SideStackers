@@ -1,9 +1,5 @@
 import { google } from 'googleapis';
-import { rates } from '../src/data/rates';
-import fs from 'fs';
-import path from 'path';
-
-const HOST = 'www.sidestackers.com';
+import { getAllSiteUrls } from './site-urls';
 
 // This pulls the secret JSON from the GitHub Actions environment
 const credentialsJson = process.env.GOOGLE_APPLICATION_CREDENTIALS_JSON;
@@ -32,35 +28,8 @@ async function submitToGoogle() {
         auth: jwtClient,
     });
 
-    // Generate URLs dynamically (identical to IndexNow logic)
-    const urls: string[] = [];
-
-    // Static Routes
-    urls.push(`https://${HOST}/`);
-    urls.push(`https://${HOST}/rates`);
-    urls.push(`https://${HOST}/freelance-rate-calculator`);
-    urls.push(`https://${HOST}/blog`);
-
-    // Rate Pages
-    rates.forEach(rate => {
-        urls.push(`https://${HOST}/rates/${rate.slug}`);
-    });
-    console.log(`📊 Found ${rates.length} rate pages.`);
-
-    // Blog Posts 
-    const blogDir = path.join(process.cwd(), 'src/app/blog');
-    if (fs.existsSync(blogDir)) {
-        const blogSlugs = fs.readdirSync(blogDir).filter(f => {
-            return fs.statSync(path.join(blogDir, f)).isDirectory() &&
-                fs.existsSync(path.join(blogDir, f, 'page.tsx'));
-        });
-
-        blogSlugs.forEach(slug => {
-            urls.push(`https://${HOST}/blog/${slug}`);
-        });
-        console.log(`📝 Found ${blogSlugs.length} blog posts.`);
-    }
-
+    // Shared URL list (scripts/site-urls.ts) — same set as IndexNow and the index-status checker
+    const urls = getAllSiteUrls();
     console.log(`🔗 Total URLs to submit to Google: ${urls.length}\n`);
 
     let successCount = 0;
