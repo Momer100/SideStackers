@@ -99,7 +99,7 @@ export default function WebDevelopmentProjectIdeasPost() {
             }} />
 
             <article className="prose prose-lg prose-slate max-w-none">
-                <p>I&apos;ve built over 80 web projects in 8 years—some that landed me $15K clients, some that taught me nothing except what NOT to build. The difference? Projects that solve real problems vs &quot;tutorial projects&quot; everyone else builds.</p>
+                <p>Some web projects land $15K clients; others teach nothing except what NOT to build. The difference? Projects that solve real problems vs &quot;tutorial projects&quot; everyone else builds.</p>
                 <p>Great portfolio projects aren&apos;t just technically impressive. They demonstrate business value, solve actual user needs, and show you can ship complete products. A well-chosen project is worth 10 tutorial completions when you&apos;re pitching clients or applying for jobs.</p>
                 <p>This guide gives you 20 project ideas across skill levels, explains what each teaches you, and shows how to present them to actually land work. No more &quot;todo apps&quot; that look like everyone else&apos;s.</p>
 

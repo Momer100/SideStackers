@@ -84,10 +84,10 @@ const pricingFormula = {
 };
 
 const proposalStats = [
-    { label: "Close Rate", value: "62%" },
-    { label: "Avg Proposal Value", value: "$4,200" },
-    { label: "Time to Close", value: "4.8 days" },
-    { label: "Middle Tier Wins", value: "71%" },
+    { label: "Target Close Rate", value: "60%+" },
+    { label: "Typical Proposal Value", value: "$2K-8K" },
+    { label: "Decision Window", value: "3-7 days" },
+    { label: "Middle Tier Wins", value: "60-70%" },
 ];
 
 export default function FreelanceProposalTemplatePost() {
@@ -108,9 +108,9 @@ export default function FreelanceProposalTemplatePost() {
             }} />
 
             <article className="prose prose-lg prose-slate max-w-none">
-                <p>I&apos;ve sent over 200 proposals in 7 years of freelancing. My first 50? Closed maybe 15%. My last 50? Closed 62%. The difference wasn&apos;t my skills—it was learning exactly what clients need to see before they say yes.</p>
+                <p>Most freelancers close maybe 15% of the proposals they send. The ones who master the structure below routinely close 60%+. The difference isn&apos;t skills—it&apos;s learning exactly what clients need to see before they say yes.</p>
                 <p>A great freelance proposal isn&apos;t just a price quote. It&apos;s a sales document that proves you understand the problem, demonstrates you can solve it, and makes saying &quot;yes&quot; the obvious next step. The difference between a 15% close rate and a 60% close rate is often just following a proven structure.</p>
-                <p>This guide gives you the exact proposal template I use, breaks down what makes proposals win or lose, and shows you real examples from successful freelancers. No guesswork—just a framework that converts. Once the client says yes, follow it with a solid <Link href="/blog/freelance-contract-template" className="text-sky-600 hover:underline">freelance contract</Link>, run your <Link href="/blog/client-onboarding-checklist" className="text-sky-600 hover:underline">client onboarding checklist</Link>, and send the deposit invoice with our <Link href="/invoice-generator" className="text-sky-600 hover:underline">free invoice generator</Link>.</p>
+                <p>This guide gives you the exact proposal template, breaks down what makes proposals win or lose, and shows you real examples from successful freelancers. No guesswork—just a framework that converts. Once the client says yes, follow it with a solid <Link href="/blog/freelance-contract-template" className="text-sky-600 hover:underline">freelance contract</Link>, run your <Link href="/blog/client-onboarding-checklist" className="text-sky-600 hover:underline">client onboarding checklist</Link>, and send the deposit invoice with our <Link href="/invoice-generator" className="text-sky-600 hover:underline">free invoice generator</Link>.</p>
 
                 {/* Quick Answer */}
                 <div className="bg-sky-50 border-l-4 border-sky-500 p-6 my-8 rounded-r-lg">
@@ -143,7 +143,7 @@ export default function FreelanceProposalTemplatePost() {
                     </div>
                 </div>
 
-                {/* My stats */}
+                {/* Benchmark stats */}
                 <div className="grid grid-cols-2 md:grid-cols-4 gap-4 my-10">
                     {proposalStats.map((stat) => (
                         <div key={stat.label} className="bg-white border border-slate-200 rounded-xl p-4 text-center shadow-sm">
@@ -155,12 +155,12 @@ export default function FreelanceProposalTemplatePost() {
 
                 <figure className="my-10">
                     <img src="/images/proposal-structure-infographic.png" alt="The Winning Freelance Proposal Structure infographic showing 8 steps: Personalized Opening, Problem Summary, Your Solution, Deliverables, Timeline, 3-Tier Pricing, Social Proof, Next Steps" className="w-full max-w-2xl mx-auto rounded-xl border border-slate-200 shadow-sm" />
-                    <figcaption className="text-center text-sm text-slate-500 mt-3">The 8-section structure that took my close rate from 15% to 62%.</figcaption>
+                    <figcaption className="text-center text-sm text-slate-500 mt-3">The 8-section structure behind 60%+ close rates.</figcaption>
                 </figure>
 
                 {/* 8 Proposal Sections */}
-                <h2>The 8-Section Proposal Structure That Closes 62% of Leads</h2>
-                <p className="mb-8">Here is the exact section-by-section breakdown I use in every winning proposal. Each includes a bad example showing what most freelancers do wrong, and a good example showing what closes deals.</p>
+                <h2>The 8-Section Proposal Structure That Closes 60%+ of Leads</h2>
+                <p className="mb-8">Here is the exact section-by-section breakdown found in winning proposals. Each includes a bad example showing what most freelancers do wrong, and a good example showing what closes deals.</p>
 
                 <div className="space-y-8 my-8">
                     {proposalSections.map((sec) => {
@@ -300,7 +300,7 @@ export default function FreelanceProposalTemplatePost() {
                         </ul>
                     </div>
                     <div className="bg-white p-5 rounded-xl border border-slate-200">
-                        <h3 className="!mt-0 text-lg font-bold text-slate-900 flex items-center gap-2"><BarChart3 className="w-5 h-5 text-violet-600" /> My Process</h3>
+                        <h3 className="!mt-0 text-lg font-bold text-slate-900 flex items-center gap-2"><BarChart3 className="w-5 h-5 text-violet-600" /> A Proven Process</h3>
                         <ol className="!mb-0 text-sm text-slate-600 space-y-1">
                             <li>Discovery call (30-45 minutes)</li>
                             <li>Send proposal same day or next morning</li>
@@ -400,7 +400,7 @@ If timing isn't right, totally understand!
                 <div className="my-8 max-w-3xl mx-auto">
                     <Accordion type="single" collapsible className="w-full">
                         <AccordionItem value="faq-1" className="border-slate-200"><AccordionTrigger className="text-left text-lg font-bold hover:text-violet-600 transition-colors">How long should a freelance proposal be?</AccordionTrigger><AccordionContent className="text-slate-600 text-base leading-relaxed">1,500-2,500 words (3-5 pages) for most projects. Simple projects (logo, single webpage): 1,000-1,500 words. Medium projects (branding, 5-page site): 1,500-2,500 words. Complex projects (full rebrand, web app): 2,500-4,000 words. Rule of thumb: long enough to address common objections, short enough to read in 10 minutes.</AccordionContent></AccordionItem>
-                        <AccordionItem value="faq-2" className="border-slate-200"><AccordionTrigger className="text-left text-lg font-bold hover:text-violet-600 transition-colors">Should I send a PDF or email proposal?</AccordionTrigger><AccordionContent className="text-slate-600 text-base leading-relaxed">Both work depending on the client. Email (text only) is easy to read on mobile and feels personal—best for ongoing clients and simple, quick projects. PDFs look professional and are easy to forward—best for new clients, complex projects, and large companies. Proposal software like PandaDoc ($20-50/mo) combines the best of both: trackable, e-signable, professional, and mobile-friendly. My approach: text email for repeat clients, PandaDoc for new ones.</AccordionContent></AccordionItem>
+                        <AccordionItem value="faq-2" className="border-slate-200"><AccordionTrigger className="text-left text-lg font-bold hover:text-violet-600 transition-colors">Should I send a PDF or email proposal?</AccordionTrigger><AccordionContent className="text-slate-600 text-base leading-relaxed">Both work depending on the client. Email (text only) is easy to read on mobile and feels personal—best for ongoing clients and simple, quick projects. PDFs look professional and are easy to forward—best for new clients, complex projects, and large companies. Proposal software like PandaDoc ($20-50/mo) combines the best of both: trackable, e-signable, professional, and mobile-friendly. A good approach: text email for repeat clients, PandaDoc for new ones.</AccordionContent></AccordionItem>
                         <AccordionItem value="faq-3" className="border-slate-200"><AccordionTrigger className="text-left text-lg font-bold hover:text-violet-600 transition-colors">How many pricing tiers should I offer?</AccordionTrigger><AccordionContent className="text-slate-600 text-base leading-relaxed">Three tiers is optimal. One tier: take-it-or-leave-it (lower close rate). Two tiers: feels like an upsell, not genuine options. Three tiers: creates the Goldilocks effect where the middle option looks like the best value. Four or more tiers cause decision paralysis. Pricing psychology shows 60-70% of clients choose the middle tier, 20-25% choose the low tier, and 10-15% choose the high tier. Your average sale price increases compared to offering a single price.</AccordionContent></AccordionItem>
                         <AccordionItem value="faq-4" className="border-slate-200"><AccordionTrigger className="text-left text-lg font-bold hover:text-violet-600 transition-colors">Should I include a discount in my proposal?</AccordionTrigger><AccordionContent className="text-slate-600 text-base leading-relaxed">Generally, no. Discounts devalue your work, train clients to negotiate every time, reduce your profit margin, and can make you look desperate. Exceptions when discounts work: first-time client discount (to get a testimonial), volume/retainer discount, referral discount, or a quick-decision bonus (&quot;10% off if we start this week&quot;). Better alternatives: add value with bonus deliverables, offer a payment plan for the same price, or charge a rush fee for urgency.</AccordionContent></AccordionItem>
                         <AccordionItem value="faq-5" className="border-slate-200"><AccordionTrigger className="text-left text-lg font-bold hover:text-violet-600 transition-colors">What if they say &quot;it&apos;s too expensive&quot;?</AccordionTrigger><AccordionContent className="text-slate-600 text-base leading-relaxed">Four options: (1) Reduce scope — &quot;I can bring it down to $X by removing [deliverable Y]. Would that work?&quot; (2) Payment plan — &quot;I can break it into 3 monthly payments of $X instead of one lump sum.&quot; (3) Show ROI — &quot;This $X investment will [result that generates $Y]. Even achieving half that, you&apos;re still up $Z.&quot; (4) Walk away gracefully — &quot;I understand it&apos;s outside your budget. If circumstances change, feel free to reach back out.&quot; Never drop your price without also reducing scope. That trains clients to always negotiate.</AccordionContent></AccordionItem>

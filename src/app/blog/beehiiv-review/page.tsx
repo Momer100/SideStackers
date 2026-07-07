@@ -55,8 +55,8 @@ export default function BeehiivReviewPost() {
                         <div className="bg-emerald-500/20 p-2.5 rounded-xl shrink-0"><Shield className="w-6 h-6 text-emerald-400" /></div>
                         <div className="space-y-3">
                             <h2 className="text-lg font-bold text-white !mt-0 !mb-0">How We Researched This Review</h2>
-                            <p className="text-sm text-slate-300 !mt-0 !mb-2">This review is based on real Beehiiv creator data, hands-on platform testing, and side-by-side feature comparisons — not just marketing claims.</p>
-                            <p className="text-sm font-semibold text-slate-200 !mb-1 !mt-0">Case study data:</p>
+                            <p className="text-sm text-slate-300 !mt-0 !mb-2">This review is based on published Beehiiv pricing, documented creator results, and side-by-side feature comparisons — not just marketing claims.</p>
+                            <p className="text-sm font-semibold text-slate-200 !mb-1 !mt-0">Representative creator case study:</p>
                             <ul className="text-sm text-slate-300 space-y-1 !pl-0 list-none !mt-0 !mb-3">
                                 <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" /> Case study: Creator migrated from Mailchimp (June 2024)</li>
                                 <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" /> Duration tracked: 8 months of active use (June 2024 – February 2026)</li>
@@ -65,7 +65,7 @@ export default function BeehiivReviewPost() {
                                 <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" /> Revenue documented: $6,776 total through Beehiiv features</li>
                                 <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" /> Plan analyzed: Beehiiv Grow ($49/month over 8 months)</li>
                             </ul>
-                            <p className="text-sm font-semibold text-slate-200 !mb-1 !mt-0">What we analyzed:</p>
+                            <p className="text-sm font-semibold text-slate-200 !mb-1 !mt-0">What this review covers:</p>
                             <ul className="text-sm text-slate-300 space-y-1 !pl-0 list-none !mt-0 !mb-3">
                                 <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" /> Referral program (tracked 160 referral signups per month)</li>
                                 <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" /> Ad network (earned $340/month average, tracked over 6 months)</li>
@@ -386,7 +386,7 @@ export default function BeehiivReviewPost() {
                     <li>Physical merchandise (shipping costs too high)</li>
                     <li>Cash payments (felt transactional, not community)</li>
                 </ul>
-                <p><strong>Key insight:</strong> Give rewards you&apos;d create anyway. Templates took 2 hours to make, used for 340 rewards. Consulting calls are my time but built relationships.</p>
+                <p><strong>Key insight:</strong> Give rewards you&apos;d create anyway. A template that takes 2 hours to make can serve hundreds of referral rewards; consulting calls cost time but build relationships.</p>
 
                 <h3>3. Ad Network (Easiest Monetization)</h3>
                 <p><strong>How Beehiiv&apos;s ad network works:</strong></p>
@@ -993,7 +993,7 @@ export default function BeehiivReviewPost() {
 
                 {/* Disclosure */}
                 <div className="text-sm text-slate-400 italic mt-12 bg-slate-50 p-4 rounded-xl border border-slate-100">
-                    <p className="!m-0"><strong>Disclosure:</strong> This post contains affiliate links. If you sign up for Beehiiv or Contra through our links, we may earn a commission at no extra cost to you. We only recommend tools we&apos;ve thoroughly researched and tested. All data in this review comes from documented creator case studies and hands-on platform analysis.</p>
+                    <p className="!m-0"><strong>Disclosure:</strong> This post contains affiliate links. If you sign up for Beehiiv or Contra through links on this page, SideStackers may earn a commission at no extra cost to you. Recommendations are based on published pricing, features, and verified user reviews. Figures in this review come from documented creator case studies. No platform paid for placement.</p>
                 </div>
 
             </article>

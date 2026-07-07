@@ -242,7 +242,7 @@ export default function BeehiivVsSubstackPost() {
               {/* Disclosure */}
               <section>
                 <div className="bg-amber-50 border-l-4 border-amber-400 p-4 text-sm text-amber-900">
-                  <strong>Affiliate disclosure:</strong> This post contains affiliate links. If you sign up through my link, I may earn a commission at no extra cost to you.
+                  <strong>Affiliate disclosure:</strong> This post contains affiliate links. If you sign up through links on this page, SideStackers may earn a commission at no extra cost to you.
                 </div>
               </section>
 

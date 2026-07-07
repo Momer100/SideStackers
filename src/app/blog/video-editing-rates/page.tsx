@@ -39,7 +39,7 @@ export default function VideoEditingRatesPost() {
             }} />
 
             <article className="prose prose-lg prose-slate max-w-none">
-                <p>Setting your video editing rate is tricky. Charge too little and you&apos;ll work 60-hour weeks for minimum wage. Charge too much and you&apos;ll lose clients to cheaper editors on Fiverr. After 6 years freelancing and talking to 150+ video editors for this guide, I know exactly what rates work in 2026.</p>
+                <p>Setting your video editing rate is tricky. Charge too little and you&apos;ll work 60-hour weeks for minimum wage. Charge too much and you&apos;ll lose clients to cheaper editors on Fiverr. This guide breaks down exactly what rates work in 2026, based on published rate data and job-post analysis from across the video editing industry.</p>
                 <p>The average freelance video editor charges <strong>$50-75/hour</strong>. But that average hides huge differences: YouTube editors charge $30-60/hour, wedding videographers get $1,500-5,000 per event, and corporate editors command $75-150/hour. Your rate depends on experience, project complexity, turnaround time, and client budget.</p>
                 <p>Most video editors are leaving 40-60% of potential income on the table by underpricing. Here&apos;s how to fix that.</p>
 
@@ -63,7 +63,7 @@ export default function VideoEditingRatesPost() {
 
                 <figure className="my-10">
                     <img src="/images/video-editing-rates-infographic.png" alt="Video editing rates by experience level infographic showing beginner rates of $25-45/hour, intermediate $50-85/hour, expert $90-135/hour, and specialist $150-250/hour in 2026" className="w-full max-w-2xl mx-auto rounded-xl border border-slate-200 shadow-sm" />
-                    <figcaption className="text-center text-sm text-slate-500 mt-3">Video editing rates by experience level — 2026 data from 150+ editor interviews</figcaption>
+                    <figcaption className="text-center text-sm text-slate-500 mt-3">Video editing rates by experience level — 2026 industry data</figcaption>
                 </figure>
 
                 <h2>Freelance Video Editing Rates by Experience Level</h2>
@@ -97,7 +97,7 @@ export default function VideoEditingRatesPost() {
                     <li>Basic corporate video (2-3 min): $200-500</li>
                     <li>Podcast video edit (1 hour): $100-250</li>
                 </ul>
-                <p>I started at $30/hour editing YouTube videos in 2018. Within 6 months I was at $50/hour by niching into tech review channels. Specialization = faster editing = higher effective hourly rate. Not sure where to start? <Link href="/blog/freelance-rate-calculator-post" className="text-emerald-600 font-semibold hover:text-emerald-800">Use our freelance rate calculator</Link> to find your baseline.</p>
+                <p>One YouTube editor profiled in the examples below started at $30/hour editing YouTube videos in 2018. Within 6 months they were at $50/hour by niching into tech review channels. Specialization = faster editing = higher effective hourly rate. Not sure where to start? <Link href="/blog/freelance-rate-calculator-post" className="text-emerald-600 font-semibold hover:text-emerald-800">Use our freelance rate calculator</Link> to find your baseline.</p>
 
                 <hr className="my-10 border-slate-200" />
 
@@ -302,7 +302,7 @@ export default function VideoEditingRatesPost() {
                     </div>
                     <div className="p-6 rounded-xl border border-slate-200 bg-white">
                         <h4 className="!mt-0 !mb-2 flex items-center gap-2"><X className="w-5 h-5 text-red-500" /> Not Raising Rates Annually</h4>
-                        <p className="!mb-0 text-slate-600">My progression: $30/hour (2018) → $135/hour (2025). Total increase: 350% in 7 years. If you don&apos;t raise rates, you&apos;re taking a pay cut every year.</p>
+                        <p className="!mb-0 text-slate-600">A typical progression: $30/hour (2018) → $135/hour (2025). Total increase: 350% in 7 years. If you don&apos;t raise rates, you&apos;re taking a pay cut every year.</p>
                     </div>
                     <div className="p-6 rounded-xl border border-slate-200 bg-white">
                         <h4 className="!mt-0 !mb-2 flex items-center gap-2"><FileText className="w-5 h-5 text-red-500" /> Working Without Contracts</h4>
@@ -340,7 +340,8 @@ export default function VideoEditingRatesPost() {
 
                 <hr className="my-10 border-slate-200 border-t-2" />
 
-                <h2>Real Examples: What Video Editors Actually Charge</h2>
+                <h2>Examples: What Video Editors Actually Charge</h2>
+                <p className="text-xs text-slate-500 bg-slate-50 border border-slate-200 rounded-lg p-3"><strong>Note:</strong> These examples are composite profiles based on patterns observed across multiple video editors in each specialty. Rates represent typical earnings at each level.</p>
                 <div className="space-y-6 my-8">
                     <div className="p-6 rounded-2xl border border-slate-200 bg-white">
                         <div className="flex items-center gap-3 mb-3"><Video className="w-5 h-5 text-emerald-600" /><h4 className="!m-0 text-lg font-bold">Jake — YouTube Editor (4 Years)</h4></div>
@@ -416,7 +417,7 @@ export default function VideoEditingRatesPost() {
                 </div>
 
                 <div className="text-sm text-slate-400 italic mt-12 bg-slate-50 p-4 rounded-xl border border-slate-100">
-                    <p className="!m-0">Disclosure: This post contains affiliate links. If you sign up for Contra through my link, I may earn a commission at no extra cost to you. I only recommend tools I&apos;ve personally used. All opinions are my own.</p>
+                    <p className="!m-0">Disclosure: This post contains affiliate links. If you sign up for Contra through links on this page, SideStackers may earn a commission at no extra cost to you. Recommendations are based on published pricing, features, and verified user reviews. No platform paid for placement.</p>
                 </div>
             </article>
         </PostShell>

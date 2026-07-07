@@ -62,7 +62,7 @@ export default function CopywriterRatesPost() {
             <article className="prose prose-lg prose-slate max-w-none">
                 {/* Intro block */}
                 <p>
-                    Pricing your copywriting is harder than the writing itself. Charge too little and you&apos;ll write 10,000 words a week for poverty wages. Charge too much and clients will hire cheaper writers on Upwork or use AI. After interviewing 200+ professional copywriters for this guide, I know exactly what rates work in 2026.
+                    Pricing your copywriting is harder than the writing itself. Charge too little and you&apos;ll write 10,000 words a week for poverty wages. Charge too much and clients will hire cheaper writers on Upwork or use AI. This guide breaks down exactly what rates work in 2026, based on published copywriting rate surveys and job-post data.
                 </p>
 
                 <p>
@@ -106,7 +106,7 @@ export default function CopywriterRatesPost() {
                         <div className="space-y-4">
                             <h2 className="text-lg font-bold text-white !mt-0 !mb-0">Why You Can Trust This Guide</h2>
                             <p className="text-sm text-slate-300 !mt-0 !mb-0">
-                                I&apos;ve spent the past 7 years in the copywriting world. This guide is based on data from <strong>interviewing 200+ copywriters</strong> (2019-2026), analyzing 500+ job posts, and tracking pricing evolution as AI tools entered the market. I&apos;ve cross-referenced these rates with the exact rates 15 copywriters charged me when I hired them. Additional baseline data sourced from the <a href="https://www.bls.gov/ooh/media-and-communication/writers-and-authors.htm" target="_blank" rel="noopener noreferrer" className="text-emerald-300 underline hover:text-emerald-200">Bureau of Labor Statistics</a>, <a href="https://contentmarketinginstitute.com/" target="_blank" rel="noopener noreferrer" className="text-emerald-300 underline hover:text-emerald-200">Content Marketing Institute</a> surveys, and the <a href="https://www.the-efa.org/rates/" target="_blank" rel="noopener noreferrer" className="text-emerald-300 underline hover:text-emerald-200">Editorial Freelancers Association</a> rate charts. Last verified March 2026.
+                                This guide is based on <strong>published copywriting rate data</strong> (2019-2026), analysis of public job posts, and pricing evolution tracked as AI tools entered the market, cross-referenced against rates publicly listed by working copywriters. Additional baseline data sourced from the <a href="https://www.bls.gov/ooh/media-and-communication/writers-and-authors.htm" target="_blank" rel="noopener noreferrer" className="text-emerald-300 underline hover:text-emerald-200">Bureau of Labor Statistics</a>, <a href="https://contentmarketinginstitute.com/" target="_blank" rel="noopener noreferrer" className="text-emerald-300 underline hover:text-emerald-200">Content Marketing Institute</a> surveys, and the <a href="https://www.the-efa.org/rates/" target="_blank" rel="noopener noreferrer" className="text-emerald-300 underline hover:text-emerald-200">Editorial Freelancers Association</a> rate charts. Last verified March 2026.
                             </p>
                         </div>
                     </div>
@@ -577,7 +577,7 @@ export default function CopywriterRatesPost() {
 
                 <div className="bg-slate-900 border border-slate-800 rounded-2xl p-8 text-center my-12 shadow-xl shadow-slate-900/20">
                     <h3 className="!mt-0 text-white font-bold mb-4">Did we miss your pricing question?</h3>
-                    <p className="text-slate-300 mb-6">Drop me a message on X (Twitter). I reply to every question from freelance copywriters.</p>
+                    <p className="text-slate-300 mb-6">Drop us a message on X (Twitter). We reply to every question from freelance copywriters.</p>
                     <a href="https://x.com/momer" target="_blank" rel="noopener noreferrer" className="inline-block bg-white text-slate-900 font-bold px-6 py-3 rounded-full hover:bg-slate-100 transition-colors decoration-transparent text-sm">
                         Ask on X (Twitter) →
                     </a>

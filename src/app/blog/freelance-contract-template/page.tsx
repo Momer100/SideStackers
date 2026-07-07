@@ -53,7 +53,7 @@ export default function FreelanceContractTemplatePost() {
             }} />
 
             <article className="prose prose-lg prose-slate max-w-none">
-                <p>Working without a contract is like skydiving without a parachute. You might be fine 99 times, but that one time will destroy you. After 7 years freelancing and getting burned twice—once for $3,000 and once for $1,800—I learned this lesson the expensive way.</p>
+                <p>Working without a contract is like skydiving without a parachute. You might be fine 99 times, but that one time will destroy you. Freelancers learn this lesson the expensive way—like the designer in the story below, burned for $3,000 on a single handshake deal.</p>
                 <p>A solid freelance contract isn&apos;t just a formality. It&apos;s the difference between getting paid on time and chasing invoices for months. It&apos;s what protects you when a client says &quot;just one more revision&quot; for the 15th time. It&apos;s your legal backup when someone tries to use your work without paying.</p>
                 <p>This guide breaks down exactly what every freelance contract needs, gives you a template you can use today, and shows you how to customize it. No confusing legal jargon—just practical protection for your freelance business. The contract is step two of a clean client workflow: win the work with a <Link href="/blog/freelance-proposal-template" className="text-sky-600 hover:underline">winning proposal</Link>, sign the contract, kick off with a <Link href="/blog/client-onboarding-checklist" className="text-sky-600 hover:underline">client onboarding checklist</Link>, then bill the deposit using our <Link href="/invoice-generator" className="text-sky-600 hover:underline">free invoice generator</Link>.</p>
 
@@ -70,15 +70,16 @@ export default function FreelanceContractTemplatePost() {
                 </div>
 
                 <h2>Why You Need a Contract (The $3,000 Lesson)</h2>
-                <p>In 2019, I took on a branding project without a contract. The client seemed trustworthy, the project was straightforward, and I wanted to seem &quot;flexible and easy to work with.&quot;</p>
+                <p>In 2019, a designer took on a branding project without a contract. The client seemed trustworthy, the project was straightforward, and they wanted to seem &quot;flexible and easy to work with.&quot;</p>
                 <ul className="space-y-2">
                     <li>Delivered logo concepts after 2 weeks</li>
                     <li>Client loved them, asked for &quot;just a few tweaks&quot;</li>
                     <li>Made the tweaks. Then they asked for &quot;a couple more small changes&quot;</li>
                     <li>This went on for 6 weeks</li>
-                    <li>Finally delivered the final files. The client ghosted me and **never paid the $3,000**.</li>
+                    <li>Finally delivered the final files. The client ghosted them and **never paid the $3,000**.</li>
                 </ul>
-                <p><strong>A contract would have prevented this by:</strong> Limiting revisions to 3 rounds in writing, requiring a 50% upfront deposit (I&apos;d have secured $1,500 bare minimum), enforcing late fees, and giving me legal standing for small claims court.</p>
+                <p><strong>A contract would have prevented this by:</strong> Limiting revisions to 3 rounds in writing, requiring a 50% upfront deposit ($1,500 secured bare minimum), enforcing late fees, and giving them legal standing for small claims court.</p>
+                <p className="text-xs text-slate-500 italic">Composite example based on common freelancer non-payment stories.</p>
 
                 <div className="grid md:grid-cols-2 gap-6 my-10">
                     <div className="bg-white p-6 rounded-xl border border-slate-200">

@@ -559,14 +559,14 @@ export default function BestFreelanceWritingPlatforms() {
                 </p>
                 <div className="bg-gradient-to-r from-purple-50 to-pink-50 border-l-4 border-purple-500 p-6 mt-4">
                   <p className="text-gray-700">
-                    I've tested every major freelance writing platform available
-                    to U.S. writers. I tracked which ones actually pay writers
-                    fairly, which ones have the best clients, which ones are
-                    easiest to get accepted to, and which ones will waste your
+                    This guide compares every major freelance writing platform
+                    available to U.S. writers — tracking which ones actually pay
+                    writers fairly, which ones have the best clients, which ones
+                    are easiest to get accepted to, and which ones will waste your
                     time.
                   </p>
                   <p className="text-gray-700 mt-2 font-semibold">
-                    Here's what I found.
+                    Here's what the data shows.
                   </p>
                 </div>
               </section>

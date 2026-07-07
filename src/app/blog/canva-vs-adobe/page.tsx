@@ -559,7 +559,7 @@ export default function CanvaVsAdobePost() {
 
                 <div className="grid md:grid-cols-2 gap-6 my-8 text-sm">
                     <div className="bg-white border text-sm border-slate-200 p-5 rounded-xl shadow-sm">
-                        <h4 className="font-bold text-slate-900">What Canva Replaced For Me:</h4>
+                        <h4 className="font-bold text-slate-900">What Canva Can Replace:</h4>
                         <ul className="space-y-1 text-slate-600 !pl-4 border-b border-slate-100 pb-4 mb-4">
                             <li><span className="text-red-500 font-bold">❌ InDesign</span> → Canva (presentations, handouts)</li>
                             <li><span className="text-red-500 font-bold">❌ Adobe Spark</span> → Canva (social graphics)</li>
@@ -873,7 +873,7 @@ export default function CanvaVsAdobePost() {
                 </div>
 
                 <div className="text-xs text-slate-400 mt-8 border-t border-slate-100 pt-4">
-                    <strong>Disclosure:</strong> This post contains affiliate links for products like Canva and Contra. If you make a purchase through these links, SideStackers may earn a small commission at no extra cost to you. We only recommend tools we have personally used and tested.
+                    <strong>Disclosure:</strong> This post contains affiliate links for products like Canva and Contra. If you make a purchase through these links, SideStackers may earn a small commission at no extra cost to you. Recommendations are based on published pricing, features, and verified user reviews.
                 </div>
 
 

@@ -265,7 +265,7 @@ export default function FreelanceRateCalculatorPost() {
                   <li>Were overly complicated (10+ fields, confusing jargon)</li>
                 </ul>
                 <p className="text-gray-700 leading-relaxed">
-                  I wanted something different. Something that actually works.
+                  We wanted something different. Something that actually works.
                 </p>
                 <div className="bg-gradient-to-r from-emerald-50 to-teal-50 border-l-4 border-emerald-500 p-6 mt-4">
                   <p className="text-gray-700">
@@ -439,9 +439,9 @@ export default function FreelanceRateCalculatorPost() {
 
               {/* Real Examples */}
               <section>
-                <h2 className="text-3xl font-bold text-gray-900 mb-4">Real Examples: What Should You Actually Charge?</h2>
+                <h2 className="text-3xl font-bold text-gray-900 mb-4">Examples: What Should You Actually Charge?</h2>
                 <p className="text-gray-700 leading-relaxed mb-6">
-                  Let me walk through some realistic scenarios:
+                  Let&apos;s walk through some realistic scenarios:
                 </p>
 
                 <div className="space-y-6">
@@ -800,7 +800,7 @@ export default function FreelanceRateCalculatorPost() {
                 </ul>
                 <div className="bg-gradient-to-r from-purple-50 to-pink-50 border-l-4 border-purple-500 p-6">
                   <p className="text-gray-700">
-                    <strong>The freelancers I know who are killing it ($150K+/year)?</strong>
+                    <strong>The freelancers who are killing it ($150K+/year)?</strong>
                   </p>
                   <p className="text-gray-700 mt-2">
                     They all have one thing in common: They're not competing on price. They're competing on value. And they charge rates that reflect that value.

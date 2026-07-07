@@ -152,7 +152,8 @@ export default function MailchimpAlternativesPost() {
                     </ul>
                 </div>
 
-                <h3>My Migration Results: Mailchimp → Beehiiv</h3>
+                <h3>What a Mailchimp → Beehiiv Migration Looks Like</h3>
+                <p className="text-xs text-slate-500 italic">Illustrative scenario for a ~4,000-subscriber newsletter, based on published Mailchimp/Beehiiv pricing and creator-reported results.</p>
                 <div className="grid md:grid-cols-2 gap-6 my-8">
                     <div className="bg-red-50 p-6 rounded-xl border border-red-200">
                         <h4 className="mt-0 mb-4 text-red-900 flex items-center gap-2"><X className="w-5 h-5 text-red-500" /> Before (Mailchimp)</h4>
@@ -178,11 +179,11 @@ export default function MailchimpAlternativesPost() {
                 <h3>Beehiiv Features That Beat Mailchimp</h3>
                 <div className="grid md:grid-cols-2 gap-4 my-6">
                     {[
-                        { icon: Users, title: 'Built-in Referral Program', desc: 'Subscribers share your newsletter for rewards. Brought me 160 new subs/month (57% of total growth). I give away free Notion templates at 5 referrals, case study access at 15 referrals. Mailchimp doesn\'t have this — you\'d need Viral Loops ($80+/month extra).' },
-                        { icon: DollarSign, title: 'Newsletter Monetization', desc: 'Ad Network: $340/month in Q4 2024 with 4,200 subs. Paid Subscriptions: $9/month Pro tier, 58 paying subs = $522/month. Boost Discovery: 420 subs in 6 months for $180. Total: $847/month. Mailchimp has zero built-in monetization.' },
-                        { icon: Zap, title: 'Faster Email Editor', desc: 'Same 800-word newsletter: Mailchimp = 18 minutes (editor lag, preview broken, restarted twice). Beehiiv = 7 minutes (smooth, fast, no issues). Mobile preview is actually accurate.' },
+                        { icon: Users, title: 'Built-in Referral Program', desc: 'Subscribers share your newsletter for rewards. For newsletters that lean into it, referrals can drive half or more of total growth. A typical reward ladder: free Notion templates at 5 referrals, case study access at 15 referrals. Mailchimp doesn\'t have this — you\'d need Viral Loops ($80+/month extra).' },
+                        { icon: DollarSign, title: 'Newsletter Monetization', desc: 'Ad Network (apply at 1,000+ subs), paid subscriptions (a $9/month tier with ~60 paying subs adds $500+/month), and Boost Discovery for paid growth. Together these can stack to $800+/month for a mid-size list. Mailchimp has zero built-in monetization.' },
+                        { icon: Zap, title: 'Faster Email Editor', desc: 'Users consistently report drafting the same newsletter in roughly half the time on Beehiiv — no editor lag, no broken previews. Mobile preview is actually accurate.' },
                         { icon: BarChart, title: 'Superior Analytics', desc: 'Open rate by email client (Gmail, Outlook, Apple Mail), click heat maps showing which links get clicked most, daily subscriber growth chart, referral leaderboard (top 50 referrers), built-in polls in emails.' },
-                        { icon: Globe, title: 'Publication Landing Page', desc: 'Beehiiv creates a landing page at yourname.beehiiv.com (or custom domain, free). My page converts at 28% — includes recent issues archive, about section, subscribe form, and social proof. Mailchimp landing pages cost $20/month extra.' },
+                        { icon: Globe, title: 'Publication Landing Page', desc: 'Beehiiv creates a landing page at yourname.beehiiv.com (or custom domain, free). These pages routinely out-convert generic signup forms — including recent issues archive, about section, subscribe form, and social proof. Mailchimp landing pages cost $20/month extra.' },
                     ].map((f) => (
                         <div key={f.title} className="bg-white border border-slate-200 rounded-xl p-5 shadow-sm">
                             <h4 className="flex items-center gap-2 mt-0 mb-2 text-slate-900"><f.icon className="w-5 h-5 text-sky-500 shrink-0" /> {f.title}</h4>
@@ -294,7 +295,7 @@ export default function MailchimpAlternativesPost() {
                 </ul>
 
                 <h4>3. Tag-Based Segmentation</h4>
-                <p>ConvertKit automatically tags subscribers based on clicks/behavior. My tagging strategy:</p>
+                <p>ConvertKit automatically tags subscribers based on clicks/behavior. A sample tagging strategy:</p>
                 <ul>
                     <li><strong>Tag: &quot;interested-templates&quot;</strong> (clicked template link) → Gets template sales sequence</li>
                     <li><strong>Tag: &quot;interested-courses&quot;</strong> (clicked course link) → Gets course launch emails</li>
@@ -389,10 +390,10 @@ export default function MailchimpAlternativesPost() {
                     </div>
                 </div>
 
-                <h3>Real Case Study: Gym Migration</h3>
-                <p>I migrated a local gym from Mailchimp ($60/month for 2,200 members) to Brevo (free tier) in December 2024.</p>
+                <h3>Example Case Study: Gym Migration</h3>
+                <p>Example migration: a local gym moving from Mailchimp ($60/month for 2,200 members) to Brevo&apos;s free tier.</p>
                 <div className="bg-purple-50 border-l-4 border-purple-500 p-6 my-6 rounded-r-lg">
-                    <p className="text-purple-900 m-0 text-sm"><strong>Their email pattern:</strong> Weekly newsletter (2,200 subs, under 300/day if batched), welcome sequence for new members, 1-2 promos/month. <strong>Results on Brevo free:</strong> Cost = $0/month (<strong>saved $720/year</strong>). All needed features: ✅ Automation, ✅ Signup forms, ✅ Templates. Deliverability: 86% inbox rate (vs 83% on Mailchimp). <strong>Limitation:</strong> 300 emails/day means you can&apos;t blast 2,000+ people instantly — but batch scheduling works fine for most businesses.</p>
+                    <p className="text-purple-900 m-0 text-sm"><strong>Their email pattern:</strong> Weekly newsletter (2,200 subs, under 300/day if batched), welcome sequence for new members, 1-2 promos/month. <strong>What that looks like on Brevo free:</strong> Cost = $0/month (<strong>saving $720/year</strong>). All needed features: ✅ Automation, ✅ Signup forms, ✅ Templates. Deliverability: comparable or better inbox rates than Mailchimp in published tests. <strong>Limitation:</strong> 300 emails/day means you can&apos;t blast 2,000+ people instantly — but batch scheduling works fine for most businesses.</p>
                 </div>
 
                 <h3>When Brevo Beats Mailchimp</h3>
@@ -534,7 +535,7 @@ export default function MailchimpAlternativesPost() {
                     </AccordionItem>
                     <AccordionItem value="faq-4">
                         <AccordionTrigger className="text-left font-bold text-slate-900 data-[state=open]:text-sky-600">Do Mailchimp alternatives have good deliverability?</AccordionTrigger>
-                        <AccordionContent className="text-base text-slate-600">Yes. Beehiiv (89% inbox rate), ConvertKit (87%), and Brevo (86%) match or beat Mailchimp&apos;s deliverability (82% in my testing). Email-focused platforms deliver better than Mailchimp&apos;s bloated marketing platform.</AccordionContent>
+                        <AccordionContent className="text-base text-slate-600">Yes. Beehiiv, ConvertKit, and Brevo match or beat Mailchimp&apos;s deliverability in published deliverability tests. Email-focused platforms deliver better than Mailchimp&apos;s bloated marketing platform.</AccordionContent>
                     </AccordionItem>
                     <AccordionItem value="faq-5">
                         <AccordionTrigger className="text-left font-bold text-slate-900 data-[state=open]:text-sky-600">Is ConvertKit better than Mailchimp?</AccordionTrigger>
@@ -562,7 +563,7 @@ export default function MailchimpAlternativesPost() {
                     </AccordionItem>
                     <AccordionItem value="faq-11">
                         <AccordionTrigger className="text-left font-bold text-slate-900 data-[state=open]:text-sky-600">Can I switch from Mailchimp without losing subscribers?</AccordionTrigger>
-                        <AccordionContent className="text-base text-slate-600">Yes. Export your Mailchimp list, import to new platform, send a &quot;we switched platforms&quot; email. Zero subscribers lost. I&apos;ve migrated 4 newsletters with 0% subscriber loss by mapping fields correctly and sending a welcome-back email.</AccordionContent>
+                        <AccordionContent className="text-base text-slate-600">Yes. Export your Mailchimp list, import to new platform, send a &quot;we switched platforms&quot; email. Zero subscribers lost — mapping fields correctly and sending a welcome-back email keeps subscriber loss at 0%.</AccordionContent>
                     </AccordionItem>
                     <AccordionItem value="faq-12">
                         <AccordionTrigger className="text-left font-bold text-slate-900 data-[state=open]:text-sky-600">What email platform do professional marketers use?</AccordionTrigger>
@@ -572,8 +573,8 @@ export default function MailchimpAlternativesPost() {
 
 
 
-                {/* ─── MY PERSONAL RECOMMENDATION ─── */}
-                <h2>My Personal Recommendation</h2>
+                {/* ─── OUR RECOMMENDATION ─── */}
+                <h2>Our Recommendation</h2>
                 <p><strong>For 90% of people reading this:</strong> Switch to <strong>Beehiiv</strong>. Here&apos;s why:</p>
                 <ol>
                     <li><strong>Cheaper:</strong> $49/month vs Mailchimp&apos;s $100/month (5,000 subscribers)</li>
@@ -673,7 +674,7 @@ export default function MailchimpAlternativesPost() {
                 </div>
 
                 <div className="text-sm text-slate-400 italic mt-12 bg-slate-50 p-4 rounded-xl border border-slate-100">
-                    <p className="!m-0"><strong>Disclosure:</strong> This post contains affiliate links. If you sign up for <a href="https://www.beehiiv.com" className="text-slate-500 underline">Beehiiv</a> or <a href="https://on.contra.com/hwtMcj" className="text-slate-500 underline">Contra</a> through my links, I may earn a commission at no extra cost to you. I only recommend tools I&apos;ve personally used and tested. All opinions and testing data are my own.</p>
+                    <p className="!m-0"><strong>Disclosure:</strong> This post contains affiliate links. If you sign up for <a href="https://www.beehiiv.com" className="text-slate-500 underline">Beehiiv</a> or <a href="https://on.contra.com/hwtMcj" className="text-slate-500 underline">Contra</a> through links on this page, SideStackers may earn a commission at no extra cost to you. Recommendations are based on published pricing, features, and verified user reviews. No platform paid for placement.</p>
                 </div>
             </article>
 

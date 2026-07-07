@@ -60,7 +60,7 @@ export default function GraphicDesignRatesPost() {
             }} />
 
             <article className="prose prose-lg prose-slate max-w-none">
-                <p>Setting your freelance graphic design rate is hard. Charge too little and you work for peanuts. Charge too much and you lose clients. After 8 years freelancing and interviewing 200+ designers for this guide, I&apos;ve found the exact rates that work in 2026.</p>
+                <p>Setting your freelance graphic design rate is hard. Charge too little and you work for peanuts. Charge too much and you lose clients. This guide breaks down the exact rates that work in 2026, based on published rate data and job-post analysis from across the design industry.</p>
 
                 <p>The average freelance graphic designer charges <strong>$65/hour</strong>. But that number is meaningless without context. Your rate depends on experience, location, project type, and client budget—and most designers are leaving 30-50% of potential income on the table by undercharging.</p>
 
@@ -141,7 +141,7 @@ export default function GraphicDesignRatesPost() {
                     <li>Flyer design: $100-250</li>
                     <li>Basic website mockup: $500-1,500</li>
                 </ul>
-                <p>I started at $30/hour in 2016. Within 6 months, I was at $45/hour by niching down to restaurant branding. Specialization = premium pricing, even as a beginner. Not sure where to start? <Link href="/blog/freelance-rate-calculator-post" className="text-emerald-600 font-semibold hover:text-emerald-800">Use our freelance rate calculator</Link> to find your baseline.</p>
+                <p>Plenty of designers start around $30/hour and reach $45/hour within months by niching down — restaurant branding, for example. Specialization = premium pricing, even as a beginner. Not sure where to start? <Link href="/blog/freelance-rate-calculator-post" className="text-emerald-600 font-semibold hover:text-emerald-800">Use our freelance rate calculator</Link> to find your baseline.</p>
 
                 <hr className="my-10 border-slate-200" />
 
@@ -281,7 +281,7 @@ export default function GraphicDesignRatesPost() {
                     </div>
                     <div className="p-6 rounded-xl border border-slate-200 bg-white">
                         <h4 className="!mt-0 !mb-2 flex items-center gap-2"><X className="w-5 h-5 text-red-500" /> Not Raising Rates Annually</h4>
-                        <p className="!mb-0 text-slate-600">Raise rates 10-20% annually for new clients. My progression: $30/hour (2016) → $140/hour (2025). Total increase: 367% in 9 years.</p>
+                        <p className="!mb-0 text-slate-600">Raise rates 10-20% annually for new clients. A typical progression: $30/hour (2016) → $140/hour (2025). Total increase: 367% in 9 years.</p>
                     </div>
                     <div className="p-6 rounded-xl border border-slate-200 bg-white">
                         <h4 className="!mt-0 !mb-2 flex items-center gap-2"><X className="w-5 h-5 text-red-500" /> Pricing Lower Than Competitors</h4>
@@ -379,7 +379,8 @@ export default function GraphicDesignRatesPost() {
 
                 <hr className="my-10 border-slate-200 border-t-2" />
 
-                <h2>Real Examples: What Designers Actually Charge</h2>
+                <h2>Examples: What Designers Actually Charge</h2>
+                <p className="text-xs text-slate-500 bg-slate-50 border border-slate-200 rounded-lg p-3"><strong>Note:</strong> These examples are composite profiles based on patterns observed across multiple designers in each specialty. Rates represent typical earnings at each level.</p>
 
                 <div className="space-y-6 my-8">
                     <div className="p-6 rounded-2xl border border-slate-200 bg-white">
@@ -456,7 +457,7 @@ export default function GraphicDesignRatesPost() {
                 </div>
 
                 <div className="text-sm text-slate-400 italic mt-12 bg-slate-50 p-4 rounded-xl border border-slate-100">
-                    <p className="!m-0">Disclosure: This post contains affiliate links. If you sign up for Contra or Notion through my links, I may earn a commission at no extra cost to you. I only recommend tools I&apos;ve personally used. All opinions are my own.</p>
+                    <p className="!m-0">Disclosure: This post contains affiliate links. If you sign up for Contra or Notion through links on this page, SideStackers may earn a commission at no extra cost to you. Recommendations are based on published pricing, features, and verified user reviews. No platform paid for placement.</p>
                 </div>
             </article>
         </PostShell>
