@@ -110,11 +110,10 @@ async function main() {
         '"Discovered - currently not indexed" means Google has not crawled yet — both improve with internal links and time._',
     ].join('\n');
 
+    console.log(report);
     if (process.env.GITHUB_STEP_SUMMARY) {
         fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, report + '\n');
-        console.log(`📄 Report written to the GitHub Actions job summary. ${indexed.length}/${rows.length} indexed.`);
-    } else {
-        console.log(report);
+        console.log(`\n📄 Report also written to the GitHub Actions job summary. ${indexed.length}/${rows.length} indexed.`);
     }
 }
 
