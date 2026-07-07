@@ -11,16 +11,16 @@ import { GetPaidKitPromo } from '@/components/LeadMagnet/GetPaidKitPromo';
 const ogImage = `https://www.sidestackers.com/blog/freelance-rate-calculator-post/opengraph-image`;
 
 const post = {
-  title: "Freelance Rate Calculator: What Should You REALLY Charge Clients?",
-  description: "Stop underpricing yourself. Use our free freelance rate calculator to determine what you should charge based on your income goals, expenses, and time. Includes real examples and pricing psychology.",
+  title: "How to Calculate Your Freelance Rate (2026 Guide)",
+  description: "Learn how to calculate your freelance rate step by step: income goal, expenses, taxes, and billable hours — plus a free calculator that does the math for you.",
   category: "Finance",
   readTime: "12 min read",
   publishedAt: "2026-01-16",
-  updatedAt: "2026-01-16",
+  updatedAt: "2026-07-07",
   author: "Momer",
   slug: "freelance-rate-calculator-post",
   keywords: [
-    "freelance rate calculator",
+    "how to calculate freelance rate",
     "how to set freelance rates",
     "freelance pricing guide",
     "hourly rate calculator",

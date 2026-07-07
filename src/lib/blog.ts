@@ -399,12 +399,12 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "freelance-rate-calculator-post",
-    title: "Freelance Rate Calculator: What Should You REALLY Charge Clients?",
-    excerpt: "Stop underpricing yourself. Use our free freelance rate calculator to determine what you should charge.",
+    title: "How to Calculate Your Freelance Rate (2026 Guide)",
+    excerpt: "Learn how to calculate your freelance rate step by step: income goal, expenses, taxes, and billable hours — plus a free calculator that does the math for you.",
     category: "Finance",
     readTime: "12 min read",
     publishedAt: defaultPublishDate,
-    updatedAt: defaultPublishDate,
+    updatedAt: '2026-07-07',
     author: "Momer"
   },
   {

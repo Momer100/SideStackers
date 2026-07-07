@@ -667,7 +667,7 @@ export default function PlatformComparisonPost() {
                       <Link href="/freelance-rate-calculator" className="text-blue-600 hover:underline">
                         Link to Freelance Rate Calculator
                       </Link> in "Commission breakdown" and "How much should you charge" sections.
-                      Also see our detailed guide: <Link href="/blog/freelance-rate-calculator-post" className="text-blue-600 hover:underline">What Should You REALLY Charge Clients?</Link>
+                      Also see our detailed guide: <Link href="/blog/freelance-rate-calculator-post" className="text-blue-600 hover:underline">How to Calculate Your Freelance Rate</Link>
                     </p>
                   </Card>
                   <Card className="p-4">
@@ -791,7 +791,7 @@ export default function PlatformComparisonPost() {
                   Finance
                 </Badge>
                 <h4 className="text-lg font-semibold text-gray-900 mb-2">
-                  Freelance Rate Calculator: What Should You REALLY Charge Clients?
+                  How to Calculate Your Freelance Rate (2026 Guide)
                 </h4>
                 <p className="text-gray-600 text-sm mb-4">
                   Stop underpricing yourself. Use our free calculator to determine your exact rate.
