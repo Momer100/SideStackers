@@ -6,6 +6,7 @@ import { SpeedInsights } from "@vercel/speed-insights/next";
 import "./globals.css";
 import { Toaster } from "@/components/ui/toaster";
 import { Navigation } from "@/components/navigation";
+import { Footer } from "@/components/Footer";
 import { CookieBanner } from "@/components/CookieBanner";
 import Link from "next/link";
 
@@ -31,22 +32,9 @@ export const metadata: Metadata = {
     template: "%s | SideStackers",
   },
   description: "Free calculators and guides to help you earn $500-$5K/month from freelancing and side hustles. Calculate your rate, find platforms, start earning.",
-  keywords: ["SideStackers", "freelance work", "side hustles", "multiple income streams", "freelance rate", "passive income", "earn money online"],
   authors: [{ name: "SideStackers Team" }],
   icons: {
     icon: "/sidestackers.png",
-  },
-  openGraph: {
-    title: "SideStackers - Build Multiple Income Streams",
-    description: "Free calculators and guides to help you earn $500-$5K/month from freelancing and side hustles.",
-    url: "https://www.sidestackers.com",
-    siteName: "SideStackers",
-    type: "website",
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "SideStackers - Build Multiple Income Streams",
-    description: "Free calculators and guides to help you earn $500-$5K/month from freelancing and side hustles.",
   },
 };
 
@@ -101,6 +89,7 @@ export default function RootLayout({
         <main>
           {children}
         </main>
+        <Footer />
         <Toaster />
         <Analytics />
         <SpeedInsights />

@@ -1,4 +1,4 @@
-import { Metadata } from 'next';
+import { postMetadata } from '@/lib/blog';
 import { PostShell } from '@/components/blog/post-shell';
 import Link from 'next/link';
 import Image from 'next/image';
@@ -7,13 +7,7 @@ import { ArrowRight, Check, X, Shield, FileText, Briefcase, BarChart, PenTool, T
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { Button } from '@/components/ui/button';
 
-export const metadata: Metadata = {
-    title: 'Copywriter Rates 2026: What to Charge (Complete Pricing Guide)',
-    description: 'Copywriter rates range from $30-150/hour in 2026. Learn what to charge for website copy, landing pages, email sequences, and blog posts with real pricing examples.',
-    alternates: {
-        canonical: 'https://www.sidestackers.com/blog/copywriter-rates'
-    }
-};
+export const metadata = postMetadata('copywriter-rates');
 
 export default function CopywriterRatesPost() {
     return (

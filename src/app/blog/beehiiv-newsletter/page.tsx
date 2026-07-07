@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { postMetadata } from '@/lib/blog';
 import Link from 'next/link';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
@@ -88,37 +89,7 @@ const faqs = [
 ];
 
 
-export const metadata: Metadata = {
-  title: {
-    absolute: post.title,
-  },
-  description: post.description,
-  keywords: post.keywords,
-  alternates: {
-    canonical: `https://www.sidestackers.com/blog/${post.slug}`,
-  },
-  openGraph: {
-    title: post.title,
-    description: post.description,
-    url: `https://www.sidestackers.com/blog/${post.slug}`,
-    siteName: 'SideStackers',
-    type: 'article',
-    images: [
-      {
-        url: ogImage,
-        width: 1200,
-        height: 630,
-        alt: post.title,
-      },
-    ],
-  },
-  twitter: {
-    card: 'summary_large_image',
-    title: post.title,
-    description: post.description,
-    images: [ogImage],
-  },
-};
+export const metadata = postMetadata('beehiiv-newsletter');
 
 export default function BeehiivNewsletterPost() {
   const blogSchema = {
@@ -298,7 +269,7 @@ export default function BeehiivNewsletterPost() {
               </p>
               <p className="text-gray-700">
                 This guide shows you exactly how to start a Beehiiv newsletter, what to write, how to grow it, and how to monetize it—without
-                pretending it is instant money.
+                pretending it is instant money. Want proof it works first? Read our <Link href="/blog/beehiiv-review" className="text-emerald-600 hover:underline">Beehiiv review with 8 months of real creator data</Link>, or compare the <Link href="/blog/beehiiv-alternatives" className="text-emerald-600 hover:underline">best Beehiiv alternatives</Link> before committing.
               </p>
             </div>
             <Card className="border-slate-200/70 bg-white/80 p-5">

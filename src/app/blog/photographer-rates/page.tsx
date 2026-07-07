@@ -1,4 +1,4 @@
-import { Metadata } from 'next';
+import { postMetadata } from '@/lib/blog';
 import { PostShell } from '@/components/blog/post-shell';
 import Link from 'next/link';
 import Image from 'next/image';
@@ -12,13 +12,7 @@ import {
     FileText, Lightbulb, Activity
 } from 'lucide-react';
 
-export const metadata: Metadata = {
-    title: 'Photographer Rates 2026: What to Charge (Pricing Guide)',
-    description: 'Photographer rates range from $50-300/hour in 2026. Learn what to charge for wedding photography, commercial shoots, portraits, product photography, and event coverage.',
-    alternates: {
-        canonical: 'https://www.sidestackers.com/blog/photographer-rates'
-    }
-};
+export const metadata = postMetadata('photographer-rates');
 
 export default function PhotographerRatesPost() {
     return (
@@ -285,7 +279,7 @@ export default function PhotographerRatesPost() {
                 </div>
 
                 <h3>Beginner Photographer Rates (0-2 Years)</h3>
-                <p>When you&apos;re starting out, you&apos;re building your portfolio and learning client management, lighting techniques, and workflows. But even beginners shouldn&apos;t work for free or charge less than $150 per session—photography requires expensive equipment ($3K-10K starter kit), software subscriptions, and hours of post-processing.</p>
+                <p>When you&apos;re starting out, you&apos;re building your portfolio and learning client management, lighting techniques, and workflows. But even beginners shouldn&apos;t work for free or charge less than $150 per session—photography requires expensive equipment ($3K-10K starter kit), software subscriptions, and hours of post-processing. Plug your own gear costs into the <Link href="/freelance-rate-calculator" className="text-sky-600 hover:underline">freelance rate calculator</Link> to find your true floor, and bill sessions professionally with our <Link href="/invoice-generator" className="text-sky-600 hover:underline">free invoice generator</Link>.</p>
                 <div className="grid md:grid-cols-2 gap-4 my-6">
                     <div className="bg-white border border-slate-200 rounded-xl p-5 shadow-sm">
                         <h4 className="!mt-0 font-bold flex items-center gap-2"><Users className="w-5 h-5 text-slate-400" /> Family & Portraits</h4>

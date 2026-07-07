@@ -1,15 +1,11 @@
-import { Metadata } from 'next';
+import { postMetadata } from '@/lib/blog';
 import { PostShell } from '@/components/blog/post-shell';
 import Link from 'next/link';
 import { GetPaidKitPromo } from '@/components/LeadMagnet/GetPaidKitPromo';
 import { ArrowRight, Twitter, Check, X, ShieldAlert, AlertTriangle, Scale, Key, Clock, DollarSign, FileSignature, Edit, Undo2, XCircle, Search, ThumbsUp, HelpCircle } from 'lucide-react';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 
-export const metadata: Metadata = {
-    title: 'Freelance Contract Template (Free Download + Legal Guide 2026)',
-    description: 'Download our free freelance contract template (Word + PDF) and learn how to protect yourself from non-payment, scope creep, and nightmare clients. Clause breakdown included.',
-    alternates: { canonical: 'https://www.sidestackers.com/blog/freelance-contract-template' }
-};
+export const metadata = postMetadata('freelance-contract-template');
 
 const contractSections = [
     { num: 1, title: "Parties & Date", icon: FileSignature, content: "Identifies who is legally bound, establishes when the agreement begins, and provides contact information. If the client is a company, use their legal name, not just a DBA.", snippet: "Between:\nCLIENT:\n[Client Full Name or Company Name]\n[Address]\n[Email]\n\nFREELANCER:\n[Your Full Name or Business Name]\n[Address]\n[Email]" },
@@ -59,7 +55,7 @@ export default function FreelanceContractTemplatePost() {
             <article className="prose prose-lg prose-slate max-w-none">
                 <p>Working without a contract is like skydiving without a parachute. You might be fine 99 times, but that one time will destroy you. Freelancers learn this lesson the expensive way—like the designer in the story below, burned for $3,000 on a single handshake deal.</p>
                 <p>A solid freelance contract isn&apos;t just a formality. It&apos;s the difference between getting paid on time and chasing invoices for months. It&apos;s what protects you when a client says &quot;just one more revision&quot; for the 15th time. It&apos;s your legal backup when someone tries to use your work without paying.</p>
-                <p>This guide breaks down exactly what every freelance contract needs, gives you a template you can use today, and shows you how to customize it. No confusing legal jargon—just practical protection for your freelance business.</p>
+                <p>This guide breaks down exactly what every freelance contract needs, gives you a template you can use today, and shows you how to customize it. No confusing legal jargon—just practical protection for your freelance business. The contract is step two of a clean client workflow: win the work with a <Link href="/blog/freelance-proposal-template" className="text-sky-600 hover:underline">winning proposal</Link>, sign the contract, kick off with a <Link href="/blog/client-onboarding-checklist" className="text-sky-600 hover:underline">client onboarding checklist</Link>, then bill the deposit using our <Link href="/invoice-generator" className="text-sky-600 hover:underline">free invoice generator</Link>.</p>
 
                 <div className="bg-sky-50 border-l-4 border-sky-500 p-6 my-8 rounded-r-lg">
                     <h2 className="!mt-0 !mb-4 text-sky-900 border-b-0 pb-0">Quick Checklist: What you must include</h2>

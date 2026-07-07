@@ -1,13 +1,9 @@
-import { Metadata } from 'next';
+import { postMetadata } from '@/lib/blog';
 import Link from 'next/link';
 import { PostShell } from '@/components/blog/post-shell';
 import { Shield, ArrowRight } from 'lucide-react';
 
-export const metadata: Metadata = {
-    title: 'Graphic Design Portfolio Examples 2026: 15 Portfolios That Land Clients',
-    description: '15 graphic design portfolio examples from designers earning $3K-30K/month. Case study breakdowns, platform comparisons, and step-by-step portfolio building guide.',
-    alternates: { canonical: 'https://www.sidestackers.com/blog/graphic-design-portfolio-examples' }
-};
+export const metadata = postMetadata('graphic-design-portfolio-examples');
 
 export default function GraphicDesignPortfolioExamplesPost() {
     const faqs = [

@@ -8,6 +8,7 @@ const staticRoutes = [
   { path: '', changeFrequency: 'weekly', priority: 1 },
   { path: '/blog', changeFrequency: 'weekly', priority: 0.8 },
   { path: '/tools', changeFrequency: 'monthly', priority: 0.6 },
+  { path: '/rates', changeFrequency: 'weekly', priority: 0.8 },
   { path: '/freelance-rate-calculator', changeFrequency: 'monthly', priority: 0.7 },
   { path: '/income-tracker-calculator', changeFrequency: 'monthly', priority: 0.7 },
   { path: '/invoice-generator', changeFrequency: 'monthly', priority: 0.7 },

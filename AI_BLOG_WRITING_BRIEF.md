@@ -231,18 +231,15 @@ The AI must output valid Next.js TSX. Here is the exact template:
 ### File 1: `src/app/blog/YOUR-SLUG/page.tsx`
 
 ```tsx
-import { Metadata } from 'next';
 import Link from 'next/link';
+import { postMetadata } from '@/lib/blog';
 import { PostShell } from '@/components/blog/post-shell';
 import { Shield, ArrowRight } from 'lucide-react';
 
-export const metadata: Metadata = {
-    title: 'TITLE WITH KEYWORD AND YEAR (Under 60 Chars)',
-    description: 'META DESCRIPTION 120-160 CHARS WITH KEYWORD AND BENEFIT.',
-    alternates: {
-        canonical: 'https://www.sidestackers.com/blog/YOUR-SLUG',
-    }
-};
+// Pulls title/description/canonical/openGraph/twitter from the blog.ts registry
+// entry — the registry is the single source of truth. NEVER write a manual
+// metadata object; without postMetadata the post inherits the homepage og:title.
+export const metadata = postMetadata('YOUR-SLUG');
 
 // Function name = PascalCase slug + "Post". Example: beehiiv-alternatives → BeehiivAlternativesPost
 export default function YourSlugPost() {
@@ -277,6 +274,7 @@ export default function YourSlugPost() {
                 category="CATEGORY FROM BRIEF"
                 readTime="X min read"
                 updatedAt="YYYY-MM-DD"
+                slug="YOUR-SLUG"
             >
                 {/* ALL CONTENT GOES HERE — SEE STRUCTURE IN PART 4 */}
             </PostShell>

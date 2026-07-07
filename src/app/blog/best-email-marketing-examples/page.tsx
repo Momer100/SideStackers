@@ -1,15 +1,11 @@
-import { Metadata } from 'next';
+import { postMetadata } from '@/lib/blog';
 import { PostShell } from '@/components/blog/post-shell';
 import Link from 'next/link';
 import { GetPaidKitPromo } from '@/components/LeadMagnet/GetPaidKitPromo';
 import { ArrowRight, Twitter, Check, X, TrendingUp, Mail, Send, BarChart3, Target, Zap, Users, Clock, Smartphone, MousePointer, Heart, Gift, Star, Sparkles, Trophy, MessageCircle, ShoppingCart, Bell, Eye, Repeat, Palette, Globe, Megaphone } from 'lucide-react';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 
-export const metadata: Metadata = {
-    title: 'Best Email Marketing Examples: 20 Campaigns That Convert (2026)',
-    description: 'Discover 20 best email marketing examples from top brands and marketers. Learn what makes them convert, plus steal-worthy templates for welcome emails, promotions, newsletters, and abandoned carts.',
-    alternates: { canonical: 'https://www.sidestackers.com/blog/best-email-marketing-examples' }
-};
+export const metadata = postMetadata('best-email-marketing-examples');
 
 const examples = [
     { num: 1, brand: "Morning Brew", type: "Welcome Email Series", icon: Mail, result: "4M+ subscribers, 40%+ open rate", subject: "☕ Welcome to Morning Brew", why: ["Sets expectations (daily email at 6am)", "Explains value (5-minute business news)", "Social proof (\"Join 4M+ professionals\")", "ONE clear ask (whitelist their email)", "Conversational tone (reads like a friend)"], steal: ["Deliver promised lead magnet immediately", "Set expectations for future emails", "Ask to whitelist (improves deliverability)", "Include personality/story", "Have ONE clear next step"] },
@@ -53,7 +49,7 @@ export default function BestEmailMarketingExamplesPost() {
 
             <article className="prose prose-lg prose-slate max-w-none">
                 <p>Great email marketing doesn&apos;t happen by accident. This guide breaks down exactly what separates emails that convert from those that get deleted, based on published campaign teardowns and industry benchmark data.</p>
-                <p>The best email marketers in 2026 aren&apos;t just writing clever subject lines—they&apos;re using psychology, personalization, and proven frameworks to turn subscribers into customers. The average email marketing ROI is <strong>$36 for every $1 spent</strong>, but top performers see 10X that by following specific patterns.</p>
+                <p>The best email marketers in 2026 aren&apos;t just writing clever subject lines—they&apos;re using psychology, personalization, and proven frameworks to turn subscribers into customers. The average email marketing ROI is <strong>$36 for every $1 spent</strong>, but top performers see 10X that by following specific patterns. Still choosing where to send from? Our <Link href="/blog/beehiiv-review" className="text-sky-600 hover:underline">Beehiiv review</Link> and <Link href="/blog/convertkit-alternatives" className="text-sky-600 hover:underline">ConvertKit alternatives comparison</Link> cover the platform side.</p>
 
                 <div className="bg-sky-50 border-l-4 border-sky-500 p-6 my-8 rounded-r-lg">
                     <h2 className="!mt-0 !mb-4 text-sky-900 border-b-0 pb-0">Quick Answer: What Makes the Best Email Campaigns?</h2>
@@ -242,7 +238,7 @@ export default function BestEmailMarketingExamplesPost() {
                 </div>
 
                 <h2>Start Writing Emails That Convert</h2>
-                <p>Great email marketing isn&apos;t about tricks or hacks. It&apos;s about understanding your audience, providing consistent value, and making it easy for them to take action.</p>
+                <p>Great email marketing isn&apos;t about tricks or hacks. It&apos;s about understanding your audience, providing consistent value, and making it easy for them to take action. The same conversion principles apply beyond the inbox &mdash; these <Link href="/blog/website-copywriting-examples" className="text-sky-600 hover:underline">website copywriting examples</Link> show them at work on landing pages.</p>
                 <div className="bg-emerald-50 p-6 rounded-2xl border border-emerald-200 my-8">
                     <h3 className="!mt-0 text-emerald-900">Action Steps</h3>
                     <ol className="space-y-2 text-emerald-800 !mb-0">

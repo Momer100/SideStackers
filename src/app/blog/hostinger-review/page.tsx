@@ -1,4 +1,4 @@
-import { Metadata } from 'next';
+import { postMetadata } from '@/lib/blog';
 import { PostShell } from '@/components/blog/post-shell';
 import Link from 'next/link';
 import { GetPaidKitPromo } from '@/components/LeadMagnet/GetPaidKitPromo';
@@ -17,13 +17,7 @@ import { CheckCircle2, XCircle, ArrowRight, ShieldCheck, Zap, Globe, Server, Mai
 
 const AFFILIATE_URL = 'https://www.hostinger.com/?REFERRALCODE=O2GMOMER86HE';
 
-export const metadata: Metadata = {
-    title: 'Hostinger Review 2026: Is Hostinger Good? (Real Test Data)',
-    description: 'Hostinger review with real test data: 99.99% uptime, 223ms global TTFB, $2.99 pricing, renewal warnings, and who should (and should not) use it in 2026.',
-    alternates: {
-        canonical: 'https://www.sidestackers.com/blog/hostinger-review'
-    }
-};
+export const metadata = postMetadata('hostinger-review');
 
 const faqs = [
     {
@@ -740,7 +734,7 @@ export default function HostingerReviewPost() {
                 <h2 className="text-3xl font-bold tracking-tight text-slate-900 mt-16 mb-6">Is Hostinger Good? Final Verdict</h2>
 
                 <p>
-                    <strong>Yes.</strong> Hostinger is genuinely good web hosting in 2026 &mdash; not just &quot;good for the price,&quot; but good full stop for the use cases it&apos;s built for: bloggers, freelancers hosting portfolios and client sites, side hustlers running multiple projects, and small businesses.
+                    <strong>Yes.</strong> Hostinger is genuinely good web hosting in 2026 &mdash; not just &quot;good for the price,&quot; but good full stop for the use cases it&apos;s built for: bloggers, freelancers hosting portfolios and client sites, side hustlers running multiple projects, and small businesses. If you host client sites, hosting margin belongs in your pricing &mdash; check current <Link href="/rates/web-developer" className="text-sky-600 hover:underline">web developer rates</Link>.
                 </p>
 
                 <p>

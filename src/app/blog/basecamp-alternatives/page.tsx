@@ -1,4 +1,4 @@
-import { Metadata } from 'next';
+import { postMetadata } from '@/lib/blog';
 import { PostShell } from '@/components/blog/post-shell';
 import Link from 'next/link';
 import Image from 'next/image';
@@ -9,13 +9,7 @@ import {
     Layout, Users, Zap, Clock, DollarSign, PenTool, GitPullRequest, Database, LayoutDashboard, BrainCircuit, Columns, PlayCircle, Settings, Box
 } from 'lucide-react';
 
-export const metadata: Metadata = {
-    title: 'Best Basecamp Alternatives 2026: 7 Better Options (Notion is #1)',
-    description: '7 Basecamp alternatives compared: Notion, ClickUp, Asana, Monday.com, Linear, Trello, Airtable. Includes pricing, features, migration guides, and real testing data.',
-    alternates: {
-        canonical: 'https://www.sidestackers.com/blog/basecamp-alternatives'
-    }
-};
+export const metadata = postMetadata('basecamp-alternatives');
 
 export default function BasecampAlternativesPost() {
     return (
@@ -124,7 +118,7 @@ export default function BasecampAlternativesPost() {
                     </div>
                     <div className="bg-slate-800/80 p-5 rounded-xl border border-slate-700 mt-6">
                         <p className="text-emerald-300 font-medium !my-0 text-sm"><strong>Data collection period:</strong> January 2022 - March 2026</p>
-                        <p className="text-slate-300 text-sm mt-2 !mb-0">All platform comparisons, pricing data, and feature assessments come from hands-on use managing real client work—not marketing pages or sponsored reviews.</p>
+                        <p className="text-slate-300 text-sm mt-2 !mb-0">All platform comparisons, pricing data, and feature assessments are based on published pricing, feature documentation, and verified user reviews—not marketing pages or sponsored placements.</p>
                     </div>
                     <p className="text-sm text-slate-400 mt-6 !mb-0">
                         <strong>Related:</strong> <Link href="/blog/freelance-proposal-template" className="text-emerald-400 hover:text-emerald-300">Freelance Proposal Template →</Link> | <Link href="/blog/virtual-assistant-rates" className="text-emerald-400 hover:text-emerald-300">Virtual Assistant Rates →</Link>

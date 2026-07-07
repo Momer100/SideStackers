@@ -1,4 +1,4 @@
-import { Metadata } from 'next';
+import { postMetadata } from '@/lib/blog';
 import { PostShell } from '@/components/blog/post-shell';
 import Link from 'next/link';
 import Image from 'next/image';
@@ -12,13 +12,7 @@ import {
     MessageSquare, Video, BookOpen
 } from 'lucide-react';
 
-export const metadata: Metadata = {
-    title: '15 Copywriting Portfolio Examples That Actually Win Clients (2026)',
-    description: '15 real copywriting portfolio examples from beginners to six-figure writers. Includes templates, pricing strategies, and how to build a portfolio with zero clients.',
-    alternates: {
-        canonical: 'https://www.sidestackers.com/blog/copywriting-portfolio-examples'
-    }
-};
+export const metadata = postMetadata('copywriting-portfolio-examples');
 
 export default function CopywritingPortfolioExamplesPost() {
     return (
@@ -147,7 +141,9 @@ export default function CopywritingPortfolioExamplesPost() {
                 <p className="text-sm text-slate-500">
                     <strong>Related:</strong>{' '}
                     <Link href="/blog/copywriter-rates" className="text-sky-600">Copywriter Rates 2026 →</Link> |{' '}
-                    <Link href="/blog/freelance-proposal-template" className="text-sky-600">Freelance Proposal Template →</Link>
+                    <Link href="/blog/freelance-proposal-template" className="text-sky-600">Freelance Proposal Template →</Link> |{' '}
+                    <Link href="/rates/copywriter" className="text-sky-600">Copywriter Rate Calculator →</Link> |{' '}
+                    <Link href="/blog/best-freelance-writing-platforms" className="text-sky-600">Best Writing Platforms →</Link>
                 </p>
 
                 {/* INFOGRAPHIC 1 */}
@@ -284,7 +280,7 @@ export default function CopywritingPortfolioExamplesPost() {
 
                 {/* ═══ BUILD FIRST PORTFOLIO (ZERO CLIENTS) ═══ */}
                 <h2>How to Build Your First Copywriting Portfolio (Zero Clients)</h2>
-                <p>You can&apos;t show client work if you have no clients. Here are 5 methods to create portfolio-worthy samples without paid work:</p>
+                <p>You can&apos;t show client work if you have no clients. Here are 5 methods to create portfolio-worthy samples without paid work. Not sure what great copy looks like? Study these <Link href="/blog/website-copywriting-examples" className="text-sky-600 hover:underline">website copywriting examples</Link> first, then apply the same patterns:</p>
 
                 {[
                     { method: 'Method 1: Spec Projects', icon: PenTool, desc: 'Write copy for fictional brands in your target niche. Example: "GreenLeaf Organics" (fictional sustainable skincare) — homepage + 3 product pages. Label clearly: "Spec Project (Portfolio Sample)". Treat it like real client work. 2-3 spec projects is enough to start pitching.' },

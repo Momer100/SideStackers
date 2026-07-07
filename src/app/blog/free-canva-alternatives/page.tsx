@@ -1,4 +1,4 @@
-import { Metadata } from 'next';
+import { postMetadata } from '@/lib/blog';
 import { PostShell } from '@/components/blog/post-shell';
 import Link from 'next/link';
 import { GetPaidKitPromo } from '@/components/LeadMagnet/GetPaidKitPromo';
@@ -10,13 +10,7 @@ import {
     AccordionTrigger,
 } from "@/components/ui/accordion";
 
-export const metadata: Metadata = {
-    title: 'Free Canva Alternatives: 7 Best Tools (2026)',
-    description: 'Looking for free Canva alternatives? Discover 7 powerful design tools (100% free) that rival Canva. Includes comparison table, pros/cons, and expert recommendations for freelancers.',
-    alternates: {
-        canonical: 'https://www.sidestackers.com/blog/free-canva-alternatives'
-    }
-};
+export const metadata = postMetadata('free-canva-alternatives');
 
 export default function FreeCanvaAlternativesPost() {
     return (
@@ -153,9 +147,9 @@ export default function FreeCanvaAlternativesPost() {
             <article className="prose prose-lg prose-slate max-w-none">
                 <p>Canva Pro costs $14.99/month ($179.88/year). For freelance designers, side hustlers, and small business owners, that&apos;s a significant expense—especially when free alternatives can deliver 80-90% of Canva&apos;s functionality without the price tag.</p>
 
-                <p>After testing the major free design tools on the market across hundreds of design tasks, we&apos;ve identified the 7 best free Canva alternatives that actually work for professional projects.</p>
+                <p>After testing the major free design tools on the market across hundreds of design tasks, we&apos;ve identified the 7 best free Canva alternatives that actually work for professional projects. (Weighing paid options instead? See the full <Link href="/blog/canva-vs-adobe" className="text-sky-600 hover:underline">Canva vs Adobe comparison</Link>.)</p>
 
-                <p>Whether you&apos;re designing social media graphics, presentations, or marketing materials, these tools will save you $180/year while delivering professional results. No credit card required, no hidden fees, no watermarks on your designs.</p>
+                <p>Whether you&apos;re designing social media graphics, presentations, or marketing materials, these tools will save you $180/year while delivering professional results. No credit card required, no hidden fees, no watermarks on your designs. And if you design for clients, make sure you&apos;re charging enough to cover your tools &mdash; our <Link href="/blog/graphic-design-rates" className="text-sky-600 hover:underline">graphic design rates guide</Link> has the current numbers.</p>
 
                 <div className="bg-sky-50 border-l-4 border-sky-500 p-6 my-8 rounded-r-lg">
                     <h2 className="!mt-0 !mb-4 text-sky-900 border-b-0 pb-0">Quick Answer: Best Free Canva Alternatives</h2>

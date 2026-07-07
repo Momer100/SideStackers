@@ -1,10 +1,9 @@
 
-import { rates } from '../src/data/rates';
 import fs from 'fs';
 import path from 'path';
 import https from 'https';
+import { getAllSiteUrls, HOST } from './site-urls';
 
-const HOST = 'www.sidestackers.com';
 const INDEXNOW_ENDPOINT = 'api.indexnow.org';
 
 async function main() {
@@ -28,37 +27,8 @@ async function main() {
         }
     }
 
-    // 2. Generate URLs
-    const urls: string[] = [];
-
-    // Static Routes
-    urls.push(`https://${HOST}/`);
-    urls.push(`https://${HOST}/rates`);
-    urls.push(`https://${HOST}/freelance-rate-calculator`);
-    urls.push(`https://${HOST}/blog`);
-
-    // Rate Pages
-    rates.forEach(rate => {
-        urls.push(`https://${HOST}/rates/${rate.slug}`);
-    });
-    console.log(`📊 Found ${rates.length} rate pages.`);
-
-    // Blog Posts (Read from src/app/blog/[slug]/page.tsx dirs or just hardcode checking)
-    // For simplicity and robustness in CI without Next.js build context, 
-    // let's scan the src/app/blog directory for folders with page.tsx
-    const blogDir = path.join(process.cwd(), 'src/app/blog');
-    if (fs.existsSync(blogDir)) {
-        const blogSlugs = fs.readdirSync(blogDir).filter(f => {
-            return fs.statSync(path.join(blogDir, f)).isDirectory() &&
-                fs.existsSync(path.join(blogDir, f, 'page.tsx'));
-        });
-
-        blogSlugs.forEach(slug => {
-            urls.push(`https://${HOST}/blog/${slug}`);
-        });
-        console.log(`📝 Found ${blogSlugs.length} blog posts.`);
-    }
-
+    // 2. Generate URLs (shared with check-index-status.ts so the lists never drift)
+    const urls = getAllSiteUrls();
     console.log(`🔗 Total URLs to submit: ${urls.length}`);
 
     // 3. Submit to Bing

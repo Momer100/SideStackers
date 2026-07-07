@@ -1,4 +1,4 @@
-import { Metadata } from 'next';
+import { postMetadata } from '@/lib/blog';
 import { PostShell } from '@/components/blog/post-shell';
 import Link from 'next/link';
 import Image from 'next/image';
@@ -11,34 +11,7 @@ import {
     AccordionTrigger,
 } from "@/components/ui/accordion";
 
-export const metadata: Metadata = {
-    title: 'SEO Specialist Rates 2026: What to Charge (Pricing Guide)',
-    description: 'SEO specialist rates range from $35-150/hour in 2026. Learn what to charge for technical audits, link building, and monthly SEO retainers. Includes rate calculator and real pricing examples.',
-    keywords: [
-        'seo specialist rates',
-        'seo consultant pricing',
-        'seo freelance rates',
-        'how much to charge for seo',
-        'seo retainer pricing',
-        'seo hourly rate',
-        'freelance seo rates 2026',
-    ],
-    alternates: {
-        canonical: 'https://www.sidestackers.com/blog/seo-specialist-rates'
-    },
-    openGraph: {
-        title: 'SEO Specialist Rates 2026: What to Charge (Pricing Guide)',
-        description: 'SEO specialist rates range from $35-150/hour in 2026. Learn what to charge for technical audits, link building, and monthly SEO retainers.',
-        url: 'https://www.sidestackers.com/blog/seo-specialist-rates',
-        siteName: 'SideStackers',
-        type: 'article',
-    },
-    twitter: {
-        card: 'summary_large_image',
-        title: 'SEO Specialist Rates 2026: What to Charge (Pricing Guide)',
-        description: 'SEO specialist rates range from $35-150/hour in 2026. Includes rate calculator and real pricing examples.',
-    },
-};
+export const metadata = postMetadata('seo-specialist-rates');
 
 const faqs = [
     { question: "How much should I charge for SEO services?", answer: "Beginner SEO specialists charge $35-60/hour. Intermediate SEOs charge $60-100/hour. Expert SEO consultants charge $100-150/hour. Monthly retainers typically range from $1,500-8,000 depending on scope and business size." },

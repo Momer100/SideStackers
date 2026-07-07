@@ -1,16 +1,14 @@
-'use client';
-
+import Link from 'next/link';
 import { FreelanceRateCalculator } from '@/components/tools/FreelanceRateCalculator';
 import { Badge } from '@/components/ui/badge';
-import { CheckCircle } from 'lucide-react';
+import { CheckCircle, TrendingUp, Calculator, ArrowRight } from 'lucide-react';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
-import { TrendingUp, Calculator, Copy } from 'lucide-react';
 import { Button } from '@/components/ui/button';
-import { Newsletter } from '@/components/Newsletter';
 import { LeadMagnetBox } from '@/components/LeadMagnetBox';
+import { rates } from '@/data/rates';
 
-const toolTitle = 'Freelance Rate Calculator (2026): Calculate Your Hourly Rate';
-const toolDescription = 'Calculate a realistic freelance hourly rate based on income goals, expenses, platform fees, and taxes.';
+const toolTitle = 'Free Freelance Rate Calculator (2026) — No Signup';
+const toolDescription = 'Find your real hourly rate in 2 minutes — income goal, taxes, expenses, platform fees, and billable hours included. Free, no signup.';
 const toolUrl = 'https://www.sidestackers.com/freelance-rate-calculator';
 
 const faqs = [
@@ -80,6 +78,30 @@ export default function FreelanceRateCalculatorPage() {
     })),
   };
 
+  const howToSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'HowTo',
+    name: 'How to Calculate Your Freelance Hourly Rate',
+    description: 'Use the free SideStackers rate calculator to find the minimum hourly rate that covers your income goal, expenses, and taxes.',
+    step: [
+      {
+        '@type': 'HowToStep',
+        name: 'Enter your income goal and expenses',
+        text: 'Add your desired annual income plus monthly business expenses like software, equipment, and insurance.',
+      },
+      {
+        '@type': 'HowToStep',
+        name: 'Set your real billable hours',
+        text: 'Most freelancers bill 15-30 hours per week after admin and marketing. Enter a number you can consistently hit.',
+      },
+      {
+        '@type': 'HowToStep',
+        name: 'Add taxes and platform fees',
+        text: 'Include a 25-35% tax buffer and any marketplace fees (Upwork and Fiverr take up to 20%). The calculator returns your minimum sustainable hourly rate.',
+      },
+    ],
+  };
+
   return (
     <div>
       <script
@@ -89,6 +111,10 @@ export default function FreelanceRateCalculatorPage() {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(howToSchema) }}
       />
       <div className="min-h-screen bg-gradient-to-br from-slate-50 via-white to-slate-100">
         <main className="container mx-auto px-4 py-10 max-w-6xl space-y-12">
@@ -131,6 +157,59 @@ export default function FreelanceRateCalculatorPage() {
 
           {/* Mega Box Lead Magnet - Centered & Full Width */}
           <LeadMagnetBox />
+
+          {/* Starting rates by profession — data from src/data/rates.ts */}
+          <section className="space-y-6">
+            <div className="text-center max-w-3xl mx-auto">
+              <h2 className="text-3xl font-bold text-gray-900 mb-2">Freelance starting rates by profession (2026)</h2>
+              <p className="text-gray-600">
+                Not sure what number to aim for? These are typical hourly ranges across {rates.length} freelance
+                professions. Use them as a sanity check, then run the calculator with your own expenses and goals.
+                Each profession links to a dedicated rate guide.
+              </p>
+            </div>
+            <div className="overflow-x-auto rounded-2xl border border-slate-200 bg-white shadow-sm">
+              <table className="w-full text-sm border-collapse">
+                <thead>
+                  <tr className="bg-slate-50 text-left">
+                    <th className="p-3 font-semibold text-slate-900 border-b border-slate-200">Profession</th>
+                    <th className="p-3 font-semibold text-slate-900 border-b border-slate-200 text-right">Junior</th>
+                    <th className="p-3 font-semibold text-slate-900 border-b border-slate-200 text-right">Mid-level</th>
+                    <th className="p-3 font-semibold text-slate-900 border-b border-slate-200 text-right">Senior</th>
+                    <th className="p-3 font-semibold text-slate-900 border-b border-slate-200"></th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {rates.map((rate) => (
+                    <tr key={rate.slug} className="hover:bg-slate-50 transition-colors">
+                      <td className="p-3 border-b border-slate-100">
+                        <Link href={`/rates/${rate.slug}`} className="font-semibold text-slate-900 hover:text-emerald-700">
+                          {rate.profession}
+                        </Link>
+                      </td>
+                      <td className="p-3 border-b border-slate-100 text-right text-slate-600">${rate.hourly_low}/hr</td>
+                      <td className="p-3 border-b border-slate-100 text-right font-semibold text-slate-900">${rate.hourly_mid}/hr</td>
+                      <td className="p-3 border-b border-slate-100 text-right text-slate-600">${rate.hourly_high}+/hr</td>
+                      <td className="p-3 border-b border-slate-100 text-right">
+                        {rate.blogPostSlug ? (
+                          <Link href={`/blog/${rate.blogPostSlug}`} className="inline-flex items-center gap-1 text-emerald-600 font-semibold hover:text-emerald-700 whitespace-nowrap">
+                            Full guide <ArrowRight className="w-3.5 h-3.5" />
+                          </Link>
+                        ) : (
+                          <Link href={`/rates/${rate.slug}`} className="inline-flex items-center gap-1 text-slate-400 font-semibold hover:text-emerald-600 whitespace-nowrap">
+                            Rates <ArrowRight className="w-3.5 h-3.5" />
+                          </Link>
+                        )}
+                      </td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <p className="text-xs text-slate-500 text-center">
+              Ranges reflect published market data for US-based freelancers; your floor depends on your own costs — that&apos;s what the calculator above is for.
+            </p>
+          </section>
 
           <div className="space-y-8">
             <Card className="border-slate-200/70 bg-white/80 shadow-sm">
@@ -266,38 +345,19 @@ export default function FreelanceRateCalculatorPage() {
                 </p>
                 <div className="flex justify-center mt-6">
                   <Button
+                    asChild
                     className="bg-emerald-600 hover:bg-emerald-700 text-white px-8 py-3 text-lg font-semibold"
-                    onClick={() => {
-                      // Simple scroll to top or calculator element via ID (which is in the component now)
-                      const calculatorElement = document.getElementById('rate-calculator');
-                      if (calculatorElement) {
-                        calculatorElement.scrollIntoView({ behavior: 'smooth' });
-                      }
-                    }}
                   >
-                    Back to Calculator
-                    <Calculator className="w-5 h-5 ml-2" />
+                    <a href="#rate-calculator">
+                      Back to Calculator
+                      <Calculator className="w-5 h-5 ml-2" />
+                    </a>
                   </Button>
                 </div>
               </CardContent>
             </Card>
           </section>
         </main>
-
-
-        <footer className="bg-white border-t py-8 px-4 mt-12">
-          <div className="container mx-auto text-center">
-            <div className="flex items-center justify-center space-x-2 mb-4">
-              <div className="w-6 h-6 bg-gradient-to-r from-emerald-500 to-teal-600 rounded-lg flex items-center justify-center">
-                <Calculator className="w-4 h-4 text-white" />
-              </div>
-              <span className="font-semibold text-gray-900">SideStackers</span>
-            </div>
-            <p className="text-gray-600 text-sm">
-              Your source for freelance pricing truth and financial calculators
-            </p>
-          </div>
-        </footer>
       </div>
     </div>
   );

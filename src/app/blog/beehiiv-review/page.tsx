@@ -1,16 +1,10 @@
-import { Metadata } from 'next';
+import { postMetadata } from '@/lib/blog';
 import { PostShell } from '@/components/blog/post-shell';
 import Link from 'next/link';
 import { CheckCircle2, XCircle, Shield, ArrowRight, Star } from 'lucide-react';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 
-export const metadata: Metadata = {
-    title: 'Beehiiv Review 2026: Is It Worth It? (Real Creator Data After 8 Months)',
-    description: 'Honest Beehiiv review based on real creator data. One newsletter grew from 3,200 to 8,400 subscribers and earned $6,652 through monetization. Includes pricing, features, and Beehiiv vs Substack comparison.',
-    alternates: {
-        canonical: 'https://www.sidestackers.com/blog/beehiiv-review'
-    }
-};
+export const metadata = postMetadata('beehiiv-review');
 
 export default function BeehiivReviewPost() {
     return (
@@ -27,7 +21,7 @@ export default function BeehiivReviewPost() {
 
                 <p>Beehiiv launched in 2021 as &quot;the newsletter platform built for growth&quot; and has exploded among content creators. But does it actually deliver on the hype? After one creator migrated from Mailchimp to Beehiiv in June 2024 and grew from 3,200 to 8,400 subscribers, we have real data on what works, what doesn&apos;t, and whether Beehiiv is worth the money.</p>
 
-                <p>Whether you&apos;re considering Beehiiv for your newsletter, wondering if it&apos;s better than Substack or ConvertKit, or trying to decide if the paid plans are worth it, this review shows exactly what you get for your money—with real earnings data, growth metrics, and migration tips.</p>
+                <p>Whether you&apos;re considering Beehiiv for your newsletter, wondering if it&apos;s better than Substack or ConvertKit, or trying to decide if the paid plans are worth it, this review shows exactly what you get for your money—with real earnings data, growth metrics, and migration tips. For the head-to-head numbers, see <Link href="/blog/beehiiv-vs-substack" className="text-sky-600 hover:underline">Beehiiv vs Substack</Link>; if this review talks you out of it, here are the best <Link href="/blog/beehiiv-alternatives" className="text-sky-600 hover:underline">Beehiiv alternatives</Link>.</p>
 
                 {/* Quick Answer */}
                 <div className="bg-sky-50 border-l-4 border-sky-500 p-6 my-8 rounded-r-lg">
@@ -999,7 +993,7 @@ export default function BeehiivReviewPost() {
 
                 {/* Disclosure */}
                 <div className="text-sm text-slate-400 italic mt-12 bg-slate-50 p-4 rounded-xl border border-slate-100">
-                    <p className="!m-0"><strong>Disclosure:</strong> This post contains affiliate links. If you sign up for Beehiiv or Contra through our links, we may earn a commission at no extra cost to you. We only recommend tools we&apos;ve thoroughly researched and tested. All data in this review comes from documented creator case studies and hands-on platform analysis.</p>
+                    <p className="!m-0"><strong>Disclosure:</strong> This post contains affiliate links. If you sign up for Beehiiv or Contra through links on this page, SideStackers may earn a commission at no extra cost to you. Recommendations are based on published pricing, features, and verified user reviews. Figures in this review come from documented creator case studies. No platform paid for placement.</p>
                 </div>
 
             </article>

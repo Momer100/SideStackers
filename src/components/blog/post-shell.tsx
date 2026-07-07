@@ -2,6 +2,8 @@ import type { ReactNode } from 'react';
 import { Badge } from '@/components/ui/badge';
 import { LeadMagnetBox } from '@/components/LeadMagnetBox';
 import { PostSidebar } from '@/components/blog/PostSidebar';
+import { RelatedPosts } from '@/components/blog/RelatedPosts';
+import { blogPosts } from '@/lib/blog';
 import { Newsreader, Roboto } from 'next/font/google';
 
 const newsreader = Newsreader({
@@ -22,6 +24,8 @@ interface PostShellProps {
   category: string;
   readTime: string;
   updatedAt: string;
+  /** Registry slug of this post — used to exclude it from Keep Reading. Derived from title if omitted. */
+  slug?: string;
   children: ReactNode;
 }
 
@@ -43,8 +47,10 @@ export function PostShell({
   category,
   readTime,
   updatedAt,
+  slug,
   children,
 }: PostShellProps) {
+  const currentSlug = slug ?? blogPosts.find((p) => p.title === title)?.slug;
   return (
     <div className={`min-h-screen bg-gradient-to-br from-slate-50 via-white to-slate-100 ${newsreader.variable} ${roboto.variable} font-blogsans`}>
       <div className="container mx-auto px-4 py-10 max-w-5xl xl:max-w-7xl space-y-12">
@@ -73,6 +79,11 @@ export function PostShell({
           <aside className="hidden xl:block sticky top-24 font-blogsans">
             <PostSidebar />
           </aside>
+        </div>
+
+        {/* Related posts — auto-injected from the blog.ts registry */}
+        <div className="font-blogsans">
+          <RelatedPosts currentSlug={currentSlug} category={category} />
         </div>
 
         {/* Lead Magnet CTA — auto-injected on all blog posts */}

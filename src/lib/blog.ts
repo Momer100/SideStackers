@@ -1,5 +1,7 @@
 // Blog post utilities for consistent formatting and data management
 
+import type { Metadata } from 'next';
+
 export interface BlogPost {
   title: string;
   slug: string;
@@ -15,6 +17,39 @@ export interface BlogPost {
 /** Returns only published posts (drafts filtered out). Use this for all public-facing listings. */
 export const getPublishedPosts = (): BlogPost[] =>
   blogPosts.filter(post => post.status !== 'draft');
+
+/**
+ * Complete per-post Metadata from the registry — single source of truth.
+ * Emits title, description, canonical, openGraph (article) and twitter tags so
+ * posts never inherit the homepage og:title from the root layout.
+ * The og:image comes from each post's opengraph-image.tsx automatically.
+ */
+export function postMetadata(slug: string): Metadata {
+  const post = blogPosts.find(p => p.slug === slug);
+  if (!post) {
+    throw new Error(`postMetadata: no blog.ts registry entry for slug "${slug}"`);
+  }
+  const url = `https://www.sidestackers.com/blog/${post.slug}`;
+  return {
+    title: { absolute: post.title },
+    description: post.excerpt,
+    alternates: { canonical: url },
+    openGraph: {
+      title: post.title,
+      description: post.excerpt,
+      url,
+      siteName: 'SideStackers',
+      type: 'article',
+      publishedTime: post.publishedAt,
+      modifiedTime: post.updatedAt,
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title: post.title,
+      description: post.excerpt,
+    },
+  };
+}
 
 const defaultPublishDate = '2026-01-16';
 const getTodayIsoDate = (): string => new Date().toISOString().split('T')[0];
@@ -364,12 +399,12 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "freelance-rate-calculator-post",
-    title: "Freelance Rate Calculator: What Should You REALLY Charge Clients?",
-    excerpt: "Stop underpricing yourself. Use our free freelance rate calculator to determine what you should charge.",
+    title: "How to Calculate Your Freelance Rate (2026 Guide)",
+    excerpt: "Learn how to calculate your freelance rate step by step: income goal, expenses, taxes, and billable hours — plus a free calculator that does the math for you.",
     category: "Finance",
     readTime: "12 min read",
     publishedAt: defaultPublishDate,
-    updatedAt: defaultPublishDate,
+    updatedAt: '2026-07-07',
     author: "Momer"
   },
   {

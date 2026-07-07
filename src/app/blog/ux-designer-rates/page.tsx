@@ -1,4 +1,4 @@
-import { Metadata } from 'next';
+import { postMetadata } from '@/lib/blog';
 import { PostShell } from '@/components/blog/post-shell';
 import Link from 'next/link';
 import Image from 'next/image';
@@ -11,13 +11,7 @@ import {
     ArrowRight, CheckCircle2, ChevronRight
 } from 'lucide-react';
 
-export const metadata: Metadata = {
-    title: 'UX Designer Rates 2026: What to Charge (Complete Pricing Guide)',
-    description: 'UX designer rates range from $60-200/hour in 2026. Learn what to charge for user research, wireframes, prototypes, and usability testing. Includes project pricing & real examples.',
-    alternates: {
-        canonical: 'https://www.sidestackers.com/blog/ux-designer-rates'
-    }
-};
+export const metadata = postMetadata('ux-designer-rates');
 
 export default function UXDesignerRatesPost() {
     return (
@@ -40,7 +34,7 @@ export default function UXDesignerRatesPost() {
                 </p>
 
                 <p>
-                    Most UX designers leave 40-60% of potential income on the table by underpricing research work, not charging for iterations, or billing like UI designers instead of product strategists. Here&apos;s how to fix that.
+                    Most UX designers leave 40-60% of potential income on the table by underpricing research work, not charging for iterations, or billing like UI designers instead of product strategists. Here&apos;s how to fix that &mdash; starting with your own numbers in the <Link href="/freelance-rate-calculator" className="text-sky-600 hover:underline">freelance rate calculator</Link>.
                 </p>
 
                 {/* ─── QUICK ANSWER BOX ─── */}

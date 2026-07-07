@@ -28,16 +28,16 @@ The draft **must** include at the top:
 ### 2.1 Metadata Export (Required)
 
 ```tsx
-import { Metadata } from 'next';
+import { postMetadata } from '@/lib/blog';
 
-export const metadata: Metadata = {
-    title: 'Your Title Here (2026)',
-    description: 'Your meta description here.',
-    alternates: {
-        canonical: 'https://www.sidestackers.com/blog/your-slug'
-    }
-};
+// Reads title/excerpt/dates from the post's blog.ts registry entry and emits
+// the full tag set (title, description, canonical, og:*, twitter:*).
+// Do NOT hand-write a metadata object — posts without their own openGraph
+// silently inherit the homepage og:title.
+export const metadata = postMetadata('your-slug');
 ```
+
+> The registry entry in `src/lib/blog.ts` must exist first — `postMetadata` throws at build time if the slug is missing, which is your safety net.
 
 ### 2.2 PostShell Wrapper (Required)
 

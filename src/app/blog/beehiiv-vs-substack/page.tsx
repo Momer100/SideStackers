@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { postMetadata } from '@/lib/blog';
 import { Card } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
@@ -35,35 +36,7 @@ const BEEHIIV_PARTNERS_URL = 'https://www.beehiiv.com/partners';
 const BEEHIIV_FORMS_URL = 'https://www.beehiiv.com/support/article/12977090590487-creating-and-embedding-beehiiv-subscribe-forms';
 const SUBSTACK_FEES_URL = 'https://support.substack.com/hc/en-us/articles/18687769631252-How-can-readers-pay-for-a-subscription-on-my-Substack-publication';
 
-export const metadata: Metadata = {
-  title: post.title,
-  description: post.description,
-  keywords: post.keywords,
-  alternates: {
-    canonical: `https://www.sidestackers.com/blog/${post.slug}`,
-  },
-  openGraph: {
-    title: post.title,
-    description: post.description,
-    url: `https://www.sidestackers.com/blog/${post.slug}`,
-    siteName: 'SideStackers',
-    type: 'article',
-    images: [
-      {
-        url: ogImage,
-        width: 1200,
-        height: 630,
-        alt: post.title,
-      },
-    ],
-  },
-  twitter: {
-    card: 'summary_large_image',
-    title: post.title,
-    description: post.description,
-    images: [ogImage],
-  },
-};
+export const metadata = postMetadata('beehiiv-vs-substack');
 
 export default function BeehiivVsSubstackPost() {
   const blogSchema = {

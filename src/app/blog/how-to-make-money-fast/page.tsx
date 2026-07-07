@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { postMetadata } from '@/lib/blog';
 import Link from 'next/link';
 import { PostShell } from '@/components/blog/post-shell';
 import { GetPaidKitPromo } from '@/components/LeadMagnet/GetPaidKitPromo';
@@ -37,26 +38,7 @@ const post = {
 
 const ogImage = 'https://www.sidestackers.com/blog/how-to-make-money-fast/opengraph-image';
 
-export const metadata: Metadata = {
-    title: { absolute: post.title },
-    description: post.description,
-    keywords: post.keywords,
-    alternates: { canonical: `https://www.sidestackers.com/blog/${post.slug}` },
-    openGraph: {
-        title: post.title,
-        description: post.description,
-        url: `https://www.sidestackers.com/blog/${post.slug}`,
-        siteName: 'SideStackers',
-        type: 'article',
-        images: [{ url: ogImage, width: 1200, height: 630, alt: post.title }],
-    },
-    twitter: {
-        card: 'summary_large_image',
-        title: post.title,
-        description: post.description,
-        images: [ogImage],
-    },
-};
+export const metadata = postMetadata('how-to-make-money-fast');
 
 const faqs = [
     {
@@ -289,7 +271,7 @@ export default function HowToMakeMoneyFastPost() {
                     <div className="bg-sky-50 border-l-4 border-sky-500 p-5 rounded-r-xl">
                         <p className="text-sm font-semibold text-sky-700 uppercase tracking-wide mb-1">Quick Answer</p>
                         <p className="text-sky-900 font-medium">
-                            The fastest ways to make money fast right now are <strong>food delivery and rideshare driving</strong> (same-day pay), <strong>dog walking and odd jobs</strong> (first client within days), and <strong>freelancing on Upwork or Fiverr</strong> (first payment within 1–2 weeks). For longer-term income, affiliate marketing and virtual assistant work offer the highest scalability.
+                            The fastest ways to make money fast right now are <strong>food delivery and rideshare driving</strong> (same-day pay), <strong>dog walking and odd jobs</strong> (first client within days), and <strong>freelancing on Upwork or Fiverr</strong> (first payment within 1–2 weeks) &mdash; see our full <Link href="/blog/upwork-fiverr-freelancer-comparison" className="text-sky-700 underline hover:text-sky-900">Upwork vs Fiverr comparison</Link> to pick the right platform. For longer-term income, affiliate marketing and virtual assistant work offer the highest scalability. And when the first client lands, bill them with our <Link href="/invoice-generator" className="text-sky-700 underline hover:text-sky-900">free invoice generator</Link>.
                         </p>
                     </div>
 

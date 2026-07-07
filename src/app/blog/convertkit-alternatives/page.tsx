@@ -1,13 +1,9 @@
-import { Metadata } from 'next';
+import { postMetadata } from '@/lib/blog';
 import Link from 'next/link';
 import { PostShell } from '@/components/blog/post-shell';
 import { Shield, CheckCircle2, ArrowRight } from 'lucide-react';
 
-export const metadata: Metadata = {
-    title: 'ConvertKit Alternatives 2026: 8 Better Options for Email Marketing',
-    description: '8 ConvertKit alternatives compared: Beehiiv, MailerLite, ActiveCampaign, Mailchimp, Drip, AWeber, GetResponse, Brevo. Pricing tables, migration guides, and ROI data.',
-    alternates: { canonical: 'https://www.sidestackers.com/blog/convertkit-alternatives' }
-};
+export const metadata = postMetadata('convertkit-alternatives');
 
 export default function ConvertKitAlternativesPost() {
     const faqs = [

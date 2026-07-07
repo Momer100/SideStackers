@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { postMetadata } from '@/lib/blog';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
@@ -31,37 +32,7 @@ const post = {
   ]
 };
 
-export const metadata: Metadata = {
-  title: {
-    absolute: post.title,
-  },
-  description: post.description,
-  keywords: post.keywords,
-  alternates: {
-    canonical: `https://www.sidestackers.com/blog/${post.slug}`,
-  },
-  openGraph: {
-    title: post.title,
-    description: post.description,
-    url: `https://www.sidestackers.com/blog/${post.slug}`,
-    siteName: 'SideStackers',
-    type: 'article',
-    images: [
-      {
-        url: ogImage,
-        width: 1200,
-        height: 630,
-        alt: post.title,
-      },
-    ],
-  },
-  twitter: {
-    card: 'summary_large_image',
-    title: post.title,
-    description: post.description,
-    images: [ogImage],
-  },
-};
+export const metadata = postMetadata('upwork-fiverr-freelancer-comparison');
 
 export default function PlatformComparisonPost() {
   const platforms = [
@@ -696,7 +667,7 @@ export default function PlatformComparisonPost() {
                       <Link href="/freelance-rate-calculator" className="text-blue-600 hover:underline">
                         Link to Freelance Rate Calculator
                       </Link> in "Commission breakdown" and "How much should you charge" sections.
-                      Also see our detailed guide: <Link href="/blog/freelance-rate-calculator-post" className="text-blue-600 hover:underline">What Should You REALLY Charge Clients?</Link>
+                      Also see our detailed guide: <Link href="/blog/freelance-rate-calculator-post" className="text-blue-600 hover:underline">How to Calculate Your Freelance Rate</Link>
                     </p>
                   </Card>
                   <Card className="p-4">
@@ -820,7 +791,7 @@ export default function PlatformComparisonPost() {
                   Finance
                 </Badge>
                 <h4 className="text-lg font-semibold text-gray-900 mb-2">
-                  Freelance Rate Calculator: What Should You REALLY Charge Clients?
+                  How to Calculate Your Freelance Rate (2026 Guide)
                 </h4>
                 <p className="text-gray-600 text-sm mb-4">
                   Stop underpricing yourself. Use our free calculator to determine your exact rate.

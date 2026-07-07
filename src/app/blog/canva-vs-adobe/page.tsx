@@ -1,4 +1,4 @@
-import { Metadata } from 'next';
+import { postMetadata } from '@/lib/blog';
 import { PostShell } from '@/components/blog/post-shell';
 import Link from 'next/link';
 import Image from 'next/image';
@@ -10,13 +10,7 @@ import {
     Users, Briefcase, Camera, Video, MonitorUp, Lightbulb
 } from 'lucide-react';
 
-export const metadata: Metadata = {
-    title: 'Canva vs Adobe: Which is Better for Freelancers? (2026 Comparison)',
-    description: 'Complete Canva vs Adobe comparison covering pricing, features, learning curve, and use cases. In-depth analysis based on real user data and head-to-head testing.',
-    alternates: {
-        canonical: 'https://www.sidestackers.com/blog/canva-vs-adobe'
-    }
-};
+export const metadata = postMetadata('canva-vs-adobe');
 
 export default function CanvaVsAdobePost() {
     return (

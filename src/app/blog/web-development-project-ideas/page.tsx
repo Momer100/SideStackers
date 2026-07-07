@@ -1,15 +1,11 @@
-import { Metadata } from 'next';
+import { postMetadata } from '@/lib/blog';
 import { PostShell } from '@/components/blog/post-shell';
 import Link from 'next/link';
 import { GetPaidKitPromo } from '@/components/LeadMagnet/GetPaidKitPromo';
 import { Check, X, Globe, Cloud, BookOpen, ShoppingCart, Kanban, Dumbbell, Tv, Home, GraduationCap, CalendarDays, Bitcoin, Brain, LinkIcon, Code2, Target, Clock, Briefcase, Palette, Pen, Video, BarChart3, Layers, ExternalLink } from 'lucide-react';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 
-export const metadata: Metadata = {
-    title: 'Web Development Project Ideas: 30 Projects to Build Your Portfolio (2026)',
-    description: 'Discover 30 web development project ideas from beginner to advanced. Build real projects that showcase skills, land clients, and solve actual problems. Includes complete feature lists and tech stacks for each.',
-    alternates: { canonical: 'https://www.sidestackers.com/blog/web-development-project-ideas' }
-};
+export const metadata = postMetadata('web-development-project-ideas');
 
 type Project = {
     num: number;
