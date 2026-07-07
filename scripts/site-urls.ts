@@ -12,7 +12,6 @@ const STATIC_PATHS = [
     '/freelance-rate-calculator',
     '/income-tracker-calculator',
     '/invoice-generator',
-    '/freelance-work-from-home',
     '/privacy-policy',
     '/terms-of-service',
 ];
