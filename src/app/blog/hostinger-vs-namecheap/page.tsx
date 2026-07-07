@@ -649,7 +649,7 @@ export default function HostingerVsNamecheapPost() {
                         </div>
                         <p className="font-semibold text-indigo-700 mb-2">Winner: Hostinger Business</p>
                         <p className="text-sm text-slate-600 m-0">
-                            Staging environments are essential for client work (testing changes before going live). You can host 100 client sites on Hostinger $3.99/mo, then bill clients $100+/yr for managed hosting and capture massive passive profit.
+                            Staging environments are essential for client work (testing changes before going live). You can host 100 client sites on Hostinger $3.99/mo, then bill clients $100+/yr for managed hosting and capture massive passive profit. Price it into your packages with our <Link href="/rates/web-developer" className="text-indigo-600 hover:underline">web developer rate guide</Link>.
                         </p>
                     </Card>
 

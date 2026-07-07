@@ -21,7 +21,7 @@ export default function BeehiivReviewPost() {
 
                 <p>Beehiiv launched in 2021 as &quot;the newsletter platform built for growth&quot; and has exploded among content creators. But does it actually deliver on the hype? After one creator migrated from Mailchimp to Beehiiv in June 2024 and grew from 3,200 to 8,400 subscribers, we have real data on what works, what doesn&apos;t, and whether Beehiiv is worth the money.</p>
 
-                <p>Whether you&apos;re considering Beehiiv for your newsletter, wondering if it&apos;s better than Substack or ConvertKit, or trying to decide if the paid plans are worth it, this review shows exactly what you get for your money—with real earnings data, growth metrics, and migration tips.</p>
+                <p>Whether you&apos;re considering Beehiiv for your newsletter, wondering if it&apos;s better than Substack or ConvertKit, or trying to decide if the paid plans are worth it, this review shows exactly what you get for your money—with real earnings data, growth metrics, and migration tips. For the head-to-head numbers, see <Link href="/blog/beehiiv-vs-substack" className="text-sky-600 hover:underline">Beehiiv vs Substack</Link>; if this review talks you out of it, here are the best <Link href="/blog/beehiiv-alternatives" className="text-sky-600 hover:underline">Beehiiv alternatives</Link>.</p>
 
                 {/* Quick Answer */}
                 <div className="bg-sky-50 border-l-4 border-sky-500 p-6 my-8 rounded-r-lg">

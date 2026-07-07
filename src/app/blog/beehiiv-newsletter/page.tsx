@@ -269,7 +269,7 @@ export default function BeehiivNewsletterPost() {
               </p>
               <p className="text-gray-700">
                 This guide shows you exactly how to start a Beehiiv newsletter, what to write, how to grow it, and how to monetize it—without
-                pretending it is instant money.
+                pretending it is instant money. Want proof it works first? Read our <Link href="/blog/beehiiv-review" className="text-emerald-600 hover:underline">Beehiiv review with 8 months of real creator data</Link>, or compare the <Link href="/blog/beehiiv-alternatives" className="text-emerald-600 hover:underline">best Beehiiv alternatives</Link> before committing.
               </p>
             </div>
             <Card className="border-slate-200/70 bg-white/80 p-5">

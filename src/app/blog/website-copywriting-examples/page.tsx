@@ -219,7 +219,7 @@ export default function WebsiteCopywritingExamplesPost() {
                 </div>
 
                 <h2>Start Writing Copy That Converts</h2>
-                <p>Great website copy isn&apos;t about clever wordplay—it&apos;s about understanding what your customer wants and showing them how to get it.</p>
+                <p>Great website copy isn&apos;t about clever wordplay—it&apos;s about understanding what your customer wants and showing them how to get it. Writing copy for clients? Showcase your work with these <Link href="/blog/copywriting-portfolio-examples" className="text-sky-600 hover:underline">copywriting portfolio examples</Link> and price it with the <Link href="/rates/copywriter" className="text-sky-600 hover:underline">copywriter rate calculator</Link>.</p>
                 <div className="bg-violet-50 p-6 rounded-2xl border border-violet-200 my-8">
                     <h3 className="!mt-0 text-violet-900">Action Steps</h3>
                     <ol className="space-y-2 text-violet-800 !mb-0">
