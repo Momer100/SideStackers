@@ -734,7 +734,7 @@ export default function HostingerReviewPost() {
                 <h2 className="text-3xl font-bold tracking-tight text-slate-900 mt-16 mb-6">Is Hostinger Good? Final Verdict</h2>
 
                 <p>
-                    <strong>Yes.</strong> Hostinger is genuinely good web hosting in 2026 &mdash; not just &quot;good for the price,&quot; but good full stop for the use cases it&apos;s built for: bloggers, freelancers hosting portfolios and client sites, side hustlers running multiple projects, and small businesses.
+                    <strong>Yes.</strong> Hostinger is genuinely good web hosting in 2026 &mdash; not just &quot;good for the price,&quot; but good full stop for the use cases it&apos;s built for: bloggers, freelancers hosting portfolios and client sites, side hustlers running multiple projects, and small businesses. If you host client sites, hosting margin belongs in your pricing &mdash; check current <Link href="/rates/web-developer" className="text-sky-600 hover:underline">web developer rates</Link>.
                 </p>
 
                 <p>

@@ -22,7 +22,7 @@ export default function SMMRatesPost() {
 
                 <p>The average freelance social media manager charges <strong>$1,000-2,500/month</strong> for retainer packages. But that average hides massive differences: basic content schedulers charge $400-800/month, full-service managers command $1,500-3,500/month, and specialized strategists (paid ads, influencer campaigns) get $3,000-8,000/month. Your rate depends on experience, platforms managed, content creation vs scheduling, and whether you include analytics and strategy.</p>
 
-                <p>Most social media managers are leaving 50-70% of potential income on the table by underpricing. Here&apos;s how to fix that.</p>
+                <p>Most social media managers are leaving 50-70% of potential income on the table by underpricing. Here&apos;s how to fix that. Want your personal number instead of averages? Run the <Link href="/rates/social-media-manager" className="text-sky-600 hover:underline">social media manager rate calculator</Link> &mdash; and if you also handle admin or inbox work, compare against current <Link href="/blog/virtual-assistant-rates" className="text-sky-600 hover:underline">virtual assistant rates</Link>.</p>
 
                 {/* Quick Answer */}
                 <div className="bg-sky-50 border-l-4 border-sky-500 p-6 my-8 rounded-r-lg">

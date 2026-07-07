@@ -110,7 +110,7 @@ export default function FreelanceProposalTemplatePost() {
             <article className="prose prose-lg prose-slate max-w-none">
                 <p>I&apos;ve sent over 200 proposals in 7 years of freelancing. My first 50? Closed maybe 15%. My last 50? Closed 62%. The difference wasn&apos;t my skills—it was learning exactly what clients need to see before they say yes.</p>
                 <p>A great freelance proposal isn&apos;t just a price quote. It&apos;s a sales document that proves you understand the problem, demonstrates you can solve it, and makes saying &quot;yes&quot; the obvious next step. The difference between a 15% close rate and a 60% close rate is often just following a proven structure.</p>
-                <p>This guide gives you the exact proposal template I use, breaks down what makes proposals win or lose, and shows you real examples from successful freelancers. No guesswork—just a framework that converts.</p>
+                <p>This guide gives you the exact proposal template I use, breaks down what makes proposals win or lose, and shows you real examples from successful freelancers. No guesswork—just a framework that converts. Once the client says yes, follow it with a solid <Link href="/blog/freelance-contract-template" className="text-sky-600 hover:underline">freelance contract</Link>, run your <Link href="/blog/client-onboarding-checklist" className="text-sky-600 hover:underline">client onboarding checklist</Link>, and send the deposit invoice with our <Link href="/invoice-generator" className="text-sky-600 hover:underline">free invoice generator</Link>.</p>
 
                 {/* Quick Answer */}
                 <div className="bg-sky-50 border-l-4 border-sky-500 p-6 my-8 rounded-r-lg">
