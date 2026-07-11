@@ -56,6 +56,17 @@ const getTodayIsoDate = (): string => new Date().toISOString().split('T')[0];
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'hostinger-vs-siteground',
+    title: 'Hostinger vs SiteGround 2026: Best for Freelancers?',
+    excerpt: 'Hostinger vs SiteGround for freelancers: $2.99 vs $3.99 entry pricing, renewal traps, staging, support, and which host fits your own site vs client work.',
+    category: 'Tools & Tech',
+    readTime: '14 min read',
+    publishedAt: '2026-07-11',
+    updatedAt: '2026-07-11',
+    author: 'SideStackers Editorial Team',
+    status: 'draft',
+  },
+  {
     slug: 'how-to-make-money-with-a-website',
     title: 'How to Make Money with a Website: 12 Real Methods (2026)',
     excerpt: '12 real ways to make money with a website in 2026: display ads ($15-55 RPM), affiliate marketing, services, and more. Published data, honest timelines.',
