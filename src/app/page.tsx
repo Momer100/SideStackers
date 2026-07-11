@@ -445,6 +445,19 @@ export default function SideStackers() {
                 <span className="rounded-full border border-emerald-500/30 bg-emerald-500/10 px-3 py-1">Free tools</span>
                 <span className="rounded-full border border-emerald-500/30 bg-emerald-500/10 px-3 py-1">Weekly guides</span>
               </div>
+              <a
+                href="https://huzzler.so/products/0FFdulKzjK/sidestackers?utm_source=huzzler_product_website&utm_medium=badge&utm_campaign=free_listing"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-block"
+              >
+                <img
+                  alt="Huzzler Embed Badge"
+                  src="https://huzzler.so/assets/images/embeddable-badges/featured.png"
+                  width={159}
+                  height={55}
+                />
+              </a>
             </div>
 
             <div>
