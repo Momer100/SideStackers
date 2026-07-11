@@ -136,6 +136,7 @@ const onlineMethods = [
             'Affiliate marketing generates commissions by promoting products through unique tracking links. US spending on affiliate marketing reached $10.72 billion in 2024 and is projected to hit $12 billion in 2025. The average annual income for affiliate marketers stands at $56,141.',
             'Commission structures vary widely. Physical products typically pay 5–10%, digital products offer 20–50%, and high-ticket items can yield $50 to $500+ per sale. You can promote through blogs, social media, YouTube, email marketing, or podcasting.',
         ],
+        link: { href: '/blog/how-to-make-money-with-a-website', label: 'See: How to Make Money with a Website →' },
     },
 ];
 

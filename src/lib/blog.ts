@@ -56,6 +56,16 @@ const getTodayIsoDate = (): string => new Date().toISOString().split('T')[0];
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'how-to-make-money-with-a-website',
+    title: 'How to Make Money with a Website: 12 Real Methods (2026)',
+    excerpt: '12 real ways to make money with a website in 2026: display ads ($15-55 RPM), affiliate marketing, services, and more. Published data, honest timelines.',
+    category: 'Finance',
+    readTime: '16 min read',
+    publishedAt: '2026-07-10',
+    updatedAt: '2026-07-10',
+    author: 'SideStackers Editorial Team',
+  },
+  {
     slug: 'hostinger-review',
     title: 'Hostinger Review 2026: Is Hostinger Good? (Real Test Data)',
     excerpt: 'Hostinger review with real test data: 99.99% uptime, 223ms global TTFB, $2.99 pricing, renewal warnings, and who should (and should not) use it in 2026.',
