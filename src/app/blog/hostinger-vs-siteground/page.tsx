@@ -48,7 +48,7 @@ const faqs = [
     },
     {
         question: 'Does Hostinger include a free domain?',
-        answer: 'Yes — Hostinger includes a free domain for the first year on Premium plans and above. SiteGround does not include a free domain; registering separately typically costs about $15-20/year. That widens the first-year price gap in Hostinger&apos;s favor.',
+        answer: "Yes — Hostinger includes a free domain for the first year on Premium plans and above. SiteGround does not include a free domain; registering separately typically costs about $15-20/year. That widens the first-year price gap in Hostinger's favor.",
     },
     {
         question: 'Which has better support: Hostinger or SiteGround?',
@@ -353,10 +353,10 @@ export default function HostingerVsSitegroundPost() {
                 <h2 className="text-3xl font-bold tracking-tight text-slate-900 mt-16 mb-6">Performance &amp; Support: What Published Data Shows</h2>
 
                 <p>
-                    <strong>Speed:</strong> published testing puts SiteGround&apos;s US TTFB around 200ms &mdash; among the best in shared hosting. Hostinger&apos;s US TTFB in hostingstep.com&apos;s long-term dataset is ~470&ndash;480ms, but its Business plan reaches a <strong>223ms global TTFB</strong> with the included CDN. Translation: for a US-only audience, SiteGround has the raw edge; for global traffic, Hostinger Business is competitive. Both are covered in more depth in our <Link href="/blog/hostinger-review" className="text-sky-600 hover:underline">full Hostinger review</Link>.
+                    <strong>Speed:</strong> published testing puts SiteGround&apos;s US TTFB around 200ms &mdash; among the best in shared hosting. Hostinger&apos;s US TTFB in <a href="https://hostingstep.com/hostinger-review/" target="_blank" rel="noopener noreferrer" className="text-sky-600 hover:underline">hostingstep.com&apos;s long-term dataset</a> is ~470&ndash;480ms, but its Business plan reaches a <strong>223ms global TTFB</strong> with the included CDN. Translation: for a US-only audience, SiteGround has the raw edge; for global traffic, Hostinger Business is competitive. Both are covered in more depth in our <Link href="/blog/hostinger-review" className="text-sky-600 hover:underline">full Hostinger review</Link>.
                 </p>
                 <p>
-                    <strong>Uptime:</strong> both are reliable. Hostinger recorded 99.99% in 2024&ndash;2025 in hostingstep.com&apos;s monitoring, with several independent 30&ndash;90 day tests at 100%. SiteGround publishes a 99.9% uptime guarantee backed by service credits, and its reliability reputation across published reviews is consistently strong.
+                    <strong>Uptime:</strong> both are reliable. Hostinger recorded 99.99% in 2024&ndash;2025 in hostingstep.com&apos;s monitoring, with several independent 30&ndash;90 day tests at 100%. SiteGround publishes a <a href="https://www.siteground.com/web-hosting.htm" target="_blank" rel="noopener noreferrer" className="text-sky-600 hover:underline">99.9% uptime guarantee</a> backed by service credits, and its reliability reputation across published reviews is consistently strong.
                 </p>
                 <p>
                     <strong>Support:</strong> this is SiteGround&apos;s clearest win for client work. SiteGround offers 24/7 chat <em>plus phone support</em> with a strong WordPress-specialist reputation. Hostinger&apos;s 24/7 chat is fast (independently verified average response under 3 minutes) but there is <strong>no phone option on any plan</strong>. When a client&apos;s site breaks at a bad moment, a phone number matters.
