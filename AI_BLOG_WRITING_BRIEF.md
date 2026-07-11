@@ -232,7 +232,8 @@ The AI must output valid Next.js TSX. Here is the exact template:
 
 ```tsx
 import Link from 'next/link';
-import { postMetadata } from '@/lib/blog';
+import { notFound } from 'next/navigation';
+import { blogPosts, postMetadata } from '@/lib/blog';
 import { PostShell } from '@/components/blog/post-shell';
 import { Shield, ArrowRight } from 'lucide-react';
 
@@ -243,6 +244,11 @@ export const metadata = postMetadata('YOUR-SLUG');
 
 // Function name = PascalCase slug + "Post". Example: beehiiv-alternatives → BeehiivAlternativesPost
 export default function YourSlugPost() {
+    // Draft gate: while the registry entry has status: 'draft', the URL 404s.
+    // Leave this in permanently — it deactivates itself once the status line
+    // is removed (npx tsx scripts/publish-post.ts YOUR-SLUG).
+    if (blogPosts.find(p => p.slug === 'YOUR-SLUG')?.status === 'draft') notFound();
+
     const faqs = [
         { question: "FAQ question 1?", answer: "Answer 1." },
         { question: "FAQ question 2?", answer: "Answer 2." },
@@ -331,9 +337,11 @@ Add at the **top** of the `blogPosts` array:
     publishedAt: 'YYYY-MM-DD',                 // today's date
     updatedAt: 'YYYY-MM-DD',                   // today's date
     author: 'SideStackers Editorial Team',      // always this, never change
-    status: 'draft',                            // remove this line to publish
+    status: 'draft',                            // keep until publish day
 },
 ```
+
+> **Draft pipeline:** posts built ahead of schedule keep `status: 'draft'` — this hides them from /blog, the sitemap, llms.txt, Keep Reading, search submissions, AND (via the page gate above) 404s the URL. To flip one live: `npx tsx scripts/publish-post.ts YOUR-SLUG` (removes the status line, sets both dates to today), then commit + push.
 
 ### Static Images (Optional)
 

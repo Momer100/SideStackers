@@ -1,6 +1,5 @@
-import fs from 'fs';
-import path from 'path';
 import { rates } from '../src/data/rates';
+import { getPublishedPosts } from '../src/lib/blog';
 
 export const HOST = 'www.sidestackers.com';
 
@@ -21,9 +20,10 @@ const VA_GEO_LOCATIONS = ['new-york', 'los-angeles', 'san-francisco'];
 
 /**
  * Every public URL on the site: static routes, programmatic rates pages,
- * VA geo pages, and blog posts (scanned from src/app/blog so it works in CI
- * without a Next.js build). Shared by the IndexNow submitter and the
- * index-status checker so the two never drift.
+ * VA geo pages, and published blog posts (from the blog.ts registry, so
+ * status:'draft' posts are never submitted to search engines).
+ * Shared by the IndexNow submitter, Google submitter, and the
+ * index-status checker so the three never drift.
  */
 export function getAllSiteUrls(): string[] {
     const urls = STATIC_PATHS.map((p) => (p === '/' ? `https://${HOST}/` : `https://${HOST}${p}`));
@@ -36,15 +36,9 @@ export function getAllSiteUrls(): string[] {
         urls.push(`https://${HOST}/rates/virtual-assistant/${loc}`);
     });
 
-    const blogDir = path.join(process.cwd(), 'src/app/blog');
-    if (fs.existsSync(blogDir)) {
-        fs.readdirSync(blogDir)
-            .filter((f) =>
-                fs.statSync(path.join(blogDir, f)).isDirectory() &&
-                fs.existsSync(path.join(blogDir, f, 'page.tsx'))
-            )
-            .forEach((slug) => urls.push(`https://${HOST}/blog/${slug}`));
-    }
+    getPublishedPosts().forEach((post) => {
+        urls.push(`https://${HOST}/blog/${post.slug}`);
+    });
 
     return [...new Set(urls)];
 }
