@@ -390,41 +390,6 @@ export const rates: RateData[] = [
         }
     },
     {
-        slug: 'music-producer',
-        title: 'Freelance Music Producer Rates & Studio Fees (2026)',
-        metaDescription: 'How much do music producers charge? Freelance rates for mixing, mastering, and full production in 2026.',
-        profession: 'Music Producer',
-        hourly_low: 40,
-        hourly_mid: 80,
-        hourly_high: 200,
-        description: 'Producers often charge per song ($500-$2,000) rather than hourly to allow for creativity without clock-watching.',
-        skills: ['Mixing', 'Mastering', 'Arrangement', 'Sound Design'],
-        tools: ['Pro Tools', 'Logic Pro', 'Ableton Live', 'FL Studio'],
-        faqs: [
-            {
-                question: 'How much for mixing and mastering?',
-                answer: 'Mixing alone can be $200-$600/track. Mastering is often $50-$150/track.'
-            },
-            {
-                question: 'Do producers get royalties?',
-                answer: 'Often yes. A producer might take an upfront fee plus 20-50% of the master recording royalties.'
-            }
-        ],
-        relatedSlugs: ['sound-engineer', 'video-editor', 'voice-over-artist', 'musician'],
-        content: {
-            market_outlook: "The rise of home recording means producers are now often 'fixers'. Artists record vocals in their bedroom, and the producer's job is to make it sound professional. This 'Remote Production' workflow is standard. Rates are shifting towards 'Points' (royalties) + Fee, as streaming income becomes the long-tail game. Beat licensing (Leasing) remains a high-volume, low-touch income stream.",
-            factor_1: {
-                title: "Acoustic Treatment & Monitoring",
-                text: "You can't mix what you can't hear. A proper studio environment (treatment, high-end monitors, sonarworks calibration) costs thousands. Clients are paying for your *ears* and your *room*. This overhead is invisible but essential. If you are mixing on headphones in a noisy cafe, you can't charge top tier rates. Your rate reflects the accuracy of your listening environment."
-            },
-            factor_2: {
-                title: "Revision Fatigue (Mix Notes)",
-                text: " 'Can you turn the snare up? No, back down. Can the vocal be warmer?' Mix revisions can go on forever. This is the biggest profitability killer. Your package must include a specific number of revision rounds (e.g., 2 rounds included). Afterwards, switch to an hourly rate. This forces the artist to be specific and consolidated with their notes."
-            },
-            pricing_strategy: "Charge 'Per Song' for Production ($500-$1500), but 'Per Stem' or 'Per Track' for Mixing. This standardizes the complexity. A singer-songwriter track is easier to mix than a 100-track orchestral session, so your pricing should reflect the track count."
-        }
-    },
-    {
         slug: 'sound-engineer',
         title: 'Freelance Sound Engineer Rates (Live & Post-Production)',
         metaDescription: 'Sound engineering rates for 2026. Pricing for podcast editing, live sound mixing, and audio post-production.',
@@ -445,7 +410,7 @@ export const rates: RateData[] = [
                 answer: 'A1 (lead audio) day rates are typically $500-$800. A2 (assistants) are $300-$500.'
             }
         ],
-        relatedSlugs: ['music-producer', 'video-editor', 'voice-over-artist', 'podcast-producer'],
+        relatedSlugs: ['video-editor', 'voice-over-artist', 'podcast-producer'],
         content: {
             market_outlook: "Podcast post-production is the bread and butter for many engineers today. However, the 'Audio Repair' niche (fixing bad Zoom audio with iZotope RX) is a high-value skill. Corporate A/V remains the highest daily pay for live work ($650+/day), while music venue mixing is often a 'passion wage' ($200/night). Reliability is the #1 currency in live sound.",
             factor_1: {
