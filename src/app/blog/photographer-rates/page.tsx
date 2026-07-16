@@ -388,7 +388,7 @@ export default function PhotographerRatesPost() {
                             </tr>
                             <tr>
                                 <td className="p-4 font-semibold text-slate-900"><div className="flex items-center gap-2"><Users className="w-4 h-4 text-slate-400" /> Wedding</div></td>
-                                <td className="p-4">$2.5K-12K / wrapper</td>
+                                <td className="p-4">$2.5K-12K / package</td>
                                 <td className="p-4 font-medium">$2,500-$12,000</td>
                                 <td className="p-4 text-slate-500">Personal use, no commercial</td>
                             </tr>
