@@ -56,6 +56,16 @@ const getTodayIsoDate = (): string => new Date().toISOString().split('T')[0];
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'cold-email-templates',
+    title: 'Cold Email Templates for Freelancers 2026: 9 Templates That Land Clients (Real Data)',
+    excerpt: '9 proven cold email templates for freelancers, plus 2026 benchmark data on reply rates, follow-ups, and personalization. Copy, adapt, and land clients.',
+    category: 'Freelance Guides',
+    readTime: '15 min read',
+    publishedAt: '2026-07-19',
+    updatedAt: '2026-07-19',
+    author: 'SideStackers Editorial Team',
+  },
+  {
     slug: 'hostinger-vs-hostgator',
     title: 'Hostinger vs HostGator 2026: Which Is Better? (Test Data)',
     excerpt: 'Hostinger vs HostGator compared with independent test data: 271ms vs 545ms TTFB, 9x faster New York load times, pricing with renewals, and honest verdicts.',
