@@ -61,8 +61,8 @@ export const rates: RateData[] = [
     {
         slug: 'graphic-designer',
         blogPostSlug: 'graphic-design-rates',
-        title: 'Freelance Graphic Designer Rates (2026): Global Averages',
-        metaDescription: 'Updated graphic design rates for 2026. Find out what to charge for logos, branding, and social media design based on your experience level.',
+        title: 'Graphic Designer Rate Calculator (2026): What to Charge Per Hour',
+        metaDescription: 'Calculate your freelance graphic designer rate for 2026. See junior-to-senior hourly ranges for logos, branding, and social design, then price your own work.',
         profession: 'Graphic Designer',
         hourly_low: 30,
         hourly_mid: 65,
@@ -80,7 +80,7 @@ export const rates: RateData[] = [
                 answer: 'Many designers charge an extra fee (release fee) for source files, often 50-100% of the project cost, as it transfers full control to the client.'
             }
         ],
-        relatedSlugs: ['illustrator', 'web-designer', 'ux-designer', 'video-editor'],
+        relatedSlugs: ['illustrator', 'web-developer', 'ux-designer', 'video-editor'],
         content: {
             market_outlook: "The commoditization of design via AI tools like Midjourney has bifurcated the market. 'Pixel pushers' are seeing rates drop, while strategic brand designers are charging more than ever. Clients in 2026 don't just pay for a logo; they pay for a cohesive visual identity system that works across VR, mobile, and print. Designers who can create comprehensive brand guidelines are invaluable.",
             factor_1: {
@@ -152,7 +152,7 @@ export const rates: RateData[] = [
                 answer: 'A short landing page ranges from $300 to $1,500. A long-form sales letter can cost $2,000 to $10,000+.'
             }
         ],
-        relatedSlugs: ['social-media-manager', 'seo-specialist', 'content-writer', 'marketing-consultant'],
+        relatedSlugs: ['social-media-manager', 'seo-specialist', 'translator', 'marketing-consultant'],
         content: {
             market_outlook: "AI writes average copy instantly. Therefore, human copywriters must write *extraordinary* copy to survive. The market has hollowed out the middle; you are either a cheap AI prompter ($20/hr) or a high-level strategic partner ($150/hr). The money in 2026 is in 'Brand Voice Design'—teaching companies how to sound verifyably human in a sea of generated text.",
             factor_1: {
@@ -192,7 +192,7 @@ export const rates: RateData[] = [
                 answer: 'Charge hourly for your first 3-5 clients while learning task durations, then switch to monthly retainers for stable income.'
             }
         ],
-        relatedSlugs: ['social-media-manager', 'project-manager', 'data-analyst', 'bookkeeper'],
+        relatedSlugs: ['social-media-manager', 'project-manager', 'data-analyst', 'marketing-consultant'],
         content: {
             market_outlook: "The 'General VA' role is being squeezed by AI agents that can schedule meetings and draft emails. The future is the 'Specialized VA' or 'Tech VA'. Clients are keeping VAs who can manage complex workflows in Notion, set up Zapier automations, or run launch operations. The title is shifting towards 'Business Operations Manager', and the rates are following suit.",
             factor_1: {
@@ -211,8 +211,8 @@ export const rates: RateData[] = [
     {
         slug: 'web-developer',
         blogPostSlug: 'web-developer-rates',
-        title: 'Freelance Web Developer Rates 2026 (Frontend/Backend)',
-        metaDescription: 'Current hourly rates for freelance web developers. Compare React, WordPress, and Full Stack pricing for 2026.',
+        title: 'Web Developer Rate Calculator (2026): Hourly Rates by Stack',
+        metaDescription: 'Calculate your freelance web developer rate for 2026. Compare React, WordPress, and full-stack hourly ranges, then set your price with the calculator.',
         profession: 'Web Developer',
         hourly_low: 50,
         hourly_mid: 100,
@@ -266,7 +266,7 @@ export const rates: RateData[] = [
                 answer: 'App design is usually project-based, ranging from $3,000 for an MVP to $20,000+ for a complex interface.'
             }
         ],
-        relatedSlugs: ['web-developer', 'graphic-designer', 'mobile-app-developer', 'product-manager'],
+        relatedSlugs: ['web-developer', 'graphic-designer', 'mobile-app-developer', 'project-manager'],
         content: {
             market_outlook: "The 'UI' market is saturated, but 'UX Research' is booming. Companies are realizing that pretty screens don't save bad products. Freelancers who can conduct user interviews, analyze Hotjar heatmaps, and run A/B testing protocols are effectively 'Product Consultants'. The rate for 'fixing a conversion funnel' is 3x higher than 'redesigning the homepage'.",
             factor_1: {
@@ -337,7 +337,7 @@ export const rates: RateData[] = [
                 answer: 'Monthly retainers range from $1,500 to $5,000+ for content optimization, reporting, and link acquisition.'
             }
         ],
-        relatedSlugs: ['writer', 'web-developer', 'marketing-consultant', 'copywriter'],
+        relatedSlugs: ['social-media-manager', 'web-developer', 'marketing-consultant', 'copywriter'],
         content: {
             market_outlook: "SEO in 2026 is about 'Brand Authority' and 'Entity Optimization', not just keywords. With AI Overviews (SGE) dominating search, the goal is to be cited as the source. Technical SEOs who can implement Schema markup, optimize Core Web Vitals, and structure data for LLMs are seeing skyrocketing demand. 'Content mills' are dead; 'Content Strategy' is king.",
             factor_1: {
@@ -410,7 +410,7 @@ export const rates: RateData[] = [
                 answer: 'A1 (lead audio) day rates are typically $500-$800. A2 (assistants) are $300-$500.'
             }
         ],
-        relatedSlugs: ['video-editor', 'voice-over-artist', 'podcast-producer'],
+        relatedSlugs: ['video-editor', 'voice-over-artist', 'animator'],
         content: {
             market_outlook: "Podcast post-production is the bread and butter for many engineers today. However, the 'Audio Repair' niche (fixing bad Zoom audio with iZotope RX) is a high-value skill. Corporate A/V remains the highest daily pay for live work ($650+/day), while music venue mixing is often a 'passion wage' ($200/night). Reliability is the #1 currency in live sound.",
             factor_1: {
@@ -552,7 +552,7 @@ export const rates: RateData[] = [
                 answer: 'Senior Digital Producers often charge $600-$1,000/day.'
             }
         ],
-        relatedSlugs: ['product-manager', 'virtual-assistant', 'web-developer', 'marketing-consultant'],
+        relatedSlugs: ['data-analyst', 'virtual-assistant', 'web-developer', 'marketing-consultant'],
         content: {
             market_outlook: "Agencies are increasingly hiring 'Fractional Producers' or 'Traffic Managers' to handle workflow swells without adding headcount. Technical PMs who understand software development lifecycles (SDLC) and can speak 'developer' are in high demand and command rates nearly equal to the developers themselves.",
             factor_1: {
@@ -622,7 +622,7 @@ export const rates: RateData[] = [
                 answer: 'Yes, MTPE (Machine Translation Post-Editing) usually pays about 60-70% of the full translation rate.'
             }
         ],
-        relatedSlugs: ['copywriter', 'content-writer', 'voice-over-artist', 'virtual-assistant'],
+        relatedSlugs: ['copywriter', 'seo-specialist', 'voice-over-artist', 'virtual-assistant'],
         content: {
             market_outlook: "Machine Translation (Google/DeepL) has eaten the bottom of the market. The role has shifted to 'MTPE' (Machine Translation Post-Editing) or 'Transcreation' (Creative Translation). Transcreation—adapting slogans or marketing copy where literal checks fail—is the high-paying niche. Legal and Medical translators require certification and liability insurance, justifying much higher rates.",
             factor_1: {

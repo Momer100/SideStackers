@@ -89,28 +89,28 @@ export default async function RatePage({ params }: { params: Promise<{ slug: str
     const howToSchema = {
         '@context': 'https://schema.org',
         '@type': 'HowTo',
-        name: `How to Calculate Your ${rate.profession} Rate`,
-        description: `Step-by-step guide to calculating a profitable freelance ${rate.profession} hourly rate.`,
+        name: `How to Calculate Your Freelance ${rate.profession} Rate`,
+        description: `How to set a profitable freelance ${rate.profession} rate in 2026, benchmarked against the $${rate.hourly_low}-$${rate.hourly_high}/hr market range.`,
         step: [
             {
                 '@type': 'HowToStep',
-                name: 'Calculate Annual Business Expenses',
-                text: 'Sum up software subscriptions, hardware depreciation, and office costs.',
+                name: `Benchmark the ${rate.profession} market rate`,
+                text: `Freelance ${rate.profession.toLowerCase()}s charge $${rate.hourly_low}/hr (junior) to $${rate.hourly_high}+/hr (senior), with a $${rate.hourly_mid}/hr median in 2026.`,
             },
             {
                 '@type': 'HowToStep',
-                name: 'Determine Billable Hours',
-                text: 'Estimate your actual billable client hours per week (usually 20-30).',
+                name: 'Calculate annual business expenses',
+                text: `Sum the software, hardware, and overhead specific to ${rate.profession.toLowerCase()} work (e.g. ${rate.tools.slice(0, 3).join(', ')}).`,
             },
             {
                 '@type': 'HowToStep',
-                name: 'Set Desired Net Income',
-                text: 'Target a realistic annual take-home pay based on market averages.',
+                name: 'Determine billable hours',
+                text: 'Estimate your actual billable client hours per week (usually 20-30 of a 40-hour week).',
             },
             {
                 '@type': 'HowToStep',
-                name: 'Add Tax and Profit Margin',
-                text: 'Factor in 30% for taxes and 20% for business profit margin.',
+                name: 'Add taxes and profit margin',
+                text: `Add ~30% for taxes and a 20% profit margin on top of your $${rate.hourly_mid}/hr baseline.`,
             }
         ]
     };
@@ -233,10 +233,49 @@ export default async function RatePage({ params }: { params: Promise<{ slug: str
                     </Card>
                 </section>
 
+                {/* Annual Income Projection (data-derived, unique per profession) */}
+                <section className="space-y-4">
+                    <h2 className="text-3xl font-bold text-slate-900">What {rate.profession}s Earn Per Year</h2>
+                    <p className="text-slate-600 max-w-3xl">
+                        Projected gross billings at each tier, assuming ~25 billable hours/week across 48 working weeks (1,200 billable hours/year).
+                    </p>
+                    <div className="overflow-x-auto rounded-2xl border border-slate-200 bg-white">
+                        <table className="w-full text-left text-sm">
+                            <thead className="bg-slate-50 text-slate-500 uppercase text-xs tracking-wide">
+                                <tr>
+                                    <th className="px-5 py-3 font-semibold">Experience</th>
+                                    <th className="px-5 py-3 font-semibold">Hourly rate</th>
+                                    <th className="px-5 py-3 font-semibold">Annual (1,200 billable hrs)</th>
+                                </tr>
+                            </thead>
+                            <tbody className="divide-y divide-slate-100 text-slate-700">
+                                <tr>
+                                    <td className="px-5 py-3">Junior (0-2 yrs)</td>
+                                    <td className="px-5 py-3">${rate.hourly_low}/hr</td>
+                                    <td className="px-5 py-3 font-semibold text-slate-900">${(rate.hourly_low * 1200).toLocaleString()}</td>
+                                </tr>
+                                <tr>
+                                    <td className="px-5 py-3">Mid-level (3-5 yrs)</td>
+                                    <td className="px-5 py-3">${rate.hourly_mid}/hr</td>
+                                    <td className="px-5 py-3 font-semibold text-slate-900">${(rate.hourly_mid * 1200).toLocaleString()}</td>
+                                </tr>
+                                <tr>
+                                    <td className="px-5 py-3">Senior/Expert (5+ yrs)</td>
+                                    <td className="px-5 py-3">${rate.hourly_high}+/hr</td>
+                                    <td className="px-5 py-3 font-semibold text-slate-900">${(rate.hourly_high * 1200).toLocaleString()}+</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <p className="text-xs text-slate-400">
+                        Gross billings before taxes and expenses. Most freelancers keep 60-70% after overhead. Adjust hours in the calculator above.
+                    </p>
+                </section>
+
                 {/* Pro Insights (Unique Content) */}
                 <section className="space-y-8">
                     <div className="space-y-4">
-                        <h2 className="text-3xl font-bold text-slate-900">2026 Market Analysis & Pricing Strategy</h2>
+                        <h2 className="text-3xl font-bold text-slate-900">How Much Do {rate.profession}s Charge in 2026?</h2>
                         <p className="text-slate-600 text-lg max-w-3xl">
                             Real-world advice for {rate.profession}s looking to move upmarket.
                         </p>
@@ -246,7 +285,7 @@ export default async function RatePage({ params }: { params: Promise<{ slug: str
                     <Card className="bg-slate-900 text-slate-100 border-none shadow-xl">
                         <CardHeader>
                             <CardTitle className="flex items-center gap-2 text-emerald-400">
-                                <TrendingUp className="w-5 h-5" /> Market Outlook
+                                <TrendingUp className="w-5 h-5" /> {rate.profession} Market Outlook
                             </CardTitle>
                         </CardHeader>
                         <CardContent>
@@ -329,7 +368,7 @@ export default async function RatePage({ params }: { params: Promise<{ slug: str
                 {/* FAQs */}
                 <section className="space-y-8">
                     <div className="text-center max-w-2xl mx-auto">
-                        <h2 className="text-3xl font-bold text-slate-900">Common Questions</h2>
+                        <h2 className="text-3xl font-bold text-slate-900">{rate.profession} Pricing FAQs</h2>
                         <p className="text-slate-600 mt-2">Specific pricing advice for {rate.profession}s.</p>
                     </div>
                     <div className="grid md:grid-cols-2 gap-6">
@@ -346,25 +385,44 @@ export default async function RatePage({ params }: { params: Promise<{ slug: str
                     </div>
                 </section>
 
-                {/* Related Guides */}
+                {/* Related-role rate comparison (data-derived, unique per profession) */}
                 {relatedRates.length > 0 && (
-                    <section className="border-t border-slate-200 pt-12">
-                        <h3 className="text-2xl font-bold text-slate-900 mb-8">Compare Other Rates</h3>
-                        <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
-                            {relatedRates.map((related) => (
-                                <Link key={related.slug} href={`/rates/${related.slug}`} className="group block">
-                                    <Card className="h-full hover:border-emerald-200 hover:shadow-md transition-all">
-                                        <CardContent className="p-4">
-                                            <div className="font-semibold text-slate-900 group-hover:text-emerald-700">
-                                                {related.profession}
-                                            </div>
-                                            <div className="text-sm text-slate-500 mt-1 flex items-center gap-1">
-                                                View Rates <ArrowRight className="w-3 h-3 transition-transform group-hover:translate-x-1" />
-                                            </div>
-                                        </CardContent>
-                                    </Card>
-                                </Link>
-                            ))}
+                    <section className="border-t border-slate-200 pt-12 space-y-6">
+                        <h2 className="text-2xl font-bold text-slate-900">{rate.profession} Rates vs. Related Freelance Roles</h2>
+                        <p className="text-slate-600 max-w-3xl">
+                            How freelance {rate.profession.toLowerCase()} pay compares with adjacent specialties (2026 hourly ranges). Tap a role to open its rate calculator.
+                        </p>
+                        <div className="overflow-x-auto rounded-2xl border border-slate-200 bg-white">
+                            <table className="w-full text-left text-sm">
+                                <thead className="bg-slate-50 text-slate-500 uppercase text-xs tracking-wide">
+                                    <tr>
+                                        <th className="px-5 py-3 font-semibold">Role</th>
+                                        <th className="px-5 py-3 font-semibold">Junior</th>
+                                        <th className="px-5 py-3 font-semibold">Mid</th>
+                                        <th className="px-5 py-3 font-semibold">Senior</th>
+                                    </tr>
+                                </thead>
+                                <tbody className="divide-y divide-slate-100 text-slate-700">
+                                    <tr className="bg-emerald-50/50">
+                                        <td className="px-5 py-3 font-semibold text-emerald-800">{rate.profession} (this guide)</td>
+                                        <td className="px-5 py-3">${rate.hourly_low}/hr</td>
+                                        <td className="px-5 py-3">${rate.hourly_mid}/hr</td>
+                                        <td className="px-5 py-3">${rate.hourly_high}+/hr</td>
+                                    </tr>
+                                    {relatedRates.map((related) => (
+                                        <tr key={related.slug}>
+                                            <td className="px-5 py-3">
+                                                <Link href={`/rates/${related.slug}`} className="font-medium text-emerald-700 hover:underline inline-flex items-center gap-1">
+                                                    {related.profession} <ArrowRight className="w-3 h-3" />
+                                                </Link>
+                                            </td>
+                                            <td className="px-5 py-3">${related.hourly_low}/hr</td>
+                                            <td className="px-5 py-3">${related.hourly_mid}/hr</td>
+                                            <td className="px-5 py-3">${related.hourly_high}+/hr</td>
+                                        </tr>
+                                    ))}
+                                </tbody>
+                            </table>
                         </div>
                     </section>
                 )}
