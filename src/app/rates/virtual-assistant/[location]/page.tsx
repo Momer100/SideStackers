@@ -4,31 +4,27 @@ import Link from 'next/link';
 import { ArrowLeft, BookOpen, MapPin, TrendingUp, Building2, CheckCircle, ArrowRight } from 'lucide-react';
 import { FreelanceRateCalculator } from '@/components/tools/FreelanceRateCalculator';
 import { Button } from '@/components/ui/button';
-
-// Mock DB for the first 3 cities. In production this would come from rates-database.json
-const geoDatabase: Record<string, { name: string, state: string, baseMultiplier: number, costOfLiving: string, localDemand: string, medianWageBase: number }> = {
-    'new-york': { name: 'New York City', state: 'NY', baseMultiplier: 1.25, costOfLiving: 'Very High', localDemand: 'High (Agency, Finance, Media)', medianWageBase: 65000 },
-    'los-angeles': { name: 'Los Angeles', state: 'CA', baseMultiplier: 1.20, costOfLiving: 'Very High', localDemand: 'High (Entertainment, Tech, E-commerce)', medianWageBase: 62000 },
-    'san-francisco': { name: 'San Francisco', state: 'CA', baseMultiplier: 1.30, costOfLiving: 'Extremely High', localDemand: 'Very High (Tech Startups, VC)', medianWageBase: 75000 }
-};
+import { vaGeoDatabase as geoDatabase } from '@/data/va-geo';
 
 export function generateStaticParams() {
     return Object.keys(geoDatabase).map(location => ({ location }));
 }
 
-export function generateMetadata({ params }: { params: { location: string } }): Metadata {
-    const geo = geoDatabase[params.location as keyof typeof geoDatabase];
+export async function generateMetadata({ params }: { params: Promise<{ location: string }> }): Promise<Metadata> {
+    const { location } = await params;
+    const geo = geoDatabase[location as keyof typeof geoDatabase];
     if (!geo) return {};
 
     return {
         title: `Virtual Assistant Rates in ${geo.name}, ${geo.state} (2026)`,
         description: `How much does a virtual assistant cost in ${geo.name}? View local VA hourly rates, retainer pricing, and average salaries for ${geo.name} assistants.`,
-        alternates: { canonical: `https://www.sidestackers.com/rates/virtual-assistant/${params.location}` }
+        alternates: { canonical: `https://www.sidestackers.com/rates/virtual-assistant/${location}` }
     };
 }
 
-export default function VAGeoPage({ params }: { params: { location: string } }) {
-    const geo = geoDatabase[params.location as keyof typeof geoDatabase];
+export default async function VAGeoPage({ params }: { params: Promise<{ location: string }> }) {
+    const { location } = await params;
+    const geo = geoDatabase[location as keyof typeof geoDatabase];
 
     if (!geo) {
         notFound();

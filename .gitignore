@@ -36,6 +36,9 @@ yarn-error.log*
 # vercel
 .vercel
 
+# generated SEO reports (delivery method TBD — keep local runs out of git for now)
+/seo-reports/*.md
+
 # typescript
 *.tsbuildinfo
 next-env.d.ts

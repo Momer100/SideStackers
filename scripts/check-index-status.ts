@@ -1,10 +1,9 @@
 /**
  * Google Search Console index-status report for every site URL.
  *
- * Uses the URL Inspection API with the same service account that powers
- * scripts/submit-google-index.ts (GOOGLE_APPLICATION_CREDENTIALS_JSON).
- * The service account must be added as a user on the GSC property:
- * GSC → Settings → Users and permissions → Add user → <client_email>.
+ * Uses the URL Inspection API via the shared service-account auth
+ * (scripts/gsc-auth.ts — same credentials as the performance report and the
+ * Google submitter).
  *
  * Output: markdown report to $GITHUB_STEP_SUMMARY when present (CI),
  * otherwise plain text to stdout.
@@ -12,50 +11,13 @@
  * Run: GOOGLE_APPLICATION_CREDENTIALS_JSON='...' npx tsx scripts/check-index-status.ts
  */
 import fs from 'fs';
-import { google } from 'googleapis';
+import { getSearchConsoleClient } from './gsc-auth';
 import { getAllSiteUrls, HOST } from './site-urls';
-
-const SITE_URL_CANDIDATES = [`sc-domain:sidestackers.com`, `https://${HOST}/`];
 
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
 async function main() {
-    const credentialsJson = process.env.GOOGLE_APPLICATION_CREDENTIALS_JSON;
-    if (!credentialsJson) {
-        console.error('❌ Missing GOOGLE_APPLICATION_CREDENTIALS_JSON environment variable.');
-        console.error('   Locally: export the service-account JSON. In CI it comes from GitHub secrets.');
-        process.exit(1);
-    }
-
-    const credentials = JSON.parse(credentialsJson);
-    const auth = new google.auth.JWT({
-        email: credentials.client_email,
-        key: credentials.private_key,
-        scopes: ['https://www.googleapis.com/auth/webmasters.readonly'],
-    });
-    const searchconsole = google.searchconsole({ version: 'v1', auth });
-
-    // Find which property form (domain vs URL-prefix) this service account can access
-    let siteUrl: string | null = null;
-    let probeError = '';
-    const probeUrl = `https://${HOST}/`;
-    for (const candidate of SITE_URL_CANDIDATES) {
-        try {
-            await searchconsole.urlInspection.index.inspect({
-                requestBody: { inspectionUrl: probeUrl, siteUrl: candidate },
-            });
-            siteUrl = candidate;
-            break;
-        } catch (err: any) {
-            probeError = err?.message || String(err);
-        }
-    }
-    if (!siteUrl) {
-        console.error('❌ Could not access the GSC property with this service account.');
-        console.error(`   Last error: ${probeError}`);
-        console.error(`   One-time fix: GSC → Settings → Users and permissions → add ${credentials.client_email} (Full access).`);
-        process.exit(1);
-    }
+    const { searchconsole, siteUrl } = await getSearchConsoleClient();
     console.log(`✅ Using GSC property: ${siteUrl}`);
 
     const urls = getAllSiteUrls();

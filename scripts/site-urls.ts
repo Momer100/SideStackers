@@ -1,5 +1,6 @@
 import { rates } from '../src/data/rates';
 import { getPublishedPosts } from '../src/lib/blog';
+import { vaGeoLocations } from '../src/data/va-geo';
 
 export const HOST = 'www.sidestackers.com';
 
@@ -15,8 +16,8 @@ const STATIC_PATHS = [
     '/terms-of-service',
 ];
 
-// Geo pages under /rates/virtual-assistant/[location]
-const VA_GEO_LOCATIONS = ['new-york', 'los-angeles', 'san-francisco'];
+// Geo pages under /rates/virtual-assistant/[location] — shared with the route
+// and the sitemap via src/data/va-geo.ts so the three never drift.
 
 /**
  * Every public URL on the site: static routes, programmatic rates pages,
@@ -32,7 +33,7 @@ export function getAllSiteUrls(): string[] {
         urls.push(`https://${HOST}/rates/${rate.slug}`);
     });
 
-    VA_GEO_LOCATIONS.forEach((loc) => {
+    vaGeoLocations.forEach((loc) => {
         urls.push(`https://${HOST}/rates/virtual-assistant/${loc}`);
     });
 
