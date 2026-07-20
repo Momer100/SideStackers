@@ -29,6 +29,7 @@ const STRIKING_MIN_IMPRESSIONS = 15;
 const LOWCTR_MIN_IMPRESSIONS = 40;
 const LOWCTR_MAX_POSITION = 15;
 const LOWCTR_MAX_CTR = 0.02;           // < 2% clickthrough while ranking on/near page 1
+const BURIED_MIN_IMPRESSIONS = 30;     // proven demand but ranking past page 2 (> STRIKING_MAX_POS)
 const DECLINE_MIN_PREV_CLICKS = 3;     // ignore noise from tiny numbers
 const TABLE_LIMIT = 12;
 
@@ -117,6 +118,13 @@ async function main() {
         }))
         .sort((a, b) => b.impressions - a.impressions);
 
+    // Proven demand, buried past page 2 — the highest-value signal while the site
+    // ranks too deep for anything to land in the striking-distance window.
+    const buried = pageQuery
+        .filter((r) => r.position > STRIKING_MAX_POS && r.impressions >= BURIED_MIN_IMPRESSIONS)
+        .map((r) => ({ page: r.keys[0], query: r.keys[1], position: r.position, impressions: r.impressions, ctr: r.ctr }))
+        .sort((a, b) => b.impressions - a.impressions);
+
     const lowCtr = curPages
         .filter((r) => r.impressions >= LOWCTR_MIN_IMPRESSIONS && r.position <= LOWCTR_MAX_POSITION && r.ctr < LOWCTR_MAX_CTR)
         .sort((a, b) => b.impressions - a.impressions);
@@ -147,6 +155,15 @@ async function main() {
             text: `**Rewrite the title + meta description for [${stripHost(r.keys[0])}](${r.keys[0]})** — ranks **#${pos(r.position)}** with **${num(r.impressions)}** impressions but only **${pct(r.ctr)}** CTR. The snippet isn’t earning the click.`,
         }),
     );
+    const seenBuriedPages = new Set<string>();
+    buried.forEach((b) => {
+        if (seenBuriedPages.has(b.page) || seenBuriedPages.size >= 5) return;
+        seenBuriedPages.add(b.page);
+        actions.push({
+            score: b.impressions * 0.4,
+            text: `**Lift [${stripHost(b.page)}](${b.page})** for “${b.query}” — **${num(b.impressions)}** impressions but ranking **#${pos(b.position)}** (page ${Math.ceil(b.position / 10)}). Demand exists; deepen the content and earn links to climb.`,
+        });
+    });
     decliners.slice(0, 3).forEach((m) =>
         actions.push({
             score: Math.abs(m.delta) * 8,
@@ -190,6 +207,13 @@ async function main() {
         mdTable(
             ['Page', 'Query', 'Pos', 'Impr.', 'CTR', '≈ upside'],
             striking.slice(0, TABLE_LIMIT).map((s) => [stripHost(s.page), s.query, pos(s.position), num(s.impressions), pct(s.ctr), `+${s.upside}`]),
+        ),
+        '',
+        '## ⛏️ High demand, buried rankings (position >20 — lift these)',
+        '',
+        mdTable(
+            ['Page', 'Query', 'Pos', 'Impr.', 'CTR'],
+            buried.slice(0, TABLE_LIMIT).map((b) => [stripHost(b.page), b.query, pos(b.position), num(b.impressions), pct(b.ctr)]),
         ),
         '',
         '## 🔺 Low CTR while ranking (rewrite title/meta)',
