@@ -81,6 +81,11 @@ export function PostShell({
           </aside>
         </div>
 
+        {/* Promoted products (playbook + free guide + tools) — mobile/tablet only; desktop shows them in the sidebar */}
+        <div className="xl:hidden font-blogsans">
+          <PostSidebar />
+        </div>
+
         {/* Related posts — auto-injected from the blog.ts registry */}
         <div className="font-blogsans">
           <RelatedPosts currentSlug={currentSlug} category={category} />

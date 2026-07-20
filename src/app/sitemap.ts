@@ -1,11 +1,14 @@
 import type { MetadataRoute } from 'next';
 import { getPublishedPosts } from '@/lib/blog';
 import { rates } from '@/data/rates';
+import { vaGeoLocations } from '@/data/va-geo';
 
 const baseUrl = 'https://www.sidestackers.com';
 
 const staticRoutes = [
   { path: '', changeFrequency: 'weekly', priority: 1 },
+  { path: '/products', changeFrequency: 'monthly', priority: 0.8 },
+  { path: '/1k-playbook', changeFrequency: 'monthly', priority: 0.9 },
   { path: '/blog', changeFrequency: 'weekly', priority: 0.8 },
   { path: '/tools', changeFrequency: 'monthly', priority: 0.6 },
   { path: '/rates', changeFrequency: 'weekly', priority: 0.8 },
@@ -33,6 +36,15 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.9,
   }));
 
+  // VA geo pages under /rates/virtual-assistant/[location] — sourced from the
+  // same list the route and submission scripts use (src/data/va-geo.ts).
+  const vaGeoEntries = vaGeoLocations.map((location) => ({
+    url: `${baseUrl}/rates/virtual-assistant/${location}`,
+    lastModified: staticLastModified,
+    changeFrequency: 'monthly' as const,
+    priority: 0.7,
+  }));
+
   const blogEntries = getPublishedPosts().map((post) => ({
     url: `${baseUrl}/blog/${post.slug}`,
     lastModified: new Date(post.publishedAt || staticLastModified),
@@ -40,5 +52,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.7,
   }));
 
-  return [...staticEntries, ...rateEntries, ...blogEntries];
+  return [...staticEntries, ...rateEntries, ...vaGeoEntries, ...blogEntries];
 }

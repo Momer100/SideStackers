@@ -3,13 +3,20 @@
 // in Gumroad analytics (utm_source/medium/campaign) instead of showing "direct".
 
 export const GUMROAD_PRODUCTS = {
-  /** "$1K in 30 Days" playbook. List $49; the 30DAYS code takes $10 off → $39. */
+  /**
+   * "$1K in 30 Days" playbook. Limited-time launch price $19 until LAUNCH_ENDS_AT, then it
+   * returns to the $49 `listPrice`. Set Gumroad's auto-applied 30DAYS offer to $19 and set it to
+   * EXPIRE on LAUNCH_ENDS_AT (Gumroad offer codes support an end date) so checkout auto-reverts to
+   * $49 exactly when the site does.
+   */
   paidPlaybook: {
     name: '$1K in 30 Days Playbook',
     baseUrl: 'https://momer8924.gumroad.com/l/uivyid/30DAYS',
+    /** Post-launch price, shown struck-through while the launch offer is live. */
     listPrice: 49,
-    price: 39,
-    discountLabel: '20% off',
+    /** Current launch price. Keep Gumroad's auto-applied 30DAYS offer set to this. */
+    price: 19,
+    discountLabel: 'Launch price',
   },
   /** Free "First $500 in 14 Days" guide — delivered after Kit email capture. */
   freeGuide: {
@@ -18,7 +25,17 @@ export const GUMROAD_PRODUCTS = {
   },
 } as const;
 
-export type PromoMedium = 'blog' | 'sidebar' | 'tool' | 'email-redirect';
+/**
+ * When the $19 launch price ends and the playbook returns to $49. ONE fixed timestamp drives every
+ * countdown across the site. Change this date AND set Gumroad's 30DAYS offer to expire on it so
+ * checkout matches the page automatically.
+ */
+export const LAUNCH_ENDS_AT = new Date('2026-07-27T23:59:00-04:00').getTime();
+
+/** True while the launch price is still live. */
+export const isLaunchActive = (): boolean => Date.now() < LAUNCH_ENDS_AT;
+
+export type PromoMedium = 'blog' | 'sidebar' | 'tool' | 'product' | 'email-redirect';
 
 /** Turn a pathname like "/blog/web-developer-rates" into "blog-web-developer-rates". */
 const toCampaign = (pathname: string): string =>
@@ -49,6 +66,8 @@ export interface PromotedItem {
   /** Highlighted (dark) card in the sidebar. */
   highlight?: boolean;
   priceNote?: string;
+  /** Render with the urgent LaunchOffer treatment (red badge + live countdown) instead of a plain card. */
+  urgent?: boolean;
 }
 
 /**
@@ -58,15 +77,15 @@ export interface PromotedItem {
 export const promotedItems: PromotedItem[] = [
   {
     id: '1k-playbook',
-    badge: 'Our Playbook',
+    badge: 'Limited-time launch',
     title: 'Make $1,000 in Your First 30 Days',
     description:
       'The day-by-day system to land premium clients: proposal templates, pricing formulas, and word-for-word scripts.',
     cta: 'Get the Playbook',
-    href: GUMROAD_PRODUCTS.paidPlaybook.baseUrl,
-    kind: 'gumroad',
+    href: '/1k-playbook',
+    kind: 'internal',
     highlight: true,
-    priceNote: '$49 → $39 · 20% off applied',
+    urgent: true,
   },
   {
     id: 'free-guide',

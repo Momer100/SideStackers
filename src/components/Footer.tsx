@@ -24,6 +24,8 @@ const ratesGuides = [
 ];
 
 const companyLinks = [
+  { href: '/products', label: 'Products' },
+  { href: '/1k-playbook', label: 'The $1K Playbook' },
   { href: '/blog', label: 'Blog' },
   { href: '/tools', label: 'Free Tools' },
   { href: '/privacy-policy', label: 'Privacy Policy' },

@@ -85,7 +85,7 @@ export const blogPosts: BlogPost[] = [
     publishedAt: '2026-07-11',
     updatedAt: '2026-07-11',
     author: 'SideStackers Editorial Team',
-    status: 'draft',
+    status: 'published',
   },
   {
     slug: 'how-to-make-money-with-a-website',
