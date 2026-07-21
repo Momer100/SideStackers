@@ -5,6 +5,7 @@ import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Share2, Heart, MessageCircle, TrendingUp, DollarSign, Target, Zap, Shield, Star, CheckCircle, ExternalLink, Calculator } from 'lucide-react';
 import Link from 'next/link';
+import Image from 'next/image';
 import { PostShell } from '@/components/blog/post-shell';
 import { GetPaidKitPromo } from '@/components/LeadMagnet/GetPaidKitPromo';
 
@@ -444,6 +445,20 @@ export default function FreelanceRateCalculatorPost() {
                   Let&apos;s walk through some realistic scenarios:
                 </p>
 
+                {/* ─── INFOGRAPHIC 2 ─── */}
+                <figure className="my-10 relative not-prose">
+                  <div className="absolute inset-0 bg-gradient-to-tr from-sky-500/10 to-violet-500/10 rounded-xl blur-2xl -z-10" />
+                  <Image
+                    src="/images/blog/freelance-rate-calculator-post/freelance-rate-scenarios.png"
+                    alt="Freelance rate calculator scenarios: full-time starting out $79/hr ($4,200/mo), side hustle at 15 hrs/week $34/hr ($1,250/mo), experienced specialist $115/hr ($9,200/mo), with income goals and inputs"
+                    width={1200} height={1200}
+                    className="rounded-xl border border-slate-200 shadow-xl m-0 w-full"
+                  />
+                  <figcaption className="text-center text-sm text-slate-500 mt-3 font-medium">
+                    The same formula, three freelancers: your rate depends on your income goal, billable hours, expenses, and platform fees.
+                  </figcaption>
+                </figure>
+
                 <div className="space-y-6">
                   <Card className="p-6 border-green-200">
                     <h3 className="text-xl font-bold text-gray-900 mb-3">Scenario 1: Full-Time Freelancer Starting Out</h3>
@@ -748,6 +763,20 @@ export default function FreelanceRateCalculatorPost() {
                     Platform-adjusted rate = Final rate ÷ (1 - Platform fee %)
                   </p>
                 </div>
+
+                {/* ─── INFOGRAPHIC 1 ─── */}
+                <figure className="my-10 relative not-prose">
+                  <div className="absolute inset-0 bg-gradient-to-tr from-emerald-500/10 to-sky-500/10 rounded-xl blur-2xl -z-10" />
+                  <Image
+                    src="/images/blog/freelance-rate-calculator-post/freelance-rate-formula.png"
+                    alt="How to calculate your freelance rate worked example: $50,000 income goal + $12,000 expenses + $18,600 tax buffer = $80,600 gross, divided by 1,200 billable hours = $67/hr base, adjusted for 15% platform fees = $79/hr"
+                    width={1200} height={1200}
+                    className="rounded-xl border border-slate-200 shadow-xl m-0 w-full"
+                  />
+                  <figcaption className="text-center text-sm text-slate-500 mt-3 font-medium">
+                    The calculation behind your rate: income goal + expenses + tax buffer, divided by real billable hours, adjusted for platform fees.
+                  </figcaption>
+                </figure>
 
                 <Card className="p-6 border-emerald-200">
                   <h4 className="font-semibold text-gray-900 mb-3">Example:</h4>

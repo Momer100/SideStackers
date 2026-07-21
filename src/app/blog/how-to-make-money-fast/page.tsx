@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import { postMetadata } from '@/lib/blog';
 import Link from 'next/link';
+import Image from 'next/image';
 import { PostShell } from '@/components/blog/post-shell';
 import { GetPaidKitPromo } from '@/components/LeadMagnet/GetPaidKitPromo';
 import { Card } from '@/components/ui/card';
@@ -419,6 +420,20 @@ export default function HowToMakeMoneyFastPost() {
                         </div>
                     </section>
 
+                    {/* ─── INFOGRAPHIC 1 ─── */}
+                    <figure className="my-10 relative">
+                        <div className="absolute inset-0 bg-gradient-to-tr from-emerald-500/10 to-amber-500/10 rounded-xl blur-2xl -z-10" />
+                        <Image
+                            src="/images/blog/how-to-make-money-fast/make-money-fast-speed.png"
+                            alt="Speed to your first dollar by method: same day (online surveys, food delivery); within a week (rideshare, sell your stuff, local odd jobs, app testing, dog walking, yard sale); 1-3 weeks (freelancing, virtual assistant, babysitting); 3+ months (affiliate marketing)"
+                            width={1200} height={1200}
+                            className="rounded-xl border border-slate-200 shadow-xl m-0 w-full"
+                        />
+                        <figcaption className="text-center text-sm text-gray-500 mt-3 font-medium">
+                            Need cash today? Start with the same-day methods; the higher-paying options take a little longer to spin up.
+                        </figcaption>
+                    </figure>
+
                     {/* Online Methods */}
                     <section id="online-methods" className="space-y-6">
                         <div className="flex items-center gap-3">
@@ -489,6 +504,21 @@ export default function HowToMakeMoneyFastPost() {
                     <section id="comparison-table" className="space-y-4">
                         <h2 className="text-2xl md:text-3xl font-bold text-gray-900">All 12 Methods Compared</h2>
                         <p className="text-gray-600 text-sm">Use this table to quickly find the method that fits your skills, timeline, and earnings goal.</p>
+
+                        {/* ─── INFOGRAPHIC 2 ─── */}
+                        <figure className="my-8 relative">
+                            <div className="absolute inset-0 bg-gradient-to-tr from-emerald-500/10 to-rose-500/10 rounded-xl blur-2xl -z-10" />
+                            <Image
+                                src="/images/blog/how-to-make-money-fast/make-money-fast-hourly.png"
+                                alt="Make money fast pay per hour: freelancing $20-150, local odd jobs $17-45, babysitting $13-36, food delivery $16-27, virtual assistant $26 average, rideshare driving $15-25, online surveys $1-2"
+                                width={1200} height={1200}
+                                className="rounded-xl border border-slate-200 shadow-xl m-0 w-full"
+                            />
+                            <figcaption className="text-center text-sm text-gray-500 mt-3 font-medium">
+                                Hourly pay varies wildly — a marketable skill (freelancing) can out-earn gig apps several times over.
+                            </figcaption>
+                        </figure>
+
                         <div className="overflow-x-auto rounded-xl border border-slate-200/70">
                             <table className="w-full text-sm">
                                 <thead className="bg-slate-50 border-b border-slate-200/70">

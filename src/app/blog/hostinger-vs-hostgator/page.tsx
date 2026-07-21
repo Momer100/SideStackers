@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import Image from 'next/image';
 import { notFound } from 'next/navigation';
 import { blogPosts, postMetadata } from '@/lib/blog';
 import { PostShell } from '@/components/blog/post-shell';
@@ -210,6 +211,20 @@ export default function HostingerVsHostgatorPost() {
                     </Table>
                 </div>
 
+                {/* ─── INFOGRAPHIC 1 ─── */}
+                <figure className="not-prose my-10 relative">
+                    <div className="absolute inset-0 bg-gradient-to-tr from-sky-500/10 to-amber-500/10 rounded-xl blur-2xl -z-10" />
+                    <Image
+                        src="/images/blog/hostinger-vs-hostgator/hostinger-vs-hostgator-comparison.png"
+                        alt="Hostinger vs HostGator 2026 head-to-head: Hostinger wins on price ($2.99 vs $3.75/mo), LiteSpeed + NVMe servers, 271ms vs 545ms TTFB, 98% vs 81% GTmetrix performance, global data centers, WordPress.org recommendation and 99.9% uptime; HostGator wins on 24/7 phone support"
+                        width={1200} height={1200}
+                        className="rounded-xl border border-slate-200 shadow-xl m-0 w-full"
+                    />
+                    <figcaption className="text-center text-sm text-slate-500 mt-3 font-medium">
+                        Hostinger leads on speed, price, and infrastructure; HostGator&apos;s edge is 24/7 phone support and cPanel familiarity.
+                    </figcaption>
+                </figure>
+
                 {/* CTA 1 */}
                 <div className="not-prose my-12 bg-gradient-to-br from-indigo-500 to-purple-600 rounded-3xl p-8 text-white shadow-xl shadow-indigo-500/20 relative overflow-hidden">
                     <div className="absolute top-0 right-0 p-8 opacity-10">
@@ -300,6 +315,20 @@ export default function HostingerVsHostgatorPost() {
                 </div>
 
                 <p>Hostinger&apos;s server responded twice as fast on GTmetrix TTFB and scored 17 points higher on overall performance.</p>
+
+                {/* ─── INFOGRAPHIC 2 ─── */}
+                <figure className="not-prose my-10 relative">
+                    <div className="absolute inset-0 bg-gradient-to-tr from-sky-500/10 to-amber-500/10 rounded-xl blur-2xl -z-10" />
+                    <Image
+                        src="/images/blog/hostinger-vs-hostgator/hostinger-vs-hostgator-performance.png"
+                        alt="Hostinger vs HostGator speed and performance test data: GTmetrix TTFB 271ms for Hostinger versus 545ms for HostGator (about 2x faster), and GTmetrix performance score 98% versus 81%"
+                        width={1200} height={1200}
+                        className="rounded-xl border border-slate-200 shadow-xl m-0 w-full"
+                    />
+                    <figcaption className="text-center text-sm text-slate-500 mt-3 font-medium">
+                        On identical GTmetrix tests, Hostinger returned the first byte in roughly half the time of HostGator.
+                    </figcaption>
+                </figure>
 
                 <h3 className="text-2xl font-semibold mt-10 mb-4">Load Time by Location (gizmodo.com)</h3>
 

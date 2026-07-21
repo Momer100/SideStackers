@@ -1,5 +1,6 @@
 import { postMetadata } from '@/lib/blog';
 import Link from 'next/link';
+import Image from 'next/image';
 import { PostShell } from '@/components/blog/post-shell';
 import { Shield, CheckCircle2, X, ArrowRight } from 'lucide-react';
 
@@ -159,6 +160,34 @@ export default function BeehiivAlternativesPost() {
                     </table>
                 </div>
                 <p className="text-sm text-slate-600 bg-amber-50 border border-amber-200 rounded-lg p-3"><strong>Key insight:</strong> Only Beehiiv has both a built-in referral program AND an ad network. If newsletter growth and direct monetization matter, it&apos;s the clear winner on feature-to-revenue ratio.</p>
+
+                {/* ─── INFOGRAPHIC 1 ─── */}
+                <figure className="not-prose my-10 relative">
+                    <div className="absolute inset-0 bg-gradient-to-tr from-emerald-500/10 to-sky-500/10 rounded-xl blur-2xl -z-10" />
+                    <Image
+                        src="/images/blog/beehiiv-alternatives/beehiiv-alternatives-pricing.png"
+                        alt="Beehiiv alternatives monthly cost at 5,000 subscribers: Substack $0 plus 10% of revenue, Buttondown $9, MailerLite $18, Ghost $31, ConvertKit $41, Beehiiv $49 with 0% revenue share plus ad network"
+                        width={1200} height={1200}
+                        className="rounded-xl border border-slate-200 shadow-xl m-0 w-full"
+                    />
+                    <figcaption className="text-center text-sm text-slate-500 mt-3 font-medium">
+                        At 5,000 subscribers, Beehiiv costs more upfront — but its 0% revenue share and ad network can more than offset it.
+                    </figcaption>
+                </figure>
+
+                {/* ─── INFOGRAPHIC 2 ─── */}
+                <figure className="not-prose my-10 relative">
+                    <div className="absolute inset-0 bg-gradient-to-tr from-sky-500/10 to-violet-500/10 rounded-xl blur-2xl -z-10" />
+                    <Image
+                        src="/images/blog/beehiiv-alternatives/beehiiv-alternatives-best-for.png"
+                        alt="Best newsletter tool by goal: Beehiiv for growth and monetization, Substack for simple publishing, ConvertKit for courses and automation, Ghost for full publishing and SEO, MailerLite for budget newsletters, Buttondown for developers"
+                        width={1200} height={1200}
+                        className="rounded-xl border border-slate-200 shadow-xl m-0 w-full"
+                    />
+                    <figcaption className="text-center text-sm text-slate-500 mt-3 font-medium">
+                        There&apos;s no single winner — the best Beehiiv alternative depends on whether you optimize for growth, simplicity, automation, or budget.
+                    </figcaption>
+                </figure>
 
                 <hr className="my-12 border-slate-200" />
 

@@ -95,6 +95,20 @@ export default function SMMRatesPost() {
                     </table>
                 </div>
 
+                {/* ─── INFOGRAPHIC 1 ─── */}
+                <figure className="my-10 relative">
+                    <div className="absolute inset-0 bg-gradient-to-tr from-sky-500/10 to-rose-500/10 rounded-xl blur-2xl -z-10" />
+                    <Image
+                        src="/images/blog/social-media-manager-rates/smm-rate-tiers.png"
+                        alt="Social media manager hourly rates by experience level in 2026: beginner $25-40/hr, intermediate $40-65/hr, expert $65-90/hr, specialist $90-150/hr, with monthly retainer ranges"
+                        width={1200} height={1200}
+                        className="rounded-xl border border-slate-200 shadow-xl m-0 w-full"
+                    />
+                    <figcaption className="text-center text-sm text-slate-500 mt-3 font-medium">
+                        Social media manager rates climb from $25/hr as a beginner to $150/hr for specialists — with retainers scaling alongside.
+                    </figcaption>
+                </figure>
+
                 <h3>Beginner Social Media Manager Rates (0-2 Years)</h3>
                 <p><strong>Hourly rate:</strong> $25-40/hour | <strong>Monthly retainer:</strong> $800-1,200 (20-30 hours/month)</p>
                 <p>When you&apos;re starting out, you&apos;re learning platform algorithms, building your content creation skills, and establishing systems. Even beginners shouldn&apos;t work for less than $25/hour—design software, scheduling tools, and your time all have value.</p>
@@ -156,6 +170,20 @@ export default function SMMRatesPost() {
                 {/* MONTHLY PACKAGE PRICING */}
                 <h2>Monthly Package Pricing (Most Common)</h2>
                 <p>Most social media managers use monthly retainer packages instead of hourly billing. Packages are easier to sell, provide predictable income, and reward efficiency.</p>
+
+                {/* ─── INFOGRAPHIC 2 ─── */}
+                <figure className="my-10 relative">
+                    <div className="absolute inset-0 bg-gradient-to-tr from-emerald-500/10 to-violet-500/10 rounded-xl blur-2xl -z-10" />
+                    <Image
+                        src="/images/blog/social-media-manager-rates/smm-retainer-packages.png"
+                        alt="Social media management monthly retainer packages 2026: Starter $800-1,200, Growth $1,500-2,500 (most popular), Premium $2,500-5,000, Enterprise $5,000-15,000+ with hours per month"
+                        width={1200} height={1200}
+                        className="rounded-xl border border-slate-200 shadow-xl m-0 w-full"
+                    />
+                    <figcaption className="text-center text-sm text-slate-500 mt-3 font-medium">
+                        Most social media managers price in monthly retainer tiers — the Growth package ($1,500–2,500/mo) sells best.
+                    </figcaption>
+                </figure>
 
                 <h3>Starter Package: $800-1,200/month</h3>
                 <p><strong>Best for:</strong> Small businesses, solopreneurs, local businesses | <strong>Time:</strong> 15-25 hours/month</p>

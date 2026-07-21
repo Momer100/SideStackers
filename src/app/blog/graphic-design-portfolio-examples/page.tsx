@@ -1,5 +1,6 @@
 import { postMetadata } from '@/lib/blog';
 import Link from 'next/link';
+import Image from 'next/image';
 import { PostShell } from '@/components/blog/post-shell';
 import { Shield, ArrowRight } from 'lucide-react';
 
@@ -95,6 +96,20 @@ export default function GraphicDesignPortfolioExamplesPost() {
                 <hr className="my-12 border-slate-200" />
 
                 <p className="font-bold text-slate-900 border-l-4 border-emerald-500 pl-4 py-1 my-8 bg-slate-50 text-sm">Related: <Link href="/blog/graphic-design-rates" className="text-emerald-600 hover:underline">Graphic Design Rates &rarr;</Link> &middot; <Link href="/blog/copywriting-portfolio-examples" className="text-emerald-600 hover:underline">Copywriting Portfolio Examples &rarr;</Link></p>
+
+                {/* ─── INFOGRAPHIC 1 ─── */}
+                <figure className="not-prose my-10 relative">
+                    <div className="absolute inset-0 bg-gradient-to-tr from-emerald-500/10 to-sky-500/10 rounded-xl blur-2xl -z-10" />
+                    <Image
+                        src="/images/blog/graphic-design-portfolio-examples/portfolio-anatomy.png"
+                        alt="Anatomy of a graphic design portfolio that wins work: 8-12 diverse projects, case studies (challenge to process to solution to results), measurable results, one clear specialty, an about section, and obvious contact info; visitors view 5-6 projects per visit and specialists charge 3-5x more"
+                        width={1200} height={1200}
+                        className="rounded-xl border border-slate-200 shadow-xl m-0 w-full"
+                    />
+                    <figcaption className="text-center text-sm text-slate-500 mt-3 font-medium">
+                        The six elements every client-winning portfolio shares — with the numbers behind them.
+                    </figcaption>
+                </figure>
 
                 {/* 15 EXAMPLES */}
                 <h2 id="examples">15 Graphic Design Portfolio Examples</h2>
@@ -442,6 +457,21 @@ export default function GraphicDesignPortfolioExamplesPost() {
 
                 {/* BUILD GUIDE */}
                 <h2>How to Build Your First Design Portfolio</h2>
+
+                {/* ─── INFOGRAPHIC 2 ─── */}
+                <figure className="not-prose my-10 relative">
+                    <div className="absolute inset-0 bg-gradient-to-tr from-sky-500/10 to-rose-500/10 rounded-xl blur-2xl -z-10" />
+                    <Image
+                        src="/images/blog/graphic-design-portfolio-examples/portfolio-5-steps.png"
+                        alt="Build your design portfolio in 5 steps: choose your platform (15 min), select 8-12 projects (1 hour), write case studies (4-6 hours), add your about section (30 min), add contact info (5 min) — about 6-8 hours total"
+                        width={1200} height={1200}
+                        className="rounded-xl border border-slate-200 shadow-xl m-0 w-full"
+                    />
+                    <figcaption className="text-center text-sm text-slate-500 mt-3 font-medium">
+                        A client-ready portfolio is a single focused day of work — here&apos;s the exact sequence.
+                    </figcaption>
+                </figure>
+
                 <div className="space-y-4 my-6">
                     {[
                         { step: 'Step 1: Choose Platform (15 minutes)', content: 'Want clients to find you? → Contra (0% fees). Want design community? → Behance or Dribbble. Want full control? → Custom site (Webflow). Want simplest option? → Notion.' },

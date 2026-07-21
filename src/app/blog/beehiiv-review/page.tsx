@@ -1,6 +1,7 @@
 import { postMetadata } from '@/lib/blog';
 import { PostShell } from '@/components/blog/post-shell';
 import Link from 'next/link';
+import Image from 'next/image';
 import { CheckCircle2, XCircle, Shield, ArrowRight, Star } from 'lucide-react';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 
@@ -129,6 +130,20 @@ export default function BeehiivReviewPost() {
                 {/* Pricing */}
                 <a id="pricing" />
                 <h2>Beehiiv Pricing (Honest Breakdown)</h2>
+
+                {/* ─── INFOGRAPHIC 2 ─── */}
+                <figure className="not-prose my-10 relative">
+                    <div className="absolute inset-0 bg-gradient-to-tr from-sky-500/10 to-violet-500/10 rounded-xl blur-2xl -z-10" />
+                    <Image
+                        src="/images/blog/beehiiv-review/beehiiv-pricing-tiers.png"
+                        alt="Beehiiv pricing 2026 by subscriber tier: Launch free up to 2,500 subscribers, Grow $49/mo for 2,500-10,000 (best value), Scale $99/mo for 10,000-100,000, Max ~$300/mo for 100,000+ subscribers"
+                        width={1200} height={1200}
+                        className="rounded-xl border border-slate-200 shadow-xl m-0 w-full"
+                    />
+                    <figcaption className="text-center text-sm text-slate-500 mt-3 font-medium">
+                        Beehiiv&apos;s plans scale with your list — most monetizing creators land on Grow ($49/mo).
+                    </figcaption>
+                </figure>
 
                 <h3>Beehiiv Plans</h3>
                 <div className="grid sm:grid-cols-2 gap-4 my-6 not-prose">
@@ -296,6 +311,20 @@ export default function BeehiivReviewPost() {
                     <p className="text-lg font-black text-emerald-700 mb-0">Net profit from Beehiiv features: $6,260</p>
                     <p className="text-sm text-slate-600 mt-1">Without Beehiiv: On Mailchimp, this creator had no monetization tools and would have earned $0.</p>
                 </div>
+
+                {/* ─── INFOGRAPHIC 1 ─── */}
+                <figure className="not-prose my-10 relative">
+                    <div className="absolute inset-0 bg-gradient-to-tr from-emerald-500/10 to-sky-500/10 rounded-xl blur-2xl -z-10" />
+                    <Image
+                        src="/images/blog/beehiiv-review/beehiiv-8-month-results.png"
+                        alt="Beehiiv review 8-month creator results: grew 3,200 to 8,400 subscribers (+163%) on the $49/mo Grow plan, earned $6,652 total ($6,260 net), with $2,040 ad network, $3,132 paid subscriptions, $1,480 affiliate, 89% inbox rate, 43% open rate, and 1,280 referral subs"
+                        width={1200} height={1200}
+                        className="rounded-xl border border-slate-200 shadow-xl m-0 w-full"
+                    />
+                    <figcaption className="text-center text-sm text-slate-500 mt-3 font-medium">
+                        Eight months of real data: 163% subscriber growth and $6,652 earned for a $392 cost.
+                    </figcaption>
+                </figure>
 
                 <h3>Deliverability &amp; Performance</h3>
                 <div className="overflow-x-auto my-6">

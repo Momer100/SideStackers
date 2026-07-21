@@ -2,6 +2,7 @@ import { postMetadata } from '@/lib/blog';
 import { PostShell } from '@/components/blog/post-shell';
 import { HostingClusterLinks } from '@/components/blog/HostingClusterLinks';
 import Link from 'next/link';
+import Image from 'next/image';
 import { GetPaidKitPromo } from '@/components/LeadMagnet/GetPaidKitPromo';
 import {
     Table,
@@ -124,6 +125,20 @@ export default function HostingerVsNamecheapPost() {
                         </TableBody>
                     </Table>
                 </div>
+
+                {/* ─── INFOGRAPHIC 1 ─── */}
+                <figure className="not-prose my-10 relative">
+                    <div className="absolute inset-0 bg-gradient-to-tr from-sky-500/10 to-amber-500/10 rounded-xl blur-2xl -z-10" />
+                    <Image
+                        src="/images/blog/hostinger-vs-namecheap/hostinger-vs-namecheap-comparison.png"
+                        alt="Hostinger vs Namecheap 2026 head-to-head: Hostinger scores 8.7/10 winning on 100 sites, 100GB NVMe, lifetime SSL, 207ms TTFB, 99.98% uptime and sub-3-minute support; Namecheap scores 7.4/10 winning on cheaper $1.58/mo entry, $3.88 renewal, and free WHOIS privacy"
+                        width={1200} height={1200}
+                        className="rounded-xl border border-slate-200 shadow-xl m-0 w-full"
+                    />
+                    <figcaption className="text-center text-sm text-slate-500 mt-3 font-medium">
+                        Hostinger wins the hosting metrics; Namecheap wins on raw domain price and free WHOIS privacy.
+                    </figcaption>
+                </figure>
 
                 {/* CTA 1 (Above Fold) */}
                 <div className="not-prose my-12 bg-gradient-to-br from-indigo-500 to-purple-600 rounded-3xl p-8 text-white shadow-xl shadow-indigo-500/20 relative overflow-hidden">
@@ -614,6 +629,20 @@ export default function HostingerVsNamecheapPost() {
                 </div>
 
                 <p><strong>The pattern is clear:</strong> Namecheap wins on first-year .com registration ($8.88 vs $11.99). Hostinger wins on .com renewal ($11.99 vs $14.28). However, Namecheap's free WHOIS privacy usually adds more than $10/year in value to make up the difference.</p>
+
+                {/* ─── INFOGRAPHIC 2 ─── */}
+                <figure className="not-prose my-10 relative">
+                    <div className="absolute inset-0 bg-gradient-to-tr from-amber-500/10 to-sky-500/10 rounded-xl blur-2xl -z-10" />
+                    <Image
+                        src="/images/blog/hostinger-vs-namecheap/hostinger-vs-namecheap-use-both.png"
+                        alt="The smart move is to use both: Hostinger for hosting (100 sites on entry, 207ms TTFB, 99.98% uptime, free SSL for life, from $2.99/mo) and Namecheap for domains (.com $8.88 year one, free WHOIS privacy forever, domain-first registrar)"
+                        width={1200} height={1200}
+                        className="rounded-xl border border-slate-200 shadow-xl m-0 w-full"
+                    />
+                    <figcaption className="text-center text-sm text-slate-500 mt-3 font-medium">
+                        You don&apos;t have to choose: host with Hostinger, register domains with Namecheap.
+                    </figcaption>
+                </figure>
 
                 {/* USE CASES */}
                 <h2 className="text-3xl font-bold tracking-tight text-slate-900 mt-16 mb-6">

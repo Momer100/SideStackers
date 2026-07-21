@@ -1,5 +1,6 @@
 import { postMetadata } from '@/lib/blog';
 import Link from 'next/link';
+import Image from 'next/image';
 import { PostShell } from '@/components/blog/post-shell';
 import { Shield, CheckCircle2, ArrowRight } from 'lucide-react';
 
@@ -143,6 +144,34 @@ export default function ConvertKitAlternativesPost() {
                         </tbody>
                     </table>
                 </div>
+
+                {/* ─── INFOGRAPHIC 1 ─── */}
+                <figure className="not-prose my-10 relative">
+                    <div className="absolute inset-0 bg-gradient-to-tr from-sky-500/10 to-rose-500/10 rounded-xl blur-2xl -z-10" />
+                    <Image
+                        src="/images/blog/convertkit-alternatives/convertkit-alternatives-pricing.png"
+                        alt="ConvertKit alternatives monthly cost at 5,000 subscribers: MailerLite $18, Brevo $25, AWeber $30, ConvertKit $41, Beehiiv $49, GetResponse $49, Mailchimp $60, ActiveCampaign $79, Drip $154"
+                        width={1200} height={1200}
+                        className="rounded-xl border border-slate-200 shadow-xl m-0 w-full"
+                    />
+                    <figcaption className="text-center text-sm text-slate-500 mt-3 font-medium">
+                        At 5,000 subscribers, MailerLite undercuts ConvertKit by 56% while ActiveCampaign and Drip cost far more.
+                    </figcaption>
+                </figure>
+
+                {/* ─── INFOGRAPHIC 2 ─── */}
+                <figure className="not-prose my-10 relative">
+                    <div className="absolute inset-0 bg-gradient-to-tr from-emerald-500/10 to-violet-500/10 rounded-xl blur-2xl -z-10" />
+                    <Image
+                        src="/images/blog/convertkit-alternatives/convertkit-alternatives-best-for.png"
+                        alt="Best ConvertKit alternative by goal: Beehiiv for newsletter growth, MailerLite for budget, ActiveCampaign for automation and CRM, Mailchimp for all-in-one marketing, Drip for e-commerce, AWeber for simplicity, GetResponse for webinars, Brevo for email plus SMS"
+                        width={1200} height={1200}
+                        className="rounded-xl border border-slate-200 shadow-xl m-0 w-full"
+                    />
+                    <figcaption className="text-center text-sm text-slate-500 mt-3 font-medium">
+                        The right ConvertKit alternative depends on your business model — newsletters, courses, e-commerce, or budget.
+                    </figcaption>
+                </figure>
 
                 <hr className="my-12 border-slate-200" />
 

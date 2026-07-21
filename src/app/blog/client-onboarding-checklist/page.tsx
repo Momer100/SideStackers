@@ -1,5 +1,6 @@
 import { postMetadata } from '@/lib/blog';
 import Link from 'next/link';
+import Image from 'next/image';
 import { PostShell } from '@/components/blog/post-shell';
 import { Shield, CheckCircle2, X, ArrowRight } from 'lucide-react';
 
@@ -123,10 +124,39 @@ export default function ClientOnboardingChecklistPost() {
                     </div>
                 </div>
 
+                {/* ─── INFOGRAPHIC 1 ─── */}
+                <figure className="not-prose my-10 relative">
+                    <div className="absolute inset-0 bg-gradient-to-tr from-emerald-500/10 to-sky-500/10 rounded-xl blur-2xl -z-10" />
+                    <Image
+                        src="/images/blog/client-onboarding-checklist/client-onboarding-payoff.png"
+                        alt="What systematic client onboarding saves: onboarding time drops from 8 hours to 45 minutes per client, 95% less scope creep, 91% faster onboarding, and 80% of common problems prevented"
+                        width={1200} height={1200}
+                        className="rounded-xl border border-slate-200 shadow-xl m-0 w-full"
+                    />
+                    <figcaption className="text-center text-sm text-slate-500 mt-3 font-medium">
+                        A repeatable onboarding system cuts the time per client to 45 minutes and prevents most common problems.
+                    </figcaption>
+                </figure>
+
                 <hr className="my-12 border-slate-200" />
 
                 {/* PHASE 1: PRE-CONTRACT */}
                 <h2 id="checklist">Complete Client Onboarding Checklist</h2>
+
+                {/* ─── INFOGRAPHIC 2 ─── */}
+                <figure className="not-prose my-10 relative">
+                    <div className="absolute inset-0 bg-gradient-to-tr from-sky-500/10 to-violet-500/10 rounded-xl blur-2xl -z-10" />
+                    <Image
+                        src="/images/blog/client-onboarding-checklist/client-onboarding-roadmap.png"
+                        alt="Client onboarding roadmap in 3 phases: Phase 1 Pre-Contract (discovery call, send proposal, contract signing, invoice plus 50% deposit); Phase 2 Project Kickoff (kick-off meeting, project setup, communication guidelines); Phase 3 During and After (regular check-ins, final delivery, post-project follow-up)"
+                        width={1200} height={1200}
+                        className="rounded-xl border border-slate-200 shadow-xl m-0 w-full"
+                    />
+                    <figcaption className="text-center text-sm text-slate-500 mt-3 font-medium">
+                        The full onboarding flow — ten steps across three phases, from first contact to post-project follow-up.
+                    </figcaption>
+                </figure>
+
                 <h3>Phase 1: Pre-Contract (Before Commitment)</h3>
 
                 <h4 className="font-bold text-slate-900 mt-8 mb-2">Step 1: Initial Contact &rarr; Discovery Call (30-60 Minutes)</h4>

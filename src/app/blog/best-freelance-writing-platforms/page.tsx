@@ -5,6 +5,7 @@ import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { CheckCircle2, DollarSign, XCircle, AlertCircle, BookOpen, Target, Star, TrendingUp, ExternalLink, MessageCircle, Heart, Share2, PenTool, Award, Zap, Shield, CheckCircle } from 'lucide-react';
 import Link from 'next/link';
+import Image from 'next/image';
 import { PostShell } from '@/components/blog/post-shell';
 import { GetPaidKitPromo } from '@/components/LeadMagnet/GetPaidKitPromo';
 
@@ -569,6 +570,20 @@ export default function BestFreelanceWritingPlatforms() {
                     Here's what the data shows.
                   </p>
                 </div>
+
+                {/* ─── INFOGRAPHIC 1 ─── */}
+                <figure className="my-10 relative not-prose">
+                  <div className="absolute inset-0 bg-gradient-to-tr from-emerald-500/10 to-rose-500/10 rounded-xl blur-2xl -z-10" />
+                  <Image
+                    src="/images/blog/best-freelance-writing-platforms/writing-platform-rates.png"
+                    alt="Freelance writing pay by platform (per hour): The Copywriter $75-250, LinkedIn Marketplace $75-200, Contently $50-200, Upwork $30-100, ProBlogger $25-75, Fiverr $20-60, Scripted $20-50, WriterAccess $15-40, content mills $5-15"
+                    width={1200} height={1200}
+                    className="rounded-xl border border-slate-200 shadow-xl m-0 w-full"
+                  />
+                  <figcaption className="text-center text-sm text-gray-500 mt-3 font-medium">
+                    Where you write matters: premium platforms pay 10–15× more per hour than content mills.
+                  </figcaption>
+                </figure>
               </section>
 
               {/* The Truth About Rates */}
@@ -907,6 +922,20 @@ export default function BestFreelanceWritingPlatforms() {
                   ))}
                 </div>
               </section>
+
+              {/* ─── INFOGRAPHIC 2 ─── */}
+              <figure className="my-10 relative not-prose">
+                <div className="absolute inset-0 bg-gradient-to-tr from-sky-500/10 to-amber-500/10 rounded-xl blur-2xl -z-10" />
+                <Image
+                  src="/images/blog/best-freelance-writing-platforms/writing-platform-tiers.png"
+                  alt="Three tiers of freelance writing platforms: Premium $75-250/hr (Contently, The Copywriter, LinkedIn Marketplace) for experienced writers; Mid-range $25-100/hr (Upwork, ProBlogger, Scripted) for portfolio building; Entry $5-60/hr (Fiverr, WriterAccess, content mills) for beginners"
+                  width={1200} height={1200}
+                  className="rounded-xl border border-slate-200 shadow-xl m-0 w-full"
+                />
+                <figcaption className="text-center text-sm text-gray-500 mt-3 font-medium">
+                  Pick your tier by experience — then move up as your portfolio grows.
+                </figcaption>
+              </figure>
 
               {/* Platform Comparison Table */}
               <section>

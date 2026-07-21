@@ -2,6 +2,7 @@ import { postMetadata } from '@/lib/blog';
 import { PostShell } from '@/components/blog/post-shell';
 import { HostingClusterLinks } from '@/components/blog/HostingClusterLinks';
 import Link from 'next/link';
+import Image from 'next/image';
 import { GetPaidKitPromo } from '@/components/LeadMagnet/GetPaidKitPromo';
 import {
     Table,
@@ -240,6 +241,20 @@ export default function HostingerReviewPost() {
                     </Table>
                 </div>
 
+                {/* ─── INFOGRAPHIC 2 ─── */}
+                <figure className="not-prose my-10 relative">
+                    <div className="absolute inset-0 bg-gradient-to-tr from-emerald-500/10 to-rose-500/10 rounded-xl blur-2xl -z-10" />
+                    <Image
+                        src="/images/blog/hostinger-review/hostinger-pricing-tiers.png"
+                        alt="Hostinger 2026 shared hosting plans intro vs renewal pricing: Premium $2.99/mo (renews $10.99), Business $3.99/mo best value (renews $16.99), Cloud Startup $7.99/mo (renews $25.99), with sites, storage, and key features"
+                        width={1200} height={1200}
+                        className="rounded-xl border border-slate-200 shadow-xl m-0 w-full"
+                    />
+                    <figcaption className="text-center text-sm text-slate-500 mt-3 font-medium">
+                        Hostinger&apos;s low intro prices jump sharply on renewal — the Business plan ($3.99/mo intro) is the sweet spot for most sites.
+                    </figcaption>
+                </figure>
+
                 <div className="grid sm:grid-cols-2 gap-6 my-8">
                     <div>
                         <h4 className="font-semibold text-slate-900 mb-3 text-lg">Premium ($2.99/mo intro) includes:</h4>
@@ -324,6 +339,20 @@ export default function HostingerReviewPost() {
                 <p>
                     Performance claims are everywhere in hosting. Here&apos;s what independent, long-term testing actually shows. hostingstep.com has monitored Hostinger since 2021, accumulating <strong>564,000+ performance tests</strong> &mdash; the largest independent dataset available:
                 </p>
+
+                {/* ─── INFOGRAPHIC 1 ─── */}
+                <figure className="not-prose my-10 relative">
+                    <div className="absolute inset-0 bg-gradient-to-tr from-sky-500/10 to-emerald-500/10 rounded-xl blur-2xl -z-10" />
+                    <Image
+                        src="/images/blog/hostinger-review/hostinger-test-scorecard.png"
+                        alt="Hostinger review 2026 test-data scorecard: 8.7/10 overall, 99.99% uptime, 223ms global TTFB, 31ms load handling at 100 users, 10/10 hPanel ease of use, ranked #5 of 34 WordPress hosts, 99/100 GTmetrix PageSpeed"
+                        width={1200} height={1200}
+                        className="rounded-xl border border-slate-200 shadow-xl m-0 w-full"
+                    />
+                    <figcaption className="text-center text-sm text-slate-500 mt-3 font-medium">
+                        Hostinger&apos;s independent test data: strong uptime and speed for a budget host, earning an 8.7/10 overall.
+                    </figcaption>
+                </figure>
 
                 <div className="not-prose overflow-x-auto rounded-2xl border border-slate-200 my-8">
                     <Table>

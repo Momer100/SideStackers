@@ -5,6 +5,7 @@ import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Share2, Heart, MessageCircle, TrendingUp, DollarSign, Target, Zap, Shield, Star, CheckCircle, ExternalLink, BarChart3, Users, Award } from 'lucide-react';
 import Link from 'next/link';
+import Image from 'next/image';
 import { PostShell } from '@/components/blog/post-shell';
 import { GetPaidKitPromo } from '@/components/LeadMagnet/GetPaidKitPromo';
 
@@ -359,6 +360,20 @@ export default function PlatformComparisonPost() {
                     </tbody>
                   </table>
                 </div>
+
+                {/* ─── INFOGRAPHIC 1 ─── */}
+                <figure className="my-10 relative not-prose">
+                  <div className="absolute inset-0 bg-gradient-to-tr from-emerald-500/10 to-amber-500/10 rounded-xl blur-2xl -z-10" />
+                  <Image
+                    src="/images/blog/upwork-fiverr-freelancer-comparison/freelance-platform-fees.png"
+                    alt="Upwork vs Fiverr vs Freelancer.com platform fees 2026: Freelancer.com 10% commission (lowest, ~3% buyer fee, $30 min payout, 2-7 day payout), Upwork 10-15% (5% buyer fee, $100 min, 5-10 days), Fiverr 20% (5.5% buyer fee, $5 min, 7-14 days)"
+                    width={1200} height={1200}
+                    className="rounded-xl border border-slate-200 shadow-xl m-0 w-full"
+                  />
+                  <figcaption className="text-center text-sm text-gray-500 mt-3 font-medium">
+                    Fiverr&apos;s flat 20% commission is double Freelancer.com&apos;s and tops Upwork&apos;s 10–15%.
+                  </figcaption>
+                </figure>
               </section>
 
               {/* Workflow & Client Types */}
@@ -432,6 +447,20 @@ export default function PlatformComparisonPost() {
                 <p className="text-sm text-gray-500 italic mb-6">
                   Results vary. No guarantee of earnings.
                 </p>
+
+                {/* ─── INFOGRAPHIC 2 ─── */}
+                <figure className="my-10 relative not-prose">
+                  <div className="absolute inset-0 bg-gradient-to-tr from-emerald-500/10 to-rose-500/10 rounded-xl blur-2xl -z-10" />
+                  <Image
+                    src="/images/blog/upwork-fiverr-freelancer-comparison/freelance-platform-take-home.png"
+                    alt="What freelancers keep on a $1,000 project after platform commission: Freelancer.com $900 (10% fee), Upwork $850-900 (10-15% fee), Fiverr $800 (20% fee)"
+                    width={1200} height={1200}
+                    className="rounded-xl border border-slate-200 shadow-xl m-0 w-full"
+                  />
+                  <figcaption className="text-center text-sm text-gray-500 mt-3 font-medium">
+                    On the same $1,000 project, Fiverr&apos;s 20% fee costs you $100–200 more than Freelancer.com or Upwork.
+                  </figcaption>
+                </figure>
 
                 <div className="space-y-6">
                   <Card className="p-6 border-blue-200">

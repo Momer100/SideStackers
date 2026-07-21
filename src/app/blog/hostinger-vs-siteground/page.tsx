@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import Image from 'next/image';
 import { notFound } from 'next/navigation';
 import { blogPosts, postMetadata } from '@/lib/blog';
 import { PostShell } from '@/components/blog/post-shell';
@@ -239,6 +240,20 @@ export default function HostingerVsSitegroundPost() {
                     </Table>
                 </div>
 
+                {/* ─── INFOGRAPHIC 1 ─── */}
+                <figure className="not-prose my-10 relative">
+                    <div className="absolute inset-0 bg-gradient-to-tr from-sky-500/10 to-emerald-500/10 rounded-xl blur-2xl -z-10" />
+                    <Image
+                        src="/images/blog/hostinger-vs-siteground/hostinger-vs-siteground-comparison.png"
+                        alt="Hostinger vs SiteGround 2026 head-to-head: Hostinger wins on price ($2.99 vs $3.99/mo), renewal ($10.99 vs $14.99), multiple sites, and free domain; SiteGround wins on daily backups on all plans, phone support, and ~200ms US TTFB"
+                        width={1200} height={1200}
+                        className="rounded-xl border border-slate-200 shadow-xl m-0 w-full"
+                    />
+                    <figcaption className="text-center text-sm text-slate-500 mt-3 font-medium">
+                        Hostinger takes price and value; SiteGround takes support and raw US speed — pick by what your sites need.
+                    </figcaption>
+                </figure>
+
                 {/* CTA 1 */}
                 <div className="not-prose my-12 bg-gradient-to-br from-indigo-500 to-purple-600 rounded-3xl p-8 text-white shadow-xl shadow-indigo-500/20 relative overflow-hidden">
                     <div className="absolute top-0 right-0 p-8 opacity-10">
@@ -269,6 +284,20 @@ export default function HostingerVsSitegroundPost() {
                 <p>
                     Entry prices look close &mdash; $2.99 vs $3.99/month. The real story is <strong>renewals</strong>, and both hosts have a trap: Hostinger&apos;s best price requires a 48-month prepay, and SiteGround&apos;s renewal rates are roughly 3&ndash;4&times; its intro pricing.
                 </p>
+
+                {/* ─── INFOGRAPHIC 2 ─── */}
+                <figure className="not-prose my-10 relative">
+                    <div className="absolute inset-0 bg-gradient-to-tr from-emerald-500/10 to-indigo-500/10 rounded-xl blur-2xl -z-10" />
+                    <Image
+                        src="/images/blog/hostinger-vs-siteground/hostinger-vs-siteground-4yr-cost.png"
+                        alt="Hostinger vs SiteGround 4-year cost on entry plans: Hostinger Premium totals $143.52 over 4 years versus SiteGround StartUp at $587.52 — Hostinger is about 4x cheaper, saving roughly $444"
+                        width={1200} height={1200}
+                        className="rounded-xl border border-slate-200 shadow-xl m-0 w-full"
+                    />
+                    <figcaption className="text-center text-sm text-slate-500 mt-3 font-medium">
+                        Over four years on the entry plans, Hostinger costs about a quarter of SiteGround — roughly $444 less.
+                    </figcaption>
+                </figure>
 
                 <div className="not-prose overflow-x-auto rounded-2xl border border-slate-200 my-8">
                     <Table>

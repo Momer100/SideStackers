@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import Image from 'next/image';
 import { postMetadata } from '@/lib/blog';
 import { PostShell } from '@/components/blog/post-shell';
 import { GetPaidKitPromo } from '@/components/LeadMagnet/GetPaidKitPromo';
@@ -173,6 +174,20 @@ export default function HowToMakeMoneyWithAWebsitePost() {
                     </Table>
                 </div>
 
+                {/* ─── INFOGRAPHIC 1 ─── */}
+                <figure className="not-prose my-10 relative">
+                    <div className="absolute inset-0 bg-gradient-to-tr from-emerald-500/10 to-violet-500/10 rounded-xl blur-2xl -z-10" />
+                    <Image
+                        src="/images/blog/how-to-make-money-with-a-website/website-money-methods.png"
+                        alt="12 real ways to make money with a website in 2026 with earnings and time to income: display ads $15-55 RPM, affiliate marketing 1-60% per sale, sell services $30-200/hr, digital products, sponsored content, newsletter, sell the website 30-45x profit, memberships, online courses, lead generation, directory sites, web design services"
+                        width={1200} height={1200}
+                        className="rounded-xl border border-slate-200 shadow-xl m-0 w-full"
+                    />
+                    <figcaption className="text-center text-sm text-slate-500 mt-3 font-medium">
+                        Twelve proven monetization methods — services pay within days, ad and affiliate income compounds over months.
+                    </figcaption>
+                </figure>
+
                 {/* CTA 1 */}
                 <div className="not-prose my-12 bg-gradient-to-br from-indigo-500 to-purple-600 rounded-3xl p-8 text-white shadow-xl shadow-indigo-500/20 relative overflow-hidden">
                     <div className="absolute top-0 right-0 p-8 opacity-10">
@@ -251,6 +266,20 @@ export default function HowToMakeMoneyWithAWebsitePost() {
                 <p>
                     <strong>Realistic math:</strong> a site with 25,000 monthly sessions at a $25 RPM earns $625/month from ads alone &mdash; roughly $7,500/year, mostly passive. At 100,000 sessions: $2,500/month. <strong>Requirements:</strong> quality original content (networks manually review), a 6+ month old domain (Raptive requirement), and majority tier-1 traffic (US/UK/CA/AU) for the best rates.
                 </p>
+
+                {/* ─── INFOGRAPHIC 2 ─── */}
+                <figure className="not-prose my-10 relative">
+                    <div className="absolute inset-0 bg-gradient-to-tr from-sky-500/10 to-emerald-500/10 rounded-xl blur-2xl -z-10" />
+                    <Image
+                        src="/images/blog/how-to-make-money-with-a-website/website-money-income.png"
+                        alt="What a website really earns at 25,000 sessions per month: display ads alone about $625/month versus a full monetization stack of $1,600-2,250/month; 82% of top earners stack multiple methods and ad RPM ranges $18-50 by niche and audience"
+                        width={1200} height={1200}
+                        className="rounded-xl border border-slate-200 shadow-xl m-0 w-full"
+                    />
+                    <figcaption className="text-center text-sm text-slate-500 mt-3 font-medium">
+                        The same 25k-session site earns roughly 3× more when you stack ads with affiliates, sponsors, and a product.
+                    </figcaption>
+                </figure>
 
                 {/* METHOD 2 */}
                 <h2 className="text-3xl font-bold tracking-tight text-slate-900 mt-16 mb-6">Method 2: Affiliate Marketing (Highest Ceiling Per Visitor)</h2>

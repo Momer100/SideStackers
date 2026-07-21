@@ -1,6 +1,7 @@
 import { postMetadata } from '@/lib/blog';
 import { PostShell } from '@/components/blog/post-shell';
 import Link from 'next/link';
+import Image from 'next/image';
 import { GetPaidKitPromo } from '@/components/LeadMagnet/GetPaidKitPromo';
 import { AlertTriangle, CheckCircle2, ArrowRight, Twitter } from 'lucide-react';
 import {
@@ -151,6 +152,20 @@ export default function FreeCanvaAlternativesPost() {
 
                 <p>Whether you&apos;re designing social media graphics, presentations, or marketing materials, these tools will save you $180/year while delivering professional results. No credit card required, no hidden fees, no watermarks on your designs. And if you design for clients, make sure you&apos;re charging enough to cover your tools &mdash; our <Link href="/blog/graphic-design-rates" className="text-sky-600 hover:underline">graphic design rates guide</Link> has the current numbers.</p>
 
+                {/* ─── INFOGRAPHIC 1 ─── */}
+                <figure className="not-prose my-10 relative">
+                    <div className="absolute inset-0 bg-gradient-to-tr from-rose-500/10 to-emerald-500/10 rounded-xl blur-2xl -z-10" />
+                    <Image
+                        src="/images/blog/free-canva-alternatives/free-canva-alternatives-savings.png"
+                        alt="Skip Canva Pro and save $180 a year: Canva Pro costs $179.88/year ($14.99/mo) while free Canva alternatives cost $0, delivering 80-90% of the functionality with no watermarks, commercial use allowed, and nothing to install"
+                        width={1200} height={1200}
+                        className="rounded-xl border border-slate-200 shadow-xl m-0 w-full"
+                    />
+                    <figcaption className="text-center text-sm text-slate-500 mt-3 font-medium">
+                        Canva Pro runs $179.88/year — free tools cover most of what you need for nothing.
+                    </figcaption>
+                </figure>
+
                 <div className="bg-sky-50 border-l-4 border-sky-500 p-6 my-8 rounded-r-lg">
                     <h2 className="!mt-0 !mb-4 text-sky-900 border-b-0 pb-0">Quick Answer: Best Free Canva Alternatives</h2>
                     <ul className="!mt-0 !mb-0 space-y-2 text-sky-800">
@@ -268,6 +283,20 @@ export default function FreeCanvaAlternativesPost() {
                         </tbody>
                     </table>
                 </div>
+
+                {/* ─── INFOGRAPHIC 2 ─── */}
+                <figure className="not-prose my-10 relative">
+                    <div className="absolute inset-0 bg-gradient-to-tr from-emerald-500/10 to-violet-500/10 rounded-xl blur-2xl -z-10" />
+                    <Image
+                        src="/images/blog/free-canva-alternatives/free-canva-alternatives-tools.png"
+                        alt="7 free Canva alternatives 2026: Visme for presentations (best overall, Free/$12.25), Pixlr for quick edits (Free/$7.99), Inkscape for vector design (100% free), Figma for UI/UX and collaboration (Free/$12), VistaCreate for marketing graphics (Free/$10), Photopea free Photoshop alternative (Free/$5), GIMP for advanced photo editing (100% free)"
+                        width={1200} height={1200}
+                        className="rounded-xl border border-slate-200 shadow-xl m-0 w-full"
+                    />
+                    <figcaption className="text-center text-sm text-slate-500 mt-3 font-medium">
+                        Seven free tools cover everything from presentations to vector logos and photo editing.
+                    </figcaption>
+                </figure>
 
                 <hr className="my-10 border-slate-200" />
 
