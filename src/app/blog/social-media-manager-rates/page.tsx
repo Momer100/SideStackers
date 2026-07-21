@@ -511,6 +511,7 @@ export default function SMMRatesPost() {
                         { href: '/blog/seo-specialist-rates', cat: 'Rates', title: 'SEO Specialist Rates 2026', color: 'emerald' },
                         { href: '/blog/video-editing-rates', cat: 'Rates', title: 'Video Editing Rates 2026', color: 'purple' },
                         { href: '/blog/copywriter-rates', cat: 'Writing', title: 'Copywriter Rates 2026', color: 'orange' },
+                        { href: '/blog/freelance-contract-template', cat: 'Guide', title: 'Freelance Contract Template', color: 'purple' },
                         { href: '/freelance-rate-calculator', cat: 'Tool', title: 'Freelance Rate Calculator', color: 'teal' },
                         { href: '/rates/social-media-manager', cat: 'Calculator', title: 'SMM Rate Calculator', color: 'indigo' },
                     ].map((link) => (

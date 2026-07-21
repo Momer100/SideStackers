@@ -333,7 +333,7 @@ export default function ColdEmailTemplatesPost() {
                     <li><strong>Direct outreach</strong> &mdash; the templates above. Find businesses that need your service and email them directly.</li>
                     <li><strong>Your own website</strong> &mdash; the strongest long-term play. Learn <Link href="/blog/how-to-make-money-with-a-website">how to make money with a website</Link> so clients find <em>you</em>.</li>
                 </ul>
-                <p>Once you land them, keep the admin professional: use the free <Link href="/invoice-generator">Invoice Generator</Link> to get paid, and the <Link href="/income-tracker-calculator">Income Tracker</Link> to watch your earnings grow.</p>
+                <p>Once you land them, keep the admin professional: lock the work down with a free <Link href="/blog/freelance-contract-template">freelance contract template</Link> before you start, use the free <Link href="/invoice-generator">Invoice Generator</Link> to get paid, and the <Link href="/income-tracker-calculator">Income Tracker</Link> to watch your earnings grow.</p>
 
                 {/* ── FAQ ── */}
                 <hr className="my-12 border-slate-200 border-t-2" />

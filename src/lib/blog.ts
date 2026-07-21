@@ -302,11 +302,11 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "freelance-contract-template",
     title: "Freelance Contract Template (Free Download + Legal Guide 2026)",
-    excerpt: "Download our free freelance contract template (Word + PDF) and learn how to protect yourself from non-payment, scope creep, and nightmare clients. Clause-by-clause breakdown included.",
+    excerpt: "Free freelance contract template plus the clauses that protect you — scope, payment, kill fee, IP — with templates by profession and freelance vs contract explained.",
     category: "Freelance Guides",
-    readTime: "28 min read",
+    readTime: "32 min read",
     publishedAt: "2026-03-10",
-    updatedAt: "2026-03-10",
+    updatedAt: "2026-07-21",
     author: "SideStackers Team"
   },
   {
