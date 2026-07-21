@@ -6,7 +6,9 @@ import { GUMROAD_PRODUCTS, gumroadUrl } from '@/lib/promos';
 
 export function GetPaidKitPromo() {
     const pathname = usePathname();
-    const href = gumroadUrl(GUMROAD_PRODUCTS.paidPlaybook.baseUrl, {
+    const { paidPlaybook } = GUMROAD_PRODUCTS;
+    const savings = paidPlaybook.listPrice - paidPlaybook.price;
+    const href = gumroadUrl(paidPlaybook.baseUrl, {
         medium: 'blog',
         campaign: pathname,
     });
@@ -27,7 +29,7 @@ export function GetPaidKitPromo() {
                         The exact day-by-day system to land premium clients. Includes proposal templates, pricing formulas, and word-for-word scripts.
                     </p>
                     <p className="text-sm font-medium text-emerald-600 !mt-2 !mb-0 flex items-center justify-center md:justify-start gap-1">
-                        <Gift className="w-4 h-4" /> 20% off applied automatically &mdash; <span className="line-through text-slate-400">$49</span> <strong>$39</strong>
+                        <Gift className="w-4 h-4" /> <span className="line-through text-slate-400">${paidPlaybook.listPrice}</span> <strong>${paidPlaybook.price}</strong> &mdash; save ${savings}
                     </p>
                 </div>
 
@@ -46,7 +48,7 @@ export function GetPaidKitPromo() {
                         rel="noopener noreferrer"
                         className="block w-full text-center px-6 py-3.5 bg-purple-600 hover:bg-purple-700 text-white font-bold rounded-xl shadow-sm hover:shadow-md transition-all duration-200 no-underline whitespace-nowrap"
                     >
-                        Unlock the $1K Playbook &mdash; $39 &rarr;
+                        Unlock the $1K Playbook &mdash; ${paidPlaybook.price} &rarr;
                     </a>
                 </div>
 
