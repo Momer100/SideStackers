@@ -350,7 +350,7 @@ export default function SubstackAlternativesPost() {
             {/* Beehiiv vs Mailchimp */}
             <div className="bg-white border border-emerald-200 rounded-2xl p-6 space-y-4">
               <h4 className="text-xl font-semibold text-slate-900 flex items-center gap-2"><TrendingUp className="w-5 h-5 text-emerald-600" /> 2. Beehiiv (Best Growth-Focused Mailchimp Alternative)</h4>
-              <p className="text-gray-700"><strong>Why it beats Mailchimp:</strong> Beehiiv isn&apos;t just cheaper—it&apos;s built specifically to grow newsletters. The built-in referral program and boosts feature (cross-promotion with other newsletters) deliver subscriber growth that Mailchimp&apos;s marketing automation can&apos;t match.</p>
+              <p className="text-gray-700"><strong>Why it beats Mailchimp:</strong> <Link href="/blog/beehiiv-review" className="text-emerald-700 hover:underline">Beehiiv</Link> isn&apos;t just cheaper—it&apos;s built specifically to grow newsletters. The built-in referral program and boosts feature (cross-promotion with other newsletters) deliver subscriber growth that Mailchimp&apos;s marketing automation can&apos;t match.</p>
               <div className="overflow-x-auto">
                 <table className="w-full border-collapse text-left text-sm">
                   <thead>

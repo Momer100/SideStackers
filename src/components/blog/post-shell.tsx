@@ -3,6 +3,8 @@ import { Badge } from '@/components/ui/badge';
 import { LeadMagnetBox } from '@/components/LeadMagnetBox';
 import { PostSidebar } from '@/components/blog/PostSidebar';
 import { RelatedPosts } from '@/components/blog/RelatedPosts';
+import { ClusterLinks } from '@/components/blog/ClusterLinks';
+import { Breadcrumbs } from '@/components/blog/Breadcrumbs';
 import { blogPosts } from '@/lib/blog';
 import { Newsreader, Roboto } from 'next/font/google';
 
@@ -58,6 +60,7 @@ export function PostShell({
           <div className="absolute -top-24 right-0 h-48 w-48 rounded-full bg-emerald-200/40 blur-3xl" />
           <div className="absolute -bottom-24 left-0 h-48 w-48 rounded-full bg-sky-200/40 blur-3xl" />
           <div className="relative z-10 space-y-6">
+            <Breadcrumbs slug={currentSlug} title={title} />
             <div className="flex flex-wrap items-center gap-2">
               <Badge className="bg-emerald-100 text-emerald-700">{category}</Badge>
               <Badge className="bg-slate-100 text-slate-700">Updated {formatDate(updatedAt)}</Badge>
@@ -86,7 +89,12 @@ export function PostShell({
           <PostSidebar />
         </div>
 
-        {/* Related posts — auto-injected from the blog.ts registry */}
+        {/* Topical cluster mesh — pillar + sibling spokes + chain, auto from src/lib/clusters.ts */}
+        <div className="font-blogsans">
+          <ClusterLinks currentSlug={currentSlug} />
+        </div>
+
+        {/* Related posts — auto-injected from the blog.ts registry (cross-topic breadth) */}
         <div className="font-blogsans">
           <RelatedPosts currentSlug={currentSlug} category={category} />
         </div>

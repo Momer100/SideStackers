@@ -1,6 +1,5 @@
 import { postMetadata } from '@/lib/blog';
 import { PostShell } from '@/components/blog/post-shell';
-import { HostingClusterLinks } from '@/components/blog/HostingClusterLinks';
 import Link from 'next/link';
 import Image from 'next/image';
 import { GetPaidKitPromo } from '@/components/LeadMagnet/GetPaidKitPromo';
@@ -830,8 +829,6 @@ export default function HostingerReviewPost() {
                     ))}
                 </Accordion>
             </div>
-
-            <HostingClusterLinks currentSlug="hostinger-review" />
 
             <hr className="my-12 border-slate-200" />
 

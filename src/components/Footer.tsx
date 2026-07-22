@@ -1,17 +1,12 @@
 import Link from 'next/link';
 import { tools } from '@/lib/tools';
+import { clusterTopics } from '@/lib/clusters';
 
 // Keyword-anchored internal links so every page passes equity into the
-// money pages (tools, flagship guides, rates cluster). Update the arrays,
-// not the markup, when promoting new content.
-const popularGuides = [
-  { href: '/blog/how-to-make-money-fast', label: 'How to Make Money Fast' },
-  { href: '/blog/freelance-contract-template', label: 'Freelance Contract Template' },
-  { href: '/blog/freelance-proposal-template', label: 'Freelance Proposal Template' },
-  { href: '/blog/hostinger-vs-namecheap', label: 'Hostinger vs Namecheap' },
-  { href: '/blog/hostinger-review', label: 'Hostinger Review 2026' },
-  { href: '/blog/beehiiv-review', label: 'Beehiiv Review' },
-];
+// money pages (tools, flagship guides, rates cluster). Topic links are derived
+// from the cluster map (src/lib/clusters.ts) so the footer stays in sync as
+// clusters grow — each links to its pillar hub.
+const popularTopics = clusterTopics();
 
 const ratesGuides = [
   { href: '/rates', label: 'All Freelance Rates' },
@@ -54,9 +49,9 @@ export function Footer() {
           </div>
 
           <div>
-            <h2 className="text-sm font-bold uppercase tracking-wider text-white mb-4">Popular Guides</h2>
+            <h2 className="text-sm font-bold uppercase tracking-wider text-white mb-4">Popular Topics</h2>
             <ul className="space-y-2.5 text-sm">
-              {popularGuides.map((link) => (
+              {popularTopics.map((link) => (
                 <li key={link.href}>
                   <Link href={link.href} className="hover:text-emerald-400 transition-colors">
                     {link.label}

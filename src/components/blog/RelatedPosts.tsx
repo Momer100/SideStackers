@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import { ArrowRight } from 'lucide-react';
 import { getPublishedPosts } from '@/lib/blog';
+import { getClusterForSlug } from '@/lib/clusters';
 
 interface RelatedPostsProps {
   /** Slug of the post being viewed — excluded from the picks. */
@@ -9,16 +10,21 @@ interface RelatedPostsProps {
 }
 
 /**
- * Registry-driven related posts. Picks 3 published posts: same category
- * first (newest), then newest from other categories. Rendered automatically
- * by PostShell so every current and future post participates in the
- * internal-linking web without per-post edits.
+ * Registry-driven "Keep Reading" for cross-topic BREADTH. The cluster block
+ * (ClusterLinks) already covers same-cluster siblings, so those are excluded
+ * here to avoid duplicate links. Picks 3 published posts: same category first
+ * (newest), then newest from other categories. Rendered automatically by
+ * PostShell so every current and future post participates without per-post edits.
  */
 export function RelatedPosts({ currentSlug, category }: RelatedPostsProps) {
   const byDateDesc = (a: { publishedAt: string }, b: { publishedAt: string }) =>
     new Date(b.publishedAt).getTime() - new Date(a.publishedAt).getTime();
 
-  const candidates = getPublishedPosts().filter((p) => p.slug !== currentSlug);
+  // Exclude the current post and its cluster siblings (already surfaced by ClusterLinks).
+  const clusterSlugs = new Set(getClusterForSlug(currentSlug)?.slugs ?? []);
+  const candidates = getPublishedPosts().filter(
+    (p) => p.slug !== currentSlug && !clusterSlugs.has(p.slug)
+  );
   const sameCategory = candidates.filter((p) => p.category === category).sort(byDateDesc);
   const others = candidates.filter((p) => p.category !== category).sort(byDateDesc);
   const picks = [...sameCategory, ...others].slice(0, 3);

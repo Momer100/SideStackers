@@ -578,7 +578,7 @@ export default function BeehiivVsSubstackPost() {
                 <div className="space-y-4">
                   <Card className="p-4 border-emerald-200">
                     <h3 className="font-semibold text-gray-900 mb-2">If you want growth + monetization flexibility:</h3>
-                    <p className="text-gray-600 text-sm">Beehiiv is the freelancer-friendly choice.</p>
+                    <p className="text-gray-600 text-sm"><Link href="/blog/beehiiv-review" className="text-emerald-700 hover:underline">Beehiiv</Link> is the freelancer-friendly choice.</p>
                   </Card>
                   <Card className="p-4 border-blue-200">
                     <h3 className="font-semibold text-gray-900 mb-2">If you want subscriptions + writer-first UX:</h3>

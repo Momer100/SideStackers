@@ -3,7 +3,6 @@ import Image from 'next/image';
 import { notFound } from 'next/navigation';
 import { blogPosts, postMetadata } from '@/lib/blog';
 import { PostShell } from '@/components/blog/post-shell';
-import { HostingClusterLinks } from '@/components/blog/HostingClusterLinks';
 import {
     Table,
     TableBody,
@@ -549,8 +548,6 @@ export default function HostingerVsSitegroundPost() {
                     ))}
                 </Accordion>
             </div>
-
-            <HostingClusterLinks currentSlug="hostinger-vs-siteground" />
 
             <hr className="my-12 border-slate-200" />
 
