@@ -375,7 +375,7 @@ export default function BusinessDirectoryWebsitePost() {
                     You need hosting and a domain &mdash; this is your only meaningful startup cost. Directory sites are database-driven, so choose hosting with decent performance rather than the absolute cheapest option.
                 </p>
                 <p>
-                    For most people starting a directory, <a href={AFFILIATE_URL} target="_blank" rel="sponsored noopener noreferrer" className="text-sky-600 hover:underline">Hostinger</a> is the practical choice: from $2.99/month with a free domain for the first year, LiteSpeed servers and NVMe storage (which matter for database-heavy directory sites), and free lifetime SSL. The Business plan ($3.99/month) adds daily backups and a CDN &mdash; worth it once your directory has real listings you cannot afford to lose. Not sure which host fits? See the full <Link href="/blog/hostinger-review" className="text-sky-600 hover:underline">Hostinger review with real test data</Link>.
+                    For most people starting a directory, <a href={AFFILIATE_URL} target="_blank" rel="sponsored noopener noreferrer" className="text-sky-600 hover:underline">Hostinger</a> is the practical choice: from $2.99/month with a free domain for the first year, LiteSpeed servers and NVMe storage (which matter for database-heavy directory sites), and free lifetime SSL. The Business plan ($3.99/month) adds daily backups and a CDN &mdash; worth it once your directory has real listings you cannot afford to lose. Not sure which host fits? See our <Link href="/blog/best-web-hosting-for-beginners" className="text-sky-600 hover:underline">best web hosting for beginners</Link> comparison.
                 </p>
 
                 {/* CTA — Hostinger */}
@@ -481,7 +481,7 @@ export default function BusinessDirectoryWebsitePost() {
                     <strong>The honest comparison:</strong> freelancing pays fastest, blogging takes longest, and a directory sits in between &mdash; with the advantage of <em>recurring business-to-business revenue</em>, which is more stable than ad income and more scalable than trading hours.
                 </p>
                 <p>
-                    Many people fund the build by freelancing while their directory grows. If that is you, learn how freelancers land their first clients fast with <Link href="/blog/cold-email-templates" className="text-sky-600 hover:underline">cold email templates that book meetings</Link> &mdash; and protect every advertiser or partnership deal with a <Link href="/blog/freelance-contract-template" className="text-sky-600 hover:underline">solid freelance contract</Link>.
+                    Many people fund the build by freelancing while their directory grows. If that is you, see <Link href="/blog/how-to-start-freelancing-with-no-experience" className="text-sky-600 hover:underline">how to start freelancing with no experience</Link> &mdash; and the day-by-day system below is how to land clients fast while you build.
                 </p>
 
                 <GetPaidKitPromo />
@@ -492,13 +492,13 @@ export default function BusinessDirectoryWebsitePost() {
                 <p>Free from SideStackers:</p>
                 <ul>
                     <li><Link href="/blog/how-to-make-money-with-a-website" className="text-sky-600 hover:underline">How to Make Money With a Website</Link> &mdash; all 12 monetization methods</li>
-                    <li><Link href="/blog/hostinger-review" className="text-sky-600 hover:underline">Hostinger Review 2026</Link> &mdash; pick the right host with real test data</li>
+                    <li><Link href="/blog/best-web-hosting-for-beginners" className="text-sky-600 hover:underline">Best Web Hosting for Beginners</Link> &mdash; pick the right host</li>
                     <li><Link href="/invoice-generator" className="text-sky-600 hover:underline">Free Invoice Generator</Link> &mdash; bill your listing clients professionally</li>
                     <li><Link href="/income-tracker-calculator" className="text-sky-600 hover:underline">Income Tracker</Link> &mdash; track directory revenue</li>
                     <li><Link href="/blog/freelance-contract-template" className="text-sky-600 hover:underline">Freelance Contract Template</Link> &mdash; for advertiser and partnership agreements</li>
                 </ul>
                 <p>
-                    More models: <Link href="/blog/how-to-make-money-fast" className="text-sky-600 hover:underline">how to make money fast</Link>.
+                    More models: <Link href="/blog/remote-side-hustles" className="text-sky-600 hover:underline">remote side hustles</Link> and <Link href="/blog/secret-websites-to-make-money" className="text-sky-600 hover:underline">secret websites to make money</Link>.
                 </p>
 
                 {/* FINAL CTA */}
