@@ -113,6 +113,7 @@ export const CLUSTERS: Cluster[] = [
     pillar: { href: '/1k-playbook', title: 'The $1K in 30 Days Playbook' },
     // Ordered as the client-acquisition workflow (drives the "Next:" chain).
     slugs: [
+      'how-to-start-freelancing-with-no-experience',
       'cold-email-templates',
       'freelance-proposal-template',
       'freelance-contract-template',
@@ -128,6 +129,8 @@ export const CLUSTERS: Cluster[] = [
       'how-to-make-money-fast',
       'how-to-make-money-with-a-website',
       'business-directory-website-make-money',
+      'remote-side-hustles',
+      'secret-websites-to-make-money',
     ],
   },
   {
