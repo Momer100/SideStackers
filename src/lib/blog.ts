@@ -56,6 +56,17 @@ const getTodayIsoDate = (): string => new Date().toISOString().split('T')[0];
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'hostinger-vs-godaddy',
+    title: 'Hostinger vs GoDaddy 2026: Which Is Better? (Third-Party Test Data)',
+    excerpt: 'Hostinger vs GoDaddy compared with third-party test data: 289ms vs 487ms TTFB, the GoDaddy SSL renewal trap, 3-year true cost, and which host wins for your site.',
+    category: 'Tools & Tech',
+    readTime: '16 min read',
+    publishedAt: '2026-07-24',
+    updatedAt: '2026-07-24',
+    author: 'SideStackers Editorial Team',
+    status: 'draft',
+  },
+  {
     slug: 'hostinger-vs-bluehost',
     title: 'Hostinger vs Bluehost 2026: Which Is Better? (Conflicting Test Data Explained)',
     excerpt: 'Hostinger vs Bluehost compared using multiple independent test sources. Honest breakdown of conflicting speed data, CDN differences, pricing, and which host fits your audience.',
