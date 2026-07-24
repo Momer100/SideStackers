@@ -56,6 +56,17 @@ const getTodayIsoDate = (): string => new Date().toISOString().split('T')[0];
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'hostinger-vs-bluehost',
+    title: 'Hostinger vs Bluehost 2026: Which Is Better? (Conflicting Test Data Explained)',
+    excerpt: 'Hostinger vs Bluehost compared using multiple independent test sources. Honest breakdown of conflicting speed data, CDN differences, pricing, and which host fits your audience.',
+    category: 'Tools & Tech',
+    readTime: '16 min read',
+    publishedAt: '2026-07-24',
+    updatedAt: '2026-07-24',
+    author: 'SideStackers Editorial Team',
+    status: 'draft',
+  },
+  {
     slug: 'remote-side-hustles',
     title: 'Remote Side Hustles 2026: 15 Ways to Make Money From Home (Honest Earnings)',
     excerpt: '15 realistic remote side hustles for 2026 with honest earnings data, from freelance writing and virtual assistance to affiliate marketing and digital products. Work from home.',
