@@ -56,6 +56,16 @@ const getTodayIsoDate = (): string => new Date().toISOString().split('T')[0];
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'business-directory-website-make-money',
+    title: 'How to Make Money With a Business Directory Website in 2026 (7 Revenue Models)',
+    excerpt: 'How business directory websites make money in 2026: 7 revenue models, realistic earnings ($100–$50,000+/month), profitable niches, startup costs, and a step-by-step build guide.',
+    category: 'Finance',
+    readTime: '15 min read',
+    publishedAt: '2026-07-24',
+    updatedAt: '2026-07-24',
+    author: 'SideStackers Editorial Team',
+  },
+  {
     slug: 'cold-email-templates',
     title: 'Cold Email Templates for Freelancers 2026: 9 Templates That Land Clients (Real Data)',
     excerpt: '9 proven cold email templates for freelancers, plus 2026 benchmark data on reply rates, follow-ups, and personalization. Copy, adapt, and land clients.',

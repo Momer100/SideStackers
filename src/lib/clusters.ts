@@ -126,6 +126,7 @@ export const CLUSTERS: Cluster[] = [
     slugs: [
       'how-to-make-money-fast',
       'how-to-make-money-with-a-website',
+      'business-directory-website-make-money',
     ],
   },
   {

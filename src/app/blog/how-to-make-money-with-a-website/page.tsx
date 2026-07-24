@@ -411,7 +411,7 @@ export default function HowToMakeMoneyWithAWebsitePost() {
                     A directory site lists businesses in a niche or location &mdash; &quot;best coffee shops in Portland,&quot; &quot;SaaS tools for accountants,&quot; &quot;dog groomers in Texas&quot; &mdash; and monetizes through featured listing fees, display ads, affiliate links, and lead generation combined.
                 </p>
                 <p>
-                    <strong>The revenue model:</strong> businesses pay $10&ndash;100+/month for featured placement; free listings attract the traffic that makes featured listings worth paying for. Directories target commercial searches with a format Google understands, and once built, individual listings require little upkeep.
+                    <strong>The revenue model:</strong> businesses pay $10&ndash;100+/month for featured placement; free listings attract the traffic that makes featured listings worth paying for. Directories target commercial searches with a format Google understands, and once built, individual listings require little upkeep. For the full breakdown &mdash; all 7 revenue models, profitable niches, and a step-by-step build guide &mdash; see <Link href="/blog/business-directory-website-make-money" className="text-sky-600 hover:underline">how to make money with a business directory website</Link>.
                 </p>
 
                 <h2 className="text-3xl font-bold tracking-tight text-slate-900 mt-16 mb-6">Method 12: Web Design Services (Make Money Building Websites for Others)</h2>
