@@ -56,6 +56,17 @@ const getTodayIsoDate = (): string => new Date().toISOString().split('T')[0];
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'hostinger-coupon',
+    title: 'Hostinger Coupon & Discount 2026: How to Get the Lowest Price (No Code Needed)',
+    excerpt: "How to get Hostinger's lowest price in 2026 — the discount applies automatically, no coupon code needed. Honest guide for first-time users, students, and renewals.",
+    category: 'Tools & Tech',
+    readTime: '14 min read',
+    publishedAt: '2026-07-24',
+    updatedAt: '2026-07-24',
+    author: 'SideStackers Editorial Team',
+    status: 'draft',
+  },
+  {
     slug: 'hostinger-vs-godaddy',
     title: 'Hostinger vs GoDaddy 2026: Which Is Better? (Third-Party Test Data)',
     excerpt: 'Hostinger vs GoDaddy compared with third-party test data: 289ms vs 487ms TTFB, the GoDaddy SSL renewal trap, 3-year true cost, and which host wins for your site.',

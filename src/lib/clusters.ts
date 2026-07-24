@@ -56,6 +56,7 @@ export const CLUSTERS: Cluster[] = [
       'hostinger-vs-hostgator',
       'hostinger-vs-bluehost',
       'hostinger-vs-godaddy',
+      'hostinger-coupon',
     ],
   },
   {
