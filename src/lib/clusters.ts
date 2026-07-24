@@ -49,6 +49,7 @@ export const CLUSTERS: Cluster[] = [
     icon: Server,
     pillar: { href: '/blog/hostinger-review', title: 'Hostinger Review 2026: Is It Good?' },
     slugs: [
+      'best-web-hosting-for-beginners',
       'hostinger-review',
       'hostinger-vs-namecheap',
       'hostinger-vs-siteground',

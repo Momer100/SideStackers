@@ -56,6 +56,16 @@ const getTodayIsoDate = (): string => new Date().toISOString().split('T')[0];
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'best-web-hosting-for-beginners',
+    title: 'Best Web Hosting for Beginners 2026: Tested & Compared (Freelancers & Bloggers)',
+    excerpt: 'The best web hosting for beginners in 2026 compared: Hostinger, SiteGround, Bluehost and more, with real test data, honest pricing, and clear picks by situation.',
+    category: 'Tools & Tech',
+    readTime: '16 min read',
+    publishedAt: '2026-07-24',
+    updatedAt: '2026-07-24',
+    author: 'SideStackers Editorial Team',
+  },
+  {
     slug: 'business-directory-website-make-money',
     title: 'How to Make Money With a Business Directory Website in 2026 (7 Revenue Models)',
     excerpt: 'How business directory websites make money in 2026: 7 revenue models, realistic earnings ($100–$50,000+/month), profitable niches, startup costs, and a step-by-step build guide.',
