@@ -56,6 +56,17 @@ const getTodayIsoDate = (): string => new Date().toISOString().split('T')[0];
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'side-hustles-for-women',
+    title: 'Side Hustles for Women 2026: 12 Realistic Options (With Honest Earnings)',
+    excerpt: '12 realistic side hustles for women with honest earnings data, how to start each, and who they suit. Covers freelance writing, VA work, design, UGC, and more.',
+    category: 'Finance',
+    readTime: '15 min read',
+    publishedAt: '2026-07-24',
+    updatedAt: '2026-07-24',
+    author: 'SideStackers Editorial Team',
+    status: 'draft',
+  },
+  {
     slug: 'how-to-become-a-freelance-writer',
     title: 'How to Become a Freelance Writer in 2026 (No Experience Needed): The Realistic Path',
     excerpt: 'How to become a freelance writer with no experience: choose a niche, build samples, set rates, and land your first client. Real 2026 earnings data and a step-by-step path.',

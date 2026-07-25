@@ -133,6 +133,7 @@ export const CLUSTERS: Cluster[] = [
       'remote-side-hustles',
       'secret-websites-to-make-money',
       'how-to-become-a-freelance-writer',
+      'side-hustles-for-women',
     ],
   },
   {
