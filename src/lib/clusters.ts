@@ -132,6 +132,7 @@ export const CLUSTERS: Cluster[] = [
       'business-directory-website-make-money',
       'remote-side-hustles',
       'secret-websites-to-make-money',
+      'how-to-become-a-freelance-writer',
     ],
   },
   {

@@ -56,6 +56,17 @@ const getTodayIsoDate = (): string => new Date().toISOString().split('T')[0];
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'how-to-become-a-freelance-writer',
+    title: 'How to Become a Freelance Writer in 2026 (No Experience Needed): The Realistic Path',
+    excerpt: 'How to become a freelance writer with no experience: choose a niche, build samples, set rates, and land your first client. Real 2026 earnings data and a step-by-step path.',
+    category: 'Freelance Guides',
+    readTime: '16 min read',
+    publishedAt: '2026-07-24',
+    updatedAt: '2026-07-24',
+    author: 'SideStackers Editorial Team',
+    status: 'draft',
+  },
+  {
     slug: 'hostinger-coupon',
     title: 'Hostinger Coupon & Discount 2026: How to Get the Lowest Price (No Code Needed)',
     excerpt: "How to get Hostinger's lowest price in 2026 — the discount applies automatically, no coupon code needed. Honest guide for first-time users, students, and renewals.",
