@@ -56,6 +56,17 @@ const getTodayIsoDate = (): string => new Date().toISOString().split('T')[0];
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'how-to-make-money-as-a-college-student',
+    title: 'How to Make Money as a College Student in 2026: 15 Realistic Ways (Honest Earnings)',
+    excerpt: '15 realistic ways for college students to make money in 2026 with honest earnings data, plus the financial aid and tax rules most guides skip. Online and campus options.',
+    category: 'Finance',
+    readTime: '16 min read',
+    publishedAt: '2026-07-24',
+    updatedAt: '2026-07-24',
+    author: 'SideStackers Editorial Team',
+    status: 'draft',
+  },
+  {
     slug: 'side-hustles-for-women',
     title: 'Side Hustles for Women 2026: 12 Realistic Options (With Honest Earnings)',
     excerpt: '12 realistic side hustles for women with honest earnings data, how to start each, and who they suit. Covers freelance writing, VA work, design, UGC, and more.',
