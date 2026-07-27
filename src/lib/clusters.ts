@@ -116,6 +116,7 @@ export const CLUSTERS: Cluster[] = [
     slugs: [
       'how-to-start-freelancing-with-no-experience',
       'cold-email-templates',
+      'cold-email-subject-lines',
       'freelance-proposal-template',
       'freelance-contract-template',
       'client-onboarding-checklist',

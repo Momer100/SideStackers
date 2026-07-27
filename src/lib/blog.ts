@@ -56,6 +56,17 @@ const getTodayIsoDate = (): string => new Date().toISOString().split('T')[0];
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'cold-email-subject-lines',
+    title: 'Cold Email Subject Lines 2026: 30 That Get Opened (Real Data)',
+    excerpt: '30 proven cold email subject line formulas plus the 2026 data on length, personalization, and format that drive opens. Built for freelancers landing clients.',
+    category: 'Freelance Guides',
+    readTime: '13 min read',
+    publishedAt: '2026-07-24',
+    updatedAt: '2026-07-24',
+    author: 'SideStackers Editorial Team',
+    status: 'draft',
+  },
+  {
     slug: 'how-to-make-money-as-a-college-student',
     title: 'How to Make Money as a College Student in 2026: 15 Realistic Ways (Honest Earnings)',
     excerpt: '15 realistic ways for college students to make money in 2026 with honest earnings data, plus the financial aid and tax rules most guides skip. Online and campus options.',
