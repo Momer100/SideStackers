@@ -19,11 +19,9 @@ import {
   ArrowRight,
   X,
   ShieldCheck,
-  Flame,
   ChevronDown,
 } from 'lucide-react';
 import { GUMROAD_PRODUCTS, gumroadUrl } from '@/lib/promos';
-import { CountdownText } from '@/components/LaunchOffer';
 
 const { paidPlaybook, freeGuide } = GUMROAD_PRODUCTS;
 const buyUrl = gumroadUrl(paidPlaybook.baseUrl, { medium: 'product', campaign: '1k-playbook' });
@@ -41,7 +39,7 @@ export const metadata: Metadata = {
     absolute: 'How to Get Your First Freelance Client in 30 Days | $1K Playbook',
   },
   description:
-    'The day-by-day system to land your first paying freelance client in 30 days. Scripts, proposal templates & pricing formulas. Start earning. $19 launch price.',
+    'The day-by-day system to land your first paying freelance client in 30 days. Scripts, proposal templates & pricing formulas. Start earning. $29 (regularly $49).',
   alternates: {
     canonical: 'https://www.sidestackers.com/1k-playbook',
   },
@@ -133,7 +131,7 @@ const faqs = [
   },
   {
     q: 'How much does it cost?',
-    a: `$${paidPlaybook.price} — a limited-time launch price. When the launch ends it returns to $${paidPlaybook.listPrice}. That’s less than most freelancers charge for a single hour. If it helps you land even one client, it pays for itself many times over on the first project.`,
+    a: `$${paidPlaybook.price} (regularly $${paidPlaybook.listPrice}) — that’s less than most freelancers charge for a single hour. If it helps you land even one client, it pays for itself many times over on the first project.`,
   },
   {
     q: 'Can I get a refund?',
@@ -217,26 +215,6 @@ function BuyButton({
   );
 }
 
-function LaunchBanner({ tone = 'light' }: { tone?: 'light' | 'dark' }) {
-  const styles =
-    tone === 'dark'
-      ? 'border-rose-400/40 bg-rose-500/15 text-rose-200'
-      : 'border-rose-200 bg-rose-50 text-rose-700';
-  return (
-    <div
-      className={`inline-flex flex-wrap items-center justify-center gap-x-2 gap-y-1 rounded-full border px-4 py-1.5 text-sm font-semibold ${styles}`}
-    >
-      <span className="inline-flex items-center gap-1.5 motion-safe:animate-pulse">
-        <Flame className="h-4 w-4 shrink-0" /> Limited-time launch
-      </span>
-      <span>
-        &middot; ${paidPlaybook.price} now, then ${paidPlaybook.listPrice} &middot; ends in{' '}
-        <CountdownText />
-      </span>
-    </div>
-  );
-}
-
 export default function PlaybookPage() {
   return (
     <div className="relative min-h-screen bg-gradient-to-br from-slate-50 via-white to-slate-100 pb-24 lg:pb-0">
@@ -268,9 +246,6 @@ export default function PlaybookPage() {
           </p>
           <div className="mt-8">
             <PriceTag />
-          </div>
-          <div className="mt-5 flex justify-center">
-            <LaunchBanner />
           </div>
           <div className="mt-6">
             <BuyButton label={`Get the $1K Playbook — $${paidPlaybook.price}`} className="px-8 py-6" />
@@ -460,9 +435,6 @@ export default function PlaybookPage() {
           <div className="mt-7">
             <PriceTag align="start" />
           </div>
-          <div className="mt-4">
-            <LaunchBanner />
-          </div>
           <div className="mt-6">
             <BuyButton label={`Get Instant Access — $${paidPlaybook.price}`} />
           </div>
@@ -572,9 +544,6 @@ export default function PlaybookPage() {
                 You can keep guessing, keep sending pitches into the void, and keep waiting. Or you can
                 follow a proven day-by-day plan and land your first paying client in the next 30 days.
               </p>
-            </div>
-            <div className="mt-6 flex justify-center">
-              <LaunchBanner tone="dark" />
             </div>
             <div className="mt-6 flex flex-wrap items-center justify-center gap-3">
               <span className="text-lg font-medium text-slate-400 line-through">${paidPlaybook.listPrice}</span>

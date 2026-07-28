@@ -4,19 +4,17 @@
 
 export const GUMROAD_PRODUCTS = {
   /**
-   * "$1K in 30 Days" playbook. Limited-time launch price $19 until LAUNCH_ENDS_AT, then it
-   * returns to the $49 `listPrice`. Set Gumroad's auto-applied 30DAYS offer to $19 and set it to
-   * EXPIRE on LAUNCH_ENDS_AT (Gumroad offer codes support an end date) so checkout auto-reverts to
-   * $49 exactly when the site does.
+   * "$1K in 30 Days" playbook. Sells at $29, shown as a discount off the $49 `listPrice`.
+   * Keep Gumroad's auto-applied 30DAYS offer set to $29 so checkout matches the site.
    */
   paidPlaybook: {
     name: '$1K in 30 Days Playbook',
     baseUrl: 'https://momer8924.gumroad.com/l/uivyid/30DAYS',
-    /** Post-launch price, shown struck-through while the launch offer is live. */
+    /** Regular price, shown struck-through next to the current sale price. */
     listPrice: 49,
-    /** Current launch price. Keep Gumroad's auto-applied 30DAYS offer set to this. */
-    price: 19,
-    discountLabel: 'Launch price',
+    /** Current sale price. Keep Gumroad's auto-applied 30DAYS offer set to this. */
+    price: 29,
+    discountLabel: 'Sale price',
   },
   /** Free "First $500 in 14 Days" guide — delivered after Kit email capture. */
   freeGuide: {
@@ -26,13 +24,14 @@ export const GUMROAD_PRODUCTS = {
 } as const;
 
 /**
- * When the $19 launch price ends and the playbook returns to $49. ONE fixed timestamp drives every
- * countdown across the site. Change this date AND set Gumroad's 30DAYS offer to expire on it so
- * checkout matches the page automatically.
+ * Dormant launch machinery. The limited-time launch has ended and no countdown is rendered anymore,
+ * but this fixed timestamp + helper (and the LaunchOffer component) are kept so a future relaunch is
+ * a one-line change: set a future date here, re-add the LaunchOffer bar/banners, and set Gumroad's
+ * 30DAYS offer to expire on it.
  */
 export const LAUNCH_ENDS_AT = new Date('2026-07-27T23:59:00-04:00').getTime();
 
-/** True while the launch price is still live. */
+/** True while a launch price is live (unused while no launch is running). */
 export const isLaunchActive = (): boolean => Date.now() < LAUNCH_ENDS_AT;
 
 export type PromoMedium = 'blog' | 'sidebar' | 'tool' | 'product' | 'email-redirect';
@@ -66,8 +65,6 @@ export interface PromotedItem {
   /** Highlighted (dark) card in the sidebar. */
   highlight?: boolean;
   priceNote?: string;
-  /** Render with the urgent LaunchOffer treatment (red badge + live countdown) instead of a plain card. */
-  urgent?: boolean;
 }
 
 /**
@@ -77,7 +74,7 @@ export interface PromotedItem {
 export const promotedItems: PromotedItem[] = [
   {
     id: '1k-playbook',
-    badge: 'Limited-time launch',
+    badge: 'Flagship',
     title: 'Make $1,000 in Your First 30 Days',
     description:
       'The day-by-day system to land premium clients: proposal templates, pricing formulas, and word-for-word scripts.',
@@ -85,7 +82,7 @@ export const promotedItems: PromotedItem[] = [
     href: '/1k-playbook',
     kind: 'internal',
     highlight: true,
-    urgent: true,
+    priceNote: 'Now $29 · was $49',
   },
   {
     id: 'free-guide',

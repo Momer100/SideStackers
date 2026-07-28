@@ -4,7 +4,6 @@ import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { ArrowRight } from 'lucide-react';
 import { promotedItems, gumroadUrl, type PromotedItem } from '@/lib/promos';
-import { LaunchOffer } from '@/components/LaunchOffer';
 
 function trackClick(item: PromotedItem, pathname: string) {
     if (typeof window !== 'undefined' && (window as any).gtag) {
@@ -24,9 +23,6 @@ export function PostSidebar() {
                 From SideStackers
             </p>
             {promotedItems.map((item) => {
-                if (item.urgent) {
-                    return <LaunchOffer key={item.id} variant="card" />;
-                }
                 const href =
                     item.kind === 'gumroad'
                         ? gumroadUrl(item.href, { medium: 'sidebar', campaign: pathname })

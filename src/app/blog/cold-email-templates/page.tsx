@@ -75,7 +75,7 @@ export default function ColdEmailTemplatesPost() {
                 <p>We&apos;ll show you the exact structure, the subject lines that get opened, and the follow-up sequence that generates nearly half of all replies &mdash; the part almost everyone skips.</p>
 
                 <div className="bg-emerald-50 border-l-4 border-emerald-500 p-4 rounded-r-lg my-6 text-sm text-emerald-900">
-                    <strong>These 9 templates will get you started.</strong> But landing your first $1,000 takes the right targeting, pricing, and follow-up sequence working together. The <a href={playbookUrl} target="_blank" rel="noopener noreferrer" className="font-bold underline hover:text-emerald-700">&ldquo;Make $1,000 in Your First 30 Days&rdquo; playbook</a> is the complete day-by-day client-landing system ($19). More on it below.
+                    <strong>These 9 templates will get you started.</strong> But landing your first $1,000 takes the right targeting, pricing, and follow-up sequence working together. The <a href={playbookUrl} target="_blank" rel="noopener noreferrer" className="font-bold underline hover:text-emerald-700">&ldquo;Make $1,000 in Your First 30 Days&rdquo; playbook</a> is the complete day-by-day client-landing system ($29). More on it below.
                 </div>
 
                 {/* ── 2026 DATA ── */}

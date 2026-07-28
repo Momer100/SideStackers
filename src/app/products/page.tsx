@@ -16,12 +16,10 @@ import {
   FileText,
   Check,
   ArrowRight,
-  Flame,
   Gift,
 } from 'lucide-react';
 import { tools } from '@/lib/tools';
 import { GUMROAD_PRODUCTS, gumroadUrl } from '@/lib/promos';
-import { CountdownText } from '@/components/LaunchOffer';
 
 const { paidPlaybook, freeGuide } = GUMROAD_PRODUCTS;
 const freeGuideUrl = gumroadUrl(freeGuide.baseUrl, {
@@ -140,15 +138,6 @@ export default function ProductsPage() {
                 </CardDescription>
               </CardHeader>
               <CardContent className="flex flex-wrap items-center justify-between gap-4">
-                <div className="flex w-full flex-wrap items-center gap-x-2 gap-y-1 rounded-lg border border-rose-200 bg-rose-50 px-3 py-2 text-xs font-semibold text-rose-700">
-                  <span className="inline-flex items-center gap-1.5 motion-safe:animate-pulse">
-                    <Flame className="h-4 w-4 shrink-0" /> Limited-time launch
-                  </span>
-                  <span>
-                    &middot; ${paidPlaybook.price} now, then ${paidPlaybook.listPrice} &middot; ends in{' '}
-                    <CountdownText />
-                  </span>
-                </div>
                 <div className="flex items-baseline gap-2">
                   <span className="text-lg font-medium text-slate-400 line-through">
                     ${paidPlaybook.listPrice}
