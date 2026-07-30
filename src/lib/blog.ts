@@ -331,12 +331,12 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "copywriting-portfolio-examples",
-    title: "15 Copywriting Portfolio Examples That Actually Win Clients (2026)",
-    excerpt: "15 real copywriting portfolio examples from beginners to six-figure writers. Includes templates, pricing strategies, and how to build a portfolio with zero clients.",
+    title: "Copywriter Portfolio Examples: 11 Real Ones (2026)",
+    excerpt: "Eleven real, live copywriter portfolio examples, each linked and last checked July 2026. See the platform, what each does well, and what it gets wrong.",
     category: "Copywriting",
-    readTime: "35 min read",
+    readTime: "13 min read",
     publishedAt: "2026-04-05",
-    updatedAt: "2026-04-05",
+    updatedAt: "2026-07-30",
     author: "SideStackers Team"
   },
   {
