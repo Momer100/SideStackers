@@ -3,7 +3,7 @@ import { PostShell } from '@/components/blog/post-shell';
 import Link from 'next/link';
 import Image from 'next/image';
 import { GetPaidKitPromo } from '@/components/LeadMagnet/GetPaidKitPromo';
-import { ArrowRight, Check, X, Shield, FileText, Briefcase, BarChart, Code, Target, Calculator, Globe, Layers, Zap, Server } from 'lucide-react';
+import { ArrowRight, Check, X, Shield, FileText, Briefcase, BarChart, Code, Calculator, Globe, Layers, Zap, Server } from 'lucide-react';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 
 export const metadata = postMetadata('web-developer-rates');
@@ -87,19 +87,6 @@ export default function WebDeveloperRatesPost() {
                     </div>
                 </div>
 
-                {/* E-E-A-T Block */}
-                <div className="bg-slate-900 text-slate-100 rounded-2xl p-6 border border-slate-700 my-8">
-                    <div className="flex items-start gap-4">
-                        <div className="bg-emerald-500/20 p-2.5 rounded-xl shrink-0"><Shield className="w-6 h-6 text-emerald-400" /></div>
-                        <div className="space-y-4">
-                            <h2 className="text-lg font-bold text-white !mt-0 !mb-0">Why You Can Trust This Guide</h2>
-                            <p className="text-sm text-slate-300 !mt-0 !mb-0">
-                                This guide is based on <strong>published freelance web developer rate data</strong> (2019-2026), analysis of public job posts across Upwork, Toptal, and Contra, and published pricing for client projects ($5K-75K budgets). It also tracks how AI tools (GitHub Copilot, ChatGPT) affected rates from 2022-2026 and tech stack pricing across 15 frameworks. Additional data from the <a href="https://www.bls.gov/ooh/computer-and-information-technology/web-developers.htm" target="_blank" rel="noopener noreferrer" className="text-emerald-300 underline hover:text-emerald-200">Bureau of Labor Statistics</a> and <a href="https://survey.stackoverflow.co/2024/" target="_blank" rel="noopener noreferrer" className="text-emerald-300 underline hover:text-emerald-200">Stack Overflow Developer Survey</a>. Last verified March 2026.
-                            </p>
-                        </div>
-                    </div>
-                </div>
-
                 {/* Rates by Experience */}
                 <h2>Web Developer Rates by Experience Level</h2>
                 <div className="my-8 rounded-xl overflow-hidden border border-slate-200">
@@ -155,12 +142,7 @@ export default function WebDeveloperRatesPost() {
                     <li className="flex items-center gap-2"><strong className="w-32">Tech stack:</strong> Advanced React, microservices, Docker, CI/CD, AWS/GCP</li>
                     <li className="flex items-start gap-2"><strong className="w-32 shrink-0">Typical work:</strong> <span>Complex web apps, platform migrations, architecture design, performance tuning</span></li>
                 </ul>
-                <div className="grid md:grid-cols-2 gap-6 my-8">
-                    <div className="bg-slate-900 p-6 rounded-xl border border-slate-700 text-slate-100">
-                        <h4 className="mt-0 mb-4 text-white flex items-center gap-2"><Target className="w-5 h-5 text-emerald-400" /> Value-Based Example</h4>
-                        <p className="text-sm text-slate-300">David charges <strong>$35,000 to rebuild a SaaS auth + payment system</strong>. It takes 180 hours over 8 weeks.</p>
-                        <p className="text-sm text-slate-300 mb-0"><strong>Why clients pay it:</strong> Payment failures dropped from 8% to 0.3% (saves $39K/month). OAuth enabled enterprise sales ($180K ARR). ROI: 6.2X return in 3 months.</p>
-                    </div>
+                <div className="my-8 max-w-md">
                     <div className="bg-slate-100 p-6 rounded-xl border border-slate-200">
                         <h4 className="mt-0 mb-4 text-slate-800">Senior Project Rates</h4>
                         <ul className="space-y-2 mb-0 text-slate-700 text-sm">
@@ -386,25 +368,22 @@ export default function WebDeveloperRatesPost() {
                     </ul>
                 </div>
 
-                {/* Real Examples */}
-                <h2>Real Web Developer Pricing Examples</h2>
-                <div className="grid md:grid-cols-2 gap-6 my-8">
-                    {[
-                        { level: 'MID-LEVEL (4 YRS)', color: 'text-sky-400', name: 'Marcus, React/Next.js', model: '$18K per SaaS MVP', income: '$216,000/yr (12-15 projects)', why: 'Niched into B2B SaaS. Switched from $45/hr WordPress to $115/hr React project pricing. Works 35 hrs/week.' },
-                        { level: 'SENIOR (7 YRS)', color: 'text-emerald-400', name: 'Sarah, Shopify Specialist', model: '$22K per custom build', income: '$330,000/yr (15-18 projects)', why: 'E-commerce brands have clear ROI metrics. Her redesigns increase conversions 50-75%. Fee pays for itself in 2 weeks.' },
-                        { level: 'MID-LEVEL (5 YRS)', color: 'text-purple-400', name: 'Jennifer, WordPress Agencies', model: '$6,800/mo × 3 retainers', income: '$245,000/yr (steady retainers)', why: 'White-labels for 3 agencies. No end-client drama. Delivers 3-4 sites/month. Finishes in 60-70 hrs (effective $97-113/hr).' },
-                        { level: 'SPECIALIST (9 YRS)', color: 'text-amber-400', name: 'David, Blockchain/Web3', model: '$75K per dApp', income: '$450,000/yr (6-8 projects)', why: 'Smart contract bugs lose millions. His code has never been exploited. Clients building NFT platforms can\'t afford a junior.' },
-                    ].map((ex) => (
-                        <div key={ex.name} className="bg-slate-900 border border-slate-700 rounded-xl p-6 shadow-md shadow-slate-900/50">
-                            <div className={`${ex.color} text-sm font-bold mb-2`}>{ex.level}</div>
-                            <h4 className="text-white mt-0 mb-4 border-b border-slate-700 pb-4">{ex.name}</h4>
-                            <div className="space-y-4">
-                                <div><p className="text-slate-400 text-sm mb-1 uppercase font-semibold">Pricing Model</p><p className="text-slate-100 font-medium m-0">{ex.model}</p></div>
-                                <div><p className="text-slate-400 text-sm mb-1 uppercase font-semibold">Annual Income</p><p className="text-slate-100 font-medium m-0">{ex.income}</p></div>
-                                <div><p className="text-slate-400 text-sm mb-1 uppercase font-semibold">Why it works</p><p className="text-slate-300 text-sm m-0">{ex.why}</p></div>
-                            </div>
-                        </div>
-                    ))}
+                {/* Rate Benchmarks */}
+                <h2>Web Developer Rate Benchmarks</h2>
+                <p>These are the published data sources behind the ranges in this guide — one salaried-wage benchmark and two freelance/comp-survey sources.</p>
+                <div className="grid md:grid-cols-3 gap-4 my-8">
+                    <div className="bg-white border border-slate-200 rounded-xl p-6 shadow-sm">
+                        <h4 className="mt-0 mb-2 text-slate-900 border-b pb-2"><a href="https://www.bls.gov/ooh/computer-and-information-technology/web-developers.htm" target="_blank" rel="noopener noreferrer" className="text-slate-900 underline hover:text-sky-700">US Bureau of Labor Statistics</a></h4>
+                        <p className="text-sm text-slate-600 mb-0">Median wage $90,930/yr for web developers ($98,090 for web &amp; digital interface designers), May 2024; top 10% above $162,870. Salaried-employee pay, not freelance rates.</p>
+                    </div>
+                    <div className="bg-white border border-slate-200 rounded-xl p-6 shadow-sm">
+                        <h4 className="mt-0 mb-2 text-slate-900 border-b pb-2"><a href="https://www.upwork.com/hire/web-developers/cost/" target="_blank" rel="noopener noreferrer" className="text-slate-900 underline hover:text-sky-700">Upwork</a></h4>
+                        <p className="text-sm text-slate-600 mb-0">Cost-to-hire data: freelance web developers typically $15-50/hr. Entry-level $15-25/hr, intermediate $30-50/hr, expert $50-200/hr. Freelance platform pricing, not salary.</p>
+                    </div>
+                    <div className="bg-white border border-slate-200 rounded-xl p-6 shadow-sm">
+                        <h4 className="mt-0 mb-2 text-slate-900 border-b pb-2"><a href="https://survey.stackoverflow.co/2024/" target="_blank" rel="noopener noreferrer" className="text-slate-900 underline hover:text-sky-700">Stack Overflow Developer Survey 2024</a></h4>
+                        <p className="text-sm text-slate-600 mb-0">Self-reported developer compensation by role, experience level, and region.</p>
+                    </div>
                 </div>
 
                 {/* Industry Rates */}
