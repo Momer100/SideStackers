@@ -3,7 +3,7 @@ import { PostShell } from '@/components/blog/post-shell';
 import Link from 'next/link';
 import Image from 'next/image';
 import { GetPaidKitPromo } from '@/components/LeadMagnet/GetPaidKitPromo';
-import { ArrowRight, Check, X, Shield, FileText, Briefcase, BarChart, PenTool, Target, Calculator, Camera } from 'lucide-react';
+import { ArrowRight, Check, X, Shield, FileText, Briefcase, BarChart, PenTool, Calculator, Camera } from 'lucide-react';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { Button } from '@/components/ui/button';
 
@@ -99,19 +99,6 @@ export default function CopywriterRatesPost() {
                     </div>
                 </div>
 
-                {/* E-E-A-T Block */}
-                <div className="bg-slate-900 text-slate-100 rounded-2xl p-6 border border-slate-700 my-8">
-                    <div className="flex items-start gap-4">
-                        <div className="bg-emerald-500/20 p-2.5 rounded-xl shrink-0"><Shield className="w-6 h-6 text-emerald-400" /></div>
-                        <div className="space-y-4">
-                            <h2 className="text-lg font-bold text-white !mt-0 !mb-0">Why You Can Trust This Guide</h2>
-                            <p className="text-sm text-slate-300 !mt-0 !mb-0">
-                                This guide is based on <strong>published copywriting rate data</strong> (2019-2026), analysis of public job posts, and pricing evolution tracked as AI tools entered the market, cross-referenced against rates publicly listed by working copywriters. Additional baseline data sourced from the <a href="https://www.bls.gov/ooh/media-and-communication/writers-and-authors.htm" target="_blank" rel="noopener noreferrer" className="text-emerald-300 underline hover:text-emerald-200">Bureau of Labor Statistics</a>, <a href="https://contentmarketinginstitute.com/" target="_blank" rel="noopener noreferrer" className="text-emerald-300 underline hover:text-emerald-200">Content Marketing Institute</a> surveys, and the <a href="https://www.the-efa.org/rates/" target="_blank" rel="noopener noreferrer" className="text-emerald-300 underline hover:text-emerald-200">Editorial Freelancers Association</a> rate charts. Last verified March 2026.
-                            </p>
-                        </div>
-                    </div>
-                </div>
-
                 {/* Section 1 */}
                 <h2>Copywriter Rates by Experience Level</h2>
 
@@ -175,13 +162,8 @@ export default function CopywriterRatesPost() {
 
                 <p>Expert copywriters command premium rates through proven conversion results. You have case studies showing your copy generated $100K-1M+ in revenue. Clients hire you for outcomes, not output.</p>
 
-                <div className="grid md:grid-cols-2 gap-6 my-8">
-                    <div className="bg-slate-900 p-6 rounded-xl border border-slate-700 text-slate-100">
-                        <h4 className="mt-0 mb-4 text-white flex items-center gap-2"><Target className="w-5 h-5 text-emerald-400" /> Value-Based Example</h4>
-                        <p className="text-sm text-slate-300">Rachel charges <strong>$5,000 for sales page copy</strong> (flat project fee). It takes her 15 hours total (interview, research, drafting, revisions). At $90/hr, she&apos;d charge only $1,350.</p>
-                        <p className="text-sm text-slate-300 mb-0"><strong>Why clients pay it:</strong> Her previous sales page generated $340,000 in sales over 90 days. The $5,000 fee returned $68 for every $1 spent. It&apos;s an investment.</p>
-                    </div>
-                    <div className="bg-slate-100 p-6 rounded-xl border border-slate-200">
+                <div className="my-8">
+                    <div className="bg-slate-100 p-6 rounded-xl border border-slate-200 max-w-md">
                         <h4 className="mt-0 mb-4 text-slate-800">Expert Project Rates</h4>
                         <ul className="space-y-2 mb-0 text-slate-700 text-sm">
                             <li className="flex justify-between border-b border-slate-200 pb-2"><span>Long-form sales page</span> <strong>$3k-8k</strong></li>
@@ -456,64 +438,30 @@ export default function CopywriterRatesPost() {
                     </ul>
                 </div>
 
-                {/* Real Examples */}
-                <h2>Real-Life Copywriting Pricing Examples</h2>
-                <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 my-8">
-                    <div className="bg-slate-900 border border-slate-700 rounded-xl p-6 shadow-md shadow-slate-900/50">
-                        <div className="text-emerald-400 text-sm font-bold mb-2">BEGINNER (1 YR)</div>
-                        <h4 className="text-white mt-0 mb-4 border-b border-slate-700 pb-4">Jennifer, B2B Blog Writer</h4>
-                        <div className="space-y-4">
-                            <div>
-                                <p className="text-slate-400 text-sm mb-1 uppercase font-semibold">Pricing Model</p>
-                                <p className="text-slate-100 font-medium m-0">$400 per 1,500-word post</p>
-                            </div>
-                            <div>
-                                <p className="text-slate-400 text-sm mb-1 uppercase font-semibold">Monthly Income</p>
-                                <p className="text-slate-100 font-medium m-0">$6,400 (16 posts/mo)</p>
-                            </div>
-                            <div>
-                                <p className="text-slate-400 text-sm mb-1 uppercase font-semibold">Why it works</p>
-                                <p className="text-slate-300 text-sm m-0">She bundles posts into 4-post retainers ($1,600/mo) for 4 tech startups, ensuring completely stable income.</p>
-                            </div>
-                        </div>
+                {/* Rate Benchmarks */}
+                <h2>Copywriter Rate Benchmarks</h2>
+                <p>Here&apos;s how copywriter pay compares across three independent sources — one covering salaried employees, two covering freelancers.</p>
+                <div className="grid md:grid-cols-3 gap-6 my-8">
+                    <div className="bg-white border border-slate-200 rounded-xl p-6 shadow-sm">
+                        <div className="bg-slate-100 p-2.5 rounded-xl w-fit mb-4"><BarChart className="w-5 h-5 text-slate-600" /></div>
+                        <div className="text-xs font-bold uppercase tracking-wide text-slate-400 mb-1">Salaried employees</div>
+                        <h4 className="mt-0 mb-2 text-slate-900">Bureau of Labor Statistics</h4>
+                        <p className="text-sm text-slate-600 mb-4">BLS lists copywriters under its "writers and authors" occupation. Median wage: <strong>$72,270/yr</strong> (May 2024). Top 10% earn over <strong>$133,680</strong>.</p>
+                        <a href="https://www.bls.gov/ooh/media-and-communication/writers-and-authors.htm" target="_blank" rel="noopener noreferrer" className="text-sm font-semibold text-emerald-600 underline">View BLS data →</a>
                     </div>
-
-                    <div className="bg-slate-900 border border-slate-700 rounded-xl p-6 shadow-md shadow-slate-900/50">
-                        <div className="text-sky-400 text-sm font-bold mb-2">EXPERT (6 YRS)</div>
-                        <h4 className="text-white mt-0 mb-4 border-b border-slate-700 pb-4">Marcus, SaaS Landing Pages</h4>
-                        <div className="space-y-4">
-                            <div>
-                                <p className="text-slate-400 text-sm mb-1 uppercase font-semibold">Pricing Model</p>
-                                <p className="text-slate-100 font-medium m-0">$4,500 per landing page</p>
-                            </div>
-                            <div>
-                                <p className="text-slate-400 text-sm mb-1 uppercase font-semibold">Monthly Income</p>
-                                <p className="text-slate-100 font-medium m-0">$13,500 (3 projects/mo)</p>
-                            </div>
-                            <div>
-                                <p className="text-slate-400 text-sm mb-1 uppercase font-semibold">Why it works</p>
-                                <p className="text-slate-300 text-sm m-0">He charges high rates because his copy has a proven track record of converting 15-20% higher than internal teams.</p>
-                            </div>
-                        </div>
+                    <div className="bg-white border border-slate-200 rounded-xl p-6 shadow-sm">
+                        <div className="bg-slate-100 p-2.5 rounded-xl w-fit mb-4"><FileText className="w-5 h-5 text-slate-600" /></div>
+                        <div className="text-xs font-bold uppercase tracking-wide text-slate-400 mb-1">Freelancers</div>
+                        <h4 className="mt-0 mb-2 text-slate-900">Editorial Freelancers Association</h4>
+                        <p className="text-sm text-slate-600 mb-4">Member-surveyed rate ranges for freelance editorial and copywriting work, broken down by project type.</p>
+                        <a href="https://www.the-efa.org/rates/" target="_blank" rel="noopener noreferrer" className="text-sm font-semibold text-emerald-600 underline">View EFA rate chart →</a>
                     </div>
-
-                    <div className="bg-slate-900 border border-slate-700 rounded-xl p-6 shadow-md shadow-slate-900/50">
-                        <div className="text-purple-400 text-sm font-bold mb-2">SPECIALIST (8 YRS)</div>
-                        <h4 className="text-white mt-0 mb-4 border-b border-slate-700 pb-4">Sarah, Email Funnels</h4>
-                        <div className="space-y-4">
-                            <div>
-                                <p className="text-slate-400 text-sm mb-1 uppercase font-semibold">Pricing Model</p>
-                                <p className="text-slate-100 font-medium m-0">$10k setup + 2% rev share</p>
-                            </div>
-                            <div>
-                                <p className="text-slate-400 text-sm mb-1 uppercase font-semibold">Monthly Income</p>
-                                <p className="text-slate-100 font-medium m-0">$25,000+ (mostly royalties)</p>
-                            </div>
-                            <div>
-                                <p className="text-slate-400 text-sm mb-1 uppercase font-semibold">Why it works</p>
-                                <p className="text-slate-300 text-sm m-0">She writes aggressively converting welcome sequences for e-commerce brands doing $5M+/year.</p>
-                            </div>
-                        </div>
+                    <div className="bg-white border border-slate-200 rounded-xl p-6 shadow-sm">
+                        <div className="bg-slate-100 p-2.5 rounded-xl w-fit mb-4"><Briefcase className="w-5 h-5 text-slate-600" /></div>
+                        <div className="text-xs font-bold uppercase tracking-wide text-slate-400 mb-1">Freelancers</div>
+                        <h4 className="mt-0 mb-2 text-slate-900">Glassdoor</h4>
+                        <p className="text-sm text-slate-600 mb-4">Self-reported freelance copywriter salaries average <strong>~$40/hr</strong> (~$83,241/yr), with a typical range of <strong>$66K-$106K</strong>.</p>
+                        <a href="https://www.glassdoor.com/Salaries/freelance-copywriter-salary-SRCH_KO0,20.htm" target="_blank" rel="noopener noreferrer" className="text-sm font-semibold text-emerald-600 underline">View Glassdoor data →</a>
                     </div>
                 </div>
 
