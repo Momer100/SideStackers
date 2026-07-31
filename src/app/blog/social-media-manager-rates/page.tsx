@@ -127,9 +127,6 @@ export default function SMMRatesPost() {
                     <li>Influencer campaign management: <strong>$2,500-4,500/month</strong></li>
                     <li>Launch support (product/course launches): <strong>$4,000-8,000 per launch</strong></li>
                 </ul>
-                <div className="bg-purple-50 border-l-4 border-purple-500 p-4 rounded-r-lg my-6">
-                    <p className="m-0 text-sm text-purple-900"><strong>Value-based example:</strong> Jasmine charges $4,500/month managing Instagram for online course creators. Her clients average 2,000+ new followers/month and 15-20 DM inquiries/day from her content strategy. Her $4,500 fee generates <strong>$20K-50K in course sales monthly</strong>. Easy ROI.</p>
-                </div>
 
                 <h3>Specialist Social Media Manager Rates (10+ Years)</h3>
                 <p><strong>Hourly rate:</strong> $90-150/hour | <strong>Monthly retainer:</strong> $4,000-8,000+ (varies widely)</p>
