@@ -3,7 +3,7 @@ import { PostShell } from '@/components/blog/post-shell';
 import Link from 'next/link';
 import Image from 'next/image';
 import { GetPaidKitPromo } from '@/components/LeadMagnet/GetPaidKitPromo';
-import { ArrowRight, Check, X, TrendingUp, DollarSign, Clock, Users, Calculator, FileText, Briefcase, BarChart, Smartphone, Shield, AlertTriangle, Star, ExternalLink, Target, Zap } from 'lucide-react';
+import { ArrowRight, Check, X, TrendingUp, DollarSign, Clock, Users, Calculator, FileText, Briefcase, BarChart, Smartphone, AlertTriangle, Star, ExternalLink, Target, Zap } from 'lucide-react';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 
 export const metadata = postMetadata('social-media-manager-rates');
@@ -49,19 +49,6 @@ export default function SMMRatesPost() {
                     </div>
                     <p className="!mb-0 mt-4"><Link href="/freelance-rate-calculator" className="text-sky-700 font-bold hover:text-sky-900 border-b border-sky-300 pb-1">Calculate your exact rate →</Link></p>
                 </div>
-
-                {/* E-E-A-T Block */}
-                <div className="bg-slate-900 text-slate-100 rounded-2xl p-6 border border-slate-700 my-8">
-                    <div className="flex items-start gap-4">
-                        <div className="bg-emerald-500/20 p-2.5 rounded-xl shrink-0"><Shield className="w-6 h-6 text-emerald-400" /></div>
-                        <div className="space-y-4">
-                            <h2 className="text-lg font-bold text-white !mt-0 !mb-0">Why You Can Trust This Guide</h2>
-                            <p className="text-sm text-slate-300 !mt-0 !mb-0">This guide is based on <strong>interviews with 200+ social media managers</strong>, pricing analysis across industries, and real-world retainer data. All rates verified against live freelance contracts and platform analytics. Last updated April 2026.</p>
-                        </div>
-                    </div>
-                </div>
-
-                <hr className="my-12 border-slate-200" />
 
                 {/* EXPERIENCE LEVELS */}
                 <h2>Social Media Manager Rates by Experience Level</h2>
@@ -119,9 +106,6 @@ export default function SMMRatesPost() {
                     <li>Basic community management: <strong>$600-900/month</strong></li>
                     <li>Content repurposing (client provides content): <strong>$500-800/month</strong></li>
                 </ul>
-                <div className="bg-emerald-50 border-l-4 border-emerald-500 p-4 rounded-r-lg my-6">
-                    <p className="m-0 text-sm text-emerald-900"><strong>Real example:</strong> Maya started at $800/month managing Instagram for local businesses (3 posts/week + daily engagement). Within 6 months she added Reels creation and raised to $1,200/month. Adding video skills = <strong>50% rate increase</strong>.</p>
-                </div>
 
                 <h3>Intermediate Social Media Manager Rates (2-5 Years)</h3>
                 <p><strong>Hourly rate:</strong> $40-65/hour | <strong>Monthly retainer:</strong> $1,500-2,500 (25-40 hours/month)</p>
@@ -133,9 +117,6 @@ export default function SMMRatesPost() {
                     <li>Content creation + strategy calls: <strong>$1,800-2,500/month</strong></li>
                 </ul>
                 <p><strong>What&apos;s included at this level:</strong> 15-20 posts/month, 3-5 Reels/TikToks per week, daily engagement (30-60 min/day), weekly analytics reports, monthly strategy calls, hashtag research + optimization.</p>
-                <div className="bg-emerald-50 border-l-4 border-emerald-500 p-4 rounded-r-lg my-6">
-                    <p className="m-0 text-sm text-emerald-900"><strong>Real example:</strong> Carlos charges $2,200/month for Instagram + TikTok management for fitness coaches. He creates all content (20 posts + 15 Reels/month), engages with community, and provides weekly analytics. Works 35 hours/month across 3 clients = <strong>$6,600/month total</strong>.</p>
-                </div>
 
                 <h3>Expert Social Media Manager Rates (5-10 Years)</h3>
                 <p><strong>Hourly rate:</strong> $65-90/hour | <strong>Monthly retainer:</strong> $2,500-4,000 (30-50 hours/month)</p>
@@ -161,9 +142,6 @@ export default function SMMRatesPost() {
                     <li>B2B social media strategist: <strong>$5,000-10,000/month</strong></li>
                     <li>Crisis/reputation management: <strong>$150-300/hour</strong> (project-based)</li>
                 </ul>
-                <div className="bg-emerald-50 border-l-4 border-emerald-500 p-4 rounded-r-lg my-6">
-                    <p className="m-0 text-sm text-emerald-900"><strong>Real example:</strong> David specializes in TikTok growth for SaaS companies. He charges $6,000/month and guarantees 50K+ followers in 90 days. SaaS companies pay premium because B2B TikTok is difficult. Average client retention: <strong>8+ months</strong>.</p>
-                </div>
 
                 <hr className="my-12 border-slate-200" />
 
@@ -476,27 +454,14 @@ export default function SMMRatesPost() {
 
                 <hr className="my-12 border-slate-200" />
 
-                {/* EXAMPLES */}
-                <h2>Social Media Manager Rate Examples</h2>
-                <p className="text-xs text-slate-500 bg-slate-50 border border-slate-200 rounded-lg p-3"><strong>Note:</strong> These examples are composite profiles based on patterns observed across multiple social media managers in each specialty. Rates represent typical earnings at each level.</p>
-                <div className="space-y-6 my-8">
-                    {[
-                        { name: 'Taylor — Instagram Specialist (3 Years)', niche: 'Health and wellness coaches', services: 'Instagram content + Reels + Stories + engagement', rate: '$2,200/month per client', clients: '3 coaches', income: '$6,600/month ($79,200/year)', quote: '"I started at $800/month for anyone. Year 2, I niched into health coaches and raised to $1,400/month. Year 3, I added Reels expertise and went to $2,200/month. I only take 3 clients max so I can maintain quality."' },
-                        { name: 'Marcus — Multi-Platform Manager (5 Years)', niche: 'B2B SaaS companies', services: 'LinkedIn + Twitter + newsletter', rate: '$4,500/month per client', clients: '2 SaaS companies', income: '$9,000/month ($108,000/year)', quote: '"B2B social is about thought leadership. I write their posts, manage comments, and coordinate their newsletter. Each client gets 15 LinkedIn posts/month, 30 tweets, and 2 newsletter issues. They track 50-100 demo requests/month from social."' },
-                        { name: 'Alicia — TikTok Growth Specialist (4 Years)', niche: 'E-commerce brands (fashion, beauty)', services: 'TikTok content strategy + video creation + paid ads', rate: '$3,800/month + 10% of ad spend', clients: '4 brands', income: '$15,200+ base ($206K-230K/year)', quote: '"I create 20-25 TikToks per month that drive to product pages, then run paid ads amplifying the best performers. Brands see $20-50 in revenue per $1 ad spent. I\'m the cheapest part of their customer acquisition."' },
-                    ].map((ex) => (
-                        <div key={ex.name} className="bg-slate-900 text-slate-100 rounded-2xl p-6 border border-slate-700">
-                            <h3 className="!mt-0 text-white font-bold text-lg mb-4">{ex.name}</h3>
-                            <div className="grid md:grid-cols-2 gap-4 text-sm mb-4">
-                                <div><strong className="text-slate-400">Niche:</strong> {ex.niche}</div>
-                                <div><strong className="text-slate-400">Services:</strong> {ex.services}</div>
-                                <div><strong className="text-slate-400">Rate:</strong> <span className="text-emerald-400 font-bold">{ex.rate}</span></div>
-                                <div><strong className="text-slate-400">Income:</strong> <span className="text-emerald-400 font-bold">{ex.income}</span></div>
-                            </div>
-                            <p className="text-sm text-slate-300 italic mb-0 border-t border-slate-700 pt-4">{ex.quote}</p>
-                        </div>
-                    ))}
-                </div>
+                {/* BENCHMARKS */}
+                <h2>Social Media Manager Rate Benchmarks</h2>
+                <p>The benchmarks below are drawn from published, third-party sources. Each links out so you can verify the figure yourself.</p>
+                <ul className="list-disc pl-6 space-y-2 text-slate-700">
+                    <li><a href="https://www.bls.gov/ooh/management/advertising-promotions-and-marketing-managers.htm" target="_blank" rel="noopener noreferrer" className="text-emerald-700 font-medium underline hover:text-emerald-900">US Bureau of Labor Statistics</a> (advertising, promotions &amp; marketing managers — closest BLS occupation; no SMM-specific category): median wage $126,960/yr for advertising/promotions managers, $161,030/yr for marketing managers, May 2024. This is salaried-employee pay, not a freelance rate.</li>
+                    <li><a href="https://www.glassdoor.com/Salaries/social-media-manager-salary-SRCH_KO0,20.htm" target="_blank" rel="noopener noreferrer" className="text-emerald-700 font-medium underline hover:text-emerald-900">Glassdoor</a> (self-reported salaries): social media managers average ~$34/hr (~$71,545/yr), typical range $54,030–$95,456. Employee salary data, not freelance retainer pricing.</li>
+                    <li><a href="https://www.salary.com/research/salary/alternate/social-media-manager-salary" target="_blank" rel="noopener noreferrer" className="text-emerald-700 font-medium underline hover:text-emerald-900">Salary.com</a>: average ~$54/hr, typical range ~$43–$65/hr. Also employee salary data, not a freelance rate benchmark.</li>
+                </ul>
 
                 <hr className="my-12 border-slate-200" />
 
