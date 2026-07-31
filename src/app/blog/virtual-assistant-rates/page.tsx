@@ -2,7 +2,7 @@ import { postMetadata } from '@/lib/blog';
 import { PostShell } from '@/components/blog/post-shell';
 import Link from 'next/link';
 import { GetPaidKitPromo } from '@/components/LeadMagnet/GetPaidKitPromo';
-import { ArrowRight, Twitter, Check, X, TrendingUp, DollarSign, Clock, Briefcase, Shield, Users, Calculator, FileText, Mail, Calendar, Target } from 'lucide-react';
+import { ArrowRight, Twitter, Check, X, DollarSign, Clock, Briefcase, Shield, Users, Calculator, FileText, Mail, Calendar, Target } from 'lucide-react';
 import Image from 'next/image';
 
 export const metadata = postMetadata('virtual-assistant-rates');
@@ -125,11 +125,6 @@ export default function VirtualAssistantRatesPost() {
                 <h3>Expert Virtual Assistant Rates (5-10 Years)</h3>
                 <p><strong>Hourly rate:</strong> $40-60/hour<br /><strong>Typical tasks:</strong> Operations management, team coordination, client onboarding, strategic planning</p>
                 <p>Expert VAs don&apos;t just execute tasks—they think strategically, anticipate needs, and manage complex workflows. Clients pay premium rates for this level of judgment and proactivity.</p>
-
-                <div className="bg-slate-900 p-6 rounded-2xl border border-slate-800 my-8 text-slate-300">
-                    <h4 className="!mt-0 text-white flex items-center gap-2"><TrendingUp className="w-5 h-5 text-emerald-400" /> Value-Based Pricing Example</h4>
-                    <p className="!mb-0">Sarah charges $60/hour as a launch coordinator for online course creators. When they launch, she manages the entire operation: tech setup, email sequences, affiliate coordination, customer support. Her clients make $100K-500K per launch. Her $60/hour rate ($2,400 for a 40-hour launch) is a tiny fraction of the value she creates.</p>
-                </div>
 
                 <hr className="my-10 border-slate-200" />
 
@@ -326,24 +321,23 @@ export default function VirtualAssistantRatesPost() {
 
                 <hr className="my-10 border-slate-200 border-t-2" />
 
-                {/* Examples */}
-                <h2>Virtual Assistant Rate Examples</h2>
-                <p className="text-xs text-slate-500 bg-slate-50 border border-slate-200 rounded-lg p-3"><strong>Note:</strong> These examples are composite profiles based on patterns observed across multiple virtual assistants in each specialty. Rates represent typical earnings at each level.</p>
-                <div className="space-y-6 my-8">
-                    <div className="p-6 rounded-2xl border border-slate-200 bg-white">
-                        <div className="flex items-center gap-3 mb-3"><Briefcase className="w-5 h-5 text-emerald-600" /><h4 className="!m-0 text-lg font-bold">Sarah — Executive Assistant VA (4 Years)</h4></div>
-                        <p className="text-slate-600 !mb-2"><strong>Niche:</strong> Online course creators · <strong>Rate:</strong> $45/hour · <strong>Retainer:</strong> $3,600/mo · <strong>Income:</strong> $43,200/year (20 hrs/week)</p>
-                        <p className="text-slate-500 text-sm italic !mb-0">&quot;I started at $25/hour doing general admin. Year 2, I niched into course creators and raised to $35/hour. Now at $45/hour, I only work with creators doing $500K+/year who value organization.&quot;</p>
+                {/* Rate Benchmarks */}
+                <h2>Virtual Assistant Rate Benchmarks</h2>
+                <p>There&apos;s no single government occupation code for virtual assistants, so the figures below come from marketplace and self-reported pay data instead.</p>
+                <div className="grid md:grid-cols-2 gap-6 my-8">
+                    <div className="bg-white border border-slate-200 rounded-xl p-6 shadow-sm">
+                        <div className="bg-slate-100 p-2.5 rounded-xl w-fit mb-4"><Briefcase className="w-5 h-5 text-slate-600" /></div>
+                        <div className="text-xs font-bold uppercase tracking-wide text-slate-400 mb-1">Freelance platform</div>
+                        <h4 className="mt-0 mb-2 text-slate-900">Upwork</h4>
+                        <p className="text-sm text-slate-600 mb-4">Upwork lists typical freelance virtual assistant rates by task type and experience level.</p>
+                        <a href="https://www.upwork.com/hire/virtual-assistants/cost/" target="_blank" rel="noopener noreferrer" className="text-sm font-semibold text-emerald-600 underline">View Upwork data →</a>
                     </div>
-                    <div className="p-6 rounded-2xl border border-slate-200 bg-white">
-                        <div className="flex items-center gap-3 mb-3"><Briefcase className="w-5 h-5 text-emerald-600" /><h4 className="!m-0 text-lg font-bold">Marcus — Real Estate Transaction Coordinator (6 Years)</h4></div>
-                        <p className="text-slate-600 !mb-2"><strong>Rate:</strong> $55/hour · <strong>Retainer:</strong> $2,200/mo per agent · <strong>Clients:</strong> 3 agents · <strong>Income:</strong> $79,200/year</p>
-                        <p className="text-slate-500 text-sm italic !mb-0">&quot;Real estate agents can&apos;t afford mistakes in transactions. I know MLS systems, state compliance, DocuSign, escrow inside-out. Agents pay premium because I protect their income.&quot;</p>
-                    </div>
-                    <div className="p-6 rounded-2xl border border-slate-200 bg-white">
-                        <div className="flex items-center gap-3 mb-3"><Briefcase className="w-5 h-5 text-emerald-600" /><h4 className="!m-0 text-lg font-bold">Jennifer — Social Media Manager VA (3 Years)</h4></div>
-                        <p className="text-slate-600 !mb-2"><strong>Niche:</strong> Health coaches · <strong>Package:</strong> $1,600/mo (40 hrs) · <strong>Clients:</strong> 4 · <strong>Income:</strong> $76,800/year</p>
-                        <p className="text-slate-500 text-sm italic !mb-0">&quot;I package my services instead of hourly. What takes 40 hours at $40/hour ($1,600), I can actually do in 25 hours. My effective rate is $64/hour, but clients pay predictable $1,600/month.&quot;</p>
+                    <div className="bg-white border border-slate-200 rounded-xl p-6 shadow-sm">
+                        <div className="bg-slate-100 p-2.5 rounded-xl w-fit mb-4"><DollarSign className="w-5 h-5 text-slate-600" /></div>
+                        <div className="text-xs font-bold uppercase tracking-wide text-slate-400 mb-1">Self-reported</div>
+                        <h4 className="mt-0 mb-2 text-slate-900">Payscale</h4>
+                        <p className="text-sm text-slate-600 mb-4">Payscale reports average and range hourly pay as self-reported by virtual assistants.</p>
+                        <a href="https://www.payscale.com/research/US/Job=Virtual_Assistant/Hourly_Rate" target="_blank" rel="noopener noreferrer" className="text-sm font-semibold text-emerald-600 underline">View Payscale data →</a>
                     </div>
                 </div>
 

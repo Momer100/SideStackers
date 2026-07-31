@@ -7,7 +7,7 @@ import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/
 import {
     Briefcase, FileText, Search, CreditCard, LayoutDashboard, MonitorPlay,
     Building2, Users, Rocket, Clock, ShieldCheck, Target, BarChart,
-    PieChart, BrainCircuit, Activity, LineChart, Code, Smartphone, Calculator,
+    PieChart, BrainCircuit, Activity, Code, Smartphone, Calculator,
     ArrowRight, CheckCircle2, ChevronRight
 } from 'lucide-react';
 
@@ -60,35 +60,6 @@ export default function UXDesignerRatesPost() {
                         <Link href="/rates/ux-designer" className="inline-flex items-center text-sm font-bold bg-sky-600 text-white px-4 py-2 rounded-lg hover:bg-sky-700 transition-colors no-underline">
                             Calculate Your Exact Rate <Calculator className="w-4 h-4 ml-2" />
                         </Link>
-                    </div>
-                </div>
-
-                {/* ─── E-E-A-T TRUST BLOCK ─── */}
-                <div className="bg-slate-900 border border-slate-800 p-8 rounded-2xl my-10 shadow-lg">
-                    <h2 className="!mt-0 text-white font-bold text-2xl flex items-center gap-3">
-                        <ShieldCheck className="w-7 h-7 text-emerald-400" />
-                        Why Trust This Pricing Guide?
-                    </h2>
-                    <p className="text-slate-300">
-                        SideStackers researches UX design pricing using published data covering UX professionals across SaaS, e-commerce, and enterprise applications.
-                    </p>
-                    <div className="grid md:grid-cols-2 gap-6 mt-6">
-                        <div className="bg-slate-800/50 p-5 rounded-xl border border-slate-700/50">
-                            <h3 className="!mt-0 text-emerald-400 font-semibold text-lg flex items-center gap-2 mb-3">Our Research Base</h3>
-                            <ul className="text-slate-300 text-sm space-y-2 !mb-0 !pl-0 list-none">
-                                <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 mt-0.5 text-slate-500 shrink-0" /> <strong>Published Rate Surveys:</strong> UX designers across 8 specialized niches.</li>
-                                <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 mt-0.5 text-slate-500 shrink-0" /> <strong>Public Job Posts:</strong> Rates analyzed across Toptal, Contra, Upwork.</li>
-                                <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 mt-0.5 text-slate-500 shrink-0" /> <strong>Published Proposals:</strong> Deliverable structures and pricing reviewed across public sources.</li>
-                            </ul>
-                        </div>
-                        <div className="bg-slate-800/50 p-5 rounded-xl border border-slate-700/50">
-                            <h3 className="!mt-0 text-emerald-400 font-semibold text-lg flex items-center gap-2 mb-3">What This Guide Compares</h3>
-                            <ul className="text-slate-300 text-sm space-y-2 !mb-0 !pl-0 list-none">
-                                <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 mt-0.5 text-slate-500 shrink-0" /> Research-heavy vs UI-heavy pricing structures.</li>
-                                <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 mt-0.5 text-slate-500 shrink-0" /> Value-based vs hourly billing outcomes.</li>
-                                <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 mt-0.5 text-slate-500 shrink-0" /> How AI tools (Figma AI/ChatGPT) affected rates in 2026.</li>
-                            </ul>
-                        </div>
                     </div>
                 </div>
 
@@ -165,12 +136,6 @@ export default function UXDesignerRatesPost() {
 
                 <h3>Mid-Level UX Designer Rates (2-5 Years)</h3>
                 <p>At this level, you can lead complete UX projects from research through testing. You know when to utilize qualitative vs quantitative research, can facilitate user interviews, create data-driven personas, and rigidly validate designs through testing.</p>
-                <div className="bg-slate-900 rounded-xl p-6 my-6 text-slate-300">
-                    <h4 className="!mt-0 text-white flex items-center gap-2"><Target className="w-5 h-5 text-sky-400" /> Why Charge Per Project, Not Hourly?</h4>
-                    <p className="text-sm border-b border-slate-700/50 pb-4 mb-4">A &quot;simple&quot; checkout rebuild requires stakeholder interviews (4h), current flow testing (12h), competitive analysis (6h), persona creation (8h), user flows (6h), wireframes (16h), prototypes (10h), usability testing (14h), and iteration (12h). <strong>Total: 88 hours.</strong></p>
-                    <p className="text-sm font-medium !m-0">At $100/hr, that&apos;s $8,800. But if a client sees "checkout redesign," they expect $2,500. Instead, quote a <strong>$12,000 Checkout Optimization Package</strong>. You sell the business outcome (more conversions), not the hourly deliverables.</p>
-                </div>
-
                 <h3>Senior UX Designer Rates (5-10 Years)</h3>
                 <p>Senior UX designers charge <strong>$130-180/hour</strong>, commanding premium rates through proven methodologies, strategic thinking, and the ability to influence C-level product direction. You tie UX decisions directly to business retention and acquisition metrics.</p>
                 <div className="grid md:grid-cols-2 gap-4 my-6">
@@ -346,83 +311,22 @@ export default function UXDesignerRatesPost() {
 
             {/* ─── REAL UX DESIGNER EXPERIENCES ─── */}
             <div className="my-16">
-                <h2 className="text-2xl font-bold text-slate-900 mb-8">UX Designer Rate Examples</h2>
-                <p className="text-xs text-slate-500 bg-slate-50 border border-slate-200 rounded-lg p-3 mb-8"><strong>Note:</strong> These examples are composite profiles based on patterns observed across multiple UX designers in each specialty. Rates represent typical earnings at each level.</p>
+                <h2 className="text-2xl font-bold text-slate-900 mb-4">UX Designer Rate Benchmarks</h2>
+                <p className="text-slate-600 mb-8">Here&apos;s how UX designer pay compares across a salaried-employee data source and a freelance marketplace.</p>
                 <div className="grid md:grid-cols-2 gap-6">
-                    {/* Sarah */}
-                    <div className="bg-white border text-base border-slate-200 rounded-2xl p-6 shadow-sm flex flex-col h-full">
-                        <div className="flex justify-between items-start mb-4">
-                            <div>
-                                <h3 className="text-xl font-bold text-slate-900 !m-0">Sarah</h3>
-                                <p className="text-sky-600 font-medium !mt-1 !mb-0 text-sm">SaaS UX Designer (5 Yrs)</p>
-                            </div>
-                            <div className="bg-sky-50 px-3 py-1 rounded-full text-sky-700 font-mono text-sm font-bold border border-sky-100">$140/hr</div>
-                        </div>
-                        <ul className="text-sm text-slate-600 space-y-2 mb-4 !p-0 list-none fill-current">
-                            <li className="flex items-center gap-2"><Briefcase className="w-4 h-4 text-slate-400 shrink-0" /> Target: B2B SaaS Dashboards</li>
-                            <li className="flex items-center gap-2"><Target className="w-4 h-4 text-slate-400 shrink-0" /> Project Avg: $22,000</li>
-                            <li className="flex items-center gap-2"><LineChart className="w-4 h-4 text-slate-400 shrink-0" /> Income: $264K - $308K/yr</li>
-                        </ul>
-                        <blockquote className="border-l-4 border-sky-400 pl-4 text-sm text-slate-700 italic flex-grow mt-2">
-                            &quot;I niche into B2B SaaS because companies understand UX ROI. Better dashboard UX = higher activation, lower churn. I charge $20K-30K per project including research, design, and testing. Clients pay because I show before/after metrics.&quot;
-                        </blockquote>
+                    <div className="bg-white border border-slate-200 rounded-xl p-6 shadow-sm">
+                        <div className="bg-slate-100 p-2.5 rounded-xl w-fit mb-4"><Briefcase className="w-5 h-5 text-slate-600" /></div>
+                        <div className="text-xs font-bold uppercase tracking-wide text-slate-400 mb-1">Salaried employees</div>
+                        <h4 className="mt-0 mb-2 text-slate-900 font-bold text-lg">US Bureau of Labor Statistics</h4>
+                        <p className="text-sm text-slate-600 mb-4">BLS has no UX-specific occupation; the closest category, web and digital interface designers, lists a median wage of <strong>$98,090/yr</strong>, May 2024. Top 10% earn over <strong>$192,180</strong>.</p>
+                        <a href="https://www.bls.gov/ooh/computer-and-information-technology/web-developers.htm" target="_blank" rel="noopener noreferrer" className="text-sm font-semibold text-emerald-600 underline">View BLS data →</a>
                     </div>
-
-                    {/* Marcus */}
-                    <div className="bg-white border text-base border-slate-200 rounded-2xl p-6 shadow-sm flex flex-col h-full">
-                        <div className="flex justify-between items-start mb-4">
-                            <div>
-                                <h3 className="text-xl font-bold text-slate-900 !m-0">Marcus</h3>
-                                <p className="text-emerald-600 font-medium !mt-1 !mb-0 text-sm">Healthcare UX Specialist (9 Yrs)</p>
-                            </div>
-                            <div className="bg-emerald-50 px-3 py-1 rounded-full text-emerald-700 font-mono text-sm font-bold border border-emerald-100">$175/hr</div>
-                        </div>
-                        <ul className="text-sm text-slate-600 space-y-2 mb-4 !p-0 list-none">
-                            <li className="flex items-center gap-2"><Activity className="w-4 h-4 text-slate-400 shrink-0" /> Focus: HIPAA Compliant Apps</li>
-                            <li className="flex items-center gap-2"><Target className="w-4 h-4 text-slate-400 shrink-0" /> Project Avg: $75,000</li>
-                            <li className="flex items-center gap-2"><LineChart className="w-4 h-4 text-slate-400 shrink-0" /> Income: $320K/yr</li>
-                        </ul>
-                        <blockquote className="border-l-4 border-emerald-400 pl-4 text-sm text-slate-700 italic flex-grow mt-2">
-                            &quot;Healthcare UX is complex: regulatory compliance, clinical workflows, patient privacy. I charge a premium because I deeply understand HIPAA and clinician mental models.&quot;
-                        </blockquote>
-                    </div>
-
-                    {/* Jennifer */}
-                    <div className="bg-white border text-base border-slate-200 rounded-2xl p-6 shadow-sm flex flex-col h-full">
-                        <div className="flex justify-between items-start mb-4">
-                            <div>
-                                <h3 className="text-xl font-bold text-slate-900 !m-0">Jennifer</h3>
-                                <p className="text-indigo-600 font-medium !mt-1 !mb-0 text-sm">Design System Expert (7 Yrs)</p>
-                            </div>
-                            <div className="bg-indigo-50 px-3 py-1 rounded-full text-indigo-700 font-mono text-sm font-bold border border-indigo-100">$40K-80K</div>
-                        </div>
-                        <ul className="text-sm text-slate-600 space-y-2 mb-4 !p-0 list-none">
-                            <li className="flex items-center gap-2"><Code className="w-4 h-4 text-slate-400 shrink-0" /> Focus: Enterprise Design Systems</li>
-                            <li className="flex items-center gap-2"><Target className="w-4 h-4 text-slate-400 shrink-0" /> Rate Model: Fixed Project Base</li>
-                            <li className="flex items-center gap-2"><LineChart className="w-4 h-4 text-slate-400 shrink-0" /> Income: $280K/yr</li>
-                        </ul>
-                        <blockquote className="border-l-4 border-indigo-400 pl-4 text-sm text-slate-700 italic flex-grow mt-2">
-                            &quot;I build design systems for companies with 5-20 product teams. A good design system saves 100s of hours/month in duplicate design work. Companies pay $60K+ because the ROI is immediate.&quot;
-                        </blockquote>
-                    </div>
-
-                    {/* David */}
-                    <div className="bg-white border text-base border-slate-200 rounded-2xl p-6 shadow-sm flex flex-col h-full">
-                        <div className="flex justify-between items-start mb-4">
-                            <div>
-                                <h3 className="text-xl font-bold text-slate-900 !m-0">David</h3>
-                                <p className="text-purple-600 font-medium !mt-1 !mb-0 text-sm">Fractional Head of UX (11 Yrs)</p>
-                            </div>
-                            <div className="bg-purple-50 px-3 py-1 rounded-full text-purple-700 font-mono text-sm font-bold border border-purple-100">$18K/mo</div>
-                        </div>
-                        <ul className="text-sm text-slate-600 space-y-2 mb-4 !p-0 list-none">
-                            <li className="flex items-center gap-2"><Users className="w-4 h-4 text-slate-400 shrink-0" /> Focus: Fractional Leadership</li>
-                            <li className="flex items-center gap-2"><Clock className="w-4 h-4 text-slate-400 shrink-0" /> Workload: ~70 hours/mo (2 clients)</li>
-                            <li className="flex items-center gap-2"><LineChart className="w-4 h-4 text-slate-400 shrink-0" /> Income: $432K/yr</li>
-                        </ul>
-                        <blockquote className="border-l-4 border-purple-400 pl-4 text-sm text-slate-700 italic flex-grow mt-2">
-                            &quot;Companies can&apos;t afford a $250K/year full-time Head of UX, but $18K/month gets them 70% of the value at 40% of the cost. I run strategy, manage junior designers, and dictate the roadmap.&quot;
-                        </blockquote>
+                    <div className="bg-white border border-slate-200 rounded-xl p-6 shadow-sm">
+                        <div className="bg-slate-100 p-2.5 rounded-xl w-fit mb-4"><Search className="w-5 h-5 text-slate-600" /></div>
+                        <div className="text-xs font-bold uppercase tracking-wide text-slate-400 mb-1">Freelance platform</div>
+                        <h4 className="mt-0 mb-2 text-slate-900 font-bold text-lg">Upwork</h4>
+                        <p className="text-sm text-slate-600 mb-4">Freelance platform pricing, not salary. Upwork lists typical UX designer rates by scope and experience level.</p>
+                        <a href="https://www.upwork.com/hire/ux-designers/cost/" target="_blank" rel="noopener noreferrer" className="text-sm font-semibold text-emerald-600 underline">View Upwork data →</a>
                     </div>
                 </div>
             </div>

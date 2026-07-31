@@ -6,7 +6,7 @@ import { GetPaidKitPromo } from '@/components/LeadMagnet/GetPaidKitPromo';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import {
     Camera, Image as ImageIcon, Users, Briefcase, Video, MonitorPlay,
-    Building2, ShoppingBag, Palmtree, ArrowRight, ShieldCheck,
+    Building2, ShoppingBag, Palmtree, ArrowRight,
     CheckCircle2, XCircle, TrendingUp, DollarSign, Calculator,
     BadgeCheck, MapPin, Search, Calendar, BarChart3, Clock,
     FileText, Lightbulb, Activity
@@ -190,35 +190,6 @@ export default function PhotographerRatesPost() {
                     </div>
                 </div>
 
-                {/* ─── E-E-A-T TRUST BLOCK ─── */}
-                <div className="bg-slate-900 border border-slate-800 p-8 rounded-2xl my-10 shadow-lg">
-                    <h2 className="!mt-0 text-white font-bold text-2xl flex items-center gap-3">
-                        <ShieldCheck className="w-7 h-7 text-emerald-400" />
-                        Why Trust This Pricing Guide?
-                    </h2>
-                    <p className="text-slate-300">
-                        SideStackers has studied the photography business extensively. The rates, pricing models, and strategies in this guide come from published industry data, not generic advice.
-                    </p>
-                    <div className="grid md:grid-cols-2 gap-6 mt-6">
-                        <div className="bg-slate-800/50 p-5 rounded-xl border border-slate-700/50">
-                            <h3 className="!mt-0 text-emerald-400 font-semibold text-lg flex items-center gap-2 mb-3">Our Research Base</h3>
-                            <ul className="text-slate-300 text-sm space-y-2 !mb-0 !pl-0 list-none">
-                                <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 mt-0.5 text-slate-500 shrink-0" /> <strong>Published Rate Surveys:</strong> Pricing data from professional photography industry reports.</li>
-                                <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 mt-0.5 text-slate-500 shrink-0" /> <strong>Public Pricing Data:</strong> Quotes compared across weddings, commercial, and portrait work.</li>
-                                <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 mt-0.5 text-slate-500 shrink-0" /> <strong>Buyer-Side Reports:</strong> Published data on client budgets vs expectations.</li>
-                            </ul>
-                        </div>
-                        <div className="bg-slate-800/50 p-5 rounded-xl border border-slate-700/50">
-                            <h3 className="!mt-0 text-emerald-400 font-semibold text-lg flex items-center gap-2 mb-3">What This Guide Compares</h3>
-                            <ul className="text-slate-300 text-sm space-y-2 !mb-0 !pl-0 list-none">
-                                <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 mt-0.5 text-slate-500 shrink-0" /> Session fee + print sales vs all-digital pricing.</li>
-                                <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 mt-0.5 text-slate-500 shrink-0" /> Hourly vs day rate vs project pricing across 8 niches.</li>
-                                <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 mt-0.5 text-slate-500 shrink-0" /> Commercial usage rights valuation models.</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-
                 {/* ─── INFOGRAPHIC 1 ─── */}
                 <figure className="my-10 relative">
                     <div className="absolute inset-0 bg-gradient-to-tr from-sky-500/10 to-indigo-500/10 rounded-xl blur-2xl -z-10" />
@@ -342,11 +313,6 @@ export default function PhotographerRatesPost() {
                     <li>Food photography (restaurant menu): <strong>$3,000-8,000</strong></li>
                     <li>Corporate brand shoot: <strong>$4,000-10,000</strong></li>
                 </ul>
-                <div className="bg-purple-50 border-l-4 border-purple-500 p-4 rounded-r-lg my-6">
-                    <p className="text-sm text-purple-900 !mt-0 mb-2"><strong>Value-Based Pricing Example:</strong></p>
-                    <p className="text-sm text-purple-800 !m-0">Jessica charges $12,000 for a luxury hotel grand opening (2-day shoot, 100 images, 3-year usage rights). At $175/hour she&apos;d charge $9,450 for 54 hours—but the hotel uses her images across a $200K marketing campaign, booking 50 additional rooms/month ($180K/year new revenue). <strong>Her $12K fee returned 15X in the first year.</strong> When you solve $180K problems, $12K feels cheap.</p>
-                </div>
-
                 <h3>Specialist Photographer Rates (10+ Years)</h3>
                 <p>Specialists command premium rates through deep niche expertise and brand recognition: fashion photographers published in Vogue, architectural photographers featured in AD, commercial photographers shooting Super Bowl ads.</p>
                 <ul className="grid md:grid-cols-2 gap-3 !pl-0 list-none">
@@ -579,98 +545,22 @@ export default function PhotographerRatesPost() {
 
                 <hr className="my-12 border-slate-200" />
 
-                <h2>Photography Income Examples</h2>
-                <p className="text-xs text-slate-500 bg-slate-50 border border-slate-200 rounded-lg p-3"><strong>Note:</strong> These examples are composite profiles based on patterns observed across multiple photographers in each specialty. Rates represent typical earnings at each level.</p>
-
+                <h2>Photographer Rate Benchmarks</h2>
+                <p>Here&apos;s how photographer pay compares across a salaried-employee data source and a freelance marketplace.</p>
                 <div className="grid md:grid-cols-2 gap-6 my-8">
-                    {/* SARAH - WEDDING */}
-                    <div className="bg-slate-900 rounded-xl p-6 text-slate-300 shadow-xl border border-slate-700/50">
-                        <div className="flex items-center gap-4 border-b border-slate-800 pb-4 mb-4">
-                            <div className="w-12 h-12 bg-sky-500/20 text-sky-400 rounded-full flex items-center justify-center font-bold text-xl ring-1 ring-sky-500/50 shrink-0">S</div>
-                            <div>
-                                <h3 className="!m-0 text-white font-bold text-lg">Sarah — Weddings</h3>
-                                <p className="!m-0 text-sky-400 text-sm">6 Years Exp (Colorado)</p>
-                            </div>
-                        </div>
-                        <div className="space-y-3 font-mono text-sm">
-                            <div className="flex justify-between"><span>Revenue:</span> <span className="text-white font-bold">$162,000/yr</span></div>
-                            <div className="flex justify-between"><span>Avg Package:</span> <span className="text-slate-400">$5,200</span></div>
-                            <div className="flex justify-between"><span>Volume:</span> <span className="text-slate-400">28 Weddings/yr</span></div>
-                            <div className="flex justify-between"><span>Profit Margin:</span> <span className="text-emerald-400">~60%</span></div>
-                            <p className="text-xs text-slate-500 mt-4 leading-relaxed font-sans">&quot;I started at $1,500 and felt guilty. Now at $5,200 I book 28 weddings and turn away 20 more. Higher rates equal better clients who trust me.&quot;</p>
-                        </div>
+                    <div className="bg-white border border-slate-200 rounded-xl p-6 shadow-sm">
+                        <div className="bg-slate-100 p-2.5 rounded-xl w-fit mb-4"><FileText className="w-5 h-5 text-slate-600" /></div>
+                        <div className="text-xs font-bold uppercase tracking-wide text-slate-400 mb-1">Salaried employees</div>
+                        <h4 className="mt-0 mb-2 text-slate-900">US Bureau of Labor Statistics</h4>
+                        <p className="text-sm text-slate-600 mb-4">BLS lists a median pay of <strong>$42,520/yr</strong> (<strong>$20.44/hr</strong>) for photographers, May 2024. About <strong>66% of photographers</strong> are self-employed.</p>
+                        <a href="https://www.bls.gov/ooh/media-and-communication/photographers.htm" target="_blank" rel="noopener noreferrer" className="text-sm font-semibold text-emerald-600 underline">View BLS data →</a>
                     </div>
-
-                    {/* MARCUS - PRODUCT */}
-                    <div className="bg-slate-900 rounded-xl p-6 text-slate-300 shadow-xl border border-slate-700/50">
-                        <div className="flex items-center gap-4 border-b border-slate-800 pb-4 mb-4">
-                            <div className="w-12 h-12 bg-indigo-500/20 text-indigo-400 rounded-full flex items-center justify-center font-bold text-xl ring-1 ring-indigo-500/50 shrink-0">M</div>
-                            <div>
-                                <h3 className="!m-0 text-white font-bold text-lg">Marcus — E-comm Product</h3>
-                                <p className="!m-0 text-indigo-400 text-sm">5 Years Exp (Studio)</p>
-                            </div>
-                        </div>
-                        <div className="space-y-3 font-mono text-sm">
-                            <div className="flex justify-between"><span>Revenue:</span> <span className="text-white font-bold">$750,000/yr</span></div>
-                            <div className="flex justify-between"><span>Rate:</span> <span className="text-slate-400">$125/image</span></div>
-                            <div className="flex justify-between"><span>Volume:</span> <span className="text-slate-400">500 imgs/mo</span></div>
-                            <div className="flex justify-between"><span>Overhead:</span> <span className="text-red-400">$10K/mo (Assistants, Studio)</span></div>
-                            <p className="text-xs text-slate-500 mt-4 leading-relaxed font-sans">&quot;I charge per final image. I shoot 50 products in my studio in 4 hours. $6,250 total. Clients don&apos;t care about my hourly rate, only the output.&quot;</p>
-                        </div>
-                    </div>
-
-                    {/* JENNIFER - REAL ESTATE */}
-                    <div className="bg-slate-900 rounded-xl p-6 text-slate-300 shadow-xl border border-slate-700/50">
-                        <div className="flex items-center gap-4 border-b border-slate-800 pb-4 mb-4">
-                            <div className="w-12 h-12 bg-emerald-500/20 text-emerald-400 rounded-full flex items-center justify-center font-bold text-xl ring-1 ring-emerald-500/50 shrink-0">J</div>
-                            <div>
-                                <h3 className="!m-0 text-white font-bold text-lg">Jennifer — Real Estate</h3>
-                                <p className="!m-0 text-emerald-400 text-sm">4 Years Exp (Volume)</p>
-                            </div>
-                        </div>
-                        <div className="space-y-3 font-mono text-sm">
-                            <div className="flex justify-between"><span>Revenue:</span> <span className="text-white font-bold">$250,000/yr</span></div>
-                            <div className="flex justify-between"><span>Avg Package:</span> <span className="text-slate-400">$350/property</span></div>
-                            <div className="flex justify-between"><span>Volume:</span> <span className="text-slate-400">3-4 shoots/day</span></div>
-                            <div className="flex justify-between"><span>Hours:</span> <span className="text-slate-400">45 mins/house</span></div>
-                            <p className="text-xs text-slate-500 mt-4 leading-relaxed font-sans">&quot;Real estate is a volume game. Agents book me because I deliver same-day. A $350 shoot takes 45 minutes on site plus 30 mins editing.&quot;</p>
-                        </div>
-                    </div>
-
-                    {/* DAVID - COMMERCIAL */}
-                    <div className="bg-slate-900 rounded-xl p-6 text-slate-300 shadow-xl border border-slate-700/50">
-                        <div className="flex items-center gap-4 border-b border-slate-800 pb-4 mb-4">
-                            <div className="w-12 h-12 bg-amber-500/20 text-amber-400 rounded-full flex items-center justify-center font-bold text-xl ring-1 ring-amber-500/50 shrink-0">D</div>
-                            <div>
-                                <h3 className="!m-0 text-white font-bold text-lg">David — Commercial/Food</h3>
-                                <p className="!m-0 text-amber-400 text-sm">12 Years Exp (Advertising)</p>
-                            </div>
-                        </div>
-                        <div className="space-y-3 font-mono text-sm">
-                            <div className="flex justify-between"><span>Revenue:</span> <span className="text-white font-bold">$360,000/yr</span></div>
-                            <div className="flex justify-between"><span>Day Rate:</span> <span className="text-slate-400">$4,500</span></div>
-                            <div className="flex justify-between"><span>Avg Project:</span> <span className="text-slate-400">$18K (3-day + rights)</span></div>
-                            <div className="flex justify-between"><span>Projects/yr:</span> <span className="text-slate-400">15-20</span></div>
-                            <p className="text-xs text-slate-500 mt-4 leading-relaxed font-sans">&quot;I charge separately for creative fees and usage rights. A $15K shoot might have $25K in usage fees for a national campaign. My work creates millions in sales&mdash;my fees are tiny compared to that value.&quot;</p>
-                        </div>
-                    </div>
-
-                    {/* ELENA - FINE ART */}
-                    <div className="bg-slate-900 rounded-xl p-6 text-slate-300 shadow-xl border border-slate-700/50">
-                        <div className="flex items-center gap-4 border-b border-slate-800 pb-4 mb-4">
-                            <div className="w-12 h-12 bg-purple-500/20 text-purple-400 rounded-full flex items-center justify-center font-bold text-xl ring-1 ring-purple-500/50 shrink-0">E</div>
-                            <div>
-                                <h3 className="!m-0 text-white font-bold text-lg">Elena — Fine Art</h3>
-                                <p className="!m-0 text-purple-400 text-sm">8 Years Exp (Gallery)</p>
-                            </div>
-                        </div>
-                        <div className="space-y-3 font-mono text-sm">
-                            <div className="flex justify-between"><span>Revenue:</span> <span className="text-white font-bold">$180,000/yr</span></div>
-                            <div className="flex justify-between"><span>Print Price:</span> <span className="text-slate-400">$800-$4,500</span></div>
-                            <div className="flex justify-between"><span>Volume:</span> <span className="text-slate-400">10 prints/mo</span></div>
-                            <div className="flex justify-between"><span>Format:</span> <span className="text-slate-400">Limited to 25 copies</span></div>
-                            <p className="text-xs text-slate-500 mt-4 leading-relaxed font-sans">&quot;Zero client work. I sell limited edition landscapes. Prints 1-5 sell for $1,200. Prints 21-25 sell for $4,500. Scarcity drives my entire pricing model.&quot;</p>
-                        </div>
+                    <div className="bg-white border border-slate-200 rounded-xl p-6 shadow-sm">
+                        <div className="bg-slate-100 p-2.5 rounded-xl w-fit mb-4"><Briefcase className="w-5 h-5 text-slate-600" /></div>
+                        <div className="text-xs font-bold uppercase tracking-wide text-slate-400 mb-1">Freelance platform</div>
+                        <h4 className="mt-0 mb-2 text-slate-900">Upwork</h4>
+                        <p className="text-sm text-slate-600 mb-4">Freelance platform pricing, not salary. Upwork lists typical photographer rates by project and experience level.</p>
+                        <a href="https://www.upwork.com/hire/photographers/cost/" target="_blank" rel="noopener noreferrer" className="text-sm font-semibold text-emerald-600 underline">View Upwork data →</a>
                     </div>
                 </div>
 

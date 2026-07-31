@@ -2,7 +2,7 @@ import { postMetadata } from '@/lib/blog';
 import { PostShell } from '@/components/blog/post-shell';
 import Link from 'next/link';
 import { GetPaidKitPromo } from '@/components/LeadMagnet/GetPaidKitPromo';
-import { ArrowRight, Twitter, Check, X, TrendingUp, DollarSign, Clock, Briefcase, Shield, Video, Film, Play, Monitor, Users, Calculator, FileText } from 'lucide-react';
+import { ArrowRight, Twitter, Check, X, DollarSign, Clock, Briefcase, Shield, Video, Film, Play, Monitor, Users, Calculator, FileText } from 'lucide-react';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 
 export const metadata = postMetadata('video-editing-rates');
@@ -117,16 +117,6 @@ export default function VideoEditingRatesPost() {
                 <h3>Expert Video Editor Rates (5-10 Years)</h3>
                 <p><strong>Hourly rate:</strong> $90-135/hour<br /><strong>Typical projects:</strong> High-profile YouTubers, national brands, documentaries, commercials</p>
                 <p>Expert editors don&apos;t just cut footage—they craft stories, create visual styles, and make strategic decisions that impact the final product. Clients pay premium rates for this level of creative judgment.</p>
-
-                <div className="bg-slate-900 p-6 rounded-2xl border border-slate-800 my-8 text-slate-300">
-                    <h4 className="!mt-0 text-white flex items-center gap-2"><TrendingUp className="w-5 h-5 text-emerald-400" /> Value-Based Pricing Example</h4>
-                    <ul className="!mb-0">
-                        <li>Time spent: 25 hours editing a tech product launch video</li>
-                        <li>Old pricing: 25 hrs × $85 = <strong className="text-slate-400">$2,125</strong></li>
-                        <li>Value-based pricing: <strong className="text-emerald-400">$6,500</strong> (client got 2M+ views, drove $500K in sales)</li>
-                        <li>Effective hourly rate: <strong className="text-emerald-400">$260/hour</strong></li>
-                    </ul>
-                </div>
 
                 <hr className="my-10 border-slate-200" />
 
@@ -340,23 +330,22 @@ export default function VideoEditingRatesPost() {
 
                 <hr className="my-10 border-slate-200 border-t-2" />
 
-                <h2>Examples: What Video Editors Actually Charge</h2>
-                <p className="text-xs text-slate-500 bg-slate-50 border border-slate-200 rounded-lg p-3"><strong>Note:</strong> These examples are composite profiles based on patterns observed across multiple video editors in each specialty. Rates represent typical earnings at each level.</p>
-                <div className="space-y-6 my-8">
-                    <div className="p-6 rounded-2xl border border-slate-200 bg-white">
-                        <div className="flex items-center gap-3 mb-3"><Video className="w-5 h-5 text-emerald-600" /><h4 className="!m-0 text-lg font-bold">Jake — YouTube Editor (4 Years)</h4></div>
-                        <p className="text-slate-600 !mb-2"><strong>Retainer:</strong> $2,800/mo (4 videos) · <strong>One-off:</strong> $800-1,200 · <strong>Income:</strong> $95,000/year</p>
-                        <p className="text-slate-500 text-sm italic !mb-0">&quot;I started at $30/hour doing everything. Year 2, I niched into tech YouTube and raised to $50/hour. Year 3, I switched to monthly retainers at $2,000 for 4 videos. Now at $2,800/month with a 2-month waitlist.&quot;</p>
+                <h2>Video Editor Rate Benchmarks</h2>
+                <p>Here&apos;s how video editor pay compares across a salaried-employee data source and a freelance marketplace.</p>
+                <div className="grid md:grid-cols-2 gap-6 my-8">
+                    <div className="bg-white border border-slate-200 rounded-xl p-6 shadow-sm">
+                        <div className="bg-slate-100 p-2.5 rounded-xl w-fit mb-4"><FileText className="w-5 h-5 text-slate-600" /></div>
+                        <div className="text-xs font-bold uppercase tracking-wide text-slate-400 mb-1">Salaried employees</div>
+                        <h4 className="mt-0 mb-2 text-slate-900">US Bureau of Labor Statistics</h4>
+                        <p className="text-sm text-slate-600 mb-4">BLS lists a median wage of <strong>$70,980/yr</strong> for film and video editors, May 2024. Lowest 10% earn under <strong>$39,170</strong>; top 10% earn over <strong>$145,900</strong>.</p>
+                        <a href="https://www.bls.gov/ooh/media-and-communication/film-and-video-editors-and-camera-operators.htm" target="_blank" rel="noopener noreferrer" className="text-sm font-semibold text-emerald-600 underline">View BLS data →</a>
                     </div>
-                    <div className="p-6 rounded-2xl border border-slate-200 bg-white">
-                        <div className="flex items-center gap-3 mb-3"><Film className="w-5 h-5 text-emerald-600" /><h4 className="!m-0 text-lg font-bold">Maria — Wedding Film Editor (6 Years)</h4></div>
-                        <p className="text-slate-600 !mb-2"><strong>Highlight:</strong> $1,500 · <strong>Full film:</strong> $4,500-6,000 · <strong>Income:</strong> $125,000/year</p>
-                        <p className="text-slate-500 text-sm italic !mb-0">&quot;I don&apos;t compete on price. I include a same-day preview (1-2 min teaser within 48 hours), which couples love for social media. This alone justifies my premium pricing.&quot;</p>
-                    </div>
-                    <div className="p-6 rounded-2xl border border-slate-200 bg-white">
-                        <div className="flex items-center gap-3 mb-3"><Briefcase className="w-5 h-5 text-emerald-600" /><h4 className="!m-0 text-lg font-bold">David — Corporate Video Editor (8 Years)</h4></div>
-                        <p className="text-slate-600 !mb-2"><strong>Retainer:</strong> $6,000/mo · <strong>Single video:</strong> $2,500 · <strong>Income:</strong> $155,000/year</p>
-                        <p className="text-slate-500 text-sm italic !mb-0">&quot;Corporate clients don&apos;t care about hourly rates—they care about ROI. I show metrics: &apos;My last client&apos;s launch video got 2M views and drove $1.5M in pre-orders.&apos; Value-based pricing changed everything.&quot;</p>
+                    <div className="bg-white border border-slate-200 rounded-xl p-6 shadow-sm">
+                        <div className="bg-slate-100 p-2.5 rounded-xl w-fit mb-4"><Briefcase className="w-5 h-5 text-slate-600" /></div>
+                        <div className="text-xs font-bold uppercase tracking-wide text-slate-400 mb-1">Freelance platform</div>
+                        <h4 className="mt-0 mb-2 text-slate-900">Upwork</h4>
+                        <p className="text-sm text-slate-600 mb-4">Freelance platform pricing, not salary. Upwork lists typical video editor rates by project and experience level.</p>
+                        <a href="https://www.upwork.com/hire/video-editors/cost/" target="_blank" rel="noopener noreferrer" className="text-sm font-semibold text-emerald-600 underline">View Upwork data →</a>
                     </div>
                 </div>
 

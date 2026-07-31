@@ -2,7 +2,7 @@ import { postMetadata } from '@/lib/blog';
 import { PostShell } from '@/components/blog/post-shell';
 import Link from 'next/link';
 import { GetPaidKitPromo } from '@/components/LeadMagnet/GetPaidKitPromo';
-import { ArrowRight, Twitter, Check, X, TrendingUp, DollarSign, Users, Target, Calculator, Clock, MapPin, Briefcase, FileText, Shield } from 'lucide-react';
+import { ArrowRight, Twitter, Check, X, DollarSign, Calculator, Clock, MapPin, Briefcase, FileText, Shield } from 'lucide-react';
 import {
     Accordion,
     AccordionContent,
@@ -161,16 +161,6 @@ export default function GraphicDesignRatesPost() {
                 <h3>Expert Graphic Designer Rates (5-10 Years)</h3>
                 <p><strong>Hourly rate:</strong> $90-135/hour<br /><strong>Typical projects:</strong> Complex brand systems, art direction, strategy</p>
                 <p>Expert designers don&apos;t just execute—they solve business problems through design. Clients pay premium rates for strategic thinking, not just Photoshop skills.</p>
-
-                <div className="bg-slate-900 p-6 rounded-2xl border border-slate-800 my-8 text-slate-300">
-                    <h4 className="!mt-0 text-white flex items-center gap-2"><TrendingUp className="w-5 h-5 text-emerald-400" /> Value-Based Pricing Example</h4>
-                    <ul className="!mb-0">
-                        <li>Time spent: 25 hours</li>
-                        <li>Old pricing: 25 hrs × $75 = <strong className="text-slate-400">$1,875</strong></li>
-                        <li>Value-based pricing: <strong className="text-emerald-400">$6,000</strong> (client revenue increased 40%)</li>
-                        <li>Effective hourly rate: <strong className="text-emerald-400">$240/hour</strong></li>
-                    </ul>
-                </div>
 
                 <hr className="my-10 border-slate-200" />
 
@@ -379,24 +369,22 @@ export default function GraphicDesignRatesPost() {
 
                 <hr className="my-10 border-slate-200 border-t-2" />
 
-                <h2>Examples: What Designers Actually Charge</h2>
-                <p className="text-xs text-slate-500 bg-slate-50 border border-slate-200 rounded-lg p-3"><strong>Note:</strong> These examples are composite profiles based on patterns observed across multiple designers in each specialty. Rates represent typical earnings at each level.</p>
-
-                <div className="space-y-6 my-8">
-                    <div className="p-6 rounded-2xl border border-slate-200 bg-white">
-                        <div className="flex items-center gap-3 mb-3"><Briefcase className="w-5 h-5 text-emerald-600" /><h4 className="!m-0 text-lg font-bold">Sarah — Packaging Designer (7 Years)</h4></div>
-                        <p className="text-slate-600 !mb-2"><strong>Hourly:</strong> $95 · <strong>Packaging:</strong> $2,500-4,000 · <strong>Income:</strong> $140,000/year</p>
-                        <p className="text-slate-500 text-sm italic !mb-0">&quot;I started at $35/hour doing general design. At year 3, I niched into packaging and immediately raised rates to $65/hour. Case studies showing 30-60% sales increases let me jump to $95/hour. Now I turn away clients.&quot;</p>
+                <h2>Graphic Designer Rate Benchmarks</h2>
+                <p>Here&apos;s how graphic designer pay compares across a salaried-employee data source and a freelance marketplace.</p>
+                <div className="grid md:grid-cols-2 gap-6 my-8">
+                    <div className="bg-white border border-slate-200 rounded-xl p-6 shadow-sm">
+                        <div className="bg-slate-100 p-2.5 rounded-xl w-fit mb-4"><FileText className="w-5 h-5 text-slate-600" /></div>
+                        <div className="text-xs font-bold uppercase tracking-wide text-slate-400 mb-1">Salaried employees</div>
+                        <h4 className="mt-0 mb-2 text-slate-900">US Bureau of Labor Statistics</h4>
+                        <p className="text-sm text-slate-600 mb-4">BLS lists a median wage of <strong>$61,300/yr</strong> (<strong>$29.47/hr</strong>) for graphic designers, May 2024. Lowest 10% earn under <strong>$37,600</strong>; top 10% earn over <strong>$103,030</strong>.</p>
+                        <a href="https://www.bls.gov/ooh/arts-and-design/graphic-designers.htm" target="_blank" rel="noopener noreferrer" className="text-sm font-semibold text-emerald-600 underline">View BLS data →</a>
                     </div>
-                    <div className="p-6 rounded-2xl border border-slate-200 bg-white">
-                        <div className="flex items-center gap-3 mb-3"><Users className="w-5 h-5 text-emerald-600" /><h4 className="!m-0 text-lg font-bold">Marcus — Brand Identity Designer (4 Years)</h4></div>
-                        <p className="text-slate-600 !mb-2"><strong>Logo + brand:</strong> $3,000-6,000 · <strong>Full brand system:</strong> $8,000-12,000 · <strong>Income:</strong> $95,000/year</p>
-                        <p className="text-slate-500 text-sm italic !mb-0">&quot;I offer three tiers: Essential ($3K), Premium ($5.5K), and Enterprise ($10K+). 80% of clients choose Premium. The tiers make my middle option look like the best value.&quot;</p>
-                    </div>
-                    <div className="p-6 rounded-2xl border border-slate-200 bg-white">
-                        <div className="flex items-center gap-3 mb-3"><Target className="w-5 h-5 text-emerald-600" /><h4 className="!m-0 text-lg font-bold">Elena — Social Media Designer (3 Years)</h4></div>
-                        <p className="text-slate-600 !mb-2"><strong>Monthly package:</strong> $1,200 (20 posts) · <strong>Income:</strong> $72,000/year</p>
-                        <p className="text-slate-500 text-sm italic !mb-0">&quot;I switched from $25/graphic to monthly packages at $800/month. After building a portfolio of results (clients gaining 10K+ followers), I raised to $1,200. Now 8 retainer clients = $9,600/month baseline.&quot;</p>
+                    <div className="bg-white border border-slate-200 rounded-xl p-6 shadow-sm">
+                        <div className="bg-slate-100 p-2.5 rounded-xl w-fit mb-4"><Briefcase className="w-5 h-5 text-slate-600" /></div>
+                        <div className="text-xs font-bold uppercase tracking-wide text-slate-400 mb-1">Freelance platform</div>
+                        <h4 className="mt-0 mb-2 text-slate-900">Upwork</h4>
+                        <p className="text-sm text-slate-600 mb-4">Freelance graphic designers on Upwork typically charge <strong>$15-$35/hr</strong>, varying by scope and experience.</p>
+                        <a href="https://www.upwork.com/hire/graphic-designers/cost/" target="_blank" rel="noopener noreferrer" className="text-sm font-semibold text-emerald-600 underline">View Upwork data →</a>
                     </div>
                 </div>
 
