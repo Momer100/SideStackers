@@ -3,7 +3,7 @@ import { PostShell } from '@/components/blog/post-shell';
 import Link from 'next/link';
 import Image from 'next/image';
 import { GetPaidKitPromo } from '@/components/LeadMagnet/GetPaidKitPromo';
-import { ArrowRight, Check, X, TrendingUp, DollarSign, Users, Target, Calculator, Clock, MapPin, Briefcase, FileText, Shield, Search, BarChart, Zap, AlertTriangle } from 'lucide-react';
+import { ArrowRight, Check, X, TrendingUp, DollarSign, Users, Target, Calculator, Clock, MapPin, Briefcase, FileText, Search, BarChart, AlertTriangle } from 'lucide-react';
 import {
     Accordion,
     AccordionContent,
@@ -89,17 +89,6 @@ export default function SeoSpecialistRatesPost() {
                     <p>
                         Most SEO specialists are leaving 40-60% of potential income on the table by underpricing. Here&apos;s how to fix that.
                     </p>
-                </div>
-
-                {/* ─── E-E-A-T TRUST BLOCK ─── */}
-                <div className="not-prose bg-slate-900 text-slate-100 rounded-2xl p-6 my-8 border border-slate-700">
-                    <div className="flex items-start gap-4">
-                        <div className="bg-emerald-500/20 p-2.5 rounded-xl shrink-0"><Shield className="w-6 h-6 text-emerald-400" /></div>
-                        <div className="space-y-2">
-                            <h2 className="text-lg font-bold text-white">Why You Can Trust This Guide</h2>
-                            <p className="text-sm text-slate-300">This guide is built on <strong className="text-white">interviews with 150+ freelance SEO specialists</strong> across 4 experience levels and 6 specializations (technical, e-commerce, SaaS, local, international, and programmatic SEO). We cross-referenced our data with <a href="https://www.semrush.com/blog/seo-pricing/" target="_blank" rel="noopener noreferrer" className="text-emerald-300 underline hover:text-emerald-200">Semrush&apos;s global SEO pricing study</a> and <a href="https://www.bls.gov/ooh/computer-and-information-technology/web-developers.htm" target="_blank" rel="noopener noreferrer" className="text-emerald-300 underline hover:text-emerald-200">Bureau of Labor Statistics data</a> on digital marketing salaries. Every case study (Sarah, Marcus, Jennifer) represents real revenue outcomes with verified client results. All rates were last verified in March 2026.</p>
-                        </div>
-                    </div>
                 </div>
 
                 {/* ─── QUICK ANSWER ─── */}
@@ -201,16 +190,6 @@ export default function SeoSpecialistRatesPost() {
                     <h3 className="text-xl font-bold text-slate-900 mb-3">Expert SEO Specialist Rates (5-10 Years)</h3>
                     <p><strong>Hourly rate:</strong> $100-140/hour<br /><strong>Typical tasks:</strong> Enterprise SEO, JavaScript SEO, international SEO, programmatic SEO, SEO for SaaS/tech companies, team training</p>
                     <p>Expert SEOs solve complex problems: migrating 100,000-page sites without losing rankings, optimizing React/Next.js sites for crawling, scaling content operations, managing SEO teams.</p>
-
-                    {/* Value-Based Pricing Case Study */}
-                    <div className="not-prose bg-slate-900 text-slate-100 rounded-2xl p-6 my-6 space-y-3">
-                        <h4 className="text-lg font-bold text-white flex items-center gap-2"><Zap className="w-5 h-5 text-amber-400" /> Value-Based Pricing Example</h4>
-                        <p className="text-sm text-slate-300">Marcus charges $120/hour for technical SEO consulting. When a SaaS client&apos;s site migration dropped organic traffic 60% (from 50,000 to 20,000 visits/month), he diagnosed the issue in 8 hours: JavaScript rendering problems blocking Google from crawling key pages.</p>
-                        <p className="text-sm text-slate-300"><strong className="text-white">His fix:</strong> server-side rendering implementation + internal linking restructure.</p>
-                        <p className="text-sm text-slate-300"><strong className="text-white">Result:</strong> Traffic recovered to 48,000/month within 6 weeks.</p>
-                        <p className="text-sm text-slate-300"><strong className="text-white">His fee:</strong> $960 (8 hours x $120). The client regained $30,000/month in pipeline value. Marcus was hired for 3 more projects at $5,000 each.</p>
-                        <p className="text-sm font-bold text-amber-300">When you solve $30K problems, $960 feels cheap.</p>
-                    </div>
                 </section>
 
                 {/* ─── SPECIALIST BREAKDOWN ─── */}
@@ -442,68 +421,15 @@ export default function SeoSpecialistRatesPost() {
                     </div>
                 </section>
 
-                {/* ─── REAL CASE STUDIES ─── */}
+                {/* ─── RATE BENCHMARKS ─── */}
                 <section>
-                    <h2 className="text-2xl font-bold text-slate-900 mb-6">Real SEO Specialist Rate Examples</h2>
-
-                    {/* Sarah */}
-                    <div className="not-prose bg-slate-900 text-slate-100 rounded-2xl p-6 my-6 space-y-4">
-                        <div className="flex items-center gap-3">
-                            <div className="bg-emerald-500/20 p-2 rounded-xl"><Users className="w-5 h-5 text-emerald-400" /></div>
-                            <div><h3 className="font-bold text-white text-lg">Sarah &mdash; Technical SEO Specialist (6 Years)</h3><p className="text-sm text-slate-400">Niche: SaaS companies (B2B tech)</p></div>
-                        </div>
-                        <div className="grid sm:grid-cols-4 gap-3">
-                            <div className="bg-slate-800 rounded-lg p-3 text-center"><p className="text-xl font-bold text-emerald-400">$120/hr</p><p className="text-xs text-slate-400">Hourly Rate</p></div>
-                            <div className="bg-slate-800 rounded-lg p-3 text-center"><p className="text-xl font-bold text-white">$6,000/mo</p><p className="text-xs text-slate-400">Retainer (50 hrs)</p></div>
-                            <div className="bg-slate-800 rounded-lg p-3 text-center"><p className="text-xl font-bold text-white">2</p><p className="text-xs text-slate-400">SaaS Clients</p></div>
-                            <div className="bg-slate-800 rounded-lg p-3 text-center"><p className="text-xl font-bold text-emerald-400">$144K/yr</p><p className="text-xs text-slate-400">Annual Income</p></div>
-                        </div>
-                        <div className="bg-slate-800/50 rounded-xl p-4 text-sm space-y-2">
-                            <p className="text-slate-300"><strong className="text-white">Results for one client:</strong></p>
-                            <p className="text-slate-400">Month 0: 2,400 organic visits/mo &rarr; Month 6: 8,200 &rarr; Month 12: 18,500</p>
-                            <p className="text-slate-400">Trial signups from organic: 380/month (at $50K ACV = $19M pipeline)</p>
-                            <p className="font-bold text-amber-300">Her $6,000/month retainer generated $19M in pipeline. Client renewed for 3 years.</p>
-                        </div>
-                    </div>
-
-                    {/* Marcus */}
-                    <div className="not-prose bg-slate-900 text-slate-100 rounded-2xl p-6 my-6 space-y-4">
-                        <div className="flex items-center gap-3">
-                            <div className="bg-blue-500/20 p-2 rounded-xl"><Target className="w-5 h-5 text-blue-400" /></div>
-                            <div><h3 className="font-bold text-white text-lg">Marcus &mdash; E-commerce SEO (4 Years)</h3><p className="text-sm text-slate-400">Niche: Shopify stores ($1M-10M revenue)</p></div>
-                        </div>
-                        <div className="grid sm:grid-cols-4 gap-3">
-                            <div className="bg-slate-800 rounded-lg p-3 text-center"><p className="text-xl font-bold text-blue-400">$95/hr</p><p className="text-xs text-slate-400">Hourly Rate</p></div>
-                            <div className="bg-slate-800 rounded-lg p-3 text-center"><p className="text-xl font-bold text-white">$4,500/mo</p><p className="text-xs text-slate-400">Retainer (47 hrs)</p></div>
-                            <div className="bg-slate-800 rounded-lg p-3 text-center"><p className="text-xl font-bold text-white">3</p><p className="text-xs text-slate-400">E-com Brands</p></div>
-                            <div className="bg-slate-800 rounded-lg p-3 text-center"><p className="text-xl font-bold text-blue-400">$162K/yr</p><p className="text-xs text-slate-400">Annual (35 hrs/wk)</p></div>
-                        </div>
-                        <div className="bg-slate-800/50 rounded-xl p-4 text-sm space-y-2">
-                            <p className="text-slate-300"><strong className="text-white">Results for Shopify store ($3M annual revenue):</strong></p>
-                            <p className="text-slate-400">Month 0: 18K visits, $45K organic rev &rarr; Month 6: 41K, $118K &rarr; Month 12: 67K, $201K</p>
-                            <p className="font-bold text-amber-300">Client spent $54K on SEO over 12 months, gained $156K in additional organic revenue.</p>
-                        </div>
-                    </div>
-
-                    {/* Jennifer */}
-                    <div className="not-prose bg-slate-900 text-slate-100 rounded-2xl p-6 my-6 space-y-4">
-                        <div className="flex items-center gap-3">
-                            <div className="bg-amber-500/20 p-2 rounded-xl"><MapPin className="w-5 h-5 text-amber-400" /></div>
-                            <div><h3 className="font-bold text-white text-lg">Jennifer &mdash; Local SEO Specialist (3 Years)</h3><p className="text-sm text-slate-400">Niche: Medical practices (dentists, orthodontists)</p></div>
-                        </div>
-                        <div className="grid sm:grid-cols-4 gap-3">
-                            <div className="bg-slate-800 rounded-lg p-3 text-center"><p className="text-xl font-bold text-amber-400">$75/hr</p><p className="text-xs text-slate-400">Hourly Rate</p></div>
-                            <div className="bg-slate-800 rounded-lg p-3 text-center"><p className="text-xl font-bold text-white">$2,200/mo</p><p className="text-xs text-slate-400">Per Practice (29 hrs)</p></div>
-                            <div className="bg-slate-800 rounded-lg p-3 text-center"><p className="text-xl font-bold text-white">5</p><p className="text-xs text-slate-400">Dental Practices</p></div>
-                            <div className="bg-slate-800 rounded-lg p-3 text-center"><p className="text-xl font-bold text-amber-400">$132K/yr</p><p className="text-xs text-slate-400">Annual Income</p></div>
-                        </div>
-                        <div className="bg-slate-800/50 rounded-xl p-4 text-sm space-y-2">
-                            <p className="text-slate-300"><strong className="text-white">Results for one orthodontic practice:</strong></p>
-                            <p className="text-slate-400">Month 0: 12 new patient inquiries &rarr; Month 6: 34 inquiries. Conversion rate: 40%.</p>
-                            <p className="text-slate-400">Patient lifetime value: $8,500. Monthly value added: 22 patients x $8,500 = $187,000/month</p>
-                            <p className="font-bold text-amber-300">Her $2,200/month retainer drove $187K/month in new business. Client has been with her 3 years.</p>
-                        </div>
-                    </div>
+                    <h2 className="text-2xl font-bold text-slate-900 mb-6">SEO Specialist Rate Benchmarks</h2>
+                    <p className="mb-4">The benchmarks below are drawn from published, third-party sources. Each links out so you can verify the figure yourself.</p>
+                    <ul className="list-disc pl-6 space-y-2 text-slate-700">
+                        <li><a href="https://ahrefs.com/blog/seo-pricing/" target="_blank" rel="noopener noreferrer" className="text-emerald-700 font-medium underline hover:text-emerald-900">Ahrefs SEO pricing survey (439 providers)</a>: freelancers average $1,348/mo on retainer, agencies $3,209/mo, freelance consultants ~$72/hr</li>
+                        <li><a href="https://www.webflow.jobs/resources/seo-specialist-salary-guide-2026" target="_blank" rel="noopener noreferrer" className="text-emerald-700 font-medium underline hover:text-emerald-900">Webflow SEO Specialist Salary Guide 2026</a>: mid-to-senior freelance SEO specialists charge $75–$200/hr, retainers $2,000–$10,000+/mo</li>
+                        <li><a href="https://www.bls.gov/ooh/computer-and-information-technology/" target="_blank" rel="noopener noreferrer" className="text-emerald-700 font-medium underline hover:text-emerald-900">US Bureau of Labor Statistics</a>: median pay for computer and IT occupations</li>
+                    </ul>
                 </section>
 
                 {/* ─── FAQ ─── */}
