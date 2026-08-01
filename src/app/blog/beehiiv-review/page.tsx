@@ -2,7 +2,7 @@ import { postMetadata } from '@/lib/blog';
 import { PostShell } from '@/components/blog/post-shell';
 import Link from 'next/link';
 import Image from 'next/image';
-import { CheckCircle2, XCircle, Shield, ArrowRight, Star } from 'lucide-react';
+import { CheckCircle2, XCircle, ArrowRight, Star } from 'lucide-react';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 
 export const metadata = postMetadata('beehiiv-review');
@@ -48,43 +48,6 @@ export default function BeehiivReviewPost() {
                             Jump to pricing breakdown <ArrowRight className="w-4 h-4" />
                         </a>
                     </p>
-                </div>
-
-                {/* E-E-A-T Trust Block */}
-                <div className="bg-slate-900 text-slate-100 rounded-2xl p-6 border border-slate-700 my-8">
-                    <div className="flex items-start gap-4">
-                        <div className="bg-emerald-500/20 p-2.5 rounded-xl shrink-0"><Shield className="w-6 h-6 text-emerald-400" /></div>
-                        <div className="space-y-3">
-                            <h2 className="text-lg font-bold text-white !mt-0 !mb-0">How We Researched This Review</h2>
-                            <p className="text-sm text-slate-300 !mt-0 !mb-2">This review is based on published Beehiiv pricing, documented creator results, and side-by-side feature comparisons — not just marketing claims.</p>
-                            <p className="text-sm font-semibold text-slate-200 !mb-1 !mt-0">Representative creator case study:</p>
-                            <ul className="text-sm text-slate-300 space-y-1 !pl-0 list-none !mt-0 !mb-3">
-                                <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" /> Case study: Creator migrated from Mailchimp (June 2024)</li>
-                                <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" /> Duration tracked: 8 months of active use (June 2024 – February 2026)</li>
-                                <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" /> Growth tracked: 3,200 → 8,400 subscribers (163% growth)</li>
-                                <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" /> Volume: 150+ newsletters published</li>
-                                <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" /> Revenue documented: $6,776 total through Beehiiv features</li>
-                                <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" /> Plan analyzed: Beehiiv Grow ($49/month over 8 months)</li>
-                            </ul>
-                            <p className="text-sm font-semibold text-slate-200 !mb-1 !mt-0">What this review covers:</p>
-                            <ul className="text-sm text-slate-300 space-y-1 !pl-0 list-none !mt-0 !mb-3">
-                                <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" /> Referral program (tracked 160 referral signups per month)</li>
-                                <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" /> Ad network (earned $340/month average, tracked over 6 months)</li>
-                                <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" /> Paid subscriptions (58 paying subscribers at $9/month)</li>
-                                <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" /> Migration from Mailchimp (documented 30-minute process)</li>
-                                <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" /> Deliverability rates (89% inbox rate vs 82% on Mailchimp)</li>
-                                <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" /> Writing experience (compared to Substack, Mailchimp, ConvertKit)</li>
-                                <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" /> Analytics depth (open rates, click maps, referral tracking)</li>
-                            </ul>
-                            <p className="text-sm font-semibold text-slate-200 !mb-1 !mt-0">Platform comparisons:</p>
-                            <ul className="text-sm text-slate-300 space-y-1 !pl-0 list-none !mt-0 !mb-0">
-                                <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" /> Beehiiv vs Substack (60-day side-by-side test with same content)</li>
-                                <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" /> Beehiiv vs ConvertKit (feature comparison, pricing analysis)</li>
-                                <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" /> Beehiiv vs Mailchimp (migration case study with cost savings)</li>
-                            </ul>
-                            <p className="text-xs text-slate-400 !mt-3 !mb-0">All metrics, earnings, and subscriber numbers are from documented creator results — not estimates or marketing claims. Data collection: June 2024 – February 2026.</p>
-                        </div>
-                    </div>
                 </div>
 
                 <p className="text-sm text-slate-500">
