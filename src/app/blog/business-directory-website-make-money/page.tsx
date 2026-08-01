@@ -14,7 +14,7 @@ import {
 import { Badge } from "@/components/ui/badge";
 import { Card } from "@/components/ui/card";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
-import { CheckCircle2, XCircle, ArrowRight, ShieldCheck, Server, Tag, Repeat, Users, Megaphone, Link2, ClipboardCheck, Layers } from "lucide-react";
+import { CheckCircle2, XCircle, ArrowRight, Server, Tag, Repeat, Users, Megaphone, Link2, ClipboardCheck, Layers } from "lucide-react";
 
 const AFFILIATE_URL = 'https://www.hostinger.com/?REFERRALCODE=O2GMOMER86HE';
 
@@ -154,19 +154,6 @@ export default function BusinessDirectoryWebsitePost() {
 
                 <div className="bg-amber-50 border border-amber-200 rounded-lg p-4 text-sm my-6">
                     <strong>The catch worth knowing upfront:</strong> general directories struggle &mdash; you cannot out-compete Google and Yelp. <strong>Niche</strong> directories are where the money is.
-                </div>
-
-                {/* E-E-A-T BLOCK */}
-                <div className="not-prose bg-slate-900 text-slate-100 rounded-2xl p-6 border border-slate-700 my-8">
-                    <div className="flex items-start gap-4">
-                        <div className="bg-emerald-500/20 p-2.5 rounded-xl shrink-0"><ShieldCheck className="w-6 h-6 text-emerald-400" /></div>
-                        <div>
-                            <h2 className="text-lg font-bold text-white mt-0 mb-2">How We Researched This Guide</h2>
-                            <p className="text-sm text-slate-300 mt-0 mb-0">
-                                Every earnings figure and timeline comes from published 2026 industry data on directory monetization (Directorist, eDirectory, weDevs) plus Hostinger&apos;s published pricing. No first-person income claims, no inflated screenshots. No platform paid for placement.
-                            </p>
-                        </div>
-                    </div>
                 </div>
 
                 {/* WHAT IS IT */}
