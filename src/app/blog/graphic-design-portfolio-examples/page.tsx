@@ -2,7 +2,7 @@ import { postMetadata } from '@/lib/blog';
 import Link from 'next/link';
 import Image from 'next/image';
 import { PostShell } from '@/components/blog/post-shell';
-import { Shield, ArrowRight } from 'lucide-react';
+import { ArrowRight } from 'lucide-react';
 
 export const metadata = postMetadata('graphic-design-portfolio-examples');
 
@@ -81,17 +81,6 @@ export default function GraphicDesignPortfolioExamplesPost() {
                     </div>
                 </div>
                 <p><Link href="#examples" className="text-emerald-600 font-medium hover:underline">Jump to 15 examples &rarr;</Link></p>
-
-                {/* E-E-A-T */}
-                <div className="bg-slate-900 text-slate-100 rounded-2xl p-6 border border-slate-700 my-8">
-                    <div className="flex items-start gap-4">
-                        <div className="bg-emerald-500/20 p-2.5 rounded-xl shrink-0"><Shield className="w-6 h-6 text-emerald-400" /></div>
-                        <div>
-                            <h2 className="text-lg font-bold text-white !mt-0 !mb-2">How We Researched This Guide</h2>
-                            <p className="text-sm text-slate-300 !mt-0 !mb-0">This guide is based on <strong>analysis of 100+ designer portfolios across 6 platforms</strong> (Contra, Behance, Dribbble, custom sites, Notion, Webflow) from 2021-2026. Portfolio examples are composite profiles based on patterns observed across multiple portfolios in each specialty. Income ranges, conversion metrics, and platform data are drawn from published industry reports and verified freelancer surveys. No platform paid for placement.</p>
-                        </div>
-                    </div>
-                </div>
 
                 <hr className="my-12 border-slate-200" />
 
