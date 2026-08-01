@@ -14,7 +14,7 @@ import {
 import { Badge } from "@/components/ui/badge";
 import { Card } from "@/components/ui/card";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
-import { CheckCircle2, ArrowRight, ShieldCheck, Zap, Globe, DollarSign, Mail, Store, Layers } from "lucide-react";
+import { CheckCircle2, ArrowRight, Zap, Globe, DollarSign, Mail, Store, Layers } from "lucide-react";
 
 const AFFILIATE_URL = 'https://www.hostinger.com/?REFERRALCODE=O2GMOMER86HE';
 
@@ -134,19 +134,6 @@ export default function HowToMakeMoneyWithAWebsitePost() {
                 <p>
                     Most successful site owners combine several &mdash; surveys of high-earning publishers show <strong>82% use hybrid monetization</strong> rather than relying on one method. This guide covers 12 real ways to make money with a website, with actual published numbers for each. No inflated income screenshots, no &quot;$50K in my first month&quot; claims. Just what the methods are, what they realistically pay, and what each one requires. (Want faster options that don&apos;t need a website? See <Link href="/blog/how-to-make-money-fast" className="text-sky-600 hover:underline">12 ways to make money fast</Link>.)
                 </p>
-
-                {/* E-E-A-T BLOCK */}
-                <div className="not-prose bg-slate-900 text-slate-100 rounded-2xl p-6 border border-slate-700 my-8">
-                    <div className="flex items-start gap-4">
-                        <div className="bg-emerald-500/20 p-2.5 rounded-xl shrink-0"><ShieldCheck className="w-6 h-6 text-emerald-400" /></div>
-                        <div>
-                            <h2 className="text-lg font-bold text-white mt-0 mb-2">How We Researched This Guide</h2>
-                            <p className="text-sm text-slate-300 mt-0 mb-0">
-                                Every earnings figure comes from published sources: ad-network documentation and 2025 requirement changes reported by ppc.land, public RPM case studies (thisweekinblogging.com, earnifyhub.com), publisher surveys cited by eastondev.com, standard marketplace multiples (Empire Flippers, Flippa, Motion Invest), and SideStackers&apos; own published rate guides. No first-person income claims. No platform paid for placement.
-                            </p>
-                        </div>
-                    </div>
-                </div>
 
                 {/* QUICK ANSWER TABLE */}
                 <h2 id="quick-answer" className="text-3xl font-bold tracking-tight text-slate-900 mt-16 mb-6">Quick Answer: The 12 Ways to Make Money with a Website</h2>
