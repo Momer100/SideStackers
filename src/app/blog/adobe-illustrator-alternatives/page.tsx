@@ -7,7 +7,7 @@ import Link from 'next/link';
 import { GetPaidKitPromo } from '@/components/LeadMagnet/GetPaidKitPromo';
 import Image from 'next/image';
 import { Button } from '@/components/ui/button';
-import { Check, X, Star, HelpCircle, ArrowRight, Laptop, Tablet, LayoutTemplate, Shield } from 'lucide-react';
+import { Check, X, Star, HelpCircle, ArrowRight, Laptop, Tablet, LayoutTemplate } from 'lucide-react';
 import {
     Accordion,
     AccordionContent,
@@ -396,17 +396,6 @@ export default function AdobeIllustratorAlternativePost() {
                         </p>
                     </div>
 
-                    {/* ─── E-E-A-T TRUST BLOCK ─── */}
-                    <div className="bg-slate-900 text-slate-100 rounded-2xl p-6 border border-slate-700">
-                        <div className="flex items-start gap-4">
-                            <div className="bg-emerald-500/20 p-2.5 rounded-xl shrink-0"><Shield className="w-6 h-6 text-emerald-400" /></div>
-                            <div className="space-y-2">
-                                <h2 className="text-lg font-bold text-white">Why You Can Trust This Guide</h2>
-                                <p className="text-sm text-slate-300">This guide compares <strong className="text-white">12+ vector design tools</strong> against the real needs of a freelance design business. Switching from Adobe Creative Cloud ($660/year) to a mix of alternatives can save $500+ annually without sacrificing quality. Every recommendation here is weighed against real client use cases&mdash;logos, social media graphics, <Link href="/blog/website-copywriting-examples" className="text-emerald-300 underline hover:text-emerald-200">web design layouts</Link>, and marketing materials. Pricing data was cross-referenced with <a href="https://www.g2.com/categories/vector-graphics" target="_blank" rel="noopener noreferrer" className="text-emerald-300 underline hover:text-emerald-200">G2&apos;s vector graphics category</a> and <a href="https://www.capterra.com/graphic-design-software/" target="_blank" rel="noopener noreferrer" className="text-emerald-300 underline hover:text-emerald-200">Capterra&apos;s graphic design software reviews</a>. Last verified March 2026.</p>
-                            </div>
-                        </div>
-                    </div>
-
                     <div className="bg-sky-50 border-l-4 border-sky-500 p-4 rounded-r-lg text-sky-800 text-sm">
                         <strong>Looking for completely free design tools?</strong> Check out our guide to the <Link href="/blog/free-canva-alternatives" className="font-bold underline hover:text-sky-900">7 best free Canva alternatives</Link> for freelancers and marketers.
                     </div>
@@ -446,6 +435,7 @@ export default function AdobeIllustratorAlternativePost() {
                     {/* Comparison Table */}
                     <section>
                         <h2 id="comparison" className="text-2xl font-bold text-slate-900 mb-6">Comparison Table: Adobe Illustrator vs Alternatives</h2>
+                        <p className="text-sm text-slate-500 mb-4">Pricing and ratings below are current as of March 2026. Cross-check current plans against <a href="https://www.g2.com/categories/vector-graphics" target="_blank" rel="noopener noreferrer" className="text-emerald-700 underline hover:text-emerald-800">G2&apos;s vector graphics category</a> and <a href="https://www.capterra.com/graphic-design-software/" target="_blank" rel="noopener noreferrer" className="text-emerald-700 underline hover:text-emerald-800">Capterra&apos;s graphic design software reviews</a> before switching plans.</p>
                         <div className="overflow-x-auto rounded-xl border border-slate-200">
                             <table className="min-w-full text-sm">
                                 <thead className="bg-slate-50 border-b border-slate-200">
