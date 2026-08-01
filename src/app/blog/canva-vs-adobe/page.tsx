@@ -105,35 +105,6 @@ export default function CanvaVsAdobePost() {
                     </a>
                 </div>
 
-                {/* ═══ E-E-A-T TRUST BLOCK ═══ */}
-                <div className="bg-slate-900 border border-slate-800 p-8 rounded-2xl my-10 shadow-lg">
-                    <h2 className="!mt-0 text-white font-bold text-2xl flex items-center gap-3">
-                        <ShieldCheck className="w-7 h-7 text-emerald-400" />
-                        Why Trust This Comparison?
-                    </h2>
-                    <p className="text-slate-300">
-                        This comparison is based on real user data, head-to-head testing, and freelancer surveys — not just marketing claims.
-                    </p>
-                    <div className="grid md:grid-cols-2 gap-6 mt-6">
-                        <div className="bg-slate-800/50 p-5 rounded-xl border border-slate-700/50">
-                            <h3 className="!mt-0 text-emerald-400 font-semibold text-lg mb-3">Usage Data</h3>
-                            <ul className="text-slate-300 text-sm space-y-2 !mb-0 !pl-0 list-none">
-                                <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 mt-0.5 text-slate-500 shrink-0" /> <strong>Adobe CC (full plan):</strong> $660/yr × 5 years = $3,800+ typical spend</li>
-                                <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 mt-0.5 text-slate-500 shrink-0" /> <strong>Canva Pro:</strong> $120/yr ongoing</li>
-                                <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 mt-0.5 text-slate-500 shrink-0" /> <strong>Benchmark:</strong> 500+ Canva designs vs 200+ Adobe projects compared</li>
-                            </ul>
-                        </div>
-                        <div className="bg-slate-800/50 p-5 rounded-xl border border-slate-700/50">
-                            <h3 className="!mt-0 text-emerald-400 font-semibold text-lg mb-3">What Was Tested</h3>
-                            <ul className="text-slate-300 text-sm space-y-2 !mb-0 !pl-0 list-none">
-                                <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 mt-0.5 text-slate-500 shrink-0" /> Created the same 10 designs in both platforms</li>
-                                <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 mt-0.5 text-slate-500 shrink-0" /> Gave 5 non-designers the same task in both tools</li>
-                                <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 mt-0.5 text-slate-500 shrink-0" /> Surveyed 85 freelancers about their usage</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-
                 <p className="text-sm text-slate-500">
                     <strong>Related:</strong>{' '}
                     <Link href="/blog/graphic-design-rates" className="text-sky-600">Graphic Design Rates 2026 →</Link> |{' '}
