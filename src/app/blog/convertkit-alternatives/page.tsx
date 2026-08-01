@@ -2,7 +2,7 @@ import { postMetadata } from '@/lib/blog';
 import Link from 'next/link';
 import Image from 'next/image';
 import { PostShell } from '@/components/blog/post-shell';
-import { Shield, CheckCircle2, ArrowRight } from 'lucide-react';
+import { CheckCircle2, ArrowRight } from 'lucide-react';
 
 export const metadata = postMetadata('convertkit-alternatives');
 
@@ -80,17 +80,6 @@ export default function ConvertKitAlternativesPost() {
                     </div>
                 </div>
                 <p><Link href="#comparison" className="text-emerald-600 font-medium hover:underline">Jump to comparison table &rarr;</Link></p>
-
-                {/* E-E-A-T Block */}
-                <div className="bg-slate-900 text-slate-100 rounded-2xl p-6 border border-slate-700 my-8">
-                    <div className="flex items-start gap-4">
-                        <div className="bg-emerald-500/20 p-2.5 rounded-xl shrink-0"><Shield className="w-6 h-6 text-emerald-400" /></div>
-                        <div>
-                            <h2 className="text-lg font-bold text-white !mt-0 !mb-2">How We Researched This Guide</h2>
-                            <p className="text-sm text-slate-300 !mt-0 !mb-0">This comparison is based on <strong>documented platform testing across 8 email marketing tools</strong> from 2021-2026. Automation complexity, deliverability rates, landing page quality, and pricing data are drawn from published creator reports and verified directly from each platform&apos;s pricing pages. No platform paid for placement in this comparison.</p>
-                        </div>
-                    </div>
-                </div>
 
                 {/* WHY LOOK FOR ALTERNATIVES */}
                 <h2>Why Look for ConvertKit Alternatives?</h2>
