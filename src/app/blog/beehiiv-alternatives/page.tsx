@@ -2,7 +2,7 @@ import { postMetadata } from '@/lib/blog';
 import Link from 'next/link';
 import Image from 'next/image';
 import { PostShell } from '@/components/blog/post-shell';
-import { Shield, CheckCircle2, X, ArrowRight } from 'lucide-react';
+import { CheckCircle2, X, ArrowRight } from 'lucide-react';
 
 export const metadata = postMetadata('beehiiv-alternatives');
 
@@ -91,19 +91,6 @@ export default function BeehiivAlternativesPost() {
                     </div>
                 </div>
                 <p><Link href="#comparison" className="text-emerald-600 font-medium hover:underline">Jump to comparison table &rarr;</Link></p>
-
-                {/* E-E-A-T Block */}
-                <div className="bg-slate-900 text-slate-100 rounded-2xl p-6 border border-slate-700 my-8">
-                    <div className="flex items-start gap-4">
-                        <div className="bg-emerald-500/20 p-2.5 rounded-xl shrink-0"><Shield className="w-6 h-6 text-emerald-400" /></div>
-                        <div>
-                            <h2 className="text-lg font-bold text-white !mt-0 !mb-2">How We Researched This Guide</h2>
-                            <p className="text-sm text-slate-300 !mt-0 !mb-0">
-                                This comparison is based on <strong>documented creator case studies and verified platform testing across 5 newsletter tools</strong> from 2021-2026. Growth metrics, ad network revenue ranges, and referral program data are drawn from published Beehiiv creator reports and independent newsletter industry research. Pricing data verified directly from each platform&apos;s pricing pages. No platform paid for placement in this comparison.
-                            </p>
-                        </div>
-                    </div>
-                </div>
 
                 {/* WHY LOOK FOR ALTERNATIVES */}
                 <h2>Why Look for Beehiiv Alternatives?</h2>
