@@ -5,7 +5,7 @@ import Image from 'next/image';
 import { GetPaidKitPromo } from '@/components/LeadMagnet/GetPaidKitPromo';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import {
-    CheckCircle2, XCircle, ShieldCheck, ArrowRight, Star,
+    CheckCircle2, XCircle, ArrowRight, Star,
     Layout, Users, Zap, Clock, DollarSign, PenTool, GitPullRequest, Database, LayoutDashboard, BrainCircuit, Columns, PlayCircle, Settings, Box
 } from 'lucide-react';
 
@@ -81,48 +81,6 @@ export default function BasecampAlternativesPost() {
                     <a href="#comparison" className="inline-flex items-center gap-1 text-sm font-bold text-sky-600 hover:text-sky-700 transition-colors NO_HOVER_UNDERLINE">
                         Jump to comparison table <ArrowRight className="w-4 h-4" />
                     </a>
-                </div>
-
-                {/* ═══ E-E-A-T TRUST BLOCK ═══ */}
-                <div className="bg-slate-900 border border-slate-800 p-8 rounded-2xl my-10 shadow-lg">
-                    <h2 className="!mt-0 text-white font-bold text-2xl flex items-center gap-3">
-                        <ShieldCheck className="w-7 h-7 text-emerald-400" />
-                        Why Trust This Review?
-                    </h2>
-                    <p className="text-slate-300">
-                        This guide compares 9 project management platforms against real client-work requirements (2022-2026). Not just free-trial feature lists—how each platform handles running projects, tracking deliverables, and collaborating with clients and team members.
-                    </p>
-                    <div className="grid md:grid-cols-2 gap-6 mt-6">
-                        <div className="bg-slate-800/50 p-5 rounded-xl border border-slate-700/50">
-                            <h3 className="!mt-0 text-emerald-400 font-semibold text-lg mb-3">How these platforms were evaluated:</h3>
-                            <ul className="text-slate-300 text-sm space-y-2 !mb-0 !pl-0 list-none">
-                                <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 mt-0.5 text-slate-500 shrink-0" /> Basecamp&apos;s workflow assessed against multi-client freelance project management</li>
-                                <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 mt-0.5 text-slate-500 shrink-0" /> 9 alternatives compared against real freelance and team project requirements</li>
-                                <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 mt-0.5 text-slate-500 shrink-0" /> Feature sets weighed against agency and freelance workflows (2023-2026)</li>
-                                <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 mt-0.5 text-slate-500 shrink-0" /> Time-to-completion, team adoption, and client satisfaction factors reviewed</li>
-                                <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 mt-0.5 text-slate-500 shrink-0" /> Published surveys of freelancers and agency owners on their PM tool choices</li>
-                                <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 mt-0.5 text-slate-500 shrink-0" /> Client-facing collaboration features compared across platforms</li>
-                            </ul>
-                        </div>
-                        <div className="bg-slate-800/50 p-5 rounded-xl border border-slate-700/50">
-                            <h3 className="!mt-0 text-emerald-400 font-semibold text-lg mb-3">What this guide evaluates specifically:</h3>
-                            <ul className="text-slate-300 text-sm space-y-2 !mb-0 !pl-0 list-none">
-                                <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 mt-0.5 text-slate-500 shrink-0" /> Basecamp vs Notion vs ClickUp head-to-head for client project management</li>
-                                <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 mt-0.5 text-slate-500 shrink-0" /> Free tier limitations across 7 platforms</li>
-                                <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 mt-0.5 text-slate-500 shrink-0" /> Client collaboration features (how easy for clients to use)</li>
-                                <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 mt-0.5 text-slate-500 shrink-0" /> Mobile app functionality (managing projects on the go)</li>
-                                <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 mt-0.5 text-slate-500 shrink-0" /> Cost per user at different team sizes (solo, 5 people, 15 people)</li>
-                                <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 mt-0.5 text-slate-500 shrink-0" /> Migration difficulty (how hard to switch platforms)</li>
-                            </ul>
-                        </div>
-                    </div>
-                    <div className="bg-slate-800/80 p-5 rounded-xl border border-slate-700 mt-6">
-                        <p className="text-emerald-300 font-medium !my-0 text-sm"><strong>Data collection period:</strong> January 2022 - March 2026</p>
-                        <p className="text-slate-300 text-sm mt-2 !mb-0">All platform comparisons, pricing data, and feature assessments are based on published pricing, feature documentation, and verified user reviews—not marketing pages or sponsored placements.</p>
-                    </div>
-                    <p className="text-sm text-slate-400 mt-6 !mb-0">
-                        <strong>Related:</strong> <Link href="/blog/freelance-proposal-template" className="text-emerald-400 hover:text-emerald-300">Freelance Proposal Template →</Link> | <Link href="/blog/virtual-assistant-rates" className="text-emerald-400 hover:text-emerald-300">Virtual Assistant Rates →</Link>
-                    </p>
                 </div>
 
                 <hr className="my-12 border-slate-200" />
