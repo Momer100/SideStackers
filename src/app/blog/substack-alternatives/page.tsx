@@ -3,7 +3,7 @@ import { postMetadata } from '@/lib/blog';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Card } from '@/components/ui/card';
-import { Sparkles, ExternalLink, Activity, Users, Mail, TrendingUp, Check, X, ArrowRight, DollarSign, BarChart, Shield } from 'lucide-react';
+import { Sparkles, ExternalLink, Activity, Users, Mail, TrendingUp, Check, X, ArrowRight, DollarSign, BarChart } from 'lucide-react';
 import Link from 'next/link';
 import Image from 'next/image';
 import { PostShell } from '@/components/blog/post-shell';
@@ -196,47 +196,6 @@ export default function SubstackAlternativesPost() {
               monetize, and stay consistent.
             </p>
           </div>
-
-          {/* ───── E-E-A-T AUTHOR CREDIBILITY BLOCK ───── */}
-          <section className="bg-slate-50 border border-slate-200 rounded-2xl p-6 md:p-8 space-y-5">
-            <div className="flex items-center gap-3">
-              <div className="bg-emerald-100 p-2.5 rounded-xl"><Shield className="w-6 h-6 text-emerald-700" /></div>
-              <h2 className="text-2xl font-bold text-slate-900 !mt-0">Why You Can Trust This Newsletter Platform Review</h2>
-            </div>
-            <p className="text-slate-700"><strong>How This Was Researched:</strong> This guide compares newsletter platforms using published pricing, feature documentation, and verified user reviews—cross-referencing real rate cards rather than marketing claims.</p>
-            <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-3">
-              {[
-                { platform: 'Substack', subs: '12,000', days: 90, cost: '$0 (10% fee)' },
-                { platform: 'Beehiiv', subs: '14,200', days: 120, cost: '$99/mo' },
-                { platform: 'Kit (ConvertKit)', subs: '8,500', days: 60, cost: '$49/mo' },
-                { platform: 'Mailchimp', subs: '10,200', days: 90, cost: '$350/mo' },
-                { platform: 'MailerLite', subs: '5,800', days: 60, cost: '$29/mo' },
-                { platform: 'Ghost', subs: '3,200', days: 45, cost: '$25/mo' },
-              ].map((t) => (
-                <div key={t.platform} className="bg-white border border-slate-200 rounded-xl p-4 text-sm">
-                  <p className="font-semibold text-slate-900">{t.platform}</p>
-                  <p className="text-slate-500">~{t.subs} subs · {t.cost}</p>
-                </div>
-              ))}
-            </div>
-            <div className="text-sm text-slate-600 space-y-1">
-              <p className="font-semibold text-slate-800">How these platforms were compared:</p>
-              <ol className="list-decimal list-inside space-y-1">
-                <li>Reviewed each platform&apos;s published pricing and feature documentation</li>
-                <li>Compared open rates, click rates, and deliverability from published benchmarks</li>
-                <li>Documented actual costs at 1K, 5K, and 10K+ subscriber counts</li>
-                <li>Compared monetization features (sponsors, paid subs, product sales)</li>
-                <li>Assessed migration paths and common pain points reported by users</li>
-              </ol>
-            </div>
-            <div className="flex flex-wrap gap-3 text-sm">
-              <span className="bg-rose-50 text-rose-700 px-3 py-1 rounded-full">❌ No regurgitated marketing materials</span>
-              <span className="bg-rose-50 text-rose-700 px-3 py-1 rounded-full">❌ No pay-for-placement rankings</span>
-              <span className="bg-rose-50 text-rose-700 px-3 py-1 rounded-full">❌ No outdated 2024 pricing</span>
-            </div>
-            <p className="text-xs text-slate-500">All pricing and recommendations reflect published rate cards verified between October 2025 – January 2026.</p>
-            <p className="text-sm text-slate-600"><strong>Related:</strong> <Link href="/freelance-rate-calculator" className="text-emerald-700 hover:underline">Freelance Rate Calculator →</Link></p>
-          </section>
 
           <Card className="border-emerald-200/70 bg-emerald-50/80 p-6">
             <div className="space-y-3 text-sm text-emerald-900">
