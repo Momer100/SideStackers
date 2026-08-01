@@ -202,19 +202,6 @@ export default function HostingerVsGodaddyPost() {
                     Hostinger vs GoDaddy: Hostinger wins on performance, pricing, and value. GoDaddy wins if you need phone support or already manage everything in their ecosystem. For freelancers, bloggers, and side hustlers building websites in the USA, Hostinger is the stronger choice at every price point.
                 </p>
 
-                {/* E-E-A-T BLOCK */}
-                <div className="not-prose bg-slate-900 text-slate-100 rounded-2xl p-6 border border-slate-700 my-8">
-                    <div className="flex items-start gap-4">
-                        <div className="bg-emerald-500/20 p-2.5 rounded-xl shrink-0"><ShieldCheck className="w-6 h-6 text-emerald-400" /></div>
-                        <div>
-                            <h2 className="text-lg font-bold text-white mt-0 mb-2">How We Researched This Comparison</h2>
-                            <p className="text-sm text-slate-300 mt-0 mb-0">
-                                This comparison uses exclusively third-party data from cybernews.com, hosting-ranked.com, allaboutcookies.org, WPSchool, BearHost, and mcstarters.com &mdash; plus each host&apos;s published pricing. No fake personal-experience claims; every performance stat is attributed to a named source. No platform paid for placement.
-                            </p>
-                        </div>
-                    </div>
-                </div>
-
                 {/* QUICK VERDICT */}
                 <h2 id="quick-verdict" className="text-3xl font-bold tracking-tight text-slate-900 mt-16 mb-6">Quick Verdict</h2>
                 <div className="not-prose overflow-x-auto rounded-2xl border border-slate-200 shadow-sm my-8">
