@@ -4,7 +4,7 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { GetPaidKitPromo } from '@/components/LeadMagnet/GetPaidKitPromo';
 import {
-    ArrowRight, Check, X, Shield, Mail, TrendingUp, DollarSign, BarChart,
+    ArrowRight, Check, X, Mail, TrendingUp, DollarSign, BarChart,
     Zap, Users, Clock, Star, AlertTriangle, Briefcase, Code, Target,
     LineChart, Activity, Globe, ExternalLink
 } from 'lucide-react';
@@ -37,19 +37,6 @@ export default function MailchimpAlternativesPost() {
                         <li><strong>Best for automation:</strong> ActiveCampaign ($29-149/month) — advanced workflows + CRM</li>
                         <li><strong>Cheapest:</strong> EmailOctopus ($8-50/month) — bare-bones but reliable</li>
                     </ul>
-                </div>
-
-                {/* E-E-A-T Block */}
-                <div className="bg-slate-900 text-slate-100 rounded-2xl p-6 border border-slate-700 my-8">
-                    <div className="flex items-start gap-4">
-                        <div className="bg-emerald-500/20 p-2.5 rounded-xl shrink-0"><Shield className="w-6 h-6 text-emerald-400" /></div>
-                        <div className="space-y-4">
-                            <h2 className="text-lg font-bold text-white !mt-0 !mb-0">Why You Can Trust This Guide</h2>
-                            <p className="text-sm text-slate-300 !mt-0 !mb-0">
-                                This guide reflects <strong>independent editorial research</strong>, last updated April 2026. Deliverability ratings are sourced from <a href="https://www.emailtooltester.com/en/email-deliverability-test/" className="text-emerald-400 hover:underline" target="_blank" rel="noopener noreferrer">EmailToolTester&apos;s 2026 inbox placement tests</a>. Pricing data was verified from each platform&apos;s official pages and corroborated by EmailToolTester&apos;s pricing analysis. Migration trends are drawn from TechnologyChecker.io&apos;s 2026 domain analysis tracking 50M+ domains. Creator open rate benchmarks are sourced from Beehiiv&apos;s 2025 State of Newsletters report. Email ROI figures are sourced from Litmus. No platform paid for placement.
-                            </p>
-                        </div>
-                    </div>
                 </div>
 
                 <hr className="my-12 border-slate-200" />
