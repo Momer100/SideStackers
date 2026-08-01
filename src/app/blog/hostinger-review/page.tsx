@@ -14,7 +14,7 @@ import {
 import { Badge } from "@/components/ui/badge";
 import { Card } from "@/components/ui/card";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
-import { CheckCircle2, XCircle, ArrowRight, ShieldCheck, Zap, Globe, Server, Mail, LayoutDashboard, Lock } from "lucide-react";
+import { CheckCircle2, XCircle, ArrowRight, Zap, Globe, Server, Mail, LayoutDashboard, Lock } from "lucide-react";
 
 const AFFILIATE_URL = 'https://www.hostinger.com/?REFERRALCODE=O2GMOMER86HE';
 
@@ -123,19 +123,6 @@ export default function HostingerReviewPost() {
                 <p>
                     For freelancers, bloggers, and side hustlers building their first (or fifth) website, Hostinger hosting is one of the strongest options available in 2026. This review covers everything: Hostinger web hosting plans and pricing, real speed and uptime data, the Hostinger website builder, Hostinger WordPress hosting, Hostinger email, Hostinger VPS hosting, domain management, and an honest breakdown of where Hostinger falls short.
                 </p>
-
-                {/* E-E-A-T BLOCK */}
-                <div className="not-prose bg-slate-900 text-slate-100 rounded-2xl p-6 border border-slate-700 my-8">
-                    <div className="flex items-start gap-4">
-                        <div className="bg-emerald-500/20 p-2.5 rounded-xl shrink-0"><ShieldCheck className="w-6 h-6 text-emerald-400" /></div>
-                        <div>
-                            <h2 className="text-lg font-bold text-white mt-0 mb-2">How We Researched This Review</h2>
-                            <p className="text-sm text-slate-300 mt-0 mb-0">
-                                Every performance claim in this review comes from published independent testing: hostingstep.com&apos;s long-term dataset of 564,000+ tests since 2021, TechRadar&apos;s 10-week monitoring, websiteplanet.com&apos;s month of hourly GTmetrix checks, hostadvice.com&apos;s 8,640 Uptime Robot checks, and cybernews.com&apos;s 2026 benchmarks. Pricing was verified against Hostinger&apos;s published rates in July 2026. No platform paid for placement.
-                            </p>
-                        </div>
-                    </div>
-                </div>
 
                 {/* CTA 1 */}
                 <div className="not-prose my-12 bg-gradient-to-br from-indigo-500 to-purple-600 rounded-3xl p-8 text-white shadow-xl shadow-indigo-500/20 relative overflow-hidden">
