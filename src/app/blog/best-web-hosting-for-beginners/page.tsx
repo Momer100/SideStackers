@@ -14,7 +14,7 @@ import {
 import { Badge } from "@/components/ui/badge";
 import { Card } from "@/components/ui/card";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
-import { CheckCircle2, ArrowRight, ShieldCheck, Server, Rocket, Activity, Zap, DollarSign, Gift, Headphones, TrendingUp, User, PenLine, Briefcase, Store, ShieldAlert, Globe } from "lucide-react";
+import { CheckCircle2, ArrowRight, Server, Rocket, Activity, Zap, DollarSign, Gift, Headphones, TrendingUp, User, PenLine, Briefcase, Store, ShieldAlert, Globe } from "lucide-react";
 
 const AFFILIATE_URL = 'https://www.hostinger.com/?REFERRALCODE=O2GMOMER86HE';
 const CONTRA_URL = 'https://on.contra.com/hwtMcj';
@@ -164,19 +164,6 @@ export default function BestWebHostingForBeginnersPost() {
                 <p>
                     This guide compares all the major hosts on the seven factors that actually matter for beginners, freelancers, and bloggers &mdash; with real test data, honest pricing, and clear picks for each situation. No jargon, no hype. Just what a first-time site owner actually needs to know to choose right and launch fast.
                 </p>
-
-                {/* E-E-A-T BLOCK */}
-                <div className="not-prose bg-slate-900 text-slate-100 rounded-2xl p-6 border border-slate-700 my-8">
-                    <div className="flex items-start gap-4">
-                        <div className="bg-emerald-500/20 p-2.5 rounded-xl shrink-0"><ShieldCheck className="w-6 h-6 text-emerald-400" /></div>
-                        <div>
-                            <h2 className="text-lg font-bold text-white mt-0 mb-2">How We Researched This Guide</h2>
-                            <p className="text-sm text-slate-300 mt-0 mb-0">
-                                Every ranking, uptime figure, and price comes from published 2026 sources: independent host testing (WebSEOTrends, websiteplanet, Truescho), ease-of-use ratings (CNET), and each provider&apos;s published pricing. Cons are stated as plainly as the pros. No first-person testing claims. No platform paid for placement.
-                            </p>
-                        </div>
-                    </div>
-                </div>
 
                 {/* QUICK ANSWER */}
                 <h2 id="quick-answer" className="text-3xl font-bold tracking-tight text-slate-900 mt-16 mb-6">Quick Answer: Best Web Hosting for Beginners</h2>
