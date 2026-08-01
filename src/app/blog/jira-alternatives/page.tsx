@@ -1,7 +1,7 @@
 import { postMetadata } from '@/lib/blog';
 import Link from 'next/link';
 import { PostShell } from '@/components/blog/post-shell';
-import { Shield, CheckCircle2, X } from 'lucide-react';
+import { CheckCircle2, X } from 'lucide-react';
 import Image from 'next/image';
 
 export const metadata = postMetadata('jira-alternatives');
@@ -130,19 +130,6 @@ export default function JiraAlternativesPost() {
                 </ul>
 
                 <p><Link href="#comparison" className="text-emerald-600 font-medium hover:underline">Jump to the full comparison table &rarr;</Link></p>
-
-                {/* E-E-A-T Block (Reframed) */}
-                <div className="bg-slate-900 text-slate-100 rounded-2xl p-6 border border-slate-700 my-8">
-                    <div className="flex items-start gap-4">
-                        <div className="bg-emerald-500/20 p-2.5 rounded-xl shrink-0"><Shield className="w-6 h-6 text-emerald-400" /></div>
-                        <div className="space-y-4">
-                            <h2 className="text-lg font-bold text-white !mt-0 !mb-0">How We Researched This Guide</h2>
-                            <p className="text-sm text-slate-300 !mt-0 !mb-0">
-                                This guide reflects <strong>independent editorial research</strong> across Q1 2026. Feature gaps, pricing models, and time-to-adopt metrics are synthesized from publicly available documentation, official pricing pages, and verified developer feedback across technical communities (GitHub Discussions, HackerNews, and Reddit). UX and friction claims reflect documented industry case studies tracking team velocity and adoption rates. No project management platform paid for placement or influenced the rankings in this review.
-                            </p>
-                        </div>
-                    </div>
-                </div>
 
                 {/* WHY SWITCH */}
                 <h2>Why Switch from Jira? (The Problems)</h2>
