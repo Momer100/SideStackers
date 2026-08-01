@@ -125,19 +125,6 @@ export default function HostingerVsHostgatorPost() {
                     The gap between these two hosts has widened significantly in recent years, and the independent test data below shows exactly where. This comparison uses only third-party test data &mdash; with sources named for every claim. No made-up experience. No marketing spin. <Link href="#speed" className="text-sky-600 hover:underline">Jump to the speed test results &rarr;</Link>
                 </p>
 
-                {/* E-E-A-T BLOCK */}
-                <div className="not-prose bg-slate-900 text-slate-100 rounded-2xl p-6 border border-slate-700 my-8">
-                    <div className="flex items-start gap-4">
-                        <div className="bg-emerald-500/20 p-2.5 rounded-xl shrink-0"><ShieldCheck className="w-6 h-6 text-emerald-400" /></div>
-                        <div>
-                            <h2 className="text-lg font-bold text-white mt-0 mb-2">How We Researched This Comparison</h2>
-                            <p className="text-sm text-slate-300 mt-0 mb-0">
-                                Every performance claim below is attributed to a named independent source: cybernews.com&apos;s 2-week side-by-side test, gizmodo.com&apos;s location load-time testing, hostadvice.com&apos;s GTmetrix/PageSpeed benchmarks, allaboutcookies.org, websiteplanet.com, bloggerspassion.com&apos;s multi-month monitoring, and hostingstep.com&apos;s long-term Hostinger dataset. Pricing verified against both companies&apos; published rates in July 2026. No platform paid for placement.
-                            </p>
-                        </div>
-                    </div>
-                </div>
-
                 {/* QUICK VERDICT TABLE */}
                 <h2 className="text-3xl font-bold tracking-tight text-slate-900 mt-16 mb-6">Quick Verdict</h2>
 
