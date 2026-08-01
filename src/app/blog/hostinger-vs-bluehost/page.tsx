@@ -185,19 +185,6 @@ export default function HostingerVsBluehostPost() {
                     Hostinger vs Bluehost is one of the most genuinely contested hosting comparisons in 2026 &mdash; because independent tests give conflicting results depending on methodology and test location. The honest picture: <strong>Hostinger wins on price, global performance, and value. Bluehost wins on CDN availability, phone support, and US-specific load times in some tests.</strong> For most freelancers and side hustlers, Hostinger is the better value. For US-only audiences who need phone support, Bluehost is a legitimate alternative.
                 </p>
 
-                {/* E-E-A-T BLOCK */}
-                <div className="not-prose bg-slate-900 text-slate-100 rounded-2xl p-6 border border-slate-700 my-8">
-                    <div className="flex items-start gap-4">
-                        <div className="bg-emerald-500/20 p-2.5 rounded-xl shrink-0"><ShieldCheck className="w-6 h-6 text-emerald-400" /></div>
-                        <div>
-                            <h2 className="text-lg font-bold text-white mt-0 mb-2">How We Researched This Comparison</h2>
-                            <p className="text-sm text-slate-300 mt-0 mb-0">
-                                This post aggregates real third-party test data from cybernews.com (a 2-month Grafana + Catchpoint test), webseotrends.com, allaboutcookies.org, hostingdive.com, an Indie Hackers aggregation of five independent test providers, and EasyHostFind.com &mdash; plus each host&apos;s published pricing. No fake personal-experience claims, just attributed data. No platform paid for placement.
-                            </p>
-                        </div>
-                    </div>
-                </div>
-
                 {/* QUICK VERDICT */}
                 <h2 id="quick-verdict" className="text-3xl font-bold tracking-tight text-slate-900 mt-16 mb-6">Quick Verdict</h2>
                 <div className="not-prose overflow-x-auto rounded-2xl border border-slate-200 shadow-sm my-8">
