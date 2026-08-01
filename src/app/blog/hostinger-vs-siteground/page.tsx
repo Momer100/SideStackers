@@ -14,7 +14,7 @@ import {
 import { Badge } from "@/components/ui/badge";
 import { Card } from "@/components/ui/card";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
-import { CheckCircle2, XCircle, ArrowRight, ShieldCheck, Zap, Briefcase, User, FlaskConical, Store } from "lucide-react";
+import { CheckCircle2, XCircle, ArrowRight, Zap, Briefcase, User, FlaskConical, Store } from "lucide-react";
 
 const AFFILIATE_URL = 'https://www.hostinger.com/?REFERRALCODE=O2GMOMER86HE';
 const SITEGROUND_URL = 'https://www.siteground.com/';
@@ -124,19 +124,6 @@ export default function HostingerVsSitegroundPost() {
                 <p>
                     The &quot;best&quot; host here depends on one question most comparisons skip: are you hosting <em>your own</em> site, or a site you <em>bill a client for</em>? This comparison breaks down pricing (including the renewal traps on both sides), performance data from published testing, support, staging, and the two-host setup many freelancers land on. <Link href="#comparison" className="text-sky-600 hover:underline">Jump to the comparison table &rarr;</Link>
                 </p>
-
-                {/* E-E-A-T BLOCK */}
-                <div className="not-prose bg-slate-900 text-slate-100 rounded-2xl p-6 border border-slate-700 my-8">
-                    <div className="flex items-start gap-4">
-                        <div className="bg-emerald-500/20 p-2.5 rounded-xl shrink-0"><ShieldCheck className="w-6 h-6 text-emerald-400" /></div>
-                        <div>
-                            <h2 className="text-lg font-bold text-white mt-0 mb-2">How We Researched This Comparison</h2>
-                            <p className="text-sm text-slate-300 mt-0 mb-0">
-                                This guide compares both hosts using published data: hostingstep.com&apos;s long-term Hostinger monitoring (564,000+ tests since 2021), both companies&apos; published plans, pricing, and renewal rates as of July 2026, SiteGround&apos;s published uptime guarantee and feature documentation, and independent reviews of both platforms. No fabricated testing claims. No platform paid for placement.
-                            </p>
-                        </div>
-                    </div>
-                </div>
 
                 {/* QUICK VERDICT */}
                 <h2 className="text-3xl font-bold tracking-tight text-slate-900 mt-16 mb-6">Quick Verdict: Hostinger vs SiteGround</h2>
