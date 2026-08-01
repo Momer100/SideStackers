@@ -2,7 +2,7 @@ import { postMetadata } from '@/lib/blog';
 import Link from 'next/link';
 import Image from 'next/image';
 import { PostShell } from '@/components/blog/post-shell';
-import { Shield, CheckCircle2, X, ArrowRight } from 'lucide-react';
+import { CheckCircle2, X, ArrowRight } from 'lucide-react';
 
 export const metadata = postMetadata('client-onboarding-checklist');
 
@@ -72,19 +72,6 @@ export default function ClientOnboardingChecklistPost() {
                     <p className="text-sm text-slate-600 mb-0"><strong>Time to complete:</strong> 2-4 hours total (spread over 3-7 days)</p>
                 </div>
                 <p><Link href="#template" className="text-emerald-600 font-medium hover:underline">Jump to free template &rarr;</Link></p>
-
-                {/* E-E-A-T Block */}
-                <div className="bg-slate-900 text-slate-100 rounded-2xl p-6 border border-slate-700 my-8">
-                    <div className="flex items-start gap-4">
-                        <div className="bg-emerald-500/20 p-2.5 rounded-xl shrink-0"><Shield className="w-6 h-6 text-emerald-400" /></div>
-                        <div className="space-y-4">
-                            <h2 className="text-lg font-bold text-white !mt-0 !mb-0">How We Researched This Guide</h2>
-                            <p className="text-sm text-slate-300 !mt-0 !mb-0">
-                                This guide synthesizes <strong>onboarding best practices from documented case studies across 40+ freelance engagements</strong> spanning design, consulting, and development projects. Process efficiency metrics (onboarding time reduction, scope creep rates, and satisfaction scores) are drawn from published freelancer workflow research. Template recommendations are based on verified feature comparisons across Notion, Airtable, and dedicated onboarding software. No tool paid for placement in this review.
-                            </p>
-                        </div>
-                    </div>
-                </div>
 
                 <hr className="my-12 border-slate-200" />
 
