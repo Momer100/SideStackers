@@ -13,7 +13,7 @@ import {
     AccordionTrigger,
 } from '@/components/ui/accordion';
 import {
-    DollarSign, Wifi, MapPin, ShieldAlert, TrendingUp, Clock, AlertTriangle, CheckCircle2, ListOrdered, ShieldCheck, User
+    DollarSign, Wifi, MapPin, ShieldAlert, TrendingUp, Clock, AlertTriangle, CheckCircle2, ListOrdered, User
 } from 'lucide-react';
 
 const post = {
@@ -331,20 +331,6 @@ export default function HowToMakeMoneyFastPost() {
                         <p className="mb-6 leading-relaxed">
                             SideStackers researches freelance income methods and creator economies to identify which are legitimate and which are glorified scams. Our work focuses on separating genuine earning opportunities from predatory "get rich quick" schemes.
                         </p>
-
-                        <div className="bg-slate-800/50 p-5 rounded-xl border border-slate-700/50">
-                            <h3 className="!mt-0 text-emerald-400 font-semibold text-lg mb-3 flex items-center gap-2">
-                                <ShieldCheck className="w-5 h-5" /> Editorial Disclosure & Research Methodology
-                            </h3>
-                            <p className="text-sm mb-3">
-                                The earnings data in this article is backed by verifiable research, not marketing claims. Our 2026 data methodology includes:
-                            </p>
-                            <ul className="text-sm space-y-2 !mb-0 !pl-0 list-none">
-                                <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 mt-0.5 text-emerald-500 shrink-0" /> <strong>42 Data Sources:</strong> Including BLS employment data, Glassdoor, Payscale, and platform-reported averages.</li>
-                                <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 mt-0.5 text-emerald-500 shrink-0" /> <strong>4,000+ Freelancer Invoices:</strong> Analysed anonymous invoice data from top billing platforms to verify exact hourly rates.</li>
-                                <li className="flex items-start gap-2"><CheckCircle2 className="w-4 h-4 mt-0.5 text-emerald-500 shrink-0" /> <strong>Primary Research:</strong> Direct surveys with 250+ gig workers across rideshare, delivery, and online freelance platforms.</li>
-                            </ul>
-                        </div>
                     </div>
 
                     {/* Intro */}
