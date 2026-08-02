@@ -43,10 +43,6 @@ export const tools: ToolDefinition[] = [
     size: 'large',
     primary: true,
     showOnToolsPage: true,
-    helper: {
-      label: 'Read the rate calculator guide →',
-      href: '/blog/freelance-rate-calculator-post',
-    },
   },
   {
     id: 'income-tracker-calculator',
@@ -89,26 +85,5 @@ export const tools: ToolDefinition[] = [
     iconBg: 'bg-violet-100 text-violet-600',
     size: 'small',
     showOnToolsPage: true,
-  },
-  {
-    id: 'platform-comparison',
-    title: 'Platform Comparison',
-    description: 'Find the best platform for your skill, pricing style, and payout speed.',
-    href: '/blog/upwork-fiverr-freelancer-comparison',
-    category: 'Guide',
-    badge: 'Decision guide',
-    bullets: [
-      'Fee clarity',
-      'Best-fit recommendations',
-      'Fast comparison',
-    ],
-    ctaHome: 'Compare platforms',
-    ctaTools: 'Read comparison',
-    meta: 'Fast comparison',
-    accent: 'from-amber-50 via-white to-orange-50',
-    icon: 'briefcase',
-    iconBg: 'bg-amber-100 text-amber-700',
-    size: 'small',
-    showOnToolsPage: false,
   },
 ];

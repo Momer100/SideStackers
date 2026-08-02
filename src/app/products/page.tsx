@@ -125,7 +125,6 @@ export default function ProductsPage() {
                   <Badge className="border border-emerald-200/70 bg-white/80 text-emerald-700">
                     Flagship product
                   </Badge>
-                  <span>{paidPlaybook.discountLabel}</span>
                 </div>
                 <CardTitle className="text-2xl leading-tight md:text-3xl">
                   <Link href="/1k-playbook" className="transition-colors hover:text-emerald-600">
@@ -139,9 +138,6 @@ export default function ProductsPage() {
               </CardHeader>
               <CardContent className="flex flex-wrap items-center justify-between gap-4">
                 <div className="flex items-baseline gap-2">
-                  <span className="text-lg font-medium text-slate-400 line-through">
-                    ${paidPlaybook.listPrice}
-                  </span>
                   <span className="text-3xl font-bold text-slate-900">${paidPlaybook.price}</span>
                 </div>
                 <Link href="/1k-playbook">

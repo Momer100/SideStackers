@@ -7,7 +7,6 @@ import { GUMROAD_PRODUCTS, gumroadUrl } from '@/lib/promos';
 export function GetPaidKitPromo() {
     const pathname = usePathname();
     const { paidPlaybook } = GUMROAD_PRODUCTS;
-    const savings = paidPlaybook.listPrice - paidPlaybook.price;
     const href = gumroadUrl(paidPlaybook.baseUrl, {
         medium: 'blog',
         campaign: pathname,
@@ -29,7 +28,7 @@ export function GetPaidKitPromo() {
                         The exact day-by-day system to land premium clients. Includes proposal templates, pricing formulas, and word-for-word scripts.
                     </p>
                     <p className="text-sm font-medium text-emerald-600 !mt-2 !mb-0 flex items-center justify-center md:justify-start gap-1">
-                        <Gift className="w-4 h-4" /> <span className="line-through text-slate-400">${paidPlaybook.listPrice}</span> <strong>${paidPlaybook.price}</strong> &mdash; save ${savings}
+                        <Gift className="w-4 h-4" /> <strong>${paidPlaybook.price}</strong>
                     </p>
                 </div>
 

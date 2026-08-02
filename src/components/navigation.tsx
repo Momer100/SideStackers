@@ -24,13 +24,6 @@ export function Navigation() {
         </NavigationMenuItem>
         <NavigationMenuItem>
           <NavigationMenuLink asChild>
-            <Link href="/blog" className={cn(navigationMenuTriggerStyle(), "text-sm font-semibold rounded-full px-4 py-2 hover:bg-emerald-50 hover:text-emerald-700")}>
-              Blog
-            </Link>
-          </NavigationMenuLink>
-        </NavigationMenuItem>
-        <NavigationMenuItem>
-          <NavigationMenuLink asChild>
             <Link href="/products" className={cn(navigationMenuTriggerStyle(), "text-sm font-semibold rounded-full px-4 py-2 hover:bg-emerald-50 hover:text-emerald-700")}>
               Products
             </Link>

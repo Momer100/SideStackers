@@ -1,5 +1,4 @@
 import type { MetadataRoute } from 'next';
-import { getPublishedPosts } from '@/lib/blog';
 import { rates } from '@/data/rates';
 import { vaGeoLocations } from '@/data/va-geo';
 
@@ -9,7 +8,6 @@ const staticRoutes = [
   { path: '', changeFrequency: 'weekly', priority: 1 },
   { path: '/products', changeFrequency: 'monthly', priority: 0.8 },
   { path: '/1k-playbook', changeFrequency: 'monthly', priority: 0.9 },
-  { path: '/blog', changeFrequency: 'weekly', priority: 0.8 },
   { path: '/tools', changeFrequency: 'monthly', priority: 0.6 },
   { path: '/rates', changeFrequency: 'weekly', priority: 0.8 },
   { path: '/freelance-rate-calculator', changeFrequency: 'monthly', priority: 0.7 },
@@ -45,12 +43,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.7,
   }));
 
-  const blogEntries = getPublishedPosts().map((post) => ({
-    url: `${baseUrl}/blog/${post.slug}`,
-    lastModified: new Date(post.publishedAt || staticLastModified),
-    changeFrequency: 'monthly' as const,
-    priority: 0.7,
-  }));
-
-  return [...staticEntries, ...rateEntries, ...vaGeoEntries, ...blogEntries];
+  return [...staticEntries, ...rateEntries, ...vaGeoEntries];
 }

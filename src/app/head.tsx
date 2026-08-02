@@ -4,7 +4,7 @@ export default function Head() {
     "@type": "WebSite",
     "name": "SideStackers",
     "url": "https://www.sidestackers.com",
-    "description": "Free tools and guides for freelancers and side hustlers"
+    "description": "Free tools for freelancers and side hustlers"
   };
 
   return (

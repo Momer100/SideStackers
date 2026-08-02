@@ -4,8 +4,7 @@ import { FreelanceRateCalculator } from '@/components/tools/FreelanceRateCalcula
 import Link from 'next/link';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
-import { CheckCircle, TrendingUp, DollarSign, ArrowRight, BookOpen, MapPin, Briefcase, Award, ArrowUpRight } from 'lucide-react';
-import { Button } from '@/components/ui/button';
+import { TrendingUp, DollarSign, ArrowRight, MapPin, Briefcase, Award, ArrowUpRight } from 'lucide-react';
 import { LeadMagnetBox } from '@/components/LeadMagnetBox';
 
 export const metadata: Metadata = {
@@ -47,30 +46,6 @@ export default function VirtualAssistantHub() {
                 </section>
 
                 <LeadMagnetBox />
-
-                {/* Blog Post Cross-Link CTA */}
-                <section className="bg-gradient-to-br from-emerald-50 to-sky-50 rounded-3xl p-8 md:p-10 border border-emerald-200/60 shadow-sm">
-                    <div className="flex items-start gap-4">
-                        <div className="w-12 h-12 bg-emerald-100 rounded-2xl flex items-center justify-center shrink-0">
-                            <BookOpen className="w-6 h-6 text-emerald-700" />
-                        </div>
-                        <div className="space-y-4">
-                            <h3 className="text-xl font-bold text-slate-900 !mt-0">📚 Complete Virtual Assistant Pricing Guide</h3>
-                            <p className="text-slate-600">This hub gives you quick data. For the complete 3,500-word guide including:</p>
-                            <ul className="text-slate-700 space-y-2 text-sm">
-                                <li className="flex items-center gap-2"><CheckCircle className="w-4 h-4 text-emerald-600 shrink-0" /> Step-by-step rate calculation formula</li>
-                                <li className="flex items-center gap-2"><CheckCircle className="w-4 h-4 text-emerald-600 shrink-0" /> Hourly vs Retainer pricing strategies</li>
-                                <li className="flex items-center gap-2"><CheckCircle className="w-4 h-4 text-emerald-600 shrink-0" /> Common pricing mistakes to avoid</li>
-                                <li className="flex items-center gap-2"><CheckCircle className="w-4 h-4 text-emerald-600 shrink-0" /> Where to find high-paying clients</li>
-                            </ul>
-                            <Button asChild className="bg-emerald-600 hover:bg-emerald-700 text-white px-6 py-5 text-base rounded-xl font-bold border-none shadow-md">
-                                <Link href="/blog/virtual-assistant-rates">
-                                    Read Complete Guide <ArrowRight className="w-4 h-4 ml-2" />
-                                </Link>
-                            </Button>
-                        </div>
-                    </div>
-                </section>
 
                 {/* Rates by Location (Geo Pages) */}
                 <section>

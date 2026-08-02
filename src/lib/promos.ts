@@ -4,17 +4,14 @@
 
 export const GUMROAD_PRODUCTS = {
   /**
-   * "$1K in 30 Days" playbook. Sells at $29, shown as a discount off the $49 `listPrice`.
+   * "$1K in 30 Days" playbook. Single flat price of $29 — no reference price, no discount.
    * Keep Gumroad's auto-applied 30DAYS offer set to $29 so checkout matches the site.
    */
   paidPlaybook: {
     name: '$1K in 30 Days Playbook',
     baseUrl: 'https://momer8924.gumroad.com/l/uivyid/30DAYS',
-    /** Regular price, shown struck-through next to the current sale price. */
-    listPrice: 49,
-    /** Current sale price. Keep Gumroad's auto-applied 30DAYS offer set to this. */
+    /** The one price shown everywhere. Keep Gumroad's 30DAYS offer set to this. */
     price: 29,
-    discountLabel: 'Sale price',
   },
   /** Free "First $500 in 14 Days" guide — delivered after Kit email capture. */
   freeGuide: {
@@ -22,17 +19,6 @@ export const GUMROAD_PRODUCTS = {
     baseUrl: 'https://momer8924.gumroad.com/l/yzvwn/WELCOME50',
   },
 } as const;
-
-/**
- * Dormant launch machinery. The limited-time launch has ended and no countdown is rendered anymore,
- * but this fixed timestamp + helper (and the LaunchOffer component) are kept so a future relaunch is
- * a one-line change: set a future date here, re-add the LaunchOffer bar/banners, and set Gumroad's
- * 30DAYS offer to expire on it.
- */
-export const LAUNCH_ENDS_AT = new Date('2026-07-27T23:59:00-04:00').getTime();
-
-/** True while a launch price is live (unused while no launch is running). */
-export const isLaunchActive = (): boolean => Date.now() < LAUNCH_ENDS_AT;
 
 export type PromoMedium = 'blog' | 'sidebar' | 'tool' | 'product' | 'email-redirect';
 
@@ -82,7 +68,7 @@ export const promotedItems: PromotedItem[] = [
     href: '/1k-playbook',
     kind: 'internal',
     highlight: true,
-    priceNote: 'Now $29 · was $49',
+    priceNote: '$29',
   },
   {
     id: 'free-guide',

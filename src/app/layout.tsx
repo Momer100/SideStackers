@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     default: "SideStackers",
     template: "%s | SideStackers",
   },
-  description: "Free calculators and guides to help you earn $500-$5K/month from freelancing and side hustles. Calculate your rate, find platforms, start earning.",
+  description: "Free calculators to help you earn $500-$5K/month from freelancing and side hustles. Calculate your rate, track your income, start earning.",
   authors: [{ name: "SideStackers Team" }],
   icons: {
     icon: "/sidestackers.png",
@@ -66,7 +66,7 @@ export default function RootLayout({
               "name": "SideStackers",
               "url": "https://www.sidestackers.com",
               "logo": "https://www.sidestackers.com/sidestackers.png",
-              "description": "Free calculators and guides to help you earn $500-$5K/month from freelancing and side hustles."
+              "description": "Free calculators to help you earn $500-$5K/month from freelancing and side hustles."
             })
           }}
         />

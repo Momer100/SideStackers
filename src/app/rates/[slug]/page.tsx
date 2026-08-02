@@ -5,7 +5,7 @@ import { notFound } from 'next/navigation';
 import Link from 'next/link';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
-import { CheckCircle, TrendingUp, DollarSign, ArrowRight, BookOpen } from 'lucide-react';
+import { CheckCircle, TrendingUp, DollarSign, ArrowRight } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { LeadMagnetBox } from '@/components/LeadMagnetBox';
 
@@ -169,32 +169,6 @@ export default async function RatePage({ params }: { params: Promise<{ slug: str
                 </section>
 
                 <LeadMagnetBox />
-
-                {/* Blog Post Cross-Link CTA */}
-                {rate.blogPostSlug && (
-                    <section className="bg-gradient-to-br from-emerald-50 to-sky-50 rounded-3xl p-8 md:p-10 border border-emerald-200/60 shadow-sm">
-                        <div className="flex items-start gap-4">
-                            <div className="w-12 h-12 bg-emerald-100 rounded-2xl flex items-center justify-center shrink-0">
-                                <BookOpen className="w-6 h-6 text-emerald-700" />
-                            </div>
-                            <div className="space-y-4">
-                                <h3 className="text-xl font-bold text-slate-900 !mt-0">📚 Complete {rate.profession} Pricing Guide</h3>
-                                <p className="text-slate-600">This calculator gives you quick rates. For the complete guide including:</p>
-                                <ul className="text-slate-700 space-y-2 text-sm">
-                                    <li className="flex items-center gap-2"><CheckCircle className="w-4 h-4 text-emerald-600 shrink-0" /> Step-by-step rate calculation formula</li>
-                                    <li className="flex items-center gap-2"><CheckCircle className="w-4 h-4 text-emerald-600 shrink-0" /> Real {rate.profession.toLowerCase()} case studies with income breakdowns</li>
-                                    <li className="flex items-center gap-2"><CheckCircle className="w-4 h-4 text-emerald-600 shrink-0" /> Common pricing mistakes to avoid</li>
-                                    <li className="flex items-center gap-2"><CheckCircle className="w-4 h-4 text-emerald-600 shrink-0" /> Where to find high-paying clients</li>
-                                </ul>
-                                <Button asChild className="bg-emerald-600 hover:bg-emerald-700 text-white px-6 py-5 text-base rounded-xl font-bold">
-                                    <Link href={`/blog/${rate.blogPostSlug}`}>
-                                        Read Complete Guide <ArrowRight className="w-4 h-4 ml-2" />
-                                    </Link>
-                                </Button>
-                            </div>
-                        </div>
-                    </section>
-                )}
 
                 {/* Data Grid */}
                 <section className="grid md:grid-cols-3 gap-6">

@@ -1,9 +1,8 @@
 import { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import Link from 'next/link';
-import { ArrowLeft, BookOpen, MapPin, TrendingUp, Building2, CheckCircle, ArrowRight } from 'lucide-react';
+import { ArrowLeft, MapPin, TrendingUp, Building2 } from 'lucide-react';
 import { FreelanceRateCalculator } from '@/components/tools/FreelanceRateCalculator';
-import { Button } from '@/components/ui/button';
 import { vaGeoDatabase as geoDatabase } from '@/data/va-geo';
 
 export function generateStaticParams() {
@@ -107,24 +106,6 @@ export default async function VAGeoPage({ params }: { params: Promise<{ location
                     </ul>
                     <p className="font-medium text-slate-900 bg-slate-50 p-4 border-l-4 border-emerald-500 rounded-r-lg"><strong>Tip for clients:</strong> If you are based in {geo.name} but your business does not require on-site or timezone-strict support, you can hire virtual assistants from lower-cost tier cities to reduce your hourly spend by 20-30%.</p>
                 </div>
-
-                {/* Cross-Link CTA to Master Blog */}
-                <section className="bg-gradient-to-br from-slate-900 to-slate-800 rounded-3xl p-8 md:p-10 shadow-xl border border-slate-700">
-                    <div className="flex items-start gap-4">
-                        <div className="w-12 h-12 bg-slate-800 rounded-2xl flex items-center justify-center shrink-0 border border-slate-600">
-                            <BookOpen className="w-6 h-6 text-emerald-400" />
-                        </div>
-                        <div className="space-y-4">
-                            <h3 className="text-xl font-bold text-white !mt-0">Read the Full 2026 VA Pricing Guide</h3>
-                            <p className="text-slate-300">Local pricing is just one factor. If you want to see exactly how to structure retainer packages, handle taxes, and avoid undercharging, read our full 3,500-word guide.</p>
-                            <Button asChild className="bg-emerald-500 hover:bg-emerald-400 text-slate-900 px-6 py-5 text-base rounded-xl font-bold border-none">
-                                <Link href="/blog/virtual-assistant-rates">
-                                    Read Complete Guide <ArrowRight className="w-4 h-4 ml-2" />
-                                </Link>
-                            </Button>
-                        </div>
-                    </div>
-                </section>
 
             </div>
         </div>

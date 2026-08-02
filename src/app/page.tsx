@@ -5,19 +5,18 @@ import { Button } from '@/components/ui/button';
 import { TrendingUp, Check, Calculator, Briefcase, FileText } from 'lucide-react';
 import Link from 'next/link';
 import { tools } from '@/lib/tools';
-import { getPublishedPosts } from '@/lib/blog';
 import { LeadMagnetBox } from '@/components/LeadMagnetBox';
 
 const ogImage = 'https://www.sidestackers.com/opengraph-image';
 
 export const metadata: Metadata = {
-  title: 'SideStackers: Free Tools & Guides for Freelancers & Side Hustles',
-  description: 'Free calculators and guides to help you earn $500-$5K/month from freelancing and side hustles. Calculate your rate, find platforms, start earning.',
+  title: 'SideStackers: Free Tools for Freelancers & Side Hustles',
+  description: 'Free calculators to help you earn $500-$5K/month from freelancing and side hustles. Calculate your rate, track your income, start earning.',
   alternates: {
     canonical: 'https://www.sidestackers.com',
   },
   openGraph: {
-    title: 'SideStackers: Free Freelance Tools & Guides',
+    title: 'SideStackers: Free Freelance Tools',
     description: 'Calculate your freelance rate, compare platforms, and start building multiple income streams.',
     url: 'https://www.sidestackers.com',
     siteName: 'SideStackers',
@@ -33,7 +32,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'SideStackers: Free Freelance Tools & Guides',
+    title: 'SideStackers: Free Freelance Tools',
     description: 'Calculate your freelance rate, compare platforms, and start building multiple income streams.',
     images: [ogImage],
   },
@@ -47,17 +46,6 @@ export default function SideStackers() {
     'file-text': <FileText className="w-5 h-5" />,
   } as const;
 
-
-  const latestPosts = [...getPublishedPosts()]
-    .sort((a, b) => new Date(b.publishedAt).getTime() - new Date(a.publishedAt).getTime())
-    .slice(0, 4)
-    .map(post => ({
-      title: post.title,
-      excerpt: post.excerpt,
-      category: post.category,
-      readTime: post.readTime,
-      href: `/blog/${post.slug}`
-    }));
 
   const steps = [
     {
@@ -81,9 +69,8 @@ export default function SideStackers() {
   ];
 
   const stats = [
-    { number: "2", label: "Free calculators", detail: "Rate + income tracking" },
-    { number: "4", label: "Deep guides", detail: "Platforms, pricing, growth" },
-    { number: "$0", label: "Cost to start", detail: "No paywalls, no upsells" }
+    { number: "3", label: "Free tools", detail: "Rate, income, invoicing" },
+    { number: "$0", label: "Cost to start", detail: "Free tools, no signup" }
   ];
   const currentYear = new Date().getFullYear();
 
@@ -111,7 +98,7 @@ export default function SideStackers() {
               </h1>
 
               <p className="text-xl text-gray-600 mb-8 max-w-3xl mx-auto lg:mx-0">
-                Free calculators, guides, and strategies to help you earn $500-$5,000/month
+                Free calculators to help you earn $500-$5,000/month
                 from freelancing, side hustles, and passive income.
                 <Link href="/tools" className="text-emerald-600 hover:underline ml-2">
                   Use our tools →
@@ -125,11 +112,6 @@ export default function SideStackers() {
                 <Link href="/freelance-rate-calculator">
                   <Button className="bg-emerald-600 hover:bg-emerald-700 text-lg px-8 py-3 shadow-lg shadow-emerald-500/20">
                     Calculate Your Freelance Rate (Free)
-                  </Button>
-                </Link>
-                <Link href="/blog">
-                  <Button variant="outline" className="text-lg px-8 py-3 bg-white/70 border-emerald-200/80 hover:border-emerald-300">
-                    Start Your Side Hustle
                   </Button>
                 </Link>
               </div>
@@ -171,7 +153,7 @@ export default function SideStackers() {
                 <div className="flex flex-wrap gap-2 text-xs text-emerald-700">
                   <span className="rounded-full border border-emerald-200/70 bg-white px-3 py-1">Rate calculator</span>
                   <span className="rounded-full border border-emerald-200/70 bg-white px-3 py-1">Income tracker</span>
-                  <span className="rounded-full border border-emerald-200/70 bg-white px-3 py-1">Platform guide</span>
+                  <span className="rounded-full border border-emerald-200/70 bg-white px-3 py-1">Invoice generator</span>
                 </div>
                 <Link href="/tools">
                   <Button className="w-full bg-emerald-600 hover:bg-emerald-700">
@@ -198,7 +180,7 @@ export default function SideStackers() {
                 The freelancer money stack
               </h2>
               <p className="text-lg text-gray-600 max-w-2xl">
-                Use three focused tools to price, track, and choose the right platforms without the overwhelm.
+                Use three focused tools to price, track, and invoice without the overwhelm.
               </p>
             </div>
             <div className="rounded-2xl border border-slate-200/70 bg-white/80 p-5 shadow-sm">
@@ -264,76 +246,6 @@ export default function SideStackers() {
         </div>
       </section>
 
-      {/* LATEST BLOG POSTS SECTION */}
-      <section className="relative px-4 pb-20 bg-white">
-        <div className="pointer-events-none absolute -top-24 left-12 h-60 w-60 rounded-full bg-emerald-200/30 blur-3xl" />
-        <div className="pointer-events-none absolute -bottom-16 right-10 h-64 w-64 rounded-full bg-sky-200/30 blur-3xl" />
-        <div className="container mx-auto max-w-6xl relative z-10">
-          <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
-            <div>
-              <div className="inline-flex items-center gap-2 rounded-full border border-emerald-200/70 bg-white/80 px-4 py-1 text-xs font-semibold uppercase tracking-[0.2em] text-emerald-700 shadow-sm">
-                Latest Guides
-              </div>
-              <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mt-4">
-                Practical strategies, no fluff
-              </h2>
-              <p className="text-lg text-gray-600 max-w-2xl mt-3">
-                Editorial-style walkthroughs for pricing, platforms, and growth tactics you can apply today.
-              </p>
-            </div>
-            <Link href="/blog" className="self-start lg:self-auto">
-              <Button variant="outline" className="border-emerald-200 text-emerald-700 hover:border-emerald-300">
-                Browse all guides
-              </Button>
-            </Link>
-          </div>
-
-          <div className="mt-10 grid gap-6 lg:grid-cols-3 auto-rows-fr">
-            {latestPosts.map((post, index) => {
-              const isFeatured = index === 0;
-
-              return (
-                <Card
-                  key={post.title}
-                  className={`group relative overflow-hidden border border-slate-200/70 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-xl ${isFeatured
-                    ? "lg:col-span-2 lg:row-span-2 bg-gradient-to-br from-white via-emerald-50/40 to-sky-50/50"
-                    : "bg-white/90"
-                    }`}
-                >
-                  <div className="pointer-events-none absolute -top-16 right-6 h-32 w-32 rounded-full bg-white/60 blur-3xl" />
-                  <CardHeader className="space-y-4">
-                    <div className="flex items-center justify-between text-xs uppercase tracking-[0.2em] text-slate-500">
-                      <span className="rounded-full border border-slate-200/80 bg-white/80 px-3 py-1 font-semibold">
-                        {isFeatured ? "Featured" : "Guide"}
-                      </span>
-                      <span className="text-slate-500">{post.readTime}</span>
-                    </div>
-                    <CardTitle className={`${isFeatured ? "text-2xl md:text-3xl" : "text-xl"} leading-tight`}>
-                      <Link href={post.href} className="transition-colors hover:text-emerald-600">
-                        {post.title}
-                      </Link>
-                    </CardTitle>
-                  </CardHeader>
-                  <CardContent className="flex h-full flex-col justify-between gap-6">
-                    <p className={`${isFeatured ? "text-base" : "text-sm"} text-slate-600 leading-relaxed`}>
-                      {post.excerpt}
-                    </p>
-                    <div className="flex flex-wrap items-center justify-between gap-3">
-                      <span className="inline-flex items-center rounded-full bg-emerald-100/80 px-3 py-1 text-xs font-semibold text-emerald-700">
-                        {post.category}
-                      </span>
-                      <Link href={post.href} className="text-sm font-semibold text-emerald-700 hover:text-emerald-800">
-                        Read guide →
-                      </Link>
-                    </div>
-                  </CardContent>
-                </Card>
-              );
-            })}
-          </div>
-        </div>
-      </section>
-
       {/* HOW IT WORKS SECTION */}
       <section id="newsletter" className="px-4 pb-20">
         <div className="container mx-auto max-w-6xl">
@@ -391,7 +303,7 @@ export default function SideStackers() {
                 Simple, focused, and honest
               </h2>
               <p className="text-lg text-gray-600 max-w-2xl mt-3">
-                No fake earnings. No upsells. Just practical tools and guides you can apply this week.
+                No fake earnings. No fake urgency. Just practical tools you can apply this week.
               </p>
             </div>
             <div className="rounded-2xl border border-slate-200/70 bg-white/90 p-6 shadow-sm">
@@ -402,7 +314,7 @@ export default function SideStackers() {
             </div>
           </div>
 
-          <div className="mt-10 grid gap-6 md:grid-cols-3">
+          <div className="mt-10 grid gap-6 sm:grid-cols-2">
             {stats.map((stat) => (
               <div key={stat.label} className="rounded-2xl border border-slate-200/70 bg-white/90 p-6 text-left shadow-sm">
                 <div className="text-4xl font-bold text-emerald-600">
@@ -429,7 +341,7 @@ export default function SideStackers() {
       <footer className="relative bg-slate-950 text-white py-14 px-4">
         <div className="pointer-events-none absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-emerald-500/40 to-transparent" />
         <div className="container mx-auto max-w-6xl">
-          <div className="grid gap-10 lg:grid-cols-[1.2fr_1fr_1fr_1fr]">
+          <div className="grid gap-10 lg:grid-cols-[1.6fr_1fr_1fr]">
             <div className="space-y-4">
               <Link href="/" className="flex items-center gap-2 text-xl font-semibold">
                 <span className="inline-flex h-9 w-9 items-center justify-center rounded-xl bg-emerald-500/20">
@@ -438,12 +350,11 @@ export default function SideStackers() {
                 SideStackers
               </Link>
               <p className="text-sm text-slate-300 max-w-xs">
-                Free tools and honest guides to help freelancers build multiple income streams.
+                Free tools to help freelancers build multiple income streams.
               </p>
               <div className="flex flex-wrap gap-2 text-xs text-emerald-200">
                 <span className="rounded-full border border-emerald-500/30 bg-emerald-500/10 px-3 py-1">No fluff</span>
                 <span className="rounded-full border border-emerald-500/30 bg-emerald-500/10 px-3 py-1">Free tools</span>
-                <span className="rounded-full border border-emerald-500/30 bg-emerald-500/10 px-3 py-1">Weekly guides</span>
               </div>
               <a
                 href="https://huzzler.so/products/0FFdulKzjK/sidestackers?utm_source=huzzler_product_website&utm_medium=badge&utm_campaign=free_listing"
@@ -470,18 +381,8 @@ export default function SideStackers() {
             </div>
 
             <div>
-              <h4 className="text-sm font-semibold uppercase tracking-[0.2em] text-slate-400 mb-4">Guides</h4>
-              <ul className="space-y-2 text-sm text-slate-300">
-                <li><Link href="/blog/beehiiv-newsletter" className="hover:text-white">Beehiiv Newsletter Guide</Link></li>
-                <li><Link href="/blog/best-freelance-writing-platforms" className="hover:text-white">Best Freelance Platforms</Link></li>
-                <li><Link href="/blog/upwork-fiverr-freelancer-comparison" className="hover:text-white">Platform Comparison</Link></li>
-              </ul>
-            </div>
-
-            <div>
               <h4 className="text-sm font-semibold uppercase tracking-[0.2em] text-slate-400 mb-4">Company</h4>
               <ul className="space-y-2 text-sm text-slate-300">
-                <li><Link href="/blog" className="hover:text-white">About SideStackers</Link></li>
                 <li><Link href="/privacy-policy" className="hover:text-white">Privacy Policy</Link></li>
                 <li><Link href="/terms-of-service" className="hover:text-white">Terms of Service</Link></li>
               </ul>

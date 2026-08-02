@@ -61,9 +61,6 @@ export default function ToolsPage() {
               </h1>
               <p className="text-lg text-gray-600 mt-4 max-w-2xl">
                 Use our calculators to set your rate, track income streams, and get clarity before pitching clients.
-                <Link href="/blog" className="text-emerald-600 hover:underline ml-2">
-                  Read the guides →
-                </Link>
               </p>
               <div className="mt-6 flex flex-col sm:flex-row gap-3">
                 <Link href="/freelance-rate-calculator">
@@ -141,17 +138,7 @@ export default function ToolsPage() {
                         {tool.ctaTools}
                       </Button>
                     </Link>
-                    <Link href="/blog" className="flex-1">
-                      <Button variant="ghost" className="w-full text-emerald-700 hover:text-emerald-800">
-                        Explore guides
-                      </Button>
-                    </Link>
                   </div>
-                  {tool.helper && (
-                    <Link href={tool.helper.href} className="text-sm text-emerald-700 hover:text-emerald-800">
-                      {tool.helper.label}
-                    </Link>
-                  )}
                 </CardContent>
               </Card>
             ))}
@@ -159,35 +146,6 @@ export default function ToolsPage() {
         </div>
       </section>
 
-      <section className="px-4 pb-20">
-        <div className="container mx-auto max-w-5xl">
-          <div className="rounded-3xl border border-slate-200/70 bg-white/90 p-8 shadow-sm">
-            <div className="grid gap-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] lg:items-center">
-              <div>
-                <div className="text-xs font-semibold uppercase tracking-[0.2em] text-slate-500">Keep learning</div>
-                <h2 className="text-2xl md:text-3xl font-bold text-slate-900 mt-3">
-                  Need the full income playbook?
-                </h2>
-                <p className="text-slate-600 mt-3">
-                  Pair the tools with step-by-step guides and weekly insights to stay consistent.
-                </p>
-              </div>
-              <div className="flex flex-col sm:flex-row gap-3">
-                <Link href="/blog" className="flex-1">
-                  <Button className="w-full bg-emerald-600 hover:bg-emerald-700">
-                    Explore the blog
-                  </Button>
-                </Link>
-                <Link href="/#newsletter" className="flex-1">
-                  <Button variant="outline" className="w-full border-emerald-200 text-emerald-700 hover:border-emerald-300">
-                    Get weekly tips
-                  </Button>
-                </Link>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
     </div>
   );
 }

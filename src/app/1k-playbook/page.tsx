@@ -30,8 +30,6 @@ const freeGuideUrl = gumroadUrl(freeGuide.baseUrl, {
   campaign: '1k-playbook-free-guide',
 });
 
-const savings = paidPlaybook.listPrice - paidPlaybook.price;
-
 const ogImage = 'https://www.sidestackers.com/opengraph-image';
 
 export const metadata: Metadata = {
@@ -39,7 +37,7 @@ export const metadata: Metadata = {
     absolute: 'How to Get Your First Freelance Client in 30 Days | $1K Playbook',
   },
   description:
-    'The day-by-day system to land your first paying freelance client in 30 days. Scripts, proposal templates & pricing formulas. Start earning. $29 (regularly $49).',
+    'The day-by-day system to land your first paying freelance client in 30 days. Scripts, proposal templates & pricing formulas. Start earning. $29.',
   alternates: {
     canonical: 'https://www.sidestackers.com/1k-playbook',
   },
@@ -131,7 +129,7 @@ const faqs = [
   },
   {
     q: 'How much does it cost?',
-    a: `$${paidPlaybook.price} (regularly $${paidPlaybook.listPrice}) — that’s less than most freelancers charge for a single hour. If it helps you land even one client, it pays for itself many times over on the first project.`,
+    a: `$${paidPlaybook.price} — that’s less than most freelancers charge for a single hour. If it helps you land even one client, it pays for itself many times over on the first project.`,
   },
   {
     q: 'Can I get a refund?',
@@ -184,11 +182,7 @@ const faqJsonLd = {
 function PriceTag({ align = 'center' }: { align?: 'center' | 'start' }) {
   return (
     <div className={`flex flex-wrap items-baseline gap-3 ${align === 'center' ? 'justify-center' : 'justify-start'}`}>
-      <span className="text-2xl font-medium text-slate-400 line-through">${paidPlaybook.listPrice}</span>
       <span className="text-4xl font-bold text-slate-900">${paidPlaybook.price}</span>
-      <span className="rounded-full bg-emerald-100 px-3 py-1 text-xs font-semibold text-emerald-700">
-        {`${paidPlaybook.discountLabel} · save $${savings}`}
-      </span>
     </div>
   );
 }
@@ -492,7 +486,7 @@ export default function PlaybookPage() {
           <div className="rounded-3xl border border-slate-200/70 bg-white/80 p-8 shadow-sm">
             <h2 className="text-xl font-bold text-gray-900">Free resources to go with it</h2>
             <p className="mt-2 text-sm text-slate-600">
-              The playbook works alongside our free tools and guides &mdash; use them as you work the plan.
+              The playbook works alongside our free tools &mdash; use them as you work the plan.
             </p>
             <div className="mt-6 grid gap-3 sm:grid-cols-2">
               <Link
@@ -507,20 +501,6 @@ export default function PlaybookPage() {
                 className="flex items-center justify-between rounded-xl border border-slate-200/70 bg-white px-4 py-3 text-sm font-semibold text-emerald-700 transition-colors hover:border-emerald-300 hover:text-emerald-800"
               >
                 Invoice generator
-                <ArrowRight className="h-4 w-4" />
-              </Link>
-              <Link
-                href="/blog/cold-email-templates"
-                className="flex items-center justify-between rounded-xl border border-slate-200/70 bg-white px-4 py-3 text-sm font-semibold text-emerald-700 transition-colors hover:border-emerald-300 hover:text-emerald-800"
-              >
-                Free cold email templates
-                <ArrowRight className="h-4 w-4" />
-              </Link>
-              <Link
-                href="/blog/how-to-make-money-with-a-website"
-                className="flex items-center justify-between rounded-xl border border-slate-200/70 bg-white px-4 py-3 text-sm font-semibold text-emerald-700 transition-colors hover:border-emerald-300 hover:text-emerald-800"
-              >
-                Make money with a website
                 <ArrowRight className="h-4 w-4" />
               </Link>
             </div>
@@ -546,11 +526,7 @@ export default function PlaybookPage() {
               </p>
             </div>
             <div className="mt-6 flex flex-wrap items-center justify-center gap-3">
-              <span className="text-lg font-medium text-slate-400 line-through">${paidPlaybook.listPrice}</span>
               <span className="text-3xl font-bold text-white">${paidPlaybook.price}</span>
-              <span className="rounded-full bg-emerald-500/15 px-3 py-1 text-xs font-semibold text-emerald-300">
-                {`${paidPlaybook.discountLabel} · save $${savings}`}
-              </span>
             </div>
             <div className="mt-6">
               <BuyButton label={`Get the $1K Playbook Now — $${paidPlaybook.price}`} className="px-8 py-6" />
@@ -578,7 +554,6 @@ export default function PlaybookPage() {
       <div className="fixed inset-x-0 bottom-0 z-40 border-t border-slate-200/80 bg-white/95 px-4 py-3 shadow-[0_-4px_20px_rgba(0,0,0,0.08)] backdrop-blur-md lg:hidden">
         <div className="mx-auto flex max-w-3xl items-center justify-between gap-4">
           <div className="flex items-baseline gap-2">
-            <span className="text-sm text-slate-400 line-through">${paidPlaybook.listPrice}</span>
             <span className="text-xl font-bold text-slate-900">${paidPlaybook.price}</span>
           </div>
           <a href={buyUrl} target="_blank" rel="noopener noreferrer" className="flex-1">

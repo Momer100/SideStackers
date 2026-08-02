@@ -1,5 +1,3 @@
-import { getPublishedPosts } from '@/lib/blog';
-
 export const dynamic = 'force-static';
 
 export async function GET() {
@@ -8,7 +6,7 @@ export async function GET() {
     const content = `# SideStackers
 Title: SideStackers
 URL: ${baseUrl}
-Description: SideStackers provides free tools and practical guides to help freelancers and side hustlers build multiple income streams.
+Description: SideStackers provides free tools to help freelancers and side hustlers build multiple income streams.
 
 ## Audience
 - Freelancers
@@ -24,12 +22,8 @@ Description: SideStackers provides free tools and practical guides to help freel
 ## Key pages
 - ${baseUrl}/
 - ${baseUrl}/tools
-- ${baseUrl}/blog
 - ${baseUrl}/freelance-rate-calculator
 - ${baseUrl}/income-tracker-calculator
-
-## Blog Posts
-${getPublishedPosts().map(post => `- [${post.title}](${baseUrl}/blog/${post.slug})`).join('\n')}
 
 ## Sitemaps
 - ${baseUrl}/sitemap.xml

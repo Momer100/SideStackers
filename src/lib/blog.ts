@@ -54,7 +54,7 @@ export function postMetadata(slug: string): Metadata {
 const defaultPublishDate = '2026-01-16';
 const getTodayIsoDate = (): string => new Date().toISOString().split('T')[0];
 
-export const blogPosts: BlogPost[] = [
+const rawBlogPosts: BlogPost[] = [
   {
     slug: 'cold-email-subject-lines',
     title: 'Cold Email Subject Lines 2026: 30 That Get Opened (Real Data)',
@@ -590,6 +590,13 @@ export const blogPosts: BlogPost[] = [
     author: "SideStackers Team"
   }
 ];
+
+// The blog is offline pending a rebuild. Force every post into draft state so it is
+// excluded from all public listings (sitemap, llms.txt, homepage "latest", related
+// posts, and clusters via getPublishedPosts). Each post route also 404s at build; the
+// middleware returns 410 Gone at runtime. Reverting this commit restores each post's
+// original published/draft state.
+export const blogPosts: BlogPost[] = rawBlogPosts.map((post) => ({ ...post, status: 'draft' }));
 
 // Existing helper functions remain unchanged
 export const createBlogPost = (

@@ -263,11 +263,7 @@ export default function InvoiceGeneratorPage() {
                             <Link href="/freelance-rate-calculator" className="text-emerald-600 font-semibold hover:underline">
                                 freelance rate calculator
                             </Link>{' '}
-                            to set your rate, and see our{' '}
-                            <Link href="/blog/freelance-contract-template" className="text-emerald-600 font-semibold hover:underline">
-                                free contract template
-                            </Link>{' '}
-                            to protect the payment terms you put on this invoice.
+                            to set your rate before you send this invoice.
                         </p>
                     </div>
                 </div>

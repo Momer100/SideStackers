@@ -191,15 +191,9 @@ export default function FreelanceRateCalculatorPage() {
                       <td className="p-3 border-b border-slate-100 text-right font-semibold text-slate-900">${rate.hourly_mid}/hr</td>
                       <td className="p-3 border-b border-slate-100 text-right text-slate-600">${rate.hourly_high}+/hr</td>
                       <td className="p-3 border-b border-slate-100 text-right">
-                        {rate.blogPostSlug ? (
-                          <Link href={`/blog/${rate.blogPostSlug}`} className="inline-flex items-center gap-1 text-emerald-600 font-semibold hover:text-emerald-700 whitespace-nowrap">
-                            Full guide <ArrowRight className="w-3.5 h-3.5" />
-                          </Link>
-                        ) : (
-                          <Link href={`/rates/${rate.slug}`} className="inline-flex items-center gap-1 text-slate-400 font-semibold hover:text-emerald-600 whitespace-nowrap">
-                            Rates <ArrowRight className="w-3.5 h-3.5" />
-                          </Link>
-                        )}
+                        <Link href={`/rates/${rate.slug}`} className="inline-flex items-center gap-1 text-emerald-600 font-semibold hover:text-emerald-700 whitespace-nowrap">
+                          Rates <ArrowRight className="w-3.5 h-3.5" />
+                        </Link>
                       </td>
                     </tr>
                   ))}
